@@ -1,0 +1,7 @@
+0x004dbc10 ?GetType_FTimedTriggerEffect@@YAAAUTypeHandle_004dbc10@@XZ
+0x00480f10 ??0TypeLink_004dbc10@@QAE@XZ
+0x00486fe0 ??0TypeHandle_004dbc10@@QAE@PAUTypeInfo_004dbc10@@@Z
+0x00b75d9c ?s_info@?1??GetType_FTimedTriggerEffect@@YAAAUTypeHandle_004dbc10@@XZ@4UTypeInfo_004dbc10@@A
+0x00b75d98 ?s_handle@?1??GetType_FTimedTriggerEffect@@YAAAUTypeHandle_004dbc10@@XZ@4U2@A
+0x00b75db0 ?$S1@?1??GetType_FTimedTriggerEffect@@YAAAUTypeHandle_004dbc10@@XZ@4IA
+0x00950bbc ??_C@_0BE@DDGNDIGL@FTimedTriggerEffect?$AA@

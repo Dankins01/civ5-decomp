@@ -1,0 +1,1 @@
+0x0082ef30 ?GetMessageClass_0082ef30@@YAHI@Z

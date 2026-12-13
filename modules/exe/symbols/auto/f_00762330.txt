@@ -1,0 +1,2 @@
+0x00762330 ?CreateLuaLib_00762330@@YAHPAUlua_State@@@Z
+0x00760d50 ?RegisterLuaFuncs_00760d50@@YAXPAUlua_State@@@Z

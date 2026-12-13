@@ -67,5 +67,7 @@ void* lua_touserdata(lua_State* L, int idx);
 int lua_next(lua_State* L, int idx);
 lua_State* lua_tothread(lua_State* L, int idx);
 void lua_rawget(lua_State* L, int idx);
+void lua_gettable(lua_State* L, int idx);
+int lua_gc(lua_State* L, int what, int data);
 int luaL_argerror(lua_State* L, int narg, const char* extramsg);
 }

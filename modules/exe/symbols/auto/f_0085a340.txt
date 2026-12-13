@@ -1,0 +1,7 @@
+0x0085a340 ?GetType_FILogFileProvider@@YAAAUTypeHandle_0085a340@@XZ
+0x00480f10 ??0TypeLink_0085a340@@QAE@XZ
+0x00486fe0 ??0TypeHandle_0085a340@@QAE@PAUTypeInfo_0085a340@@@Z
+0x05df808c ?s_info@?1??GetType_FILogFileProvider@@YAAAUTypeHandle_0085a340@@XZ@4UTypeInfo_0085a340@@A
+0x05df8088 ?s_handle@?1??GetType_FILogFileProvider@@YAAAUTypeHandle_0085a340@@XZ@4U2@A
+0x05df80a0 ?$S1@?1??GetType_FILogFileProvider@@YAAAUTypeHandle_0085a340@@XZ@4IA
+0x009cb810 ??_C@_0BC@OMFNCKGD@FILogFileProvider?$AA@

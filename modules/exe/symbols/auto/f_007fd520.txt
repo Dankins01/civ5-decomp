@@ -1,0 +1,1 @@
+0x007fd520 ?GetEntry_007fd520@@YAHPAUOwner_007fd520@@HPAPAUEntry_007fd520@@@Z

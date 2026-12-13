@@ -1,0 +1,5 @@
+0x006c7d60 ?OnThreadEnd_006c7d60@@YAXXZ
+0x00465d20 ?Release@MutexWrapper_0081abe0@@QAEXXZ
+0x02c62d94 ?g_startMutex_006c7d60@@3VMutexWrapper_0081abe0@@A
+0x02c62d90 ?g_startCount_02c62d90@@3JA
+0x02c62d8c ?g_threadId_02c62d8c@@3KA

@@ -255,7 +255,8 @@ public:
     virtual void __stdcall v4f();
     // src: GUESS (confidence: low) [0x007723b0]
     virtual std::string __stdcall GetString50(int iIndex);
-    virtual void __stdcall v51();
+    // src: GUESS (confidence: low)
+    virtual int __stdcall GetValue144();
     virtual void __stdcall v52();
     virtual void __stdcall v53();
     virtual void __stdcall v54();
@@ -348,8 +349,10 @@ public:
     virtual void __stdcall va3();
     virtual void __stdcall va4();
     virtual void __stdcall va5();
-    virtual void __stdcall va6();
-    virtual void __stdcall va7();
+    // src: GUESS (confidence: low)
+    virtual void __stdcall SetFlag298(bool value);
+    // src: GUESS (confidence: low)
+    virtual void __stdcall SetFlag29C(bool value);
     virtual void __stdcall va8();
     virtual void __stdcall va9();
     virtual void __stdcall vaa();

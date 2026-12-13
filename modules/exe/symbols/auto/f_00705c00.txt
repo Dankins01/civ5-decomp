@@ -1,0 +1,4 @@
+0x00705c00 ?LuaDispatch_00705c00@@YAHPAUlua_State@@@Z
+0x02895780 ?g_Idx_00583620@@3HA
+0x02895798 ?g_luaHandlers_02895798@@3PAULuaHandlerTable_02895798@@A
+0x006dc460 ?ReadIntPairRev_006dc460@@YAXPAUlua_State@@PAH@Z

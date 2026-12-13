@@ -1,0 +1,5 @@
+0x0055bc60 ?ApplyView@SelectionView_0055bc60@@QAEXPBUSelection_0055bc60@@@Z
+0x00c1657c ?g_fViewLeft_00651ea0@@3MA
+0x00c16580 ?g_fViewBottom_00651ea0@@3MA
+0x00c16588 ?g_fViewRight_00651ea0@@3MA
+0x00c1658c ?g_fViewTop_00651ea0@@3MA

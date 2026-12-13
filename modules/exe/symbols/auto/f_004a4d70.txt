@@ -1,0 +1,2 @@
+0x004a4d70 ??5@YAAAVStream_0082bde0@@AAV0@AAH@Z
+0x00478e80 ?Read@Stream_0082bde0@@QAEXPAX@Z

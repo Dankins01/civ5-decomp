@@ -1,0 +1,7 @@
+0x0064d510 ?GetType_cvParticleEffectTrigger@@YAAAUTypeHandle_0064d510@@XZ
+0x00480f10 ??0TypeLink_0064d510@@QAE@XZ
+0x00486fe0 ??0TypeHandle_0064d510@@QAE@PAUTypeInfo_0064d510@@@Z
+0x02bf5860 ?s_info@?1??GetType_cvParticleEffectTrigger@@YAAAUTypeHandle_0064d510@@XZ@4UTypeInfo_0064d510@@A
+0x02bf585c ?s_handle@?1??GetType_cvParticleEffectTrigger@@YAAAUTypeHandle_0064d510@@XZ@4U2@A
+0x02bf5874 ?$S1@?1??GetType_cvParticleEffectTrigger@@YAAAUTypeHandle_0064d510@@XZ@4IA
+0x0096b3a8 ??_C@_0BI@KNNJFFDE@cvParticleEffectTrigger?$AA@

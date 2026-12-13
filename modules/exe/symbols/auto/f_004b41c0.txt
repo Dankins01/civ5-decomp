@@ -1,0 +1,5 @@
+0x004b41c0 ?ResetAdvisors_004b41c0@@YAXXZ
+0x004b83f0 ?ClearAdvisorMessagesViewed@Unk_004b83f0@@QBEXXZ
+0x00b49338 ?g_pEngineOwner_00cc8e74@@3PAUEngineOwner_00cc8e74@@A
+0x00b4f720 ?g_advisorFlagA_00b4f720@@3_NA
+0x00b4f721 ?g_advisorFlagB_00b4f721@@3_NA

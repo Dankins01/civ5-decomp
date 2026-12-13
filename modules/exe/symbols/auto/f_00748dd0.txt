@@ -1,0 +1,4 @@
+0x00748dd0 ?lCreateEvent_00748dd0@@YAHPAUlua_State@@@Z
+0x00742a10 ?SetupCallbackThread_0061efb0@@YAXPAUlua_State@@H@Z
+0x00742ab0 ?RegisterEventMethods_0077f0b0@@YAXPAUlua_State@@@Z
+0x006f5ea0 ?SetupCallMetatable_00686a60@@YAXPAUlua_State@@@Z

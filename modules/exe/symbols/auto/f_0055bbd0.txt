@@ -1,0 +1,2 @@
+0x0055bbd0 ?GetPosition@Node_0055bbd0@@QBEXPAUVec4_0055bbd0@@@Z
+0x0084a970 ?GetVec@Host_008e49d0@@QBEXPAUVec3_008e49d0@@@Z

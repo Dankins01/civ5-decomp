@@ -1,0 +1,2 @@
+0x006da930 ?ReadLuaMatrix_006da930@@YAXPAUlua_State@@PAM@Z
+0x006da620 ?ReadLuaMat4x4@@YAXPAUlua_State@@HPAM@Z

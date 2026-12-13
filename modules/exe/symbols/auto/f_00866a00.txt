@@ -1,0 +1,7 @@
+0x00866a00 ?GetType_FFiniteStateMachineReference@@YAAAUTypeHandle_00866a00@@XZ
+0x00480f10 ??0TypeLink_00866a00@@QAE@XZ
+0x00486fe0 ??0TypeHandle_00866a00@@QAE@PAUTypeInfo_00866a00@@@Z
+0x05dfb954 ?s_info@?1??GetType_FFiniteStateMachineReference@@YAAAUTypeHandle_00866a00@@XZ@4UTypeInfo_00866a00@@A
+0x05dfb950 ?s_handle@?1??GetType_FFiniteStateMachineReference@@YAAAUTypeHandle_00866a00@@XZ@4U2@A
+0x05dfb968 ?$S1@?1??GetType_FFiniteStateMachineReference@@YAAAUTypeHandle_00866a00@@XZ@4IA
+0x009cc948 ??_C@_0BN@CHLEMEDP@FFiniteStateMachineReference?$AA@

@@ -1,0 +1,1 @@
+0x007fd4e0 ?GetEntry_007fd4e0@@YAHPAUOwner_007fd4e0@@HPAPAUEntry_007fd4e0@@@Z

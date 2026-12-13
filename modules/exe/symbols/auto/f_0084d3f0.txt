@@ -1,0 +1,7 @@
+0x0084d3f0 ?GetType_FISoundEventName@@YAAAUTypeHandle_0084d3f0@@XZ
+0x00480f10 ??0TypeLink_0084d3f0@@QAE@XZ
+0x00486fe0 ??0TypeHandle_0084d3f0@@QAE@PAUTypeInfo_0084d3f0@@@Z
+0x05df4784 ?s_info@?1??GetType_FISoundEventName@@YAAAUTypeHandle_0084d3f0@@XZ@4UTypeInfo_0084d3f0@@A
+0x05df4780 ?s_handle@?1??GetType_FISoundEventName@@YAAAUTypeHandle_0084d3f0@@XZ@4U2@A
+0x05df4798 ?$S1@?1??GetType_FISoundEventName@@YAAAUTypeHandle_0084d3f0@@XZ@4IA
+0x009ca7d0 ??_C@_0BB@OILIBFOB@FISoundEventName?$AA@

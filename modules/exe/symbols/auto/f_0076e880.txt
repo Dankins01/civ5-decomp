@@ -1,0 +1,2 @@
+0x0076e880 ?lIsEnabled_0076e880@@YAHPAUlua_State@@@Z
+0x02cd2d88 ?g_enabledMask_02cd2d88@@3IA

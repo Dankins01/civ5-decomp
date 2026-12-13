@@ -1,0 +1,7 @@
+0x006e3f00 ?lResetGameTables_006e3f00@@YAHPAUlua_State@@@Z
+0x0077c8a0 ?ClearLuaTable_0077c8a0@@YAXPAUlua_State@@H@Z
+0x02c62ec8 ?g_pLuaHost_02dd207c@@3PAUUnkLuaHost_02dd207c@@A
+0x008895ee _lua_gc
+0x00986ef0 ??_C@_08CNDJOMIE@GameInfo?$AA@
+0x00986efc ??_C@_0M@MMEHJANM@GameDefines?$AA@
+0x00986f08 ??_C@_08DOPFHAGG@GameCore?$AA@

@@ -1,0 +1,1 @@
+0x0042e390 ?GetSocketError_0042e390@@YAHXZ

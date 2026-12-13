@@ -1,0 +1,2 @@
+0x006e42f0 ?lLazyIndex_006e42f0@@YAHPAUlua_State@@@Z
+0x0088964e _lua_gettable

@@ -1,0 +1,7 @@
+0x00863530 ?GetType_FGrannyState@@YAAAUTypeHandle_00863530@@XZ
+0x00480f10 ??0TypeLink_00863530@@QAE@XZ
+0x00486fe0 ??0TypeHandle_00863530@@QAE@PAUTypeInfo_00863530@@@Z
+0x05df80ec ?s_info@?1??GetType_FGrannyState@@YAAAUTypeHandle_00863530@@XZ@4UTypeInfo_00863530@@A
+0x05df80e8 ?s_handle@?1??GetType_FGrannyState@@YAAAUTypeHandle_00863530@@XZ@4U2@A
+0x05df8100 ?$S1@?1??GetType_FGrannyState@@YAAAUTypeHandle_00863530@@XZ@4IA
+0x009cbd28 ??_C@_0N@FHODKDBB@FGrannyState?$AA@

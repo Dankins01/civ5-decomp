@@ -1,0 +1,2 @@
+0x00617560 ?Advance@Timer_00617560@@QAEMM@Z
+0x0094b9a0 __real@3f000000

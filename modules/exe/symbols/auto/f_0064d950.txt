@@ -1,0 +1,7 @@
+0x0064d950 ?GetType_cvSoundEffectTrigger@@YAAAUTypeHandle_0064d950@@XZ
+0x00480f10 ??0TypeLink_0064d950@@QAE@XZ
+0x00486fe0 ??0TypeHandle_0064d950@@QAE@PAUTypeInfo_0064d950@@@Z
+0x02bf5948 ?s_info@?1??GetType_cvSoundEffectTrigger@@YAAAUTypeHandle_0064d950@@XZ@4UTypeInfo_0064d950@@A
+0x02bf5944 ?s_handle@?1??GetType_cvSoundEffectTrigger@@YAAAUTypeHandle_0064d950@@XZ@4U2@A
+0x02bf595c ?$S1@?1??GetType_cvSoundEffectTrigger@@YAAAUTypeHandle_0064d950@@XZ@4IA
+0x0096b658 ??_C@_0BF@BPHAEGA@cvSoundEffectTrigger?$AA@

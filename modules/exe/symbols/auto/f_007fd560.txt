@@ -1,0 +1,1 @@
+0x007fd560 ?GetEntry_007fd560@@YAHPAUOwner_007fd560@@HPAPAUEntry_007fd560@@@Z

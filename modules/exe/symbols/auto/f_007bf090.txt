@@ -1,0 +1,4 @@
+0x007bf090 ?IsOverLimit_007bf090@@YA_NXZ
+0x007d3750 ?GetPlayerCount@Host_005e88c0@@QAEH_N@Z
+0x02c712e4 ?g_netHost_02c712e4@@3PAVHost_005e88c0@@A
+0x02c63de4 ?g_limit_02c63de4@@3HA

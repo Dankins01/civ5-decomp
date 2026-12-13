@@ -1,0 +1,2 @@
+0x004f2540 ?GetValue_004f2540@@YGHPAUObj_009bbe00@@@Z
+0x0091f1e0 ?Deref10_009bbe00@@YAHPAUObj_009bbe00@@@Z

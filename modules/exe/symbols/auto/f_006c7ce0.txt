@@ -1,0 +1,5 @@
+0x006c7ce0 ?OnThreadStart_006c7ce0@@YAXXZ
+0x00465cf0 ?Wait@Event_0081abb0@@QAEXXZ
+0x02c62d94 ?g_startEvent_02c62d94@@3VEvent_0081abb0@@A
+0x02c62d90 ?g_startCount_02c62d90@@3JC
+0x02c62d8c ?g_threadId_02c62d8c@@3KA

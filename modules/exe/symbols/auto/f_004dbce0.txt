@@ -1,0 +1,7 @@
+0x004dbce0 ?GetType_FTimedTriggerSound@@YAAAUTypeHandle_004dbce0@@XZ
+0x00480f10 ??0TypeLink_004dbce0@@QAE@XZ
+0x00486fe0 ??0TypeHandle_004dbce0@@QAE@PAUTypeInfo_004dbce0@@@Z
+0x00b75db8 ?s_info@?1??GetType_FTimedTriggerSound@@YAAAUTypeHandle_004dbce0@@XZ@4UTypeInfo_004dbce0@@A
+0x00b75db4 ?s_handle@?1??GetType_FTimedTriggerSound@@YAAAUTypeHandle_004dbce0@@XZ@4U2@A
+0x00b75dcc ?$S1@?1??GetType_FTimedTriggerSound@@YAAAUTypeHandle_004dbce0@@XZ@4IA
+0x00950bec ??_C@_0BD@OAGKDJOI@FTimedTriggerSound?$AA@
