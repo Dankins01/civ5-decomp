@@ -16,6 +16,10 @@ public:
     void operator<<(const char& cValue);
     // src: GUESS (confidence: high) [0x0082b8a0]
     void operator<<(const unsigned int& uiValue);
+    // src: GUESS (confidence: medium) [0x00797430]
+    void operator<<(const unsigned long& ulValue);
+    // src: GUESS (confidence: medium) [0x00797430]
+    void operator<<(const unsigned short& usValue);
     // src: GUESS (confidence: low) [0x00478fe0]
     void operator<<(const unsigned __int64& uiValue);
     // src: GUESS (confidence: high) [0x0082b550]

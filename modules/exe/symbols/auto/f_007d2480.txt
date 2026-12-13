@@ -1,0 +1,11 @@
+0x007d2480 ?ResyncStalledSlots_007d2480@@YAXXZ
+0x009c0be4 ?g_guidTurnUnit_009c0be4@@3UGuid_007d2c70@@B
+0x02c70cd0 ?g_netTable_02c70cd0@@3PAUNetSlotEntry_007d1b00@@A
+0x02c712e4 ?g_netHost_02c712e4@@3PAVHost_005e88c0@@A
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x007d2ac0 ?GetFlag@FieldHolder_0047f5d0@@QBE_NXZ
+0x007d30f0 ?IsSlotReady@Host_005e88c0@@QAEHH@Z
+0x007d3130 ?IsLobbyReady@Host_005e88c0@@QAE_NXZ
+0x007d5540 ?IsSlotLoaded@Host_005e88c0@@QAE_NH@Z
+0x007d2400 ?RequestSlotResync_007d2400@@YAXH@Z
+0x006661b0 ?GetInterface_006661b0@@YGPAXPAUObj_006661b0@@@Z

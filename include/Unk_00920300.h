@@ -24,7 +24,12 @@ public:
     int m_firstLast;                    // 0x04
     int m_unk08;
     int m_secondLast;                   // 0x0c
-    char m_unk10[0x44];
+    char m_unk10[0x2c];
+    void* m_pfnFirstDone;               // 0x3c
+    void* m_pfnStreamADone;             // 0x40
+    void* m_pfnSecondDone;              // 0x44
+    void* m_pfnStreamBDone;             // 0x48
+    char m_unk4c[0x08];
     UnkEntry0C_00920300* m_first;       // 0x54
     UnkEntry0C_00920300* m_second;      // 0x58
 };

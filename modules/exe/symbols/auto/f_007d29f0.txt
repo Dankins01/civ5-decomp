@@ -1,0 +1,4 @@
+0x007d29f0 ?RemoveNetRefHandler_007d29f0@@YAXXZ
+0x007d2980 ?ReleaseNetRef_007d2980@@YAXH@Z
+0x007d23f0 ?InvokeNetCallback_007d23f0@@YIXP6AXH@ZHH@Z
+0x007d26a0 ?RemoveNetSessionHandler_007d26a0@@YAXPBUNetCallback_007d23f0@@@Z

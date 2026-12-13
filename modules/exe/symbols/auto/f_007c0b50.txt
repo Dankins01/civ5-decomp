@@ -1,0 +1,3 @@
+0x007c0b50 ?ToString@NetPlayerInfo_007c0b50@@QAEXPADI@Z
+0x009bd768 ?g_szPlayerInfoFormat_009bd768@@3QBDB
+0x00939604 __imp__sprintf_s

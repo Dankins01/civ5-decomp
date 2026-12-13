@@ -1,0 +1,2 @@
+0x004a8540 ??0GameOptions_004a8540@@QAE@XZ
+0x004a8480 ??0OptionSet_004a8480@@QAE@XZ

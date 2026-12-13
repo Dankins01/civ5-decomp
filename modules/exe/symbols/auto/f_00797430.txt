@@ -1,0 +1,9 @@
+0x00797430 ??6@YAAAVFDataStream@@AAV0@ABUSaveDlcEntry_0078bd50@@@Z
+0x0045e5c0 ?GetInitData@SaveString_00797430@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045fda0 ?Assign@SaveString_00797430@@QAEXHPBDH@Z
+0x00479120 ??6FDataStream@@QAEXABK@Z
+0x004791a0 ??6FDataStream@@QAEXABG@Z
+0x00478bb0 ??6FDataStream@@QAEXABD@Z
+0x00478f20 ??6FDataStream@@QAEXABI@Z
+0x00478bd0 ??6FDataStream@@QAEXABVFStringA@@@Z

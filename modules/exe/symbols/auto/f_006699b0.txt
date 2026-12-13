@@ -1,0 +1,6 @@
+0x006699b0 ?OnSelectUnit@UnitPanel_006699b0@@QAEXPBUUnitMessage_006699b0@@@Z
+0x006c7ea0 ?MakeSelectorHandle_006699b0@@YA?AUSelectorHandle_006699b0@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x00668d10 ?Trace_00668d10@@YAXXZ
+0x00668d60 ?Trace_00668d60@@YAXXZ
+0x00668db0 ?Trace_00668db0@@YAXXZ

@@ -1,0 +1,5 @@
+0x007bab70 ?DrawChildren@Control_007bab70@@UAEXPAVGraphics_007bab70@@@Z
+0x009391d0 __imp__CreateRectRgn@16
+0x009391d4 __imp__SelectClipRgn@8
+0x009391d8 __imp__SetViewportOrgEx@16
+0x009391dc __imp__OffsetViewportOrgEx@16

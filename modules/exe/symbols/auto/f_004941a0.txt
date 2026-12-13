@@ -1,0 +1,5 @@
+0x004941a0 ?ThrottleIdle@App_004941a0@@QAEXXZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00b4a424 ?g_bThrottled_004941a0@@3HA
+0x00939410 __imp__Sleep@4
