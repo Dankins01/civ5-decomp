@@ -138,6 +138,10 @@ public:
     virtual void __stdcall v3a();
     // src: GUESS (confidence: low) [0x00667670]
     virtual void __stdcall SetValueEC(int value);
+    // src: GUESS (confidence: low) [0x00667530]
+    virtual void __stdcall SetValueF0(int value, bool b);
+    // src: GUESS (confidence: low) [0x00667530]
+    virtual bool __stdcall CanSetValueF4(int value);
 };
 
 // src: GUESS (confidence: low) [0x0075e5d0]

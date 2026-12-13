@@ -1,0 +1,5 @@
+0x005c3990 ?ParseBuildState_005c3990@@YGHPBD@Z
+0x0096321c ??_C@_0BC@IJOHKAHC@UnderConstruction?$AA@
+0x00963230 ??_C@_0M@HLLLKKJJ@Constructed?$AA@
+0x0096323c ??_C@_08NKAOMOCI@Pillaged?$AA@
+0x00963248 ??_C@_03EBKHDLCO@Any?$AA@

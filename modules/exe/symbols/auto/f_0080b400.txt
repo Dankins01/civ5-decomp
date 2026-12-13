@@ -1,0 +1,10 @@
+0x0080b400 ?StartHookWorker_0080b400@@YAHPAUHookOwner_0080b400@@@Z
+0x0080b260 ?HookWorkerMain_0080b260@@YAHPAX@Z
+0x00889ce2 _memset
+0x0088a086 _malloc
+0x00b2fd1c ?g_pHookContext_00b2fd1c@@3PAXA
+0x02c72d2c ?g_bHooksReady_02c72d2c@@3HA
+0x02c72d10 ?g_pfnHook1_02c72d10@@3PAXA
+0x02c72d14 ?g_pfnHook2_02c72d14@@3PAXA
+0x02c72d20 ?g_pfnHook5_02c72d20@@3PAXA
+0x02c72d24 ?g_pfnHook6_02c72d24@@3PAXA

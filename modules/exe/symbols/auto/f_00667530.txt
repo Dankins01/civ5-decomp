@@ -1,0 +1,5 @@
+0x00667530 ?SetActivePlayerValueF0_00667530@@YGXH@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x00b49338 ?g_pEngineOwner_00667530@@3PAUEngineOwner_00667530@@A

@@ -1,0 +1,12 @@
+0x00675930 ?EnsureExposedTypes_00675930@@YAXPAUlua_State@@@Z
+0x00674ca0 ?MetatableToString@@YAHPAUlua_State@@@Z
+0x00889522 _lua_rawseti
+0x00889528 _lua_setfield
+0x00889534 _lua_createtable
+0x0088956a _lua_pushcclosure
+0x00889570 _lua_pushvalue
+0x00889576 _lua_settop
+0x0088957c _lua_type
+0x00889582 _lua_getfield
+0x00970d78 ??_C@_0N@MAJBBDMF@ExposedTypes?$AA@
+0x00970d6c ??_C@_0L@HDFPAPPH@__tostring?$AA@

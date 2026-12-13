@@ -1,0 +1,2 @@
+0x00809ac0 ?FreeHeapBytes_00809ac0@@YAHXZ
+0x02c72cbc ?g_2c72cbc@@3PAHA

@@ -1,0 +1,2 @@
+0x00809a30 ?LargestFreeBlock_00809a30@@YAHXZ
+0x02c72cbc ?g_2c72cbc@@3PAHA

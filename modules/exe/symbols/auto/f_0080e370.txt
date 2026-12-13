@@ -1,0 +1,3 @@
+0x0080e370 ?InitPool_0080e370@@YAXPAUPool_0080e370@@H@Z
+0x0080b780 ?PoolCallback_0080b780@@YAXXZ
+0x00889ce2 _memset

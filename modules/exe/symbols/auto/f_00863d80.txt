@@ -1,0 +1,3 @@
+0x00863d80 ?ParseAnimNodeType_00863d80@@YAHPBD@Z
+0x009cbfac ??_C@_08DILBKPNJ@selector?$AA@
+0x009cbfb8 ??_C@_08IBBDGPOF@sequence?$AA@

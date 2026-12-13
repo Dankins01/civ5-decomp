@@ -1,0 +1,4 @@
+0x0056beb0 ??$for_each@PAULightElem_0056bd30@@UWeighLuminance_0056beb0@@@std@@YA?AUWeighLuminance_0056beb0@@PAULightElem_0056bd30@@0U1@@Z
+0x00a1bd7c __real@3e99999a
+0x0095c3bc __real@3f170a3d
+0x0095c3c0 __real@3de147ae
