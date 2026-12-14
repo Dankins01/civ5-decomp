@@ -1,0 +1,1 @@
+0x006379a0 ?GetStance@Layers_00520230@@QAEHPAULayer_00520230@@HH@Z

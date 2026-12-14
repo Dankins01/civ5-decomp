@@ -51,9 +51,9 @@ public:
     // src: GUESS (confidence: low)
     HeaderString_00795fe0 m_strUnk38;
     // src: GUESS (confidence: low)
-    std::vector<int> m_aUnk3c;
+    std::vector<unsigned int> m_aUnk3c;
     // src: GUESS (confidence: low)
-    std::vector<int> m_aUnk4c;
+    std::vector<unsigned int> m_aUnk4c;
 };
 
 // src: GUESS (confidence: low) [0x00795fe0]
