@@ -1,0 +1,7 @@
+0x00823790 ?UploadConstants_00823790@@YGXPAUID3D11DeviceContext@@@Z
+0x02df6d00 ?g_aConstantUploads_02df6d00@@3PAUConstantUpload_00823790@@A
+0x02ea20d8 ?g_uConstantUploadCount_02ea20d8@@3IA
+0x02ea1450 ?g_apConstantBuffers_02ea1450@@3PAPAUID3D11Resource@@A
+0x04adb064 ?g_aParamInfo_04adb064@@3PAUParamInfo_00823790@@A
+0x05baf480 ?g_aParamTypes_05baf480@@3PAUParamType_00823790@@A
+0x02ea2100 ?g_pfnCopy_02ea2100@@3P6AXPAXPBXI@ZA

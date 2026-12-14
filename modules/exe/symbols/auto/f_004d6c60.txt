@@ -1,0 +1,2 @@
+0x004d6c60 ?Clear@PathResource_004d6c60@@QAEXXZ
+0x004d6600 ?Normalize@PathBuf_004d6600@@QAEXXZ

@@ -1,0 +1,6 @@
+0x00823490 ?UpdateTexture_00823490@@YGXPAUID3D11DeviceContext@@PBUTextureUpdate_00823490@@@Z
+0x04001a40 ?g_akTextureSlots_04001a40@@3PAUTextureSlot_00823490@@A
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x0082ee30 ?GetFlag82ee30@@YAHI@Z
+0x008233e0 ?UpdateSubresourceWorkaround_008233e0@@YAJPAUID3D11Device@@PAUID3D11DeviceContext@@PAUID3D11Resource@@IPBUD3D11_BOX@@PBXIIIPA_N@Z
+0x04001cf8 ?g_akResourceSlots_008233a0@@3PAUResourceSlot_008233a0@@A

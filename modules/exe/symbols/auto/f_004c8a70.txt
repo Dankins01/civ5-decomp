@@ -1,0 +1,1 @@
+0x004c8a70 ?ClearCurrent@Streams_004c8a70@@QAEXXZ

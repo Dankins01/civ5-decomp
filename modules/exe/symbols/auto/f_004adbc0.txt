@@ -1,0 +1,2 @@
+0x004adbc0 ??$_Unchecked_move_backward@PAUNamedId_004adbc0@@PAU1@@stdext@@YAPAUNamedId_004adbc0@@PAU1@00@Z
+0x004ad770 ??$_Copy_backward_opt@PAUNamedId_004adbc0@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUNamedId_004adbc0@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

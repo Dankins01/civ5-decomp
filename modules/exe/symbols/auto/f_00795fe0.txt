@@ -1,0 +1,2 @@
+0x00795fe0 ??0SaveInfo_00795fe0@@QAE@XZ
+0x0045e5c0 ?GetInitData@HeaderString_00795fe0@@SAPAXXZ

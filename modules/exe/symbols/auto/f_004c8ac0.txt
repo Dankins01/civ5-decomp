@@ -1,0 +1,3 @@
+0x004c8ac0 ?ClearCurrent@Streams_004c8ac0@@QAEXXZ
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

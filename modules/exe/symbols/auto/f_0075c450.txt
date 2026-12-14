@@ -1,0 +1,5 @@
+0x0075c450 ?lApplyItem_0075c450@@YAHPAUlua_State@@@Z
+0x006c7ea0 ?MakeHandle_0075c450@@YA?AUGameHandle_0075c450@@XZ
+0x00889546 _lua_toboolean
+0x00889684 _lua_toboolean_opt
+0x00b49338 ?g_pEngineOwner_00cc8e74@@3PAUEngineOwner_0076c180@@A
