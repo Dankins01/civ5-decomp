@@ -1,0 +1,2 @@
+0x008647c0 ?FreeAndClear_008647c0@@YAXPAPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

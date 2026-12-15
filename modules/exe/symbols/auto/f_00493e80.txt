@@ -1,0 +1,3 @@
+0x00493e80 ??0?$FStringFixedBufferA@$0CA@@@QAE@AAVSaveString_007975e0@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

@@ -1,0 +1,5 @@
+0x0051fb60 ?Free@?$FFastVector@UOwner_0051de10@@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXPAUOwner_0051de10@@I@Z
+0x0051de10 ??1Owner_0051de10@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z

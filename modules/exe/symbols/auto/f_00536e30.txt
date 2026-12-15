@@ -1,0 +1,3 @@
+0x00536e30 ?ReleaseBuffers@Owner_00536e30@@QAEXXZ
+0x004769c0 _GetTempHeap
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z

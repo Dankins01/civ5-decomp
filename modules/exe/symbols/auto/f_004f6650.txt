@@ -1,0 +1,4 @@
+0x004f6650 ??1Owner_004f6650@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

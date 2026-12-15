@@ -1,0 +1,5 @@
+0x004a1450 ?Unlock@Achievements_004a1450@@QAE_NH@Z
+0x00408110 ?HasActivatedMods@ModsDatabase_00408110@@QAE_NXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006c7f00 ?CreateHandle_00423c50@@YA?AUHandle_00423c50@@XZ
+0x00939e3c __imp__SteamUserStats

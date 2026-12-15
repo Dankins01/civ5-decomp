@@ -1,0 +1,3 @@
+0x00496210 ?NewBlock@FrameBuffers_00496210@@QAEPAUBlock_00496210@@XZ
+0x00939414 __imp__InterlockedExchangeAdd@8
+0x00889ce2 _memset

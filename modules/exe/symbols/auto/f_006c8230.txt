@@ -1,0 +1,1 @@
+0x006c8230 ?GetCityPlotAtIndex_006c8230@@YA?AUPlotHandle_006c8230@@HHH@Z

@@ -1,0 +1,2 @@
+0x007fb850 ?SetParam_007fb850@@YAXPAUUnkFlagsObj_007fcd50@@HH@Z
+0x007fcd50 ?SetFlags_007fcd50@@YAXPAUUnkFlagsObj_007fcd50@@IH@Z

@@ -1,0 +1,4 @@
+0x0066a250 ??$?0UDerived_0066a250@@@?$shared_ptr@UObject_00665f00@@@tr1@std@@QAE@PAUDerived_0066a250@@@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00665f00 ?_Reset@?$_Ptr_base@UObject_00665f00@@@tr1@std@@QAEXPAUObject_00665f00@@PAV_Ref_count_base@23@@Z
+0x0096efc0 ??_7?$_Ref_count@UDerived_0066a250@@@tr1@std@@6B@

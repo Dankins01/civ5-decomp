@@ -1,0 +1,2 @@
+0x008822d0 ?Clear@HeapArray_008822d0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

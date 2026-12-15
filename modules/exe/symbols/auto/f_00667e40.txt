@@ -1,0 +1,3 @@
+0x00667e40 ?SyncTracker@View_00667e40@@QAEXXZ
+0x006c7f30 ?CreateGameHandle_00666f10@@YA?AUGameHandle_00666f10@@XZ
+0x006c7fd0 ?CreatePlayerHandle_00666f10@@YA?AUPlayerHandle_00666f10@@H@Z

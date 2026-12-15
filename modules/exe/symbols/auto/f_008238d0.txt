@@ -1,0 +1,8 @@
+0x008238d0 ?UploadCounts_008238d0@@YGXPAUID3D11DeviceContext@@@Z
+0x02df6d00 ?g_aConstantUploads_02df6d00@@3PAUConstantUpload_00823790@@A
+0x02ea20d8 ?g_uConstantUploadCount_02ea20d8@@3IA
+0x02ea1850 ?g_apStatesB_02ea1850@@3PAPAUIUnknown_00823f40@@A
+0x04adb064 ?g_aParamInfo_04adb064@@3PAUParamInfo_00823790@@A
+0x05baf480 ?g_aParamTypes_05baf480@@3PAUParamType_00823790@@A
+0x02ea2100 ?g_pfnCopy_02ea2100@@3P6AXPAXPBXI@ZA
+0x00889db0 __chkstk

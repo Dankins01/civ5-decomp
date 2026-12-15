@@ -1,0 +1,9 @@
+0x00409070 ?AllEnabledModsHaveProperty@ModsDatabase_00409070@@QAE_NPBD0@Z
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x0093904c __imp_?Bind@Results@Database@@QAE_NHPBDH_N@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x00939084 __imp_??1Results@Database@@UAE@XZ
+0x00939050 __imp_?GetInt@Results@Database@@QAEHH@Z
+0x00a15d74 ??_C@_0DB@GHGDEEBP@select?5count?$CI?$CK?$CJ?5from?5Mods?5where?5@
+0x00a15da8 ??_C@_0MO@DFGBKMHN@select?5count?$CI?$CK?$CJ?5from?5mods?5inner?5@

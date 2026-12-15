@@ -1,0 +1,4 @@
+0x0058db70 ?_Erase@?$_Tree@V?$_Tmap_traits@VSaveString_007975e0@@HU?$less@VSaveString_007975e0@@@std@@V?$allocator@U?$pair@$$CBVSaveString_007975e0@@H@std@@@3@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@VSaveString_007975e0@@HU?$less@VSaveString_007975e0@@@std@@V?$allocator@U?$pair@$$CBVSaveString_007975e0@@H@std@@@3@$0A@@std@@@2@@Z
+0x0045e080 ??3@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

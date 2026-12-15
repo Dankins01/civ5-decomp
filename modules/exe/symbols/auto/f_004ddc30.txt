@@ -1,0 +1,4 @@
+0x004ddc30 ?Reset@Owner_004ddc30@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z

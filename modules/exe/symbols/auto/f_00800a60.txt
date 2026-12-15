@@ -1,0 +1,2 @@
+0x00800a60 ?ResetTransformNode_00800a60@@YAHPAUTransformNode_00800a60@@@Z
+0x00889ce2 _memset

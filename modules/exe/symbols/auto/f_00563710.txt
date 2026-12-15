@@ -1,0 +1,4 @@
+0x00563710 ?ApplyPreset_00563710@@YAXHPAUPresetSettings_00563710@@@Z
+0x00c164ac ?g_fViewOffset_00563710@@3MA
+0x00c164b0 ?g_fViewAspect_00563710@@3MA
+0x0095aa44 __real@3fe38e39

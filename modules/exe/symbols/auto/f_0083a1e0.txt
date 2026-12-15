@@ -1,0 +1,2 @@
+0x0083a1e0 ?Build@Frustum_0083a1e0@@QAEXPBUD3DXMATRIX@@_N@Z
+0x0080e79c _D3DXPlaneNormalize@8

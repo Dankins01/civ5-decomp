@@ -1,0 +1,3 @@
+0x0061b880 ?DestroyRange@RecordVector_0061b880@@QAEXPAURecord_0061b880@@I@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00626f80 ??1SmallBuffer_00626f80@@QAE@XZ

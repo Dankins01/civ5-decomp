@@ -1,0 +1,9 @@
+0x00808bc0 ?EmitFountainPoint_00808bc0@@YAXPAUEmitter_00808bc0@@PAM1@Z
+0x00889eae _rand
+0x0088a432 _sqrt
+0x0088a438 _cos
+0x0088a43e _sin
+0x0097eee8 __real@400921fb60000000
+0x00a1bc60 __real@0000000000000000
+0x009c7c38 __real@3f847ae140000000
+0x00a1bd54 __real@41200000

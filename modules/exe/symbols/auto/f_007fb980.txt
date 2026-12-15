@@ -1,0 +1,1 @@
+0x007fb980 ?GetProperty_007fb980@@YAXPAUPropertyBlock_007fb980@@HPAH@Z

@@ -1,0 +1,2 @@
+0x006350c0 ?Clear@RecordArray_006350c0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

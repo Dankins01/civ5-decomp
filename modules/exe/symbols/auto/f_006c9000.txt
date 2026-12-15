@@ -1,0 +1,2 @@
+0x006c9000 ?WaitForOwner@ThreadOwned_006c9000@@QAEXXZ
+0x009393f4 __imp__GetCurrentThreadId@0

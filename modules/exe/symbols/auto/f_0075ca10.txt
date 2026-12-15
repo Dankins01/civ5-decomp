@@ -1,0 +1,5 @@
+0x0075ca10 ?Lua_InsertIntoSelectionList_0075ca10@@YAHPAUlua_State@@@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00889546 _lua_toboolean
+0x00889684 _luaL_optinteger

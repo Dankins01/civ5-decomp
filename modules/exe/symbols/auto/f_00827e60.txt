@@ -1,0 +1,2 @@
+0x00827e60 ?ReleaseAll@ResourceTable_00827e60@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

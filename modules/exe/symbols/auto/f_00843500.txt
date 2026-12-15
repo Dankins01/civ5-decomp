@@ -1,0 +1,2 @@
+0x00843500 ?_Erase@?$_Tree@V?$_Tmap_traits@HURefPtr_00843500@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHURefPtr_00843500@@@std@@@3@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HURefPtr_00843500@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHURefPtr_00843500@@@std@@@3@$0A@@std@@@2@@Z
+0x0045e080 ??3@YAXPAX@Z

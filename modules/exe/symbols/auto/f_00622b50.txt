@@ -1,0 +1,3 @@
+0x00622b50 ??0Elem_00622b50@@QAE@ABU0@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

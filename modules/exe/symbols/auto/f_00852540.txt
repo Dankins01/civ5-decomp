@@ -1,0 +1,2 @@
+0x00852540 ?CollectSamplers@ParamSource_00852380@@QAEHPAUSamplerInfo_00852540@@@Z
+0x00852310 ?GetInfo@ParamSource_00852380@@QAEXPAHPAPAX@Z

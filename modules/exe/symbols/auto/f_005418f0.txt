@@ -1,0 +1,4 @@
+0x005418f0 ?Intersect@VoronoiSweep_005418f0@@QBE_NHPAUPoint2_005418f0@@@Z
+0x009588c8 __real@3ddb7cdfd9d7bdbb
+0x009588d0 __real@bddb7cdfd9d7bdbb
+0x00a1bc50 __real@3f800000

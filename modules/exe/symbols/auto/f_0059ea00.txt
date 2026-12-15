@@ -1,0 +1,2 @@
+0x0059ea00 ?DestroyRange@RecordVector_0059ea00@@QAEXPAURecord_0059ea00@@I@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

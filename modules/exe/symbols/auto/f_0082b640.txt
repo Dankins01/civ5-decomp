@@ -1,0 +1,3 @@
+0x0082b640 ??1Owner_0082b640@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00833530 ?Release@Blocks_00833530@@QAEXXZ

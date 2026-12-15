@@ -1,0 +1,2 @@
+0x00617da0 ??0Path_00617da0@@QAE@XZ
+0x00968758 ?g_fDefaultRadius_00968758@@3MB

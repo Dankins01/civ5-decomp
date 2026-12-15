@@ -1,0 +1,3 @@
+0x004db070 ?Place@InstanceDrawer_004db070@@QAEXPAUSceneInstance_004db070@@PBUCamera_004db070@@H@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e772 _D3DXMatrixScaling@16
