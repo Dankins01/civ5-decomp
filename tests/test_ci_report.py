@@ -103,6 +103,28 @@ def test_push_report_exit_code(tmp_path, monkeypatch, capsys):
     assert "Regressions since the previous results: 1" in capsys.readouterr().out
 
 
+def test_legacy_pr_report_is_regressions_only(tmp_path, monkeypatch):
+    import csv
+    def csv_of(name, rows):
+        p = tmp_path / name
+        with open(p, "w", newline="") as fh:
+            w = csv.DictWriter(fh, ["address", "symbol", "status", "source"])
+            w.writeheader()
+            w.writerows(rows)
+        return str(p)
+    changed = tmp_path / "changed.txt"
+    changed.write_text("src/new.cpp\n")
+    base = csv_of("base.csv", [row("0x1", "MATCH", "src/a.cpp"),
+                               row("0x9", "MATCH", "src/unbuilt.cpp")])   # not in this run: fine
+    new_unverified = csv_of("new.csv", [row("0x1", "MATCH", "src/a.cpp"),
+                                        row("0x2", "UNVERIFIED", "src/new.cpp")])
+    broke = csv_of("broke.csv", [row("0x1", "DIFF", "src/a.cpp")])
+    for status, only, rc in ((new_unverified, True, 0), (new_unverified, False, 1), (broke, True, 1)):
+        argv = ["ci_report", "--status", status, "--changed", str(changed), "--base-status", base]
+        monkeypatch.setattr(sys, "argv", argv + (["--regressions-only"] if only else []))
+        assert ci_report.main() == rc
+
+
 def test_no_header_changed(tmp_path):
     g = tree(tmp_path)
     assert ci_report.header_regressions([], [], ["modules/exe/src/auto/f_4.cpp"], g) == ([], [])

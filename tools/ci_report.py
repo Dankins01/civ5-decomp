@@ -12,6 +12,10 @@ function that isn't a MATCH now although --base-status (the base branch's
 progress/status.csv) doesn't list it as anything else. That is what stops a layout
 change in include/ from silently breaking functions that already match.
 
+--regressions-only (with --changed; a legacy build, whose symbols are view-only): the
+PR's own functions needn't MATCH; it fails only if a function in a file this run built
+matched in --base-status and doesn't now.
+
 Without --changed (main), --base-status is the results before the push: every function
 it had as MATCH must still MATCH, in any file, or the run fails.
 """
@@ -124,6 +128,8 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--status", default=str(config.module().status_csv))
     p.add_argument("--changed", default=None)
+    p.add_argument("--regressions-only", action="store_true",
+                   help="with --changed: fail only on regressions in the files built (legacy builds)")
     p.add_argument("--base-status", default=None,
                    help="progress/status.csv before the change: the PR's base (header "
                         "regressions) or, without --changed, before the push (all regressions)")
@@ -137,7 +143,18 @@ def main():
                       if counts[k]) or "no functions", ""]
 
     rc = 0
-    if args.changed:
+    if args.changed and args.regressions_only:
+        base_path = Path(args.base_status) if args.base_status else None
+        base_rows = _read_rows(base_path) if base_path and base_path.is_file() else []
+        built = {r["source"] for r in rows}         # a PR run builds only the files around it
+        regressed = regressions(rows, base_rows, sources=built)
+        out += [f"### Regressions in the files built: {len(regressed)}", ""]
+        if regressed:
+            out += _regression_table(regressed)
+            out += ["", "These matched before this change. See what changed with "
+                    "`python tools/c5d.py match --addr <address> -v`.", ""]
+            rc = 1
+    elif args.changed:
         changed = {l.strip() for l in Path(args.changed).read_text().splitlines() if l.strip()}
         mine = [r for r in rows if r["source"] in changed]
         bad = [r for r in mine if r["status"] != "MATCH"]

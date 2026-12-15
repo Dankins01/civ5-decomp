@@ -3,6 +3,7 @@
 #
 #   bash .github/ci/report_modules.sh pr   <base sha>     pull request: its own files must MATCH,
 #                                                         and header changes must not break others
+#                                                         (legacy builds: regressions only)
 #   bash .github/ci/report_modules.sh push <before sha>   main: nothing that matched may stop
 #
 # The comparison is each module's committed modules/<id>/progress/status.csv at that commit
@@ -51,8 +52,12 @@ for id in $(tr -d '\r' < build/modules_ran.txt 2>/dev/null); do
     unset C5D_BUILD
   fi
   if [ "$kind" = "pr" ]; then
+    # a legacy build's symbols are view-only, so a new function can't be made to MATCH
+    # there: on a PR it fails only on regressions
+    only=""
+    [ -n "$b" ] && only="--regressions-only"
     C5D_MODULE="$m" python tools/ci_report.py --status "build/$id/status.csv" \
-      --changed build/changed.txt --base-status "$prev" || rc=1
+      --changed build/changed.txt --base-status "$prev" $only || rc=1
   else
     C5D_MODULE="$m" python tools/ci_report.py --status "build/$id/status.csv" --base-status "$prev" || rc=1
   fi
