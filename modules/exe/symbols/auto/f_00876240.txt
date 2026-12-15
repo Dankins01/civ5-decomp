@@ -1,0 +1,1 @@
+0x00876240 ?ResetSettings_00876240@@YAXPAUSettings_00876240@@@Z

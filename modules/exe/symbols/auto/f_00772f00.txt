@@ -1,0 +1,6 @@
+0x00772f00 ?l_TestPassword_00772f00@@YAHPAUlua_State@@@Z
+0x00889606 _luaL_checkinteger
+0x008895fa _luaL_checklstring
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x0088953a _lua_pushboolean
+0x00a13f97 _aDefault_009dea08

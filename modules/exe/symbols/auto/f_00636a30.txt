@@ -1,0 +1,2 @@
+0x00636a30 ??0Shape_00636a30@@QAE@ABUVector3_00636a30@@0M_N@Z
+0x00889ce2 _memset

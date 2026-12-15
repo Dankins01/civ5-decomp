@@ -1,0 +1,4 @@
+0x00636ac0 ?ResetSide@Sides_00636ac0@@QAEXH@Z
+0x00939624 __imp__rand
+0x00889ce2 _memset
+0x00b1f6e4 ?g_iDefault_00b1f6e4@@3HA

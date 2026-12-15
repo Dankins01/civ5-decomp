@@ -1,0 +1,3 @@
+0x007dbf20 ?Base64Encode_007dbf20@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PBEI@Z
+0x02c71334 ?g_strBase64Chars_007dc080@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@B
+0x00889ce2 _memset

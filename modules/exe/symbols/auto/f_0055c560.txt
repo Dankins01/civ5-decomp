@@ -1,0 +1,2 @@
+0x0055c560 ?Normalize@Vector3_0055c560@@QAEAAU1@XZ
+0x00a1bc50 __real@3f800000

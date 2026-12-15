@@ -1,0 +1,2 @@
+0x006cc060 ?HighlightObject@Highlighter_006cc060@@QAEXPAVObject_006cc060@@_N@Z
+0x0094b9a0 __real@3f000000

@@ -1,0 +1,2 @@
+0x00823220 ?Translate@Mapper_00823220@@QAEXPAI0PBG1II@Z
+0x03fdd208 ?g_aTable_03fdd208@@3PAUTableEntry_00823220@@A

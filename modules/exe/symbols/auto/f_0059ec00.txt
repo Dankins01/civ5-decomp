@@ -1,0 +1,2 @@
+0x0059ec00 ??0Unk_0059ec00@@QAE@XZ
+0x00a1bc50 __real@3f800000

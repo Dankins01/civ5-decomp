@@ -1,0 +1,1 @@
+0x00635e90 ?SetPosition@Positioned_00635e90@@QAEXABUVector3_00635e90@@@Z

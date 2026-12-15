@@ -1,0 +1,2 @@
+0x0046d930 ?IsBareFileName_0046d930@@YA_NPBD@Z
+0x009396b0 __imp__strchr

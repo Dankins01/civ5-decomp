@@ -1,0 +1,1 @@
+0x005cce00 ?Erase@PooledList_005cce00@@QAEXII@Z

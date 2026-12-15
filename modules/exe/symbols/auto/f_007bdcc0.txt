@@ -1,0 +1,5 @@
+0x007bdcc0 ?SetTurnSlicingActive_007bdcc0@@YAX_N@Z
+0x007d3270 ?Log@NetLog_007bdcc0@@QAEXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x02c712e4 ?g_netLog_007bdcc0@@3PAVNetLog_007bdcc0@@A
+0x02c63dc9 ?g_bTurnSlicingActive_007bdcc0@@3_NA
+0x009bd1c4 ??_C@_0BG@KMCOENJI@SetTurnSlicingActive?5?$AA@

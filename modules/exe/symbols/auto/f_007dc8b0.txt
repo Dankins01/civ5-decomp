@@ -1,0 +1,9 @@
+0x007dc8b0 ?Handshake@SecureSocket_007dc8b0@@QAEXXZ
+0x0088a09e __CxxThrowException@8
+0x00a1cda8 __TI1H
+0x0088b020 _SSL_set_fd
+0x0088bc90 _SSL_new
+0x0088c130 _SSL_ctrl
+0x0088c570 _SSL_get_error
+0x0088c690 _SSL_connect
+0x00939a94 __imp__select@20

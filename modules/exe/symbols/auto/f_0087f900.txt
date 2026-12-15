@@ -1,0 +1,3 @@
+0x0087f900 ?SetSize@Widget_0087f900@@QAE_NMM@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0087ddf0@@A
+0x00a1bd28 __real@bf800000

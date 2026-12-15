@@ -1,0 +1,2 @@
+0x0091c370 ?PermuteScaleOffset_0091c370@@YAXPAUVectorOwner_0091c370@@PAXPBM2PBH@Z
+0x00889ce8 _memcpy

@@ -1,0 +1,4 @@
+0x006c6920 ?QueryInterface@RefObject_006c6920@@UAGPAV1@U_GUID@@@Z
+0x0098470c ?g_guidBase_0098470c@@3U_GUID@@B
+0x0098472c ?g_guid_0098472c@@3U_GUID@@B
+0x00627370 _IsEqualGUID

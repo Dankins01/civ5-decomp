@@ -1,0 +1,2 @@
+0x0044d210 ?OnCursorMoved@Orbit_0044d210@@QAEXII@Z
+0x00a1bc70 __real@4f800000

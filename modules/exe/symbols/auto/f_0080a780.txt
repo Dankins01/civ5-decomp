@@ -1,0 +1,4 @@
+0x0080a780 ?GetFirstBlockValue_0080a780@@YAHXZ
+0x00809620 ?GetGlobal_008a3590@@YAHXZ
+0x02c72cdc ?g_pUnk_007f99a0@@3PAUUnkGlobal_007f99a0@@A
+0x02c72cbc ?g_2c72cbc@@3PAHA

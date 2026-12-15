@@ -1,0 +1,3 @@
+0x0087e070 ??1View_0087e070@@QAE@XZ
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0087ddf0@@A
+0x00a1bc50 __real@3f800000

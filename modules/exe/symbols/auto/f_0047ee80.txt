@@ -1,0 +1,2 @@
+0x0047ee80 ?SetToCurrentUTC@DateTime_0047ee80@@QAE_NXZ
+0x009393ac __imp__GetSystemTime@4

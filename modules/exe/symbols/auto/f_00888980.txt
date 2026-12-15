@@ -1,0 +1,7 @@
+0x00888980 ?OpenCaptureFilter_00888980@@YAIPAXPBD@Z
+0x009d431c ??_C@_0P@OCBOJAM@Capture?5Filter?$AA@
+0x009d4370 ??_C@_08JCOIAMOP@Filename?$AA@
+0x009d437c ?g_szEnabled_00888980@@3QBDB
+0x00939dd0 __imp__AIL_find_filter@8
+0x00939da8 __imp__AIL_filter_property@20
+0x00939dac __imp__AIL_open_filter@8

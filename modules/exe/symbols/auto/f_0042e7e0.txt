@@ -1,0 +1,4 @@
+0x0042e7e0 ?Send@Socket_0042e7e0@@QAEHPBDI@Z
+0x00939a94 __imp__select@20
+0x00939a50 __imp__send@16
+0x0080e70c ___WSAFDIsSet@8

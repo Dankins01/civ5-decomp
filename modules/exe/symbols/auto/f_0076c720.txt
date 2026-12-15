@@ -1,0 +1,3 @@
+0x0076c720 ?lCall7_0076c720@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00889606 _luaL_checkinteger

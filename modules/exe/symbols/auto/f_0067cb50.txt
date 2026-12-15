@@ -1,0 +1,11 @@
+0x0067cb50 ?LoadUseExtendedFont@FontSettings_0067cb50@@QAEXXZ
+0x00971e4c _aSelectUseExtendedFont_00971e4c
+0x00b49338 ?g_global_0067cb50@@3PAUGlobal_0067cb50@@A
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x00939148 __imp_?GetCurrentLanguage@Localization@@YAABVLanguage@1@XZ
+0x00939144 __imp_?GetType@Language@Localization@@QBEPBDXZ
+0x00939054 __imp_?Bind@Results@Database@@QAE_NHPBD_N@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x009390f0 __imp_?GetBool@Results@Database@@QAE_NH@Z
+0x00939084 __imp_??1Results@Database@@UAE@XZ

@@ -1,0 +1,3 @@
+0x004dafa0 ?ApplyScale@ScaledRenderer_004dafa0@@QAEXPAUDrawState_004dafa0@@H@Z
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e73c _D3DXMatrixMultiply@12

@@ -1,0 +1,4 @@
+0x0050d010 ?Map@ScreenMapper_0050d010@@QBE?AUVector4_0050d010@@ABUVector2_0050d010@@@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00c165a0 ?g_kScreenMatrix_0050d010@@3UD3DXMATRIX@@A
+0x00a1bc50 __real@3f800000

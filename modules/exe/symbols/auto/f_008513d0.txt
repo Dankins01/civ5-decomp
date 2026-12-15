@@ -1,0 +1,1 @@
+0x008513d0 ?GetBoundValue@Registry_008513d0@@QAEHPAUItem_008513d0@@H@Z

@@ -1,0 +1,1 @@
+0x007af800 ?Erase@PooledList_007af800@@QAEXII@Z

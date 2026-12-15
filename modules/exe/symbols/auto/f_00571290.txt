@@ -1,0 +1,1 @@
+0x00571290 ?GetRecordAB@RecordTable_00571290@@QAEXIPAH0@Z

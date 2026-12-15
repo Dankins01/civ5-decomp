@@ -1,0 +1,2 @@
+0x005fa610 ?OutlineArea_005fa610@@YAMPBUPoint2_005fa610@@0@Z
+0x0094b9a0 __real@3f000000

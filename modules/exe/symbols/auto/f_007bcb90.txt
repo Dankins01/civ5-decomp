@@ -1,0 +1,6 @@
+0x007bcb90 ?SetFontPointSize@FontOwner_007bcb90@@QAEXH@Z
+0x00889ce2 _memset
+0x009391bc __imp__CreateFontIndirectA@4
+0x009391e4 __imp__GetObjectA@12
+0x00939204 __imp__DeleteObject@4
+0x00939234 __imp__MulDiv@12

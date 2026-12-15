@@ -1,0 +1,6 @@
+0x00494d50 ?UpdateCursorClip@CursorWindow_00494d50@@QAEXXZ
+0x00493a20 ?SetCursorClipped@CursorWindow_00494d50@@QAEX_N@Z
+0x00b4f708 ?g_iBindMouseMode_00494d50@@3HA
+0x00c16538 ?g_bFullscreen_00494d50@@3_NA
+0x00939994 __imp__GetWindowInfo@8
+0x00939998 __imp__ClipCursor@4

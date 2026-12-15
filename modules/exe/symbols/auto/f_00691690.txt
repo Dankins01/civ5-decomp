@@ -1,0 +1,9 @@
+0x00691690 ??0?$TypeExposure@VExposedType_00691690@@@FLua@@AAE@XZ
+0x00970db0 ??_C@_06GOHBBEO@Unkown?$AA@
+0x02c5b4c0 ?pfn@?$MetaTableFnHolder@VExposedType_00691690@@@Details@FLua@@2P6AXPAUlua_State@@@ZA
+0x02c5b4c4 ?pfn@?$MetaTableFnHolder@$$CBVExposedType_00691690@@@Details@FLua@@2P6AXPAUlua_State@@@ZA
+0x006913d0 ?PushMetaTable@?$TypeExposure@VExposedType_00691690@@@FLua@@SAXPAUlua_State@@@Z
+0x00691440 ?PushConstMetaTable@?$TypeExposure@VExposedType_00691690@@@FLua@@SAXPAUlua_State@@@Z
+0x006918c0 ?ExposeMembers@?$TypeExposure@VExposedType_00691690@@@FLua@@CAXPAUlua_State@@I@Z
+0x02c573e0 ?kInst@?1??Ref@TypeExposures@FLua@@CAAAV23@XZ@4V23@A
+0x02c583e4 ??_B?1??Ref@TypeExposures@FLua@@CAAAV12@XZ@51

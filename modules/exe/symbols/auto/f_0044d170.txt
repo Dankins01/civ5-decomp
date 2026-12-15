@@ -1,0 +1,3 @@
+0x0044d170 ?SetSize@Grid_0044d170@@QAEXHH@Z
+0x00939678 __imp__free
+0x0093967c __imp__malloc

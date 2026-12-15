@@ -1,0 +1,1 @@
+0x004e7cc0 ?Compute@StreamLayout_004e7cc0@@QAEIPBUStreamSource_004e7cc0@@E@Z

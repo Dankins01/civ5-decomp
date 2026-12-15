@@ -1,0 +1,3 @@
+0x00852380 ?CopyUnboundValues@ParamSource_00852380@@QAEXPBDPAD@Z
+0x00852310 ?GetInfo@ParamSource_00852380@@QAEXPAHPAPAX@Z
+0x00889ce8 _memcpy

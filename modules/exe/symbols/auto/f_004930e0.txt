@@ -1,0 +1,2 @@
+0x004930e0 ?RecordsMatch_004930e0@@YG_NPBUMatchRecord_004930e0@@0H@Z
+0x00493070 ?Equals@IdPair_004930e0@@QBE_NABU1@@Z
