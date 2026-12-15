@@ -1,0 +1,2 @@
+0x00833bc0 ?UpdateSubresource@CommandRecorder_00833bc0@@QAEIIIIIIIPBXIII@Z
+0x009c897c ??_C@_0BC@KLMPMEMA@UpdateSubresource?$AA@

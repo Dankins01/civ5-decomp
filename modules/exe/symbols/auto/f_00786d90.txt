@@ -1,0 +1,2 @@
+0x00786d90 ?Resolve@Resolver_00786d90@@QAEHPAVSource_00786d90@@HHH@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ

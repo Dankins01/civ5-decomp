@@ -1,0 +1,2 @@
+0x00511410 ?Reset@Record_00511410@@QAE_N_N@Z
+0x00889ce2 _memset

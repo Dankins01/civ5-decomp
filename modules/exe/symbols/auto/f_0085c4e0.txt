@@ -1,0 +1,3 @@
+0x0085c4e0 ??1PoolHolder_0085c4e0@@QAE@XZ
+0x0085b020 ??1Member_0085bfc0@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

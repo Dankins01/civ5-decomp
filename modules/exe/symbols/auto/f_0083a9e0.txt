@@ -1,0 +1,3 @@
+0x0083a9e0 ?ReleaseBlock@Owner_0083a9e0@@QAEXXZ
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x06027810 _s_TempHeap

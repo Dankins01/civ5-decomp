@@ -1,0 +1,6 @@
+0x0075dfd0 ?Lua_GetDllGUID_0075dfd0@@YAHPAUlua_State@@@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x004af290 ?Format_007747f0@@YAXPADPBDZZ
+0x00998cb8 ??_C@_0DB@NHMBHPIK@?$CF08X?9?$CF04X?9?$CF04X?9?$CF02X?$CF02X?9?$CF02X?$CF02X@
+0x0088951c _lua_pushstring
+0x00889ce2 _memset

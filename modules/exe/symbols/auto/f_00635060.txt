@@ -1,0 +1,2 @@
+0x00635060 ?DestroyRecords_00635060@@YGXPAURecord_00635060@@I@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

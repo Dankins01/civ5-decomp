@@ -1,0 +1,2 @@
+0x00883e40 ??1Owner_00883e40@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

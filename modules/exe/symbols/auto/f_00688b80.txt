@@ -1,0 +1,1 @@
+0x00688b80 ?GetBounds@RectStream_00688b80@@QAEXPAUSizedRect_00688b80@@@Z

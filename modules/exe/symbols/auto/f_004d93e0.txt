@@ -1,0 +1,2 @@
+0x004d93e0 ?FreeBuffer@Owner_004d93e0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

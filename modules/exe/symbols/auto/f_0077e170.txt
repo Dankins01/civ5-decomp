@@ -1,0 +1,4 @@
+0x0077e170 ?Get@Getter_0077e170@@QBE?AVSaveString_007975e0@@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

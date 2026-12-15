@@ -1,0 +1,3 @@
+0x00497670 ??$_Uninit_copy@PAVSaveString_007975e0@@PAV1@V?$allocator@VSaveString_007975e0@@@std@@@std@@YAPAVSaveString_007975e0@@PAV1@00AAV?$allocator@VSaveString_007975e0@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

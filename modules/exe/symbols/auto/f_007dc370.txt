@@ -1,0 +1,2 @@
+0x007dc370 ?DuplicateString_007dc370@@YAPADPBD@Z
+0x0045e0a0 ??2@YAPAXI@Z

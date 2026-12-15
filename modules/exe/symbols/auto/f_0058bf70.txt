@@ -1,0 +1,3 @@
+0x0058bf70 ??0?$pair@$$CBVSaveString_007975e0@@UValue_0058d830@@@std@@QAE@ABVSaveString_007975e0@@ABUValue_0058d830@@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

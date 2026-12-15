@@ -1,0 +1,2 @@
+0x005dc160 ?ScreenToView@ScreenView_005dc160@@QBE_NMMAAUPoint2_005dc160@@_N@Z
+0x00a1bc70 __real@4f800000

@@ -1,0 +1,3 @@
+0x0087fc60 ?SetOrientation@SoundEmitter_0087fc60@@QAE_NABUVector3_0087fc60@@0@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0090e9c0@@A
+0x00a1bc50 __real@3f800000

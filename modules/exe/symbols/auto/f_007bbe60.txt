@@ -1,0 +1,3 @@
+0x007bbe60 ?Clear@Win7bb@@QAEXXZ
+0x007bba80 ?PaintBlack@Win7bb@@QAEXXZ
+0x00889ce2 _memset

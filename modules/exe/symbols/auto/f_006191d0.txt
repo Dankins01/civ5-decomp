@@ -1,0 +1,3 @@
+0x006191d0 ?DestroyAndFree@ElemVector_006191d0@@QAEXPAUElem_006191d0@@I@Z
+0x00626f80 ??1SmallBuffer_00626f80@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

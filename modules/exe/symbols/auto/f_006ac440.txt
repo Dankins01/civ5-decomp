@@ -1,0 +1,4 @@
+0x006ac440 ?UpdateRotations@Sweep_006ac440@@QAEXXZ
+0x0095da48 __real@40c90fdb
+0x00959820 __real@400921fb54442d18
+0x0097eee8 __real@400921fb60000000

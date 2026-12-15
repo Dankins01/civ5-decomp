@@ -1,0 +1,2 @@
+0x00492230 ??4SaveString_007975e0@@QAEAAV0@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

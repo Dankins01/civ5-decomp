@@ -1,0 +1,11 @@
+0x00776b60 ?UpdateHeapStats_00776b60@@YAHXZ
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x0099f9b8 ?g_kMemoryInterfaceId_00776b60@@3UInterfaceId_00776b60@@B
+0x02c62f0c ?g_uHeapCurrentAllocatedBytes_02c62f0c@@3KA
+0x02c62f10 ?g_uHeapCurrentReservedBytes_02c62f10@@3KA
+0x02c62f14 ?g_uHeapCurrentOverheadBytes_02c62f14@@3KA
+0x02c62f18 ?g_uHeapCurrentUncommittedBytes_02c62f18@@3KA
+0x02c62f1c ?g_uHeapNumRegions_02c62f1c@@3KA
+0x00939358 __imp__HeapLock@4
+0x0093935c __imp__HeapUnlock@4
+0x00939300 __imp__HeapWalk@8

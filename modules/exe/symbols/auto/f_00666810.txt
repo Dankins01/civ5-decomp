@@ -1,0 +1,3 @@
+0x00666810 ?ShowActiveItem@Panel_00666810@@QAEX_N@Z
+0x006c7f30 ?CreateGameHandle_007c8470@@YA?AUGameHandle_007c8470@@XZ
+0x006c7fd0 ?CreatePlayerHandle_007c8470@@YA?AUPlayerHandle_007c8470@@H@Z

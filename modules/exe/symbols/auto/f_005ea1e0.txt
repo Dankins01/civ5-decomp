@@ -1,0 +1,5 @@
+0x005ea1e0 ?UpdatePlayerColors_005ea1e0@@YAXXZ
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x006c7fd0 ?CreatePlayerHandle_00666f10@@YA?AUPlayerHandle_00666f10@@H@Z
+0x01893558 ?g_akPlayerColors_005ea1e0@@3PAUVec4_005ea1e0@@A
+0x00a1bc50 __real@3f800000

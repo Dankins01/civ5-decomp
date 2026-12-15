@@ -1,0 +1,3 @@
+0x0086e190 ??1Owner_0086e190@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

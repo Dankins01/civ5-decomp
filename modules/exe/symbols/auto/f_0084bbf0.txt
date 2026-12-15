@@ -1,0 +1,2 @@
+0x0084bbf0 ?DestroyAndFree@ElemVector_0084bbf0@@QAEXPAVElem_0084bbf0@@I@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

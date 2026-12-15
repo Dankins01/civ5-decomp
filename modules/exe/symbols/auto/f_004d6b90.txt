@@ -1,0 +1,5 @@
+0x004d6b90 ?GetUtf8Path@Record_004d6980@@QAEPAUObject_00665f00@@XZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00950054 ?g_szFile_00950054@@3QBDB
+0x004d6a30 ??$?0UDerived_004d6a30@@@?$shared_ptr@UObject_00665f00@@@tr1@std@@QAE@PAUDerived_004d6a30@@@Z
+0x00665f00 ?_Reset@?$_Ptr_base@UObject_00665f00@@@tr1@std@@QAEXPAUObject_00665f00@@PAV_Ref_count_base@23@@Z

@@ -1,0 +1,2 @@
+0x004c0f60 ?SetName@Owner_004c0f60@@QAEXPBD@Z
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

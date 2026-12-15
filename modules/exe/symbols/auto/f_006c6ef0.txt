@@ -1,0 +1,5 @@
+0x006c6ef0 ?Delete@TempDeleter_006c6ef0@@UAEXPAVObject_006c6ef0@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x06027810 _s_TempHeap

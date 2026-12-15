@@ -1,0 +1,3 @@
+0x0060a1c0 ?RotateEdgeMask_0060a1c0@@YAEEH@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x00b20f90 ?g_akHexRotations_00b20f90@@3PAUHexTransform_0060a330@@A

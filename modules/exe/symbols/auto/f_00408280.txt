@@ -1,0 +1,9 @@
+0x00408280 ?DeleteDatabase@DatabaseFiles_00408280@@QAE_NPBDH@Z
+0x0040a140 ?FormatBuffer128_0062b610@@YAXPADPBDZZ
+0x00889ce2 _memset
+0x009393a0 __imp__MultiByteToWideChar@24
+0x009393b4 __imp__DeleteFileW@4
+0x009393e0 __imp__GetLastError@0
+0x00939804 __imp__wcscat_s
+0x00a159e4 ??_C@_08MGJONBPP@?$CFs?9?$CFi?4db?$AA@
+0x00a159f0 ??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@

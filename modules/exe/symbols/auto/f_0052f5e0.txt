@@ -1,0 +1,2 @@
+0x0052f5e0 ?FreeAll@ElementArray_0052f5e0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

@@ -1,0 +1,6 @@
+0x004da9e0 ?SetSettings@HexOverlay_004da9e0@@QAEXABUOverlaySettings_004da9e0@@@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e76c _D3DXMatrixTranslation@16
+0x0080e772 _D3DXMatrixScaling@16
+0x00950ac8 __real@3f93ce56
+0x00a1bc50 __real@3f800000

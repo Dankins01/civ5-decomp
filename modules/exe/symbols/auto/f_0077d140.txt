@@ -1,0 +1,8 @@
+0x0077d140 ?WriteHeader@TrackerWriter_0077d4e0@@QAEXXZ
+0x009a26f8 ??_C@_0CA@FGFBBPBE@Civ5?$AASid?5Meier?8s?5Civilization?5V?$AA@
+0x009a2718 ??_C@_06KKFEHLFG@?2Debug?$AA@
+0x009a2720 ??_C@_0M@KHCKEBLC@Eric?5Jordan?$AA@
+0x009a272c ??_C@_0L@PCDEPCGF@Jon?5Shafer?$AA@
+0x009a2738 ??_C@_0L@IGLJGBGP@Brian?5Wade?$AA@
+0x0093934c __imp__GetModuleFileNameA@12
+0x00889ce8 _memcpy

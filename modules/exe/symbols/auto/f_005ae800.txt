@@ -1,0 +1,2 @@
+0x005ae800 ?ClearRect@Grid_005ae800@@QAEXABUPoint_005ae800@@0@Z
+0x00889ce2 _memset

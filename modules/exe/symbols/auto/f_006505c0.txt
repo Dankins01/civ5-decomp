@@ -1,0 +1,5 @@
+0x006505c0 ??1Owner_006505c0@@QAE@XZ
+0x0064fbd0 ?clear@?$FFastAllocator@UNode_0064fbd0@@$0A@@@QAEXXZ
+0x0085b020 ??1Member_0085bfc0@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e080 ??3@YAXPAX@Z

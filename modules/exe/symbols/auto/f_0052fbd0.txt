@@ -1,0 +1,2 @@
+0x0052fbd0 ?Reset@Owner_0052fbd0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

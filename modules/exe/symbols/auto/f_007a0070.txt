@@ -1,0 +1,1 @@
+0x007a0070 ?WriteBuffer_007a0070@@YA_NABUByteBuffer_007a0070@@AAUOutStream_007a0070@@@Z

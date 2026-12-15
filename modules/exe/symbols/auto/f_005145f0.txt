@@ -1,0 +1,2 @@
+0x005145f0 ?DestroyRange@EntryVector_005145f0@@QAEXPAUEntry_005145f0@@I@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

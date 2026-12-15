@@ -1,0 +1,11 @@
+0x0040ff20 ?AreModFilesAllowed@ModPathFilter_0040ff20@@QAE_NPBDH@Z
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x0093904c __imp_?Bind@Results@Database@@QAE_NHPBDH_N@Z
+0x00939038 __imp_?Bind@Results@Database@@QAE_NHH@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x00939084 __imp_??1Results@Database@@UAE@XZ
+0x009390e0 __imp_?GetText16@Results@Database@@QAEPB_WH@Z
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ
+0x00939720 __imp___wcsnicmp
+0x00a16538 ??_C@_0ED@IOIKKCNE@SELECT?5EvaluatedPath?5from?5ModFil@

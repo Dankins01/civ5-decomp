@@ -1,0 +1,2 @@
+0x00538b90 ?TestFrustum@Bounds_00538b90@@QAE_NPBUPlane_00538b90@@@Z
+0x00a1bcd0 __mask@@NegFloat@

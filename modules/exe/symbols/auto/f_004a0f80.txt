@@ -1,0 +1,3 @@
+0x004a0f80 ?Alloc_004a0f80@@YAPAXI@Z
+0x0045e0a0 ?FireMalloc@@YAPAXIPBDHHH@Z
+0x0093f03c ?g_szFile_0093f03c@@3QBDB

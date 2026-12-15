@@ -1,0 +1,3 @@
+0x0087e170 ?CreateTexTransform_0087e170@@YAPAVTexTransform_0087dfb0@@XZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x009d28d8 ?g_szFile_009d28d8@@3QBDB

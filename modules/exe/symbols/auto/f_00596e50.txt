@@ -1,0 +1,4 @@
+0x00596e50 ?SortByScreenY_00596e50@@YAXPAUVertex_00596e50@@00@Z
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x0080e742 _D3DXVec4Transform@12
+0x00a1bc50 __real@3f800000
