@@ -1,0 +1,6 @@
+0x0076d160 ?l_SendRenameUnit_0076d160@@YAHPAUlua_State@@@Z
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring
+0x00a13f97 _aDefault_009dea08
+0x00b49338 ?g_global_0076d160@@3PAUGlobal_0076d160@@A
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z

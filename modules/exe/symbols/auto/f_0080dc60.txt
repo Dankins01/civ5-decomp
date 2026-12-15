@@ -1,0 +1,2 @@
+0x0080dc60 ?AdvanceTrackTime_0080dc60@@YAXPAUTrackState_0080dc60@@M@Z
+0x00a1bc60 __real@0000000000000000

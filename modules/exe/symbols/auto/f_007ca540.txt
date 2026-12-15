@@ -1,0 +1,2 @@
+0x007ca540 ??$_Uninit_copy@V?$_Vector_const_iterator@UStringPair_007ca540@@V?$allocator@UStringPair_007ca540@@@std@@@std@@PAUStringPair_007ca540@@V?$allocator@UStringPair_007ca540@@@2@@std@@YAPAUStringPair_007ca540@@V?$_Vector_const_iterator@UStringPair_007ca540@@V?$allocator@UStringPair_007ca540@@@std@@@0@0PAU1@AAV?$allocator@UStringPair_007ca540@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z

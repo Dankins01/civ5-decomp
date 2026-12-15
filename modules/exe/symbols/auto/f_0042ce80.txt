@@ -1,0 +1,6 @@
+0x0042ce80 ?RefreshComplete@ServerListRequest_0042ce80@@UAEXPAXW4EMatchMakingServerResponse@@@Z
+0x00a17f60 ??_C@_0BJ@DCDNCAOD@net_connection_debug?4log?$AA@
+0x00a18358 ??_C@_0BP@LCGEJBKO@STEAM?3?5RequestServers?5complete?$AA@
+0x00a185c4 ??_7NetEvent_0042ce80@@6B@
+0x00939e0c __imp__SteamMatchmakingServers
+0x060274f4 ?g_netLogger@@3PAULogger444930@@A

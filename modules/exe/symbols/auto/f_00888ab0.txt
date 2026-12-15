@@ -1,0 +1,4 @@
+0x00888ab0 ?CalculateChannelLevels_00888ab0@@YAMPAXPAUSoundEmitter_00888ab0@@PAM@Z
+0x00939d88 __imp__AIL_listener_3D_orientation@28
+0x00939d8c __imp__AIL_listener_3D_position@16
+0x00939d90 __imp__AIL_calculate_3D_channel_levels@68

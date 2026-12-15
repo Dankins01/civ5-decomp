@@ -1,0 +1,5 @@
+0x00625db0 ?CheckPathMacros@AssetPaths_00625db0@@QAE_NPBDPAI@Z
+0x0045f870 ?FindFirstOf_0045f870@@YAHPBD0H@Z
+0x00a342a4 _g_aszPathMacros_00625db0
+0x00968e64 _s_szMacroStart_00625db0
+0x00968e68 _s_szMacroEnd_00625db0

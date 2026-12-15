@@ -1,0 +1,4 @@
+0x0076bdb0 ?Lua_SendUpdatePolicies_0076bdb0@@YAHPAUlua_State@@@Z
+0x00889546 _lua_toboolean
+0x0088954c _lua_tointeger
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

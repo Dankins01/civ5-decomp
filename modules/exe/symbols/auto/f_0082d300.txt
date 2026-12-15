@@ -1,0 +1,2 @@
+0x0082d300 ??0Unk_0082d300@@QAE@XZ
+0x00889ce2 _memset

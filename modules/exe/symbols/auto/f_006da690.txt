@@ -1,0 +1,4 @@
+0x006da690 ?PushMatrix_006da690@@YAXPAUlua_State@@ABUMatrix44_006da690@@@Z
+0x00889534 _lua_createtable
+0x00889558 _lua_pushnumber
+0x00889522 _lua_rawseti

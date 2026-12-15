@@ -1,0 +1,1 @@
+0x007fd870 ?SetMode_007fd870@@YAXPAUModeOwner_007fd870@@H@Z

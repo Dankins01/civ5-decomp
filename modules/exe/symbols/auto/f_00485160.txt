@@ -1,0 +1,2 @@
+0x00485160 ?GetString@StringGrid_00485160@@QBEPBDII@Z
+0x009f5f3a _aEmpty_009f5f3a

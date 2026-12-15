@@ -1,0 +1,4 @@
+0x007fd6f0 ?GetEntryInfo_007fd6f0@@YAHPBUEntry_007fd6f0@@PADPAUPosition_007fd6f0@@@Z
+0x02c72cb8 ?g_szUnnamed_02c72cb8@@3PADA
+0x0088a44a _strcmp
+0x0088a444 _strcpy

@@ -1,0 +1,3 @@
+0x00405610 ?FreeLevels@LevelBuffer_00405610@@QAGXXZ
+0x00939678 __imp__free
+0x00b42424 ?g_free_00b42424@@3P6AXPAX@ZA

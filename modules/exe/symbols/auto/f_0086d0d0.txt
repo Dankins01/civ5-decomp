@@ -1,0 +1,2 @@
+0x0086d0d0 ?Find@NameTable_0086d0d0@@QAEHPBVFStringA@@@Z
+0x0093982c __imp___stricmp

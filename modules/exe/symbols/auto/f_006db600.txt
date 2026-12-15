@@ -1,0 +1,3 @@
+0x006db600 ?PushRecord_006db600@@YAXPAUlua_State@@ABURecord_006db600@@@Z
+0x00889558 _lua_pushnumber
+0x0088951c _lua_pushstring

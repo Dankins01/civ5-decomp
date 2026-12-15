@@ -1,0 +1,3 @@
+0x0054d0c0 ?GetBounds@Mesh_0054d0c0@@QBEXPAUVec2_0054d0c0@@0@Z
+0x00951094 __real@7f7fffff
+0x00a1bd94 __real@ff7fffff

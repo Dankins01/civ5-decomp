@@ -1,0 +1,4 @@
+0x007dc080 ?Base64Decode_007dc080@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@ABV12@@Z
+0x02c71334 ?g_strBase64Chars_007dc080@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@B
+0x00889ce2 _memset
+0x009396a0 __imp__isalnum

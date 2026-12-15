@@ -1,0 +1,3 @@
+0x00480d50 _ConvertUTF8toUTF16
+0x00b41b88 _trailingBytesForUTF8
+0x00b41b70 _offsetsFromUTF8

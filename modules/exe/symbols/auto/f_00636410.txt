@@ -1,0 +1,2 @@
+0x00636410 ?AreItemsNearTargets@GroupSet_00636410@@QAE_NHI@Z
+0x00a1bd54 __real@41200000

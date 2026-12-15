@@ -1,0 +1,2 @@
+0x007f9920 ?GetTotalCount_007f9920@@YAHXZ
+0x02c72cdc ?g_pUnk_007f9920@@3PAUGlobal_007f9920@@A

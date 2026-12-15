@@ -1,0 +1,10 @@
+0x00414030 ?PublishedFileForMod@WorkshopMods_00414030@@QAEXPBDH@Z
+0x00a17018 ??_C@_0EO@HDNMFBDF@SELECT?5PublishedFileId?5from?5Stea@
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x00939054 __imp_?Bind@Results@Database@@QAE_NHPBD_N@Z
+0x00939038 __imp_?Bind@Results@Database@@QAE_NHH@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x0093903c __imp_?GetInt64@Results@Database@@QAE_JH@Z
+0x00939084 __imp_??1Results@Database@@UAE@XZ
+0x00939e4c __imp__SteamRemoteStorage

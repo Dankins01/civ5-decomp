@@ -1,0 +1,5 @@
+0x005d65b0 ?ScreenToWorld@View2D_005d65b0@@QBEXABUVec2_005d65b0@@AAU2@@Z
+0x0094b9a0 __real@3f000000
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000
+0x00a1bcd0 __mask@@NegFloat@

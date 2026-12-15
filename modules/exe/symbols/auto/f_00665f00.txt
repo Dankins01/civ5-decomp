@@ -1,0 +1,1 @@
+0x00665f00 ?_Reset@?$_Ptr_base@UObject_00665f00@@@tr1@std@@QAEXPAUObject_00665f00@@PAV_Ref_count_base@23@@Z

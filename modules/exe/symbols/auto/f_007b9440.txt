@@ -1,0 +1,2 @@
+0x007b9440 ?SetControlText_007b9440@@YGHPAVControl_007b9440@@PBDH@Z
+0x007bc9e0 ?SetName@Control_007b9440@@QAEXPBD@Z

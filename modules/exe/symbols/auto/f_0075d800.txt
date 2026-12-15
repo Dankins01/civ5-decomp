@@ -1,0 +1,7 @@
+0x0075d800 ?l_GetMapPreview_0075d800@@YAHPAUlua_State@@@Z
+0x00889624 _luaL_optlstring
+0x004d66f0 ?FindExtension_004d66f0@@YAPBDPBDIPAI@Z
+0x0099773e ?g_szEmpty_0099773e@@3QBDB
+0x00998928 ?g_szLuaExt_00998928@@3QBDB
+0x00939670 __imp___strnicmp
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ

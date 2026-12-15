@@ -1,0 +1,4 @@
+0x0076c300 ?l_Send1B_0076c300@@YAHPAUlua_State@@@Z
+0x00889606 _luaL_checkinteger
+0x00889546 _lua_toboolean
+0x00b49338 ?g_global_0076c300@@3PAUGlobal_0076c300@@A

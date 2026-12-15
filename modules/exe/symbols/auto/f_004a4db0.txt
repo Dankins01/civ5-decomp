@@ -1,0 +1,7 @@
+0x004a4db0 ?StoreFileTime_004a4db0@@YA_NAAVResults@Database@@AAVPathW_004a4db0@@@Z
+0x005cc5b0 ?c_str@PathW_004a4db0@@QAEPB_WXZ
+0x009393b8 __imp__GetFileAttributesExW@12
+0x00939040 __imp_?Bind@Results@Database@@QAE_NHPB_W_N@Z
+0x00939044 __imp_?Bind@Results@Database@@QAE_NH_J@Z
+0x00939090 __imp_?Execute@Results@Database@@QAE_NXZ
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ

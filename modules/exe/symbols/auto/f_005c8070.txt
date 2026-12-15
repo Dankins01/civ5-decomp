@@ -1,0 +1,1 @@
+0x005c8070 ?Erase@PooledList_005c8070@@QAEXII@Z

@@ -1,0 +1,3 @@
+0x00776a30 ?l_Clamp_00776a30@@YAHPAUlua_State@@@Z
+0x008896ae _luaL_checknumber
+0x00889558 _lua_pushnumber

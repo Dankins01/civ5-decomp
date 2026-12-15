@@ -1,0 +1,2 @@
+0x00867a50 ?Clear@Owner_00867a50@@QAEXXZ
+0x00939800 __imp__memmove_s

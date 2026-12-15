@@ -1,0 +1,1 @@
+0x00508890 ?IsBlocked@GridWindow_00508890@@QBE_NUCoord_00508890@@@Z

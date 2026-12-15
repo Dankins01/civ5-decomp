@@ -1,0 +1,3 @@
+0x0051b760 ?CaptureView@ViewState_0051b760@@QAEXXZ
+0x00c168d4 ?g_fPointX_0051b760@@3MA
+0x00c168d8 ?g_fPointY_0051b760@@3MA

@@ -1,0 +1,2 @@
+0x005a7650 ?Allocate@RecordPool_005a7650@@QAEXPAPAURecord_005a7650@@PAIG@Z
+0x00889ce2 _memset

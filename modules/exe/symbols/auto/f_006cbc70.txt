@@ -1,0 +1,5 @@
+0x006cbc70 ?getPlayerOption@CvEngineUtilityImpl@@UAE_NW4PlayerOptionTypes@@@Z
+0x006c7ea0 ?MakeHandle_006cbc70@@YA?AUOwnedOptionHandle_006cbc70@@XZ
+0x00b4f5e4 ?g_bPlayerOption5_006cbc70@@3_NA
+0x00b4f5e5 ?g_bPlayerOption7_006cbc70@@3_NA
+0x00b4f62c ?g_bPlayerOptionDFA69818_006cbc70@@3_NA

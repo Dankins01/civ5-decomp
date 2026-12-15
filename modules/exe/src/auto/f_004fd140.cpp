@@ -1,0 +1,81 @@
+// Adds the stacked bonus of every item in the player's groups (at most 5) to a counter.
+
+// src: GUESS (confidence: low)
+struct Item_004fd140
+{
+    char m_pad00[0x14];
+    // src: GUESS (confidence: low)
+    int m_iBonus;               // +0x14
+    // src: GUESS (confidence: low)
+    int m_bActive;              // +0x18
+};
+
+// src: GUESS (confidence: low)
+struct Group_004fd140
+{
+    char m_pad00[0x4c];
+    // src: GUESS (confidence: low)
+    int m_iItemCount;           // +0x4c
+    // src: GUESS (confidence: low)
+    Item_004fd140** m_ppItems;       // +0x50
+};
+
+// src: GUESS (confidence: low)
+struct Player_004fd140
+{
+    char m_pad0000[0x13cc];
+    // src: GUESS (confidence: low)
+    Group_004fd140** m_ppGroups;     // +0x13cc
+    char m_padX[0x34];
+    // src: GUESS (confidence: low)
+    int m_iGroupCount;          // +0x1404
+};
+
+// src: GUESS (confidence: low)
+class Counter_004fd140
+{
+public:
+    virtual void v00(); virtual void v01(); virtual void v02(); virtual void v03();
+    virtual void v04(); virtual void v05(); virtual void v06();
+    // src: GUESS (confidence: low)
+    virtual unsigned int GetValue();            // +0x1c
+    // src: GUESS (confidence: low)
+    virtual void SetValue(unsigned int uiValue);    // +0x20
+};
+
+// src: GUESS (confidence: low)
+class BonusTracker_004fd140
+{
+public:
+    // src: GUESS (confidence: low) [0x004fd140]
+    void AddGroupBonus(const Player_004fd140& kPlayer);
+
+    char m_pad000[0x28c];
+    // src: GUESS (confidence: low)
+    Counter_004fd140* m_pCounter;    // +0x28c
+};
+
+void BonusTracker_004fd140::AddGroupBonus(const Player_004fd140& kPlayer)
+{
+    Group_004fd140** ppGroup = kPlayer.m_ppGroups;
+    Group_004fd140** ppEnd = ppGroup + kPlayer.m_iGroupCount;
+    unsigned int uiTotal = 0;
+    for (; ppGroup != ppEnd; ++ppGroup)
+    {
+        Group_004fd140* pGroup = *ppGroup;
+        if (pGroup != 0 && pGroup->m_iItemCount > 0)
+        {
+            for (unsigned int i = 0; i < (unsigned int)pGroup->m_iItemCount; ++i)
+            {
+                Item_004fd140* pItem = pGroup->m_ppItems[i];
+                uiTotal += (pItem != 0 && pItem->m_bActive != 0) ? pItem->m_iBonus : 0;
+            }
+        }
+    }
+    if (uiTotal > 0)
+    {
+        if (uiTotal > 5)
+            uiTotal = 5;
+        m_pCounter->SetValue(m_pCounter->GetValue() + uiTotal);
+    }
+}

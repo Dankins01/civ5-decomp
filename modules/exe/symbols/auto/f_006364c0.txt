@@ -1,0 +1,1 @@
+0x006364c0 ?FindIndex@Registry_006364c0@@QBEHPBHPBF@Z

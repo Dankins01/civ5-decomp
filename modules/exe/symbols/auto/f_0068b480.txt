@@ -1,0 +1,2 @@
+0x0068b480 ?Reset@Unk_0068b480@@QAEXXZ
+0x00a1bc50 __real@3f800000

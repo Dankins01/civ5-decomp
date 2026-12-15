@@ -1,0 +1,12 @@
+0x007623d0 ?l_GetHotKeyDescription_007623d0@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x008895fa _luaL_checklstring
+0x00889546 _lua_toboolean
+0x0088961e _lua_pushlstring
+0x00939604 __imp__sprintf_s
+0x00939184 __imp_??0LocString_007623d0@@QAE@PBD@Z
+0x00939180 __imp_?IsEmpty@LocString_007623d0@@QBE_NXZ
+0x00939178 __imp_?toUTF8@LocString_007623d0@@QAEPBDAAIH@Z
+0x0093914c __imp_??1LocString_007623d0@@UAE@XZ
+0x009996e8 ??_C@_06JINMEMMK@KB_F10?$AA@
+0x009996f0 ??_C@_03JKCLJOFG@F10?$AA@

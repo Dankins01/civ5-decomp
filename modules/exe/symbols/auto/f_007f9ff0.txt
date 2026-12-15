@@ -1,0 +1,4 @@
+0x007f9ff0 ?InitBufferRing_007f9ff0@@YAPAURingBuffer_007f9ff0@@PAUBufferRing_007f9ff0@@HPAPAU1@HH@Z
+0x00809630 ?AllocBlock_007f9ff0@@YAPAXIHHPAI@Z
+0x00889ce2 _memset
+0x00889ce8 _memcpy

@@ -1,0 +1,4 @@
+0x00771440 ?l_GetFileName_00771440@@YAHPAUlua_State@@@Z
+0x004d6730 ?FindFileName_004d6730@@YAPBDPBDIPAI@Z
+0x008895fa _luaL_checklstring
+0x0088961e _lua_pushlstring

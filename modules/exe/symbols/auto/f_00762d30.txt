@@ -1,0 +1,2 @@
+0x00762d30 ?DecodeUtf8_00762d30@@YAEPBDHPAI@Z
+0x00999a10 ?g_aucUtf8TrailingBytes_00999a10@@3QBEB

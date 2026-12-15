@@ -1,0 +1,4 @@
+0x00778980 ?lActivateInviteOverlay@@YAHPAUlua_State@@@Z
+0x00939e24 __imp__SteamUtils
+0x00939e48 __imp__SteamFriends
+0x02c712e4 ?g_netHost_00778980@@3PAUNetHost_00778980@@A

@@ -1,0 +1,4 @@
+0x007713f0 ?l_GetExtension_007713f0@@YAHPAUlua_State@@@Z
+0x004d66f0 ?FindExtension_004d66f0@@YAPBDPBDIPAI@Z
+0x008895fa _luaL_checklstring
+0x0088961e _lua_pushlstring

@@ -1,0 +1,3 @@
+0x007e1610 ?FindShaderId_007e1610@@YAHPBD@Z
+0x00b2f850 ?g_aShaderNames_007e1610@@3PAUShaderName_007e1610@@A
+0x0093982c __imp___stricmp

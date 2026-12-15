@@ -1,0 +1,8 @@
+0x004a8380 ??0UnitArtWriter_004a8380@@QAE@PAVConnection@Database@@@Z
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x009445a0 ??_C@_0JK@GMMDMPOL@INSERT?5INTO?5ArtDefine_UnitInfos?$CI@
+0x00944640 ??_C@_0GK@OJAAMGEL@INSERT?5INTO?5ArtDefine_UnitInfoMe@
+0x009446b0 ??_C@_0JB@DNJKDJN@INSERT?5INTO?5ArtDefine_UnitMember@
+0x00944748 ??_C@_0CPH@NFLJNHEK@INSERT?5INTO?5ArtDefine_UnitMember@
+0x00944a40 ??_C@_0BMF@ENCNFBEA@INSERT?5INTO?5ArtDefine_UnitMember@

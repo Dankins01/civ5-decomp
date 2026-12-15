@@ -1,0 +1,3 @@
+0x0060a330 ?TransformEdgeMask_0060a330@@YAEEH@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x00b21110 ?g_akHexTransforms_0060a330@@3PAUHexTransform_0060a330@@A

@@ -1,0 +1,14 @@
+0x00776300 ?l_GetSystemMemoryUsage_00776300@@YAHPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x0088951c _lua_pushstring
+0x00889540 _lua_pushinteger
+0x0088955e _lua_rawset
+0x02c62ee8 _g_kMemoryStats_00776300
+0x0099f774 _s_szNumRegions_00776300
+0x0099f780 _s_szMaxUserAllocatedBytes_00776300
+0x0099f798 _s_szCurrentUserAllocatedBytes_00776300
+0x0099f7b4 _s_szCurrentAllocatedBytes_00776300
+0x0099f7cc _s_szCurrentReservedBytes_00776300
+0x0099f7e4 _s_szCurrentOverheadBytes_00776300
+0x0099f7fc _s_szCurrentUncommitedBytes_00776300

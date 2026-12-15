@@ -1,0 +1,3 @@
+0x004b3930 ?UpdateListedEntry_004b3930@@YA_NPBUUnkEntry32_00543260@@@Z
+0x02cd2d8c ?g_count_02e41ecc@@3IA
+0x02cd2d90 ?g_arr_02e41ed0@@3PAUUnkEntry32_00543260@@A

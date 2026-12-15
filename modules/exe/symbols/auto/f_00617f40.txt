@@ -1,0 +1,3 @@
+0x00617f40 ?RotatePoints_00617f40@@YGXMPBUVec2_00617f40@@IPAU1@@Z
+0x0080e736 _D3DXMatrixRotationZ@8
+0x0080e778 _D3DXVec3Transform@12

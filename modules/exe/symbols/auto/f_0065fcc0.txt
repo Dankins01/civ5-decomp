@@ -1,0 +1,3 @@
+0x0065fcc0 ?GetPathLength_0065fcc0@@YAMPBUVec2_0065fcc0@@0@Z
+0x00a1bcd0 __mask@@NegFloat@
+0x0094b9a0 __real@3f000000

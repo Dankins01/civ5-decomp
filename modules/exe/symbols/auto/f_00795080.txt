@@ -1,0 +1,5 @@
+0x00795080 ?OnFileChanged_00795080@@YGXPAUWatchedFile_00795080@@_N@Z
+0x005cc5b0 ?c_str@PathW_00795080@@QAEPB_WXZ
+0x00939340 __imp__FindNextChangeNotification@4
+0x0093938c __imp__CompareFileTime@8
+0x009393b8 __imp__GetFileAttributesExW@12

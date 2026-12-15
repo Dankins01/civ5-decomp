@@ -1,0 +1,3 @@
+0x00822c40 ?CreateRenderStates_00822c40@@YGXPAURenderStates_00822c40@@_N1HHM1EEHHHHHHHH@Z
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x00889ce2 _memset

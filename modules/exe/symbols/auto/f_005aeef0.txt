@@ -1,0 +1,1 @@
+0x005aeef0 ?Add@Batch_005aeef0@@QAEXABUVector3_005aeef0@@ABUVector2_005aeef0@@MMI@Z

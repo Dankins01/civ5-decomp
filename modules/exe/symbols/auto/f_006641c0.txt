@@ -1,0 +1,5 @@
+0x006641c0 ?BuildDiagonalRotation_006641c0@@YAPAUMatrix_006641c0@@PAU1@M@Z
+0x00889ce2 _memset
+0x00a1bcd0 __mask@@NegFloat@
+0x00962198 __real@4008000000000000
+0x00a1bc50 __real@3f800000

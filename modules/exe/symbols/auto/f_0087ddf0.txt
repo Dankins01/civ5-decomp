@@ -1,0 +1,3 @@
+0x0087ddf0 ?Reset@Corners_0087ddf0@@QAEXXZ
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0087ddf0@@A
+0x00a1bd78 __real@80000000

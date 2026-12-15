@@ -1,0 +1,1 @@
+0x00618610 ?Erase@PooledList_00618610@@QAEXII@Z

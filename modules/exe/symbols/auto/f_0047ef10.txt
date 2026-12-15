@@ -1,0 +1,2 @@
+0x0047ef10 ?SetToCurrentLocal@DateTime_0047ef10@@QAE_NXZ
+0x00939404 __imp__GetLocalTime@4

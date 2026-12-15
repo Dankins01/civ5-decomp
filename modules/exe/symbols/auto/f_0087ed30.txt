@@ -1,0 +1,2 @@
+0x0087ed30 ?Reset@PathState_0087ed30@@QAEXXZ
+0x00a1bc50 ?g_float_009f72f4@@3MA

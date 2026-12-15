@@ -1,0 +1,7 @@
+0x0077c960 ?CopyTableInto_0077c960@@YAXPAUlua_State@@H@Z
+0x0088952e _lua_gettop
+0x00889570 _lua_pushvalue
+0x00889576 _lua_settop
+0x008895b8 _lua_pushnil
+0x0088963c _lua_next
+0x00889690 _lua_settable

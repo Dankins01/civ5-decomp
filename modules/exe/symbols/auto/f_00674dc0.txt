@@ -1,0 +1,12 @@
+0x00674dc0 ?l_IndexExposedMembers_00674dc0@@YAHPAUlua_State@@@Z
+0x00674b90 ?InitExposedMembers_00525e60@@YAXPAUlua_State@@@Z
+0x008895a0 _lua_getmetatable
+0x00889570 _lua_pushvalue
+0x008895d6 _lua_rawget
+0x0088957c _lua_type
+0x008895d0 _lua_insert
+0x00889576 _lua_settop
+0x00889582 _lua_getfield
+0x00889594 _lua_remove
+0x008895b8 _lua_pushnil
+0x00970cc8 _s_szBaseType_00674dc0

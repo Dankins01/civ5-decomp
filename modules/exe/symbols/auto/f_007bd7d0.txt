@@ -1,0 +1,3 @@
+0x007bd7d0 ?Draw@TextBox_007bd7d0@@QAEXPAVCanvas_007bd7d0@@@Z
+0x00939914 __imp__DrawTextExA@24
+0x00939910 __imp__InvertRect@8

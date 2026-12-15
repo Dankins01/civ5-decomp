@@ -1,0 +1,2 @@
+0x00562f20 ??$_Random_shuffle@PAUTriple_00562f20@@H@std@@YAXPAUTriple_00562f20@@0PAH@Z
+0x00939624 __imp__rand

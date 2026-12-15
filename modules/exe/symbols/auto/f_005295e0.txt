@@ -1,0 +1,3 @@
+0x005295e0 ?GetEntry@Unk_005295e0@@QBE?AUEntry_005295e0@@HH@Z
+0x00889ce2 _memset
+0x00a2a618 ?g_Table2_007b3f80@@3PAIA

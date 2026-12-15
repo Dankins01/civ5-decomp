@@ -1,0 +1,8 @@
+0x006da7d0 ?ReadVector3_006da7d0@@YAXPAUlua_State@@HAAUVector3_006da7d0@@@Z
+0x00985990 _aX_00985990
+0x00985994 _aY_00985994
+0x00985998 _aZ_00985998
+0x00889618 _luaL_checktype
+0x00889582 _lua_getfield
+0x00889552 _lua_tonumber
+0x00889576 _lua_settop
