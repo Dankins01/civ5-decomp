@@ -221,3 +221,4 @@
 0x008e4260 0x008e426a new  # _recsig (openssl; c5d lib identify)
 0x008e60a0 0x008e60b9 new  # _value_free_hash_LHASH_DOALL_ARG (openssl; c5d lib identify)
 0x008e60c0 0x008e60cc new  # _value_free_stack_LHASH_DOALL_ARG (openssl; c5d lib identify)
+0x006e74e0 0x006e7563  # Ghidra cut it at +0x69; body runs to the ret (found by hand)

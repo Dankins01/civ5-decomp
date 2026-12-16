@@ -1,0 +1,4 @@
+0x007076c0 ?LuaDispatch_007076c0@@YAHPAUlua_State@@@Z
+0x01893980 ?g_currentHandler_007d5750@@3HA
+0x01893998 ?g_luaHandlers_01893998@@3PAULuaHandlerTable_01893998@@A
+0x006db9c0 ?RejectFromLua_006a9030@@YAXPAUlua_State@@H@Z

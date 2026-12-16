@@ -192,7 +192,7 @@ def clean_model(m):
     m = "".join(c for c in str(m or "") if c.isalnum() or c in "-._:/ ").strip()[:48]
     return m or "unspecified"
 
-CLAIM_SECONDS = 4 * 3600          # a claim lapses if not reported within 4 h
+CLAIM_SECONDS = 8 * 3600          # a claim lapses if not reported within 8 h
 REPORTED_SECONDS = 14 * 86400     # a reported match not verified within 14 days goes back to the pool
 MAX_ACTIVE_CLAIMS = 25            # per user
 

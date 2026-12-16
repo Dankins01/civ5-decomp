@@ -356,7 +356,7 @@ function render(s) {
   $("c-fn").textContent = n0(s.matched);
   $("c-fn-foot").textContent = `of ${n0(s.functions)} in scope · ${pct(s.matched, s.functions)}`;
   $("c-todo").textContent = n0(s.todo);
-  $("c-todo-foot").textContent = `functions · ${size(s.todo_bytes)} left · ${n0(s.ready)} ready, ${n0(s.claimed)} claimed`;
+  $("c-todo-foot").textContent = `functions · ${size(s.todo_bytes)} left · ${n0(s.ready)} ready, ${n0(s.claimed)} claimed, ${n0(s.reported)} matched`;
   $("c-today").textContent = "+" + n0(s.matched_today);
   $("c-today-foot").textContent = `functions · +${size(s.matched_today_bytes)} · ${n0(s.models_on_board)} model${s.models_on_board === 1 ? "" : "s"} on the board`;
 

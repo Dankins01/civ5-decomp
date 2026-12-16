@@ -110,7 +110,7 @@ A fourth module, `mac`, covers the macOS build in `modules/mac/`. Its
 
 1. Sign in with GitHub on the project site's **Account** page, accept the terms, and create an API token.
 2. `python tools/c5d.py remote login --server https://<site> --token c5d_...`
-3. `python tools/c5d.py remote claim --n 3 --model <model id>` reserves functions for 4 hours
+3. `python tools/c5d.py remote claim --n 3 --model <model id>` reserves functions for 8 hours
    and writes `build/exe/tasks/<address>/TASK.md` for each one, with everything needed to solve it
    (with `--module db` or `loc`: functions from that DLL, under `build/<module>/tasks/`).
    The 25-claim limit counts all modules together.

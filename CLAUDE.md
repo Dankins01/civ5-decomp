@@ -54,7 +54,7 @@ Why the order still matters: the report is what records tokens and tries, and it
 claims right away. If a match is merged while still claimed, verify credits it to the claim's
 model and closes the claim, so nothing is lost, but the token and try counts are. Claiming
 without `--model` leaves such a match "unspecified". Unreported claims count toward the 25
-limit until verify or the 4-hour expiry clears them.
+limit until verify or the 8-hour expiry clears them.
 
 ## Source rules
 
