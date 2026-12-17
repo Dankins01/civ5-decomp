@@ -510,22 +510,7 @@ def connected_files(per_file, syms, addrs, seeds=()):
     for n, a in syms.items():
         by_addr.setdefault(a, set()).add(n)
     wanted = {n for a in addrs for n in by_addr.get(a, ())}
-    defines, refs = [], []
-    for _src, obj in per_file:
-        d, r = set(), set()
-        for s in obj.symbols.values():
-            if s.name in syms:
-                (d if s.section > 0 else r).add(s.name)
-        for sec in obj.sections.values():
-            for rel in sec.relocs:
-                if rel.symbol.name in syms:
-                    r.add(rel.symbol.name)
-        defines.append(d)
-        refs.append(r - d)
-    users = {}                                  # name -> files that define or reference it
-    for i in range(len(per_file)):
-        for n in defines[i] | refs[i]:
-            users.setdefault(n, set()).add(i)
+    defines, refs, users = _symbol_graph(per_file, syms)
     seeds = {Path(s).resolve() for s in seeds}  # files to start from, as well as addrs
     todo = [i for i, d in enumerate(defines)
             if d & wanted or (d and per_file[i][0].resolve() in seeds)]
@@ -545,6 +530,63 @@ def connected_files(per_file, syms, addrs, seeds=()):
     print(f"building {len(keep)} of {len(per_file)} files (the ones connected to the target; "
           "--all-files builds everything)")
     return [pf for i, pf in enumerate(per_file) if i in keep]
+
+
+GROUP_FILES = 1000      # small connected groups are packed into links of up to this many files
+
+
+def link_groups(per_file, syms):
+    """Indices of `per_file` split into separate LTCG links: each group of files connected
+    through game symbols (as in connected_files) is linked on its own, small groups packed
+    together up to GROUP_FILES. LTCG has a whole-link inlining budget: unrelated code in
+    the same link uses it up and silently stops inlining elsewhere. Separate links keep a
+    function's result equal to that of its connected build, which PR runs check."""
+    defines, _refs, users = _symbol_graph(per_file, syms)
+    parent = list(range(len(per_file)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    for i, d in enumerate(defines):
+        for n in d:
+            for j in users[n]:
+                parent[find(j)] = find(i)
+    comps = {}
+    for i in range(len(per_file)):
+        comps.setdefault(find(i), []).append(i)
+    groups, small = [], []
+    for c in sorted(comps.values(), key=len, reverse=True):
+        if len(c) >= GROUP_FILES:
+            groups.append(c)
+        elif small and len(small[-1]) + len(c) <= GROUP_FILES:
+            small[-1] += c
+        else:
+            small.append(list(c))
+    return [sorted(g) for g in groups + small]
+
+
+def _symbol_graph(per_file, syms):
+    """Per file: the game symbols it defines and the ones it uses from other files; and
+    {name: files that define or reference it}."""
+    defines, refs = [], []
+    for _src, obj in per_file:
+        d, r = set(), set()
+        for s in obj.symbols.values():
+            if s.name in syms:
+                (d if s.section > 0 else r).add(s.name)
+        for sec in obj.sections.values():
+            for rel in sec.relocs:
+                if rel.symbol.name in syms:
+                    r.add(rel.symbol.name)
+        defines.append(d)
+        refs.append(r - d)
+    users = {}                                  # name -> files that define or reference it
+    for i in range(len(per_file)):
+        for n in defines[i] | refs[i]:
+            users.setdefault(n, set()).add(i)
+    return defines, refs, users
 
 
 def library_objects(quiet=False):
@@ -675,15 +717,21 @@ def cmd_match(args):
     elif around:
         # every function in the files connected to these (not only theirs) is compared
         per_file = connected_files(per_file, syms, set(), seeds=around)
-    sources = [src for src, _obj in per_file if src not in libs]
-    extra_objs = [libs[src] for src, _obj in per_file if src in libs]
-    test_img = lmap = None
+    linked = {}                         # index in per_file -> (test_img, lmap) of its link
     if not args.obj:
         import ltcg
-        test_img, lmap = ltcg_link(image, syms, sources, per_file, args.flag or (), extra_objs)
+        groups = link_groups(per_file, syms)
+        for k, g in enumerate(groups):
+            if len(groups) > 1:
+                print(f"link {k + 1} of {len(groups)}: {len(g)} files")
+            pf = [per_file[i] for i in g]
+            res = ltcg_link(image, syms, [s for s, _o in pf if s not in libs], pf,
+                            args.flag or (), [libs[s] for s, _o in pf if s in libs])
+            linked.update(dict.fromkeys(g, res))
 
     lib_local = {}
-    for src, obj in per_file:
+    for idx, (src, obj) in enumerate(per_file):
+        test_img, lmap = linked.get(idx, (None, None))
         in_lib = src in libs
         prefer, local = _lib_context(libs, src, lib_local)
         if in_lib and not any(s.name in syms or s.name in local for s, *_ in obj.functions()):

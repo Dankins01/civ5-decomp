@@ -84,7 +84,7 @@ def build(ctx, sources, include_syms, extra_objs=(), syms=None):
     """Compile with /GL and link with /LTCG. Returns (dll_path, map_path). `extra_objs` are
     linked as they are: objects built elsewhere, such as a library compiled from its own
     source with its own compiler (tools/libbuild.py). `syms` ({name: original address})
-    sizes the placeholders for missing globals (see make_stubs)."""
+    lays out the placeholders for missing globals (see make_stubs)."""
     out = ctx.build / "ltcg"
     out.mkdir(parents=True, exist_ok=True)
     import objcache
@@ -128,42 +128,38 @@ def build(ctx, sources, include_syms, extra_objs=(), syms=None):
     raise RuntimeError(f"link still failing after stubbing:\n{r.stdout}")
 
 
-STUB_MIN, STUB_MAX, STUB_DEFAULT = 4, 0x1000, 0x100
+STUB_MAX, STUB_DEFAULT = 0x1000, 0x100
 
 
-def stub_sizes(names, syms):
-    """Bytes to give each placeholder: its extent in the original (up to the next symbol
-    there), clamped to [STUB_MIN, STUB_MAX], or STUB_DEFAULT for a name with no address.
+def stub_layout(names, syms):
+    """[(name, bytes)]: the placeholders in original-address order, each as far from the
+    next as in the original (at most STUB_MAX, which the last one gets), so `stub + offset`
+    stays the original's address even past the stub's own extent (a table indexed beyond
+    the next symbol). Two names at one address share it. Names with no address go last,
+    STUB_DEFAULT each.
 
-    A reference into a missing global at a non-zero offset (a GUID's +4, +8, +0xc) has to
-    land inside that global's own placeholder. With 4-byte ones it hit the next one exactly,
-    which the map then names (delta 0, so trusted) instead of falling back to the
-    compiler's relocation name, and the match came out wrong."""
+    In name order, `g_luaHandlers + 0xf8` could land exactly on some other stub, which
+    the map then names (delta 0, so trusted), and the match came out wrong."""
     syms = syms or {}
-    vas = sorted(set(syms.values()))
-    sizes = {}
-    for n in names:
-        va = syms.get(n)
-        if va is None:
-            sizes[n] = STUB_DEFAULT
-            continue
-        i = bisect.bisect_right(vas, va)
-        extent = vas[i] - va if i < len(vas) else STUB_MAX
-        sizes[n] = (min(max(extent, STUB_MIN), STUB_MAX) + 3) & ~3
-    return sizes
+    known = sorted((syms[n], n) for n in names if n in syms)
+    out = []
+    for i, (va, n) in enumerate(known):
+        gap = known[i + 1][0] - va if i + 1 < len(known) else STUB_MAX
+        out.append((n, min(gap, STUB_MAX)))
+    out += [(n, STUB_DEFAULT) for n in sorted(n for n in names if n not in syms)]
+    return out
 
 
 def make_stubs(ctx, names, asm_path, obj_path, syms=None):
-    """Placeholder definitions for not-yet-decompiled symbols, sized by stub_sizes.
+    """Placeholder definitions for not-yet-decompiled symbols, laid out by stub_layout.
 
     Each one is a label followed by `ORG $+size`, not `db size dup (0)`: ml.exe is slow at
     expanding dup (about 30 s for the 2014 exe's 2.4 MB of stubs), and the layout is the
     same. The `dd 0` at the end is needed: without real data after the last ORG, ml writes
     an empty section and every stub ends up at the same address."""
     lines = [".386", ".model flat", "option casemap:none", ".data"]
-    sizes = stub_sizes(names, syms)
-    for n in names:
-        lines += [f"PUBLIC {n}", f"{n} LABEL BYTE", f"ORG $+{sizes[n]}"]
+    for n, size in stub_layout(names, syms):
+        lines += [f"PUBLIC {n}", f"{n} LABEL BYTE"] + ([f"ORG $+{size}"] if size else [])
     lines += ["dd 0", "END"]
     asm_path.write_text("\n".join(lines) + "\n")
     r = subprocess.run([*ctx.tool(ctx.ml), "/nologo", "/c", "/coff", f"/Fo{ctx.wp(obj_path)}",
