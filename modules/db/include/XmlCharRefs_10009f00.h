@@ -1,8 +1,7 @@
 // The XML reader's in-place text decoder: skips characters that need no rewriting, then
 // copies the rest down while expanding &amp; &apos; &quot; &gt; &lt; and &#..; / &#x..;
 // references. Each copy differs only in its two 256-entry character-class tables.
-// (0x10009aa0 and 0x10009cd0 are the same routine compiled with loops left unrotated;
-// they don't come out of this source yet.)
+// (The attribute-value copies, 0x10009aa0 and 0x10009cd0, are in XmlAttrValue_10009aa0.h.)
 #pragma once
 
 // src: GUESS 0x10008c60 (confidence: medium)

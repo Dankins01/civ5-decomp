@@ -1,0 +1,5 @@
+0x10009aa0 ??$ExpandAttrValue@U?$AttrValuePred@$0CH@@@U?$AttrValuePurePred@$0CH@@@@@YAPADAAPAD@Z
+0x10008c60 ?EncodeUtf8_10008c60@@YA_NAAPADI@Z
+0x10079660 ?g_xmlDigitValue_10079660@@3QBEB
+0x10078f60 ?g_xmlCharClass_10078f60@@3QBEB
+0x10079160 ?g_xmlCharClass_10079160@@3QBEB
