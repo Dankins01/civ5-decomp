@@ -1,0 +1,3 @@
+0x1000ecb0 ?Lookup@Localization@@YA?AVString@1@PBD@Z
+0x1000ad30 ?Lookup@StringDictionary@Localization@@QBE?AVString@2@PBD@Z
+0x100c5144 ?g_pkStringDictionary_100c5144@Localization@@3PAVStringDictionary@1@A

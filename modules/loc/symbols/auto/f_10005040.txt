@@ -1,0 +1,1 @@
+0x10005040 ??$_Destroy_range@V?$allocator@UArgument@String@Localization@@@std@@@std@@YAXPAUArgument@String@Localization@@0AAV?$allocator@UArgument@String@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z

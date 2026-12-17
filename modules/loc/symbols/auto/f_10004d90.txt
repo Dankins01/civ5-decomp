@@ -1,0 +1,2 @@
+0x10004d90 ??$_Umove@PAUArgument@String@Localization@@@?$vector@UArgument@String@Localization@@V?$allocator@UArgument@String@Localization@@@std@@@std@@IAEPAUArgument@String@Localization@@PAU234@00@Z
+0x10005420 ??$_Uninit_copy@PAUArgument@String@Localization@@PAU123@V?$allocator@UArgument@String@Localization@@@std@@@std@@YAPAUArgument@String@Localization@@PAU123@00AAV?$allocator@UArgument@String@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

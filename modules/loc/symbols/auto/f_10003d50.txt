@@ -1,0 +1,4 @@
+0x10003d50 ?push_back@?$vector@UArgument@String@Localization@@V?$allocator@UArgument@String@Localization@@@std@@@std@@QAEXABUArgument@String@Localization@@@Z
+0x10003f40 ?insert@?$vector@UArgument@String@Localization@@V?$allocator@UArgument@String@Localization@@@std@@@std@@QAE?AV?$_Vector_iterator@UArgument@String@Localization@@V?$allocator@UArgument@String@Localization@@@std@@@2@V?$_Vector_const_iterator@UArgument@String@Localization@@V?$allocator@UArgument@String@Localization@@@std@@@2@ABUArgument@String@Localization@@@Z
+0x10004fb0 ??$_Uninit_fill_n@PAUArgument@String@Localization@@IU123@V?$allocator@UArgument@String@Localization@@@std@@@std@@YAXPAUArgument@String@Localization@@IABU123@AAV?$allocator@UArgument@String@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x1000f8c0 ?_Reset@?$_Ptr_base@VString@Localization@@@tr1@std@@QAEXPAVString@Localization@@PAV_Ref_count_base@23@@Z

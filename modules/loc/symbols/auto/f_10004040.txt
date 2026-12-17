@@ -1,0 +1,2 @@
+0x10004040 ?_Ufill@?$vector@UArgument@String@Localization@@V?$allocator@UArgument@String@Localization@@@std@@@std@@IAEPAUArgument@String@Localization@@PAU345@IABU345@@Z
+0x10004fb0 ??$_Uninit_fill_n@PAUArgument@String@Localization@@IU123@V?$allocator@UArgument@String@Localization@@@std@@@std@@YAXPAUArgument@String@Localization@@IABU123@AAV?$allocator@UArgument@String@Localization@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

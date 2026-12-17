@@ -1,6 +1,7 @@
 // Localization::StringDictionary: holds loaded languages and localized strings.
 #pragma once
 #include "LocalizationAPI.h"
+#include "String.h"
 #include <string>
 #include <vector>
 
@@ -29,6 +30,22 @@ public:
         int m_ePluralityRule;         // +0x38
     };
 
+    // src: EXE [0x1000ad30]
+    CVLOCALIZATION_API String Lookup(const char* szKey) const;
+    // src: EXE [0x1000adb0]
+    CVLOCALIZATION_API String Lookup(const char* szKey, unsigned int uiKeyLength) const;
+    // src: EXE [0x1000add0]
+    CVLOCALIZATION_API bool TryLookup(const char* szKey, unsigned int uiKeyLength, String& kResult) const;
+    // src: EXE [0x1000adf0]
+    CVLOCALIZATION_API String LookupLanguage(const char* szKey, unsigned int uiLanguage) const;
+    // src: EXE [0x1000ae70]
+    CVLOCALIZATION_API String LookupLanguage(const char* szKey, unsigned int uiKeyLength, unsigned int uiLanguage) const;
+    // src: EXE [0x1000af80]
+    CVLOCALIZATION_API bool TryLookupLanguage(const char* szKey, unsigned int uiKeyLength, unsigned int uiLanguage, String& kResult) const;
+    // src: EXE [0x1000b040]
+    CVLOCALIZATION_API bool HasKey(const char* szKey, unsigned int uiKeyLength) const;
+    // src: EXE [0x1000b060]
+    CVLOCALIZATION_API bool HasKey(const char* szKey, unsigned int uiKeyLength, unsigned int uiLanguage) const;
     // src: EXE [0x1000b110]
     CVLOCALIZATION_API unsigned int GetCurrentLanguageIndex() const;
     // src: EXE [0x1000b240]
@@ -51,5 +68,8 @@ private:
 // The DLL's one dictionary.
 // src: EXE
 CVLOCALIZATION_API const StringDictionary& GetStringDictionary();
+
+// src: EXE [0x1000ecb0]
+CVLOCALIZATION_API String Lookup(const char* szKey);
 
 }  // namespace Localization

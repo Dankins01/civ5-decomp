@@ -1,0 +1,2 @@
+0x10001280 _DllMain@12
+0x1000ea50 ?Shutdown@Localization@@YA_NXZ

@@ -1,0 +1,13 @@
+// c5d-cflags: -/EHsc -/D_HAS_EXCEPTIONS=0 +/D_HAS_EXCEPTIONS=1 +/GS-
+#define CVLOCALIZATION_API __declspec(dllexport)
+#include "Localization/String.h"
+
+namespace Localization {
+
+// src: EXE [0x10009d40]
+bool String::PushArgument(int value) {
+    m_arguments.push_back(Argument(value));
+    return true;
+}
+
+}  // namespace Localization

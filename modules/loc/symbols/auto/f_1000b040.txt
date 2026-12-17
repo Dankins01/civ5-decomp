@@ -1,0 +1,2 @@
+0x1000b040 ?HasKey@StringDictionary@Localization@@QBE_NPBDI@Z
+0x1000b060 ?HasKey@StringDictionary@Localization@@QBE_NPBDII@Z

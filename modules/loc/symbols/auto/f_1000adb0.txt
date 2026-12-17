@@ -1,0 +1,2 @@
+0x1000adb0 ?Lookup@StringDictionary@Localization@@QBE?AVString@2@PBDI@Z
+0x1000ae70 ?LookupLanguage@StringDictionary@Localization@@QBE?AVString@2@PBDII@Z
