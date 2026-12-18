@@ -1,0 +1,7 @@
+0x00754550 ?Lua_SerialEventTerrainDecalCreated_00754550@@YAHPAUlua_State@@@Z
+0x00736530 ?SetupCallbackThread_00736530@@YAXPAUlua_State@@H@Z
+0x0074c790 ?RegisterMethods_0074c790@@YAXPAUlua_State@@@Z
+0x006ef840 ?SetCallableMetatable_006ef840@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

@@ -1,0 +1,2 @@
+0x00848dd0 ?CompareVersion_00848dd0@@YAHHHHH@Z
+0x0091f000 ?GetVersion_009bbc20@@YAXPAH000@Z

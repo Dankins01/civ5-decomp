@@ -1,0 +1,2 @@
+0x007959a0 ??0NamedValues_007959a0@@QAE@ABU0@@Z
+0x00939600 __imp__strcpy_s

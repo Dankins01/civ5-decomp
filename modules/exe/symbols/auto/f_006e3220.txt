@@ -1,0 +1,2 @@
+0x006e3220 ??$_Unchecked_move_backward@PAURecord24_006b9e20@@PAU1@@stdext@@YAPAURecord24_006b9e20@@PAU1@00@Z
+0x006b9e20 ??$_Copy_backward_opt@PAURecord24_006b9e20@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURecord24_006b9e20@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

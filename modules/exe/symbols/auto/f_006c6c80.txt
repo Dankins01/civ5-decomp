@@ -1,0 +1,3 @@
+0x006c6c80 ??1RefObject_006c69b0@@QAE@XZ
+0x00984748 ??_7RefObject_006c69b0@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

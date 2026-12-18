@@ -1,0 +1,7 @@
+0x007478d0 ?Lua_SerialEventMouseOverHex_007478d0@@YAHPAUlua_State@@@Z
+0x007348f0 ?SetupCallbackThread_007348f0@@YAXPAUlua_State@@H@Z
+0x00734990 ?RegisterMethods_00734990@@YAXPAUlua_State@@@Z
+0x006ee490 ?SetCallableMetatable_006ee490@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

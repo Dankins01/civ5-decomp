@@ -1,0 +1,4 @@
+0x006b8c80 ?DeletingDestructor@Object_006b8c80@@QAEPAXI@Z
+0x006950c0 ?Destroy@Base_006950c0@@QAEXXZ
+0x006bd1a0 ?Destroy@Base_006bd1a0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

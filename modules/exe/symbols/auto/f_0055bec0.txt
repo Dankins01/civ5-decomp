@@ -1,0 +1,2 @@
+0x0055bec0 ?Rotate@Owner_0055bcb0@@QAEXM@Z
+0x0084acd0 ?RotateX@Transform_0084acd0@@QAEXM@Z

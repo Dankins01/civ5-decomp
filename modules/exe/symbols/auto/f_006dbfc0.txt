@@ -1,0 +1,5 @@
+0x006dbfc0 ?ReadLuaPosition_006dbfc0@@YAXPAUlua_State@@PAURecord_006dbfc0@@@Z
+0x006da710 ?LuaReadVec2_006da710@@YAXPAUlua_State@@HPAUVec2_006da710@@@Z
+0x0088952e _lua_gettop
+0x00889552 _lua_tonumber
+0x00a1bc50 __real@3f800000

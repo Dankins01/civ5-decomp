@@ -1,0 +1,2 @@
+0x00501f10 ?SetValue_00501f10@ItemTableHolder_00501ec0@@QAEXIHM@Z
+0x0084db90 ?SetItemValue@ItemTable_008e7d90@@QAEXIHM@Z

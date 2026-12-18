@@ -1,0 +1,5 @@
+0x004d4b30 ??_GComUser_004d4b30@@UAEPAXI@Z
+0x0094f7a8 ??_7ComUser_004d4b30@@6B@
+0x0094b6a8 ??_7Base_004b9ae0@@6B@
+0x00939df0 __imp__CoUninitialize@0
+0x0045e060 ?FStringFree@@YAXPAX@Z

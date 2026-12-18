@@ -1,0 +1,2 @@
+0x00501f70 ?GetValueA4@ItemTableHolder_00501ec0@@QAEHI@Z
+0x0084dc00 ?GetValueA4@ItemTable_008e7e00@@QBEHI@Z

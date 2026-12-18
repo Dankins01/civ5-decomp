@@ -1,0 +1,3 @@
+0x0051b080 ?Advance@Owner_0051b080@@QAEXM@Z
+0x00524540 ?Advance@Mover_00524540@@QAEXM@Z
+0x0084d8c0 ?Advance@Ticker_0051b080@@QAEXM@Z

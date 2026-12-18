@@ -1,0 +1,5 @@
+0x00883de0 ?ReservePools@Owner_00883de0@@QAEXXZ
+0x00882c10 ?SetSize@?$FFastVector@UElem_00882c10@@$00$0M@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00882c10@@$00@@@@QAEXI@Z
+0x00882d50 ?SetSize@?$FFastVector@UElem_00882d50@@$00$0M@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00882d50@@$00@@@@QAEXI@Z
+0x00882e90 ?SetSize@?$FFastVector@UElem_00882e90@@$00$0M@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00882e90@@$00@@@@QAEXI@Z
+0x00882f30 ?SetSize@?$FFastVector@UElem_00882f30@@$00$0M@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00882f30@@$00@@@@QAEXI@Z

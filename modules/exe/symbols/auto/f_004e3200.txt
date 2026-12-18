@@ -1,0 +1,3 @@
+0x004e3200 ?SetShaderFrom@ShaderUser_004e3200@@QAEXPAUShaderSource_004e3200@@@Z
+0x008521a0 ?GetField_008ec710@@YIHPAX@Z
+0x007e1610 ?FindShaderId_007e1610@@YAHPBD@Z

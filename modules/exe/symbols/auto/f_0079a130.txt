@@ -1,0 +1,2 @@
+0x0079a130 ??0Record_0079a130@@QAE@XZ
+0x004d6a90 ??0ZeroStruct_0062b0c0@@QAE@XZ

@@ -1,0 +1,2 @@
+0x004e7b60 ?GetOffsetValue@MemberUser_004e7b60@@QAEHXZ
+0x00850d90 ?GetMember@MemberAddress_00787b70@@QAEPAHXZ

@@ -1,0 +1,4 @@
+0x0088980f ?ShutdownService_0088980f@@YAHXZ
+0x00889726 ?UnloadServiceLibrary_00889726@@YAHXZ
+0x05efd474 ?g_serviceActive_0606c9d4@@3HA
+0x06028ac0 ?g_serviceTable_06198000@@3PAUUnkServiceTable@@A

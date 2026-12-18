@@ -1,0 +1,2 @@
+0x0085b1b0 ?TakeSnapshot@Unk_0085b180@@QAEXXZ
+0x007f99d0 ?GetId_007f99d0@@YAHPAUUnk_007f99d0@@@Z

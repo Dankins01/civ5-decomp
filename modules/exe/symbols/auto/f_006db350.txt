@@ -1,0 +1,3 @@
+0x006db350 ?PushIntPairMatrix_006db350@@YAXPAUlua_State@@ABUIntPairMatrix_006db350@@@Z
+0x00889540 _lua_pushinteger
+0x006da690 ?PushMatrix_006da690@@YAXPAUlua_State@@ABUMatrix44_006da690@@@Z

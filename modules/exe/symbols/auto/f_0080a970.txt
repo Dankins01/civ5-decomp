@@ -1,0 +1,4 @@
+0x0080a970 ?FreePools_0080a970@@YAHXZ
+0x00809dd0 ?FreeBlockAt_00809dd0@@YAXPAI@Z
+0x02c72d00 ?g_pListPool_02c72d00@@3PAUPool_00809df0@@A
+0x02c72d04 ?g_pItemPool_02c72d04@@3PAUPool_00809df0@@A

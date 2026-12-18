@@ -1,0 +1,3 @@
+0x00623740 ??$_Unchecked_move_backward@PAUElem_00622b50@@PAU1@@stdext@@YAPAUElem_00622b50@@PAU1@00@Z
+0x00622b90 ??$_Copy_backward_opt@PAUElem_00622b50@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUElem_00622b50@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

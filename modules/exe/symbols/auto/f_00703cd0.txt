@@ -1,0 +1,4 @@
+0x00703cd0 ?l_CallImmediate_00703cd0@@YAHPAUlua_State@@@Z
+0x006dabd0 ?GetLuaFloat_0046d5e0@@YAXPAUlua_State@@PAM@Z
+0x01893980 ?g_currentHandler_00668db0@@3HA
+0x01893998 ?g_luaHandlers_01893998@@3PAULuaHandlerTable_01893998@@A

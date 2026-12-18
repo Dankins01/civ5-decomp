@@ -1,0 +1,6 @@
+0x004ea080 ?push_back@?$FStaticVector@UElem_004e9dc0@@$0EAA@$00$0CK@$0A@@@QAEIABUElem_004e9dc0@@@Z
+0x004e9dc0 ?GrowSize@?$FStaticVector@UElem_004e9dc0@@$0EAA@$00$0CK@$0A@@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x00889ce8 _memcpy

@@ -1,0 +1,6 @@
+0x007202f0 ?PostNetSession_007202f0@@YAXH@Z
+0x005d10c0 ?Post@NetSession_005d10c0@@QAEXH@Z
+0x02895780 ?g_Idx_00583620@@3HA
+0x02895850 ?g_Slots_00583620@@3PAUSlot_00583620@@A
+0x00b4a410 ?s_lock@?1??GetNetSessionLock_00b4a410@@YAAAUSpinLock_00b4a410@@XZ@4U2@A
+0x00b4a420 ??_B?1??GetNetSessionLock_00b4a410@@YAAAUSpinLock_00b4a410@@XZ@51

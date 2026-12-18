@@ -1,0 +1,6 @@
+0x007aebc0 ?GetGameCoreDllPath@DllLoader_007aebc0@@QAE_NAAVPathResource_004d6c60@@@Z
+0x004d6e90 ?Assign@PathResource_004d6c60@@QAEAAV1@PB_W@Z
+0x004d6ec0 ?Append@PathResource_004d6c60@@QAEXPB_W@Z
+0x00939330 __imp__GetCurrentDirectoryW@8
+0x00889ce2 _memset
+0x009ab048 ??_C@_1DO@KMGCNBKC@?$AAC?$AAv?$AAG?$AAa?$AAm?$AAe?$AAC?$AAo?$AAr?$AAe?$AAD?$AAL?$AAL?$AAF?$AAi?$AAn?$AAa?$AAl?$AA?5?$AAR?$AAe?$AAl?$AAe?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@

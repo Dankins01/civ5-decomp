@@ -1,0 +1,8 @@
+0x006ad770 ??0NameRegistrar@?$TypeExposure@VExposedType_006ad510@@@FLua@@QAE@PBD@Z
+0x006ad510 ??0?$TypeExposure@VExposedType_006ad510@@@FLua@@AAE@XZ
+0x02c5f088 ?kInst@?1??Ref@?$TypeExposure@VExposedType_006ad510@@@FLua@@CAAAV23@XZ@4V23@A
+0x02c5f5d8 ??_B?1??Ref@?$TypeExposure@VExposedType_006ad510@@@FLua@@CAAAV12@XZ@51
+0x00b23408 ?szName@?1??Get@?$TypeNameHolder@VExposedType_006ad510@@@Details@FLua@@SAAAPBDXZ@4PBDB
+0x00b2340c ?szName@?1??Get@?$TypeNameHolder@$$CBVExposedType_006ad510@@@Details@FLua@@SAAAPBDXZ@4PBDB
+0x00970db8 ??_C@_08LFBIOLPP@const?5?$CFs?$AA@
+0x00939604 __imp__sprintf_s

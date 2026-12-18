@@ -1,0 +1,3 @@
+0x006db310 ?ReadIntPairMatrix_006db310@@YAXPAUlua_State@@PAUIntPairMatrix_006db350@@@Z
+0x0088954c _lua_tointeger
+0x006da620 ?ReadLuaMat4x4@@YAXPAUlua_State@@HPAM@Z

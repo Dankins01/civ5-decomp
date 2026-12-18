@@ -1,0 +1,3 @@
+0x007bb020 ?Close@Service_007bb020@@QAEXXZ
+0x007bbf10 ?CloseHandle@HandleUser_007bbf10@@QAEXXZ
+0x0088984f ?ServiceThunk_009263a9@@YGKK@Z

@@ -1,0 +1,2 @@
+0x0067b1b0 ?TraceAt@Host_0049d870@@QAEXI@Z
+0x0067b020 ?AllocTrace_0067b020@@YAPAXXZ

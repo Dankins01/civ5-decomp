@@ -1,0 +1,2 @@
+0x00779e00 ?Register@LuaOwner_00779e00@@QAEHH@Z
+0x007787f0 ?registerLua7787F0@@YAXPAUlua_State@@H@Z

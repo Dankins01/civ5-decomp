@@ -1,0 +1,3 @@
+0x00421570 ?deallocate@Allocator_00421570@@QAEXPAXI@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

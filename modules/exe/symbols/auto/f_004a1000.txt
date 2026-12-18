@@ -1,0 +1,4 @@
+0x004a1000 ?FormatTemp_004a1000@@YAPBDPBDZZ
+0x0093960c __imp___vsnprintf
+0x00b4e458 ?g_aszTempBuffers_00b4e458@@3PAY0EAA@DA
+0x00b4f458 ?g_iNextTempBuffer_00b4f458@@3HA

@@ -1,0 +1,2 @@
+0x0055ba60 ?GetVec@HostOwner_0055ba60@@QBEXPAUVec3_008e49d0@@@Z
+0x0084a970 ?GetVec@Host_008e49d0@@QBEXPAUVec3_008e49d0@@@Z

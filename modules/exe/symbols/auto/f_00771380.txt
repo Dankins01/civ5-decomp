@@ -1,0 +1,4 @@
+0x00771380 ?RegisterOptionsManagerLib_00771380@@YAHPAUlua_State@@H@Z
+0x0076fef0 ?RegisterLuaFuncs_0076fef0@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x0099d27c ??_C@_0P@KKLLGDKE@OptionsManager?$AA@

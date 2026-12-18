@@ -1,0 +1,3 @@
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045de20 ?AllocAlignedSmallBlock_0045de20@@YAPAXII@Z
+0x0093975c __imp___aligned_malloc

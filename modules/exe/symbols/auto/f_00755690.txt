@@ -1,0 +1,7 @@
+0x00755690 ?Lua_SerialEventCityHexHighlightDirty_00755690@@YAHPAUlua_State@@@Z
+0x0073ab60 ?SetupCallbackThread_0073ab60@@YAXPAUlua_State@@H@Z
+0x007510e0 ?RegisterMethods_007510e0@@YAXPAUlua_State@@@Z
+0x006f2810 ?SetCallableMetatable_006f2810@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

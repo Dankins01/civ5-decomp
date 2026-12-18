@@ -1,0 +1,3 @@
+0x00880c20 ?PopEntry@Owner_00880c20@@QAE_NPAUEntry_00880c20@@@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

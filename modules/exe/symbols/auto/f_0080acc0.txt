@@ -1,0 +1,2 @@
+0x0080acc0 ?GetEntryId_0080acc0@@YAHPAUEntryList_0080ae40@@PBD@Z
+0x0080ae40 ?FindEntry_0080ae40@@YAPAUListEntry_0080ae40@@PAUEntryList_0080ae40@@PBDH@Z

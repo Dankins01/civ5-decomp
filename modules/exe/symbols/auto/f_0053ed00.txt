@@ -1,0 +1,5 @@
+0x0053ed00 ?Alloc@?$FFastVector@UElem_0053ed00@@$00$0CM@$04UTempHeapAllocator_0050cdf0@@@@QAEPAUElem_0053ed00@@I@Z
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x004769c0 _GetTempHeap
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a1a2f8 ?g_szFile_00a1a2f8@@3QBDB

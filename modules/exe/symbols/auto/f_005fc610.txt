@@ -1,0 +1,2 @@
+0x005fc610 ?FindFreeSlot@SlotTable_005fc610@@QBEHH_N@Z
+0x00939624 __imp__rand

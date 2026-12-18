@@ -1,0 +1,3 @@
+0x006dca10 ?ReadLuaRecord_006dca10@@YAXPAUlua_State@@PAURecord_006dca10@@@Z
+0x00889552 _lua_tonumber
+0x00889ed0 __ftol2_sse

@@ -1,0 +1,2 @@
+0x00531560 ?GetStats@BlockSettings_005314f0@@QBEXPAUBlockStats_00531560@@@Z
+0x00c164e0 ?g_uiBlockSide_00c164e0@@3IA

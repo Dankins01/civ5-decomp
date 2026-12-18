@@ -1,0 +1,38 @@
+// Deleting destructor: runs the base destructor, then frees the object when bit 0 of the flags is set.
+
+#include <stdlib.h>
+
+// src: GUESS (confidence: low)
+class Base_0046caa0
+{
+public:
+    // src: GUESS (confidence: low) [0x0046caa0]
+    void Destroy();
+};
+
+// src: GUESS (confidence: low) [0x0045dc20]
+bool TryFreeSmallObject_0045dc20(void* p);
+
+// The FireWorks free, inlined here: small-object blocks go back to their allocator, the rest to free().
+// src: GUESS (confidence: low)
+inline void FireFree_0045dc20(void* p)
+{
+    if (!TryFreeSmallObject_0045dc20(p))
+        free(p);
+}
+
+// src: GUESS (confidence: low)
+class Object_0046ca20 : public Base_0046caa0
+{
+public:
+    // src: GUESS (confidence: low) [0x0046ca20]
+    void* DeletingDestructor(unsigned int uiFlags);
+};
+
+void* Object_0046ca20::DeletingDestructor(unsigned int uiFlags)
+{
+    Destroy();
+    if (uiFlags & 1)
+        FireFree_0045dc20(this);
+    return this;
+}

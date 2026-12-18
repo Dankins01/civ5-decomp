@@ -1,0 +1,3 @@
+0x005f32b0 ??0Owner_005f32b0@@QAE@XZ
+0x005f2180 ??0Owner_005f2180@@QAE@XZ
+0x00889ce2 _memset

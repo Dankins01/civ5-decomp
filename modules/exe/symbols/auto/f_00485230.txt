@@ -1,0 +1,3 @@
+0x00485230 ?GetInt@StringGrid_00485160@@QBE_NIIPAH@Z
+0x00485160 ?GetString@StringGrid_00485160@@QBEPBDII@Z
+0x00939828 __imp__atoi

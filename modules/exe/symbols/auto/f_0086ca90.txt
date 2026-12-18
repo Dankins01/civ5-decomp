@@ -1,0 +1,2 @@
+0x0086ca90 ?FindInFirst@Owner_0086ca90@@QBEHH@Z
+0x0086cae0 ?FindInSecond@Owner_0086ca90@@QBEHH@Z

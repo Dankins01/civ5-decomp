@@ -1,0 +1,2 @@
+0x00520720 ??1Owner_00520720@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

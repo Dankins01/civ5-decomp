@@ -1,0 +1,3 @@
+0x0086a070 ?Unlock_0086a070@@YAXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x05efc994 ?g_lock_05efc994@@3VFCriticalSection@@A

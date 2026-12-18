@@ -1,0 +1,2 @@
+0x0064ff20 ?SetData@TableOwner_0064ff20@@QAEXABIABUArg_0064f2b0@@@Z
+0x0064f2b0 ?Copy_0064f2b0@Unk_0064f2b0@@QAEXABUArg_0064f2b0@@@Z

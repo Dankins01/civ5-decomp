@@ -1,0 +1,3 @@
+0x007b77c0 ??0Outer_007b77c0@@QAE@XZ
+0x007b9ae0 ??0Manager_007b9ae0@@QAE@XZ
+0x007b71f0 ??0Class_00792e30@@QAE@XZ

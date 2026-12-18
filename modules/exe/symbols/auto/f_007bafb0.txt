@@ -1,0 +1,4 @@
+0x007bafb0 ?Stop@ServiceUser_007bafb0@@QAEXXZ
+0x0088980f ?ShutdownService_0088980f@@YAHXZ
+0x02c63adc ?g_lServiceRefs_02c63adc@@3JA
+0x009393dc __imp__InterlockedDecrement@4

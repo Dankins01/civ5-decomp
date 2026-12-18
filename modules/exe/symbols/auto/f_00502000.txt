@@ -1,0 +1,2 @@
+0x00502000 ?GetValueAt@ItemTableHolder_00501ec0@@QAEMI@Z
+0x0084daf0 ?GetValueAt@ValueList_0084daf0@@QAEMI@Z

@@ -1,0 +1,4 @@
+0x00771490 ?l_GetFileNameWithoutExtension_005f2080@@YAHPAUlua_State@@@Z
+0x004d67a0 ?FindBaseName_004d67a0@@YAPBDPBDIPAI@Z
+0x008895fa _luaL_checklstring
+0x0088961e _lua_pushlstring

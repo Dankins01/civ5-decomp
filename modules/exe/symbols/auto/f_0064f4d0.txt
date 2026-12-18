@@ -1,0 +1,2 @@
+0x0064f4d0 ?TraceValues@TraceSource_0064f4d0@@QBEXXZ
+0x005fde40 ?AllocTrace_005fde40@@YAPAXXZ

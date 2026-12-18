@@ -1,0 +1,2 @@
+0x0067b1e0 ?TraceIfBelow@TraceLimit_0067b1e0@@QAEXI@Z
+0x0067b080 ?AllocTrace_0067b080@@YAPAXXZ

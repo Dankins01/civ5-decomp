@@ -1,0 +1,11 @@
+0x00867c30 ??0Owner_00867c30@@QAE@XZ
+0x009cc900 ??_7Owner_00867c30@@6BBaseA_00867c30@@@
+0x009cc8c8 ??_7Owner_00867c30@@6BBaseB_00867c30@@@
+0x009cc26c ??_7BaseB_00867c30@@6B@
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x008675a0 ?reserve@?$vector@UElem_008675a0@@V?$FSTL_Tagged_Allocator@UElem_008675a0@@$0A@$0CE@$03@@@std@@QAEXI@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_008675a0@@V?$FSTL_Tagged_Allocator@UElem_008675a0@@$0A@$0CE@$03@@@std@@KAXXZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0064a140 ??$_Umove@V?$_Vector_iterator@UElem_008675a0@@V?$FSTL_Tagged_Allocator@UElem_008675a0@@$0A@$0CE@$03@@@std@@@?$vector@UElem_008675a0@@V?$FSTL_Tagged_Allocator@UElem_008675a0@@$0A@$0CE@$03@@@std@@IAEPAUElem_008675a0@@V?$_Vector_iterator@UElem_008675a0@@V?$FSTL_Tagged_Allocator@UElem_008675a0@@$0A@$0CE@$03@@@1@0PAU2@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

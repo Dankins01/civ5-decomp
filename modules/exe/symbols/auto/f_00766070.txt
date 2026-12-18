@@ -1,0 +1,4 @@
+0x00766070 ?RegisterMemTrackerLib_00766070@@YAHPAUlua_State@@H@Z
+0x00765fb0 ?RegisterMemoryTrackerLib_0058b040@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x0099a1a4 ??_C@_0L@BLNFDMNN@MemTracker?$AA@

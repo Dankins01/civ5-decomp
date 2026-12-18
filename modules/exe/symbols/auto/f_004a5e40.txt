@@ -1,0 +1,2 @@
+0x004a5e40 ??$_Uninit_copy@PAURecord_004d6980@@PAU1@V?$allocator@URecord_004d6980@@@std@@@std@@YAPAURecord_004d6980@@PAU1@00AAV?$allocator@URecord_004d6980@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x004d6980 ??0Record_004d6980@@QAE@ABU0@@Z

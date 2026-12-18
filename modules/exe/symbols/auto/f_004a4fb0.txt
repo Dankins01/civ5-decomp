@@ -1,0 +1,2 @@
+0x004a4fb0 ??$_Copy_backward_opt@PAURecord_004d6980@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURecord_004d6980@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x004d69e0 ??4Record_004d6980@@QAEAAU0@ABU0@@Z

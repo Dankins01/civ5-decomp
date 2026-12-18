@@ -1,0 +1,7 @@
+0x00747dd0 ?Lua_UIPathFinderUpdate_00747dd0@@YAHPAUlua_State@@@Z
+0x0073a440 ?SetupCallbackThread_0073a440@@YAXPAUlua_State@@H@Z
+0x0073a4e0 ?RegisterMethods_0073a4e0@@YAXPAUlua_State@@@Z
+0x006f2390 ?SetCallableMetatable_006f2390@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

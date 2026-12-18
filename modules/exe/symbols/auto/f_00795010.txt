@@ -1,0 +1,4 @@
+0x00795010 ??1DirWatcher_00795010@@QAE@XZ
+0x00496290 ??1Host_006d7950@@QAE@XZ
+0x00939344 __imp__UnregisterWait@4
+0x00939348 __imp__FindCloseChangeNotification@4

@@ -1,0 +1,4 @@
+0x006cb230 ?SendNetMessage_006cb230@@YGXHH@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x007c2270 ??0NetMessage_007c2270@@QAE@HHH@Z
+0x007d2370 ?NetTurnUpdate_007d2370@@YA_NH@Z

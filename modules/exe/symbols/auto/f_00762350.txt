@@ -1,0 +1,4 @@
+0x00762350 ?RegisterUILib_00762350@@YAHPAUlua_State@@H@Z
+0x00762330 ?CreateLuaLib_00762330@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x009977ac ??_C@_02ELHCDOPK@UI?$AA@

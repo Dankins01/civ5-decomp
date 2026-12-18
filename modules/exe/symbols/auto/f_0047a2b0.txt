@@ -1,0 +1,3 @@
+0x0047a2b0 ?ReadInt@ByteSource_0047a400@@QAE_NPAH@Z
+0x0047a400 ?GetAscii@ByteSource_0047a400@@QAE_NPAPBDPAI@Z
+0x0047b1a0 ??$ParseValue@H@@YG_NAAHPBDH@Z

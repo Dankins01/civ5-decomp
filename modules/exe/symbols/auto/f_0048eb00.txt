@@ -1,0 +1,4 @@
+0x0048eb00 ?DeletingDestructor@Object_0048eb00@@QAEPAXI@Z
+0x0048eb30 ?Destroy@Base_0048eb30@@QAEXXZ
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

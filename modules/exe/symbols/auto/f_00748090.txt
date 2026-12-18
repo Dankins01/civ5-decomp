@@ -1,0 +1,7 @@
+0x00748090 ?Lua_MultiplayerGameServerInvite_00748090@@YAHPAUlua_State@@@Z
+0x0073c860 ?SetupCallbackThread_0073c860@@YAXPAUlua_State@@H@Z
+0x0073c900 ?RegisterMethods_0073c900@@YAXPAUlua_State@@@Z
+0x006f3980 ?SetCallableMetatable_006f3980@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

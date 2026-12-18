@@ -1,0 +1,2 @@
+0x0084dc30 ?ClearHost@HostList_0084dc30@@QAEXI@Z
+0x00859f00 ?ClearFields@Host_008f4430@@QAEXXZ

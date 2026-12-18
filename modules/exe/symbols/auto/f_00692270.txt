@@ -1,0 +1,11 @@
+0x00692270 ?PushToLua@ExposedType_006937e0@@UAEXPAUlua_State@@@Z
+0x00693040 ??$SetField@VExposedType_006937e0@@@LuaRef_009052f0@@QAEXPBDPAVExposedType_006937e0@@@Z
+0x0086b090 ?PushTable@LuaRef_009052f0@@QBE_NXZ
+0x009768a0 ?g_szCData_009768a0@@3QBDB
+0x02c5ba24 ?pfn@?$MetaTableFnHolder@VExposedType_006937e0@@@Details@FLua@@2P6AXPAUlua_State@@@ZA
+0x00889534 _lua_createtable
+0x0088958e _lua_pushlightuserdata
+0x00889528 _lua_setfield
+0x008895dc _lua_setmetatable
+0x008895b2 _lua_checkstack
+0x00889576 _lua_settop

@@ -1,0 +1,7 @@
+0x00755f50 ?Lua_Func_00755f50@@YAHPAUlua_State@@@Z
+0x00742f20 ?SetupCallbackThread_00742f20@@YAXPAUlua_State@@H@Z
+0x00753630 ?RegisterMethods_00753630@@YAXPAUlua_State@@@Z
+0x006f6050 ?SetCallableMetatable_006f6050@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

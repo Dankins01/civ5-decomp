@@ -1,0 +1,2 @@
+0x00827cc0 ??$_Adjust_heap@PAUEntry_00823ca0@@HU1@@std@@YAXPAUEntry_00823ca0@@HHU1@@Z
+0x00823ca0 ??$_Push_heap@PAUEntry_00823ca0@@HU1@@std@@YAXPAUEntry_00823ca0@@HHU1@@Z

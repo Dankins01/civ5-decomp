@@ -1,0 +1,4 @@
+0x00870090 ??1Owner_00870090@@QAE@XZ
+0x0045e080 ??3@YAXPAX@Z
+0x0045e100 ?Delete@FCriticalSection@@QAEXXZ
+0x005a7b20 ?_Tidy@?$list@IV?$allocator@I@std@@@std@@IAEXXZ

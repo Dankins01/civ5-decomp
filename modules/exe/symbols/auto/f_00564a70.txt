@@ -1,0 +1,2 @@
+0x00564a70 ?ReserveAll@Owner_00564a70@@QAEXXZ
+0x005648e0 ?SetSize@?$FFastVector@UElem_005648e0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005648e0@@$00@@@@QAEXI@Z

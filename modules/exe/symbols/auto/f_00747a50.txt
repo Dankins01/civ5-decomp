@@ -1,0 +1,7 @@
+0x00747a50 ?Lua_SerialEventEnterCityScreen_00747a50@@YAHPAUlua_State@@@Z
+0x00736ad0 ?SetupCallbackThread_00560fa0@@YAXPAUlua_State@@H@Z
+0x00736b70 ?RegisterMethods_00736b70@@YAXPAUlua_State@@@Z
+0x006efd50 ?SetupCallMetatable_0044ee60@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

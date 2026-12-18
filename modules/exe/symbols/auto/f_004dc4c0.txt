@@ -1,0 +1,2 @@
+0x004dc4c0 ?SetSlotVal@TableOwner_004dc4c0@@QAEXABIABD@Z
+0x004d8a50 ?SetVal@Class_005288b0@@QAEXDH@Z

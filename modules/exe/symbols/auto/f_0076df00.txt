@@ -1,0 +1,4 @@
+0x0076df00 ?RegisterNetworkLib_0076df00@@YAHPAUlua_State@@H@Z
+0x0076d690 ?Lua_Register_0076d690@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x0099c80c ??_C@_07BGDMAJAE@Network?$AA@

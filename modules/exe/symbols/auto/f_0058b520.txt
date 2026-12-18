@@ -1,0 +1,2 @@
+0x0058b520 ?IsTextureSlot@Owner_0058b520@@QAE_NPBD@Z
+0x00a2c9a0 ?g_apszTextureSlots_00a2c9a0@@3PAPBDA

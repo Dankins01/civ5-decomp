@@ -1,0 +1,3 @@
+0x0055bcb0 ?RotateStep@Owner_0055bcb0@@QAEXXZ
+0x0084acd0 ?RotateX@Transform_0084acd0@@QAEXM@Z
+0x009597e8 __real@3db2b8c2

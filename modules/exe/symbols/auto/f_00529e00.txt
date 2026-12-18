@@ -1,0 +1,7 @@
+0x00529e00 ?GrowSize@?$FFastVector@UElem_0051b180@@$00$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x0051b180 ?Alloc@?$FFastVector@UElem_0051b180@@$00$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAEPAUElem_0051b180@@I@Z
+0x00889ce8 _memcpy
+0x004769c0 _GetTempHeap
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

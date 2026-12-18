@@ -1,0 +1,3 @@
+0x008474b0 ?ClearOwnerMap_008474b0@@YAXXZ
+0x00869480 ?ClearMap@Owner_00869480@@QAEXXZ
+0x05de5e40 ?g_owner_05de5e40@@3VOwner_00869480@@A

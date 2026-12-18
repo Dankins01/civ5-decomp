@@ -1,0 +1,6 @@
+0x00863800 ?CollectByB@Owner_00863790@@QAEXHPAV?$FStaticVector@UElem_00863650@@$0CA@$00$0CE@$0A@@@@Z
+0x00863650 ?GrowSize@?$FStaticVector@UElem_00863650@@$0CA@$00$0CE@$0A@@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x00889ce8 _memcpy
