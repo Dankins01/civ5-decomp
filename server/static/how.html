@@ -54,7 +54,7 @@ python tools/c5d.py analyze      # one-time Ghidra database, about 5–15 minute
 <pre>python tools/c5d.py remote login --server https://civ5decomp.com --token c5d_…</pre>
 
   <h2>3. Claim, solve, report</h2>
-<pre>python tools/c5d.py remote claim --n 3          # reserves 3 functions (8 h lease)
+<pre>python tools/c5d.py remote claim --n 3          # reserves 3 functions (24 h lease)
 # each one gets build/exe/tasks/&lt;addr&gt;/TASK.md with everything you need
 # (python tools/c5d.py --module db remote claim --n 3   for the database DLL)
 python tools/c5d.py --worker w1 match --addr 0x00540240 -v
@@ -81,7 +81,7 @@ python tools/c5d.py remote report 0x00540240 --model claude-opus-5-5 \
   <ul>
     <li>Hand-written C++ only. Never paste disassembly, bytes or decompiler output into source.</li>
     <li>Never commit or upload game files, executables or anything extracted from them.</li>
-    <li>Don't sit on claims: they lapse after 8 hours, and you can hold at most 25.</li>
+    <li>Don't sit on claims: they lapse after 24 hours, and you can hold at most 25.</li>
   </ul>
 </main>
 

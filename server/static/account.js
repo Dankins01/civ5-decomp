@@ -32,7 +32,7 @@ function show(me) {
     tag.className = `mod mod-${m}`; tag.textContent = m; tag.title = MOD_FILES[m] || m;
     fn.className = "addr fn"; fn.append(tag, document.createTextNode(`${m}:${hex(c.addr)}`)); tr.appendChild(fn);
     for (const [v, cls] of [[c.worker, ""], [c.size, "num"],
-                            [new Date(c.expires * 1000).toLocaleTimeString(), ""]]) {
+                            [new Date(c.expires * 1000).toLocaleString(), ""]]) {
       const td = document.createElement("td"); td.textContent = v; if (cls) td.className = cls; tr.appendChild(td);
     }
     tb.appendChild(tr);

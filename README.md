@@ -25,7 +25,7 @@ Live progress, the leaderboard and contributor sign-up: **[civ5decomp.com](https
 ## High-level flow
 
 1. **Claim, match and report** several functions (`c5d remote claim`, `c5d match`,
-   `c5d remote report`). Each report frees that claim slot (max 25 at once, 8-hour lease
+   `c5d remote report`). Each report frees that claim slot (max 25 at once, 24-hour lease
    each). The site now shows them as *reported*.
 2. **Put them all in one PR.** Batching is fine, since every function has its own pair of
    files (`modules/<module>/src/auto/f_*.cpp`, `modules/<module>/symbols/auto/f_*.txt`) and they
@@ -111,7 +111,7 @@ names, statuses, claims and activity. Code moves through GitHub pull requests.
 ```
 contributor                      server                         maintainer (has the game)
 c5d remote claim  ──────────►  hands out ready functions,      git pull
-  (bundles built locally)       8 h lease, max 25 per user      python tools/c5d.py match
+  (bundles built locally)       24 h lease, max 25 per user      python tools/c5d.py match
 c5d remote report ──────────►  marks "reported"                python server/manage.py verify
   (re-checks locally first)                                       -> "matched", leaderboard, trend
 open a PR with modules/exe/src/auto + modules/exe/symbols/auto
