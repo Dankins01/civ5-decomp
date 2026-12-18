@@ -1,0 +1,7 @@
+0x00773ca0 ?StartGameSession_00773ca0@@YAHXZ
+0x006c7ec0 ?GetGame_00773ca0@@YA?AUGameHandle_00773ca0@@XZ
+0x00492d00 ?GetUserConfig@EngineOwner_00773ca0@@QBEPAVUserConfig_00773ca0@@XZ
+0x00b49338 ?g_pEngineOwner_00773ca0@@3PAUEngineOwner_00773ca0@@A
+0x00b4f61c ?g_bFlag298_00773ca0@@3_NA
+0x00b4f61d ?g_bFlag29C_00773ca0@@3_NA
+0x00939a08 __imp__timeGetTime@0
