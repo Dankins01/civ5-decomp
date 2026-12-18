@@ -1,0 +1,7 @@
+0x00755a10 ?Lua_ClearDiplomacyTradeTable_00755a10@@YAHPAUlua_State@@@Z
+0x0073b430 ?SetupCallbackThread_0073b430@@YAXPAUlua_State@@H@Z
+0x00751fd0 ?RegisterMethods_00751fd0@@YAXPAUlua_State@@@Z
+0x006f2ff0 ?SetCallableMetatable_006f2ff0@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

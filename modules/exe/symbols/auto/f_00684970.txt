@@ -1,0 +1,5 @@
+0x00684970 ?Acquire@PoolObject_00b23280@@SAPAV1@XZ
+0x006aba20 ??0PoolObject_00b23280@@QAE@XZ
+0x00b23280 ?g_kPool_00b23280@@3UObjectPool_006a4750@@A
+0x02c59420 ?g_iPoolAllocs_02c59420@@3HA
+0x00683b40 ?PoolAlloc_00683b40@@YAPAXIH@Z

@@ -1,0 +1,6 @@
+0x0080aa20 ?CreateList_0080aa20@@YAHPAPAUList_0080afb0@@PBDH@Z
+0x00809df0 ?PoolAlloc_00809df0@@YAPAXPAUPool_00809df0@@@Z
+0x02c72d00 ?g_pListPool_02c72d00@@3PAUPool_00809df0@@A
+0x02c72d04 ?g_pItemPool_02c72d04@@3PAUPool_00809df0@@A
+0x00889ce2 _memset
+0x0088a444 _strcpy

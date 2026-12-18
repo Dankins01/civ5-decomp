@@ -1,0 +1,4 @@
+0x0076ae30 ?RegisterModdingLib_0076ae30@@YAHPAUlua_State@@H@Z
+0x0076a770 ?Lua_Register_0076a770@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x0099a614 ??_C@_07IELHPEKE@Modding?$AA@

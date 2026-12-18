@@ -1,0 +1,4 @@
+0x007659c0 ?RegisterMatchmakingLib_007659c0@@YAHPAUlua_State@@H@Z
+0x00765690 ?RegisterMatchmakingLib_004381f0@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x00999d04 ??_C@_0M@MLAOPBLO@Matchmaking?$AA@

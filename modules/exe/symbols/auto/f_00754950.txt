@@ -1,0 +1,7 @@
+0x00754950 ?Lua_SerialEventRawResourceIconDestroyed_00754950@@YAHPAUlua_State@@@Z
+0x007377a0 ?SetupCallbackThread_007377a0@@YAXPAUlua_State@@H@Z
+0x0074d890 ?RegisterMethods_0074d890@@YAXPAUlua_State@@@Z
+0x006f0410 ?SetCallableMetatable_006f0410@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

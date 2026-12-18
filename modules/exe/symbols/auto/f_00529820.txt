@@ -1,0 +1,3 @@
+0x00529820 ??0?$FFastVector@UElem_005296e0@@$00$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAE@ABV0@@Z
+0x005296e0 ?Alloc@?$FFastVector@UElem_005296e0@@$00$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAEPAUElem_005296e0@@I@Z
+0x00889ce8 _memcpy

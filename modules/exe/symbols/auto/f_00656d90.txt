@@ -1,0 +1,2 @@
+0x00656d90 ?MoveToTrace_00656d90@@YGXPAUSource_00656d90@@@Z
+0x005fde40 ?AllocTrace_005fde40@@YAPAXXZ

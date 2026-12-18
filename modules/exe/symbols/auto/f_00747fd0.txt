@@ -1,0 +1,7 @@
+0x00747fd0 ?Lua_MultiplayerJoinRoomComplete_00747fd0@@YAHPAUlua_State@@@Z
+0x0073c350 ?SetupCallbackThread_0073c350@@YAXPAUlua_State@@H@Z
+0x0073c3f0 ?RegisterMethods_0073c3f0@@YAXPAUlua_State@@@Z
+0x006f37d0 ?SetCallableMetatable_006f37d0@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

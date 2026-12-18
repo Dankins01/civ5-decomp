@@ -1,0 +1,5 @@
+0x004cb660 ?NetUnlock_004cb660@@YAXXZ
+0x004ca9c0 ?PushMessage_004ca9c0@MessageQueue_005d9d50@@QAEPAJXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_Idx_00583620@@3HA
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A

@@ -1,0 +1,2 @@
+0x004fd350 ?GetRecord@ChunkList_004fcd40@@QAEPAURecord_004fd350@@I@Z
+0x004fcd40 ?Locate@ChunkList_004fcd40@@QBE_NIPAHPAI@Z

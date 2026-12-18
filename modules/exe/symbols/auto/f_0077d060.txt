@@ -1,0 +1,2 @@
+0x0077d060 ?ReleaseFor@LuaRefList_0077d060@@QAEXPAUlua_State@@@Z
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ

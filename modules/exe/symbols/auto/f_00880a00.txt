@@ -1,0 +1,4 @@
+0x00880a00 ?_Insert@?$list@UElem_00880a00@@V?$FSTL_Tagged_Allocator@UElem_00880a00@@$0A@$0M@$03@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABUElem_00880a00@@@Z
+0x0085baf0 ?_Incsize@?$list@UElem_00880a00@@V?$FSTL_Tagged_Allocator@UElem_00880a00@@$0A@$0M@$03@@@std@@IAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

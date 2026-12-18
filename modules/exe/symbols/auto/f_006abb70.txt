@@ -1,0 +1,3 @@
+0x006abb70 ?Release@PoolObject_00b23280@@QAEXXZ
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z
+0x00b23280 ?g_kPool_00b23280@@3UObjectPool_006a4750@@A

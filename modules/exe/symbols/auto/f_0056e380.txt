@@ -1,0 +1,2 @@
+0x0056e380 ?SetLevel_0056e380@Owner_0075dc60@@QAEXM_N@Z
+0x0056dd20 ?ResetLevel@Owner_0075dc60@@QAEXXZ

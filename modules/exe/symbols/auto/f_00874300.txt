@@ -1,0 +1,3 @@
+0x00874300 ?ClearIfCurrent@Owner_00874300@@QAEXH@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

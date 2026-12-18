@@ -1,0 +1,3 @@
+0x0080b740 ?UpdateTrack_0080b740@@YAXPAUEventOwner_0080daa0@@M@Z
+0x0080dc60 ?AdvanceTrackTime_0080dc60@@YAXPAUTrackState_0080dc60@@M@Z
+0x0080daa0 ?FireTimedEvents_0080daa0@@YAXPAUEventOwner_0080daa0@@@Z

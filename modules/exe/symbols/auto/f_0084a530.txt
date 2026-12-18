@@ -1,0 +1,4 @@
+0x0084a530 ??$_Ucopy@PAUStringPair_0084a420@@@?$vector@UStringPair_0084a420@@V?$allocator@UStringPair_0084a420@@@std@@@std@@IAEPAUStringPair_0084a420@@PAU2@00@Z
+0x0084a3b0 ??$_Uninit_copy@PAUStringPair_0084a420@@PAU1@V?$allocator@UStringPair_0084a420@@@std@@@std@@YAPAUStringPair_0084a420@@PAU1@00AAV?$allocator@UStringPair_0084a420@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

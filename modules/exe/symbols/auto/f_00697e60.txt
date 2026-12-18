@@ -1,0 +1,4 @@
+0x00697e60 ??_GObject_00697e60@@UAEPAXI@Z
+0x00978fd8 ??_7Object_00697e60@@6B@
+0x0069f5a0 ?Destroy@Base_0069f5a0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

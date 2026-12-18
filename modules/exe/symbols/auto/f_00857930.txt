@@ -1,0 +1,2 @@
+0x00857930 ??$_Ucopy@PAUNamedEntry108_00854ef0@@@?$vector@UNamedEntry108_00854ef0@@V?$allocator@UNamedEntry108_00854ef0@@@std@@@std@@IAEPAUNamedEntry108_00854ef0@@PAU2@00@Z
+0x00854ef0 ??$_Uninit_copy@PAUNamedEntry108_00854ef0@@PAU1@V?$allocator@UNamedEntry108_00854ef0@@@std@@@std@@YAPAUNamedEntry108_00854ef0@@PAU1@00AAV?$allocator@UNamedEntry108_00854ef0@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

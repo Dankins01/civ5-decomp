@@ -1,0 +1,1 @@
+0x0086cb30 ?GetEntry@Owner_0086cb30@@QAEPAUElem_0086cb30@@H@Z

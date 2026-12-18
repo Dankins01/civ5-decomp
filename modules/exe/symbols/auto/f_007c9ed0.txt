@@ -1,0 +1,4 @@
+0x007c9ed0 ?ReadFrom@NamedRecord_007c9ed0@@QAEXPAUStream_0082bde0@@@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z
+0x004a4d30 ?ReadIntOp_006d7db0@@YAAAUStream_0082bde0@@AAU1@AAH@Z
+0x00478e80 ?Read@Stream_0082bde0@@QAEXPAX@Z

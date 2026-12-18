@@ -1,0 +1,3 @@
+0x005a3ad0 ?CopyValuesTo@Owner_005a3ad0@@QAEXPAV?$FFastVector@UElem_005a1190@@$00$00$0DE@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005a1190@@$00@@@@@Z
+0x005a1190 ?SetSize@?$FFastVector@UElem_005a1190@@$00$00$0DE@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005a1190@@$00@@@@QAEXI@Z
+0x005a0f70 ?GrowSize@?$FFastVector@UElem_005a1190@@$00$00$0DE@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005a1190@@$00@@@@QAEXI@Z

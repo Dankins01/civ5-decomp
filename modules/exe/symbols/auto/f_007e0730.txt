@@ -1,0 +1,3 @@
+0x007e0730 ?DeletingDestructor@Object_007e0730@@QAEPAXI@Z
+0x007e04d0 ?Destroy@Base_007e04d0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

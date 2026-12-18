@@ -1,0 +1,6 @@
+0x0078b790 ?push_back@?$deque@UElem_0078b790@@V?$FSTL_Tagged_Allocator@UElem_0078b790@@$0A@$0M@$03@@@std@@QAEXABUElem_0078b790@@@Z
+0x0078a920 ?_Growmap@?$deque@UElem_0078b790@@V?$FSTL_Tagged_Allocator@UElem_0078b790@@$0A@$0M@$03@@@std@@IAEXI@Z
+0x00785920 ?_Xlen@?$deque@UElem_0078b790@@V?$FSTL_Tagged_Allocator@UElem_0078b790@@$0A@$0M@$03@@@std@@KAXXZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

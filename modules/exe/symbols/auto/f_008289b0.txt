@@ -1,0 +1,3 @@
+0x008289b0 ?AddRef_008289b0@@YGHH@Z
+0x004e3000 ?AddRef@RefTable_00706290@@QAEHH@Z
+0x04aca800 ?g_refTable_04aca800@@3VRefTable_00706290@@A

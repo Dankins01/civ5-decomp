@@ -1,0 +1,5 @@
+0x0045a180 ?TempAlloc_0045a180@@YAPAXII@Z
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x06027810 _s_TempHeap
+0x0045de20 ?AllocAlignedSmallBlock_0045de20@@YAPAXII@Z
+0x0093975c __imp___aligned_malloc

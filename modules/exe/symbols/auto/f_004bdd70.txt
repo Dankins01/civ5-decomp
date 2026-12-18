@@ -1,0 +1,8 @@
+0x004bdd70 ?push_back@?$deque@UElem_004bdd70@@V?$FSTL_Tagged_Allocator@UElem_004bdd70@@$0A@$0A@$03@@@std@@QAEXABUElem_004bdd70@@@Z
+0x004bd1e0 ?_Growmap@?$deque@UElem_004bdd70@@V?$FSTL_Tagged_Allocator@UElem_004bdd70@@$0A@$0A@$03@@@std@@IAEXI@Z
+0x00785920 ?_Xlen@?$deque@UElem_004bdd70@@V?$FSTL_Tagged_Allocator@UElem_004bdd70@@$0A@$0A@$03@@@std@@KAXXZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

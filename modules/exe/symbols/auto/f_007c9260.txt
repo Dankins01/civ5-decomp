@@ -1,0 +1,3 @@
+0x007c9260 ?NetValueMatches_007c9260@@YA_NXZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x00b29da8 ?g_netValue_00b29da8@@3HA

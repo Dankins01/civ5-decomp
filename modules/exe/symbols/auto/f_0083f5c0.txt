@@ -1,0 +1,5 @@
+0x0083f5c0 ?_Buynode@?$list@U?$pair@HVSaveString_007975e0@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@HVSaveString_007975e0@@@std@@$0A@$0BL@$0A@@@@std@@IAEPAU_Node@?$_List_nod@U?$pair@HVSaveString_007975e0@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@HVSaveString_007975e0@@@std@@$0A@$0BL@$0A@@@@2@PAU342@0ABU?$pair@HVSaveString_007975e0@@@2@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

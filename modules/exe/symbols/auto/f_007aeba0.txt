@@ -1,0 +1,2 @@
+0x007aeba0 ?SetRecord@RecordOwner_007aeba0@@QAE_NABURecord_004d6980@@@Z
+0x004d69e0 ??4Record_004d6980@@QAEAAU0@ABU0@@Z

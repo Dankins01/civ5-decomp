@@ -1,0 +1,2 @@
+0x00842400 ?_Destroy@?$vector@UStringPair_00493fd0@@V?$allocator@UStringPair_00493fd0@@@std@@@std@@IAEXPAUStringPair_00493fd0@@0@Z
+0x00493fd0 ??1StringPair_00493fd0@@QAE@XZ

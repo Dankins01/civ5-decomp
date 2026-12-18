@@ -1,0 +1,4 @@
+0x0049a8a0 ?_Destroy@?$vector@VSaveString_007975e0@@V?$allocator@VSaveString_007975e0@@@std@@@std@@IAEXPAVSaveString_007975e0@@0@Z
+0x00499da0 ??$_Destroy_range@V?$allocator@VSaveString_007975e0@@@std@@@std@@YAXPAVSaveString_007975e0@@0AAV?$allocator@VSaveString_007975e0@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

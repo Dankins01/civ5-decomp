@@ -1,0 +1,2 @@
+0x00636340 ?FindCurrentSubItem_00636340@@YGPAUUnkSubItem64_004fc720@@PAUOwner_00636340@@H@Z
+0x004fc720 ?FindSubItem_004fc720@UnkContainer_004fc720@@QAEPAUUnkSubItem64_004fc720@@HH@Z

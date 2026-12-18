@@ -1,0 +1,2 @@
+0x00621c20 ?HasName@NameList_00621c20@@QBE_NPBD@Z
+0x0093982c __imp___stricmp

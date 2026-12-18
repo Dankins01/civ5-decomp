@@ -1,0 +1,2 @@
+0x0084eea0 ?Clear@Owner_0084eea0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

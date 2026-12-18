@@ -1,0 +1,1 @@
+0x00621b10 ?HasGuid@Owner_00621b10@@QBE_NABU_GUID@@@Z

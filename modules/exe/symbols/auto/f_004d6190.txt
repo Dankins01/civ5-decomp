@@ -1,0 +1,2 @@
+0x004d6190 ?SetPath@Owner_004d6190@@QAEAAVPathResource_004d6c60@@PB_W@Z
+0x004d6e90 ?Assign@PathResource_004d6c60@@QAEAAV1@PB_W@Z

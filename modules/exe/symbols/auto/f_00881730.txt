@@ -1,0 +1,3 @@
+0x00881730 ??0Owner_00881730@@QAE@XZ
+0x0087f5f0 ??0?$_Hash@V?$_Hmap_traits@HUValue_0087f5f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0087f5f0@@@std@@$0A@$0M@$0A@@@$0A@@stdext@@@stdext@@QAE@ABV?$hash_compare@HU?$less@H@std@@@1@ABV?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0087f5f0@@@std@@$0A@$0M@$0A@@@@Z
+0x0045e0f0 ?Init@CritSec_00813d30@@QAEPAV1@XZ

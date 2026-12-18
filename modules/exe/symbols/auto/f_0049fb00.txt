@@ -1,0 +1,3 @@
+0x0049fb00 ??0Object_0049fb00@@QAE@XZ
+0x008415f0 ??0Unk_00a10ac8@@QAE@XZ
+0x0093e8c0 ??_7Object_0049fb00@@6B@

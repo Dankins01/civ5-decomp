@@ -1,0 +1,4 @@
+0x00764240 ?RegisterLocaleLib_00764240@@YAHPAUlua_State@@H@Z
+0x00763ec0 ?RegisterLocaleLib_00731960@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x0099944c ??_C@_06BMNFLCFO@Locale?$AA@

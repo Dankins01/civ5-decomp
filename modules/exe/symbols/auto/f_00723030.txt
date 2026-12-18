@@ -1,0 +1,2 @@
+0x00723030 ?PushMessage0d@MessageQueue_007d2800@@QAEPAUMessageBody0d_00723030@@ABU2@@Z
+0x0049a900 ?_Insert_n@?$vector@DV?$allocator@D@std@@@std@@IAEXV?$_Vector_const_iterator@DV?$allocator@D@std@@@2@IABD@Z

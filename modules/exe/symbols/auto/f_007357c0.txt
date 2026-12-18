@@ -1,0 +1,14 @@
+0x007357c0 ?SetupCallbackThread_007357c0@@YAXPAUlua_State@@H@Z
+0x006e5f50 ?PushEventTable_006e5f50@@YAXPAUlua_State@@H@Z
+0x00729910 ?l_GC_00729910@@YAHPAUlua_State@@@Z
+0x0098a608 ?g_str_ct_0098a608@@3QBDB
+0x0098a618 ?g_str_eh_0098a618@@3QBDB
+0x0098a628 ?g_str_gc_0098a628@@3QBDB
+0x0088951c _lua_pushstring
+0x00889534 _lua_createtable
+0x0088955e _lua_rawset
+0x0088956a _lua_pushcclosure
+0x008895dc _lua_setmetatable
+0x00889612 _lua_setfenv
+0x00889630 _lua_newuserdata
+0x0088965a _lua_newthread

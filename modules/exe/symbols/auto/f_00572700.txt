@@ -1,0 +1,2 @@
+0x00572700 ?_Maxlen@?$_Temp_iterator@UBlock28_00571520@@@std@@QAEHXZ
+0x00571520 ??$get_temporary_buffer@UBlock28_00571520@@@std@@YA?AU?$pair@PAUBlock28_00571520@@H@0@H@Z

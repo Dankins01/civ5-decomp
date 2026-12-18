@@ -1,0 +1,3 @@
+0x00879020 ?_Tidy@?$vector@URecord_00783150@@V?$allocator@URecord_00783150@@@std@@@std@@IAEXXZ
+0x00783150 ??$_Destroy_range@V?$allocator@URecord_00783150@@@std@@@std@@YAXPAURecord_00783150@@0AAV?$allocator@URecord_00783150@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045e080 ??3@YAXPAX@Z

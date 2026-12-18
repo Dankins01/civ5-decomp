@@ -1,0 +1,3 @@
+0x006da960 ?ReadShortPairInt_006da960@@YAXPAUlua_State@@PAUShortPairInt_006da960@@@Z
+0x00889552 _lua_tonumber
+0x0088954c _lua_tointeger

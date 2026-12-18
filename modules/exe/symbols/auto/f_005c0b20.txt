@@ -1,0 +1,1 @@
+0x005c0b20 ?AddStep@PathSteps_005c0b20@@QAEXGPBUStepData_005c0b20@@@Z

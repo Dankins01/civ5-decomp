@@ -1,0 +1,2 @@
+0x00501fe0 ?IsFlag94@ItemTableHolder_00501ec0@@QAE_NI@Z
+0x0084dcc0 ?IsFlag94@ItemTable_008e7ec0@@QBE_NI@Z

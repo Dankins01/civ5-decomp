@@ -1,0 +1,7 @@
+0x00754210 ?Lua_CameraStopRotatingCW_00754210@@YAHPAUlua_State@@@Z
+0x007354a0 ?SetupCallbackThread_00664ca0@@YAXPAUlua_State@@H@Z
+0x0074b9c0 ?RegisterMethods_0074b9c0@@YAXPAUlua_State@@@Z
+0x006eee20 ?SetupCallMetatable_00493f00@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

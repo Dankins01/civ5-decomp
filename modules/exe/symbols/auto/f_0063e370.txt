@@ -1,0 +1,2 @@
+0x0063e370 ?UpdateState@Updater_0063e370@@QAEXPAUEntry_0063e370@@@Z
+0x004fc6e0 ?HasFlag@FlagSet_0056c3d0@@QBE_NH@Z

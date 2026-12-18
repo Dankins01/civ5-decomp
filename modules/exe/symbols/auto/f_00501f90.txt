@@ -1,0 +1,2 @@
+0x00501f90 ?GetValueB0@ItemTableHolder_00501ec0@@QAEHI@Z
+0x0084dc90 ?GetValueB0@ItemTable_008e7e90@@QBEHI@Z

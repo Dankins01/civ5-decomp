@@ -1,0 +1,3 @@
+0x00493570 ?DeletingDestructor@Object_00493570@@QAEPAXI@Z
+0x004a0f20 ?Destroy@Unk_00b84494@@QAEXXZ
+0x004a0f10 ?Free_004a0f10@@YAXPAX@Z

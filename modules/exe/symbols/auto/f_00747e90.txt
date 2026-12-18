@@ -1,0 +1,7 @@
+0x00747e90 ?Lua_RemoveAllArrowsEvent_00747e90@@YAHPAUlua_State@@@Z
+0x0073b7c0 ?SetupCallbackThread_0073b7c0@@YAXPAUlua_State@@H@Z
+0x0073b860 ?RegisterMethods_0073b860@@YAXPAUlua_State@@@Z
+0x006f3230 ?SetCallableMetatable_006f3230@@YAXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889576 _lua_settop

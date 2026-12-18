@@ -1,0 +1,2 @@
+0x00664fa0 ?GetQueryValue@QueryOwner_00664fa0@@QBEHXZ
+0x006c84e0 ?QueryPlayerValue_006c84e0@@YAHABUPlayerQuery_006c84e0@@@Z

@@ -1,0 +1,2 @@
+0x0067e110 ?SetFlag_0067e110@Obj67@@QAEH_N@Z
+0x0067d180 ?UpdateFlag@Obj67@@QAEXXZ

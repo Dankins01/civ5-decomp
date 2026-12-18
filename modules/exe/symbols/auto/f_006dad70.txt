@@ -1,0 +1,2 @@
+0x006dad70 ?ReadFirstVector3_006dad70@@YAXPAUlua_State@@AAUVector3_006da7d0@@@Z
+0x006da7d0 ?ReadVector3_006da7d0@@YAXPAUlua_State@@HAAUVector3_006da7d0@@@Z

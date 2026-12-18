@@ -1,0 +1,2 @@
+0x004a66c0 ?_Ufill@?$vector@URecord_004d6980@@V?$allocator@URecord_004d6980@@@std@@@std@@IAEPAURecord_004d6980@@PAU3@IABU3@@Z
+0x004d6980 ??0Record_004d6980@@QAE@ABU0@@Z

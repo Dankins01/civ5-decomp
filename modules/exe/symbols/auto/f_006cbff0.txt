@@ -1,0 +1,6 @@
+0x006cbff0 ?SendNetMessage_006cbff0@@YGXXZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x007bf1f0 ??0NetMessage_007bf1f0@@QAE@HH@Z
+0x007d3080 ?Send@Host_005e88c0@@QAEXPAVNetSlotMessage_007c5ff0@@@Z
+0x02c712e4 ?g_netHost_02c712e4@@3PAVHost_005e88c0@@A
+0x007bfbb0 ?Destroy@Unk_00b859ac@@QAEXXZ

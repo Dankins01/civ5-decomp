@@ -1,0 +1,2 @@
+0x004bc370 ?SetModec_11@ModeOwner_004bc2e0@@QAEXHH@Z
+0x004ba530 ?AllocTrace_00845d00@@YAPAXXZ

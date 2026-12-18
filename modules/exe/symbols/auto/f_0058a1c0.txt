@@ -1,0 +1,4 @@
+0x0058a1c0 ?Push@Owner_0058a1c0@@QAEXUElem_00589fe0@@@Z
+0x00589fe0 ?GrowSize@?$FFastVector@UElem_00589fe0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00589fe0@@$00@@@@QAEXI@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

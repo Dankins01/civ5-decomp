@@ -1,0 +1,2 @@
+0x0085b080 ?SetRecord@RecordOwner_0085b080@@QAEXHPBUUnkRecord40_008f8b60@@@Z
+0x0085e560 ?SetRecord@UnkRecordTable_008f8b60@@QAEXHPBUUnkRecord40_008f8b60@@@Z

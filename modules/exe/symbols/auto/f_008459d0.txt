@@ -1,0 +1,3 @@
+0x008459d0 ?Release@IdHolder_008459d0@@QAE_NXZ
+0x0083f1a0 ?RemoveId_0083f1a0@@YAXH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

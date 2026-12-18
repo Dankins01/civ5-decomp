@@ -1,0 +1,4 @@
+0x0049a8c0 ?_Ufill@?$vector@VSaveString_007975e0@@V?$allocator@VSaveString_007975e0@@@std@@@std@@IAEPAVSaveString_007975e0@@PAV3@IABV3@@Z
+0x00499df0 ??$_Uninit_fill_n@PAVSaveString_007975e0@@IV1@V?$allocator@VSaveString_007975e0@@@std@@@std@@YAXPAVSaveString_007975e0@@IABV1@AAV?$allocator@VSaveString_007975e0@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

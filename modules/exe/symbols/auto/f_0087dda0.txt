@@ -1,0 +1,2 @@
+0x0087dda0 ?SetCorners@Corners_0087ddf0@@QAE_NABUVector3_0087ddf0@@0@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0087ddf0@@A

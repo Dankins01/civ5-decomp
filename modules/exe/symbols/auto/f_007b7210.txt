@@ -1,0 +1,2 @@
+0x007b7210 ?RaiseOutOfMemory_007b7210@@YAXXZ
+0x007b7030 ?RaiseHResult_007b7030@@YAXJ@Z

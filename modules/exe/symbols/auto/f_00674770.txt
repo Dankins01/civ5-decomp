@@ -1,0 +1,2 @@
+0x00674770 ?Matches6_00674770@StringSource_0082ce50@@QAE_NPBD@Z
+0x0047a470 ?Matches@StringSource_0082ce50@@QAE_NPBDABI@Z

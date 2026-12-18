@@ -1,0 +1,7 @@
+0x008721b0 ??1Owner_008721b0@@QAE@XZ
+0x0045e080 ??3@YAXPAX@Z
+0x0086f300 ?_Tidy@?$vector@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@std@@IAEXXZ
+0x0085b020 ??1Elem_0086f300@@QAE@XZ
+0x00783150 ??$_Destroy_range@V?$allocator@URecord_00783150@@@std@@@std@@YAXPAURecord_00783150@@0AAV?$allocator@URecord_00783150@@@0@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

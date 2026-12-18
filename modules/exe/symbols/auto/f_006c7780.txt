@@ -1,0 +1,2 @@
+0x006c7780 ?Erase@PtrList_006c7780@@QAE?AUIterator@1@U21@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

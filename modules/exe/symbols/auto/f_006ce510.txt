@@ -1,0 +1,4 @@
+0x006ce510 ?PushMessage22_006ce510@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ce510@@ABU2@PBUCopyStruct_00490310@@@Z
+0x004d0c40 ??0CopyStruct_00490310@@QAE@ABU0@@Z
+0x0049a900 ?_Insert_n@?$vector@DV?$allocator@D@std@@@std@@IAEXV?$_Vector_const_iterator@DV?$allocator@D@std@@@2@IABD@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ

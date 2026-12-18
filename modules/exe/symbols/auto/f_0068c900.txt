@@ -1,0 +1,4 @@
+0x0068c900 ?DeletingDestructor@Object_0068c900@@QAEPAXI@Z
+0x0069f5a0 ?Destroy@Base_0069f5a0@@QAEXXZ
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

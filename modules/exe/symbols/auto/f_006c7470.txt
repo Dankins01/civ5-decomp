@@ -1,0 +1,9 @@
+0x006c7470 ?Push@ScriptSystemArgs_006c7470@@UAEIPBDI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x00889ce8 _memcpy
+0x006c7190 ?GrowSize@?$FStaticVector@UElem_006c7190@@$0BA@$00$0CN@$0A@@@QAEXI@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x009847dc ?g_szFile_009847dc@@3QBDB
+0x00889ce2 _memset

@@ -1,0 +1,3 @@
+0x007bd510 ?SetWeight@FontHolder_00638ed0@@UAEXH@Z
+0x009391e4 __imp__GetObjectA@12
+0x00889ce2 _memset

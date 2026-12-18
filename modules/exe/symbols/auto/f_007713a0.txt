@@ -1,0 +1,4 @@
+0x007713a0 ?l_GetDirectoryName_005141e0@@YAHPAUlua_State@@@Z
+0x004d68b0 ?FindDirectory_004d68b0@@YAPBDPBDIPAI@Z
+0x008895fa _luaL_checklstring
+0x0088961e _lua_pushlstring

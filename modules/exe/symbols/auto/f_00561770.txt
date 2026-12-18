@@ -1,0 +1,5 @@
+0x00561770 ??0Owner_00561770@@QAE@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x00627870 ?_Init@?$_Tree@V?$_Tset_traits@UElem_00627870@@U?$less@UElem_00627870@@@std@@V?$FSTL_Tagged_Allocator@UElem_00627870@@$0A@$0BD@$03@@$0A@@std@@@std@@IAEXXZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

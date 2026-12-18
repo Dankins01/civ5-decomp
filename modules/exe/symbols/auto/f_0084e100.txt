@@ -1,0 +1,4 @@
+0x0084e100 ?_Buy@?$vector@UElem_0084e100@@V?$FSTL_Tagged_Allocator@UElem_0084e100@@$0A@$0BL@$03@@@std@@IAE_NI@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_0084e100@@V?$FSTL_Tagged_Allocator@UElem_0084e100@@$0A@$0BL@$03@@@std@@KAXXZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

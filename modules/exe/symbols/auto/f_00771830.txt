@@ -1,0 +1,4 @@
+0x00771830 ?RegisterPathLib_00771830@@YAHPAUlua_State@@H@Z
+0x007716f0 ?RegisterPathLib_0060f3b0@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x0099e6c0 ?g_szPathLibName_0099e6c0@@3QBDB

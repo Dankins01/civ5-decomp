@@ -1,0 +1,3 @@
+0x007b93f0 ?UpdateId@Unk_007b96f0@@QAEXH@Z
+0x006a32b0 ?GetValue@FieldHolder_00585400@@QBEHXZ
+0x00693280 ?GetValue@FieldHolder_00712c10@@QBEHXZ

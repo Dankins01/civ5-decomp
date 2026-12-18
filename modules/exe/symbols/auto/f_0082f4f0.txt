@@ -1,0 +1,2 @@
+0x0082f4f0 ?FreeBuffer@BufferOwner_0082f4f0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

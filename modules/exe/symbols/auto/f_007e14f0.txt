@@ -1,0 +1,2 @@
+0x007e14f0 ?SetAndGet5a0_007e14f0@Unk_008cfd50@@QAEHH@Z
+0x00835dd0 ?SetAndGet@Unk_008cfd50@@QAEHHH@Z

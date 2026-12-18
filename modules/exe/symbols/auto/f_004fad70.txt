@@ -1,0 +1,2 @@
+0x004fad70 ?DestroyWatcher@Owner_004fad70@@QAEXXZ
+0x00795010 ??1DirWatcher_00795010@@QAE@XZ

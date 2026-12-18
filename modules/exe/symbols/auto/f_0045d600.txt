@@ -1,0 +1,4 @@
+0x0045d600 ??_GObject_0045d600@@UAEPAXI@Z
+0x00a1a524 ??_7Object_0045d600@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

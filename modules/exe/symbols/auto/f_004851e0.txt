@@ -1,0 +1,3 @@
+0x004851e0 ?GetFloat@StringGrid_00485160@@QBE_NIIPAM@Z
+0x00485160 ?GetString@StringGrid_00485160@@QBEPBDII@Z
+0x009396b4 __imp__atof

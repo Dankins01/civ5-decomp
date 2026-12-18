@@ -1,0 +1,2 @@
+0x0080e4e0 ?Relocate_0080e4e0@@YAXI@Z
+0x0080e290 ?RelocateBlob_0080e290@@YAXI@Z

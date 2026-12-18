@@ -1,0 +1,2 @@
+0x007e1420 ?AllocScratch40_007e1420@@YGHPAUCmdBuf_008cfdc0@@@Z
+0x00835e40 ?AllocScratch_008cfdc0@@YGHPAUCmdBuf_008cfdc0@@I@Z

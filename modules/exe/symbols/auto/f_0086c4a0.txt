@@ -1,0 +1,2 @@
+0x0086c4a0 ?GetTexTransform@TexTransformOwner_0086c4a0@@QAEPAVTexTransform_0087dfb0@@XZ
+0x0087e170 ?CreateTexTransform_0087e170@@YAPAVTexTransform_0087dfb0@@XZ

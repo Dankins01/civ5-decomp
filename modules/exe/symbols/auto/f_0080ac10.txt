@@ -1,0 +1,5 @@
+0x0080ac10 ?NewItem_0080ac10@@YAPAUItem_0080ac10@@PAUList_0080afb0@@PBDHH@Z
+0x00809df0 ?PoolAlloc_00809df0@@YAPAXPAUPool_00809df0@@@Z
+0x00889ce2 _memset
+0x0088a444 _strcpy
+0x0080afb0 ?InsertNode_0080afb0@@YAXPAUList_0080afb0@@PAUListNode_0080afb0@@H@Z

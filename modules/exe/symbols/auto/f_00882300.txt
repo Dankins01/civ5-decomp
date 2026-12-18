@@ -1,0 +1,2 @@
+0x00882300 ?Remove@PtrList_00882300@@QAE_NPAUItem_00882300@@@Z
+0x00939800 __imp__memmove_s

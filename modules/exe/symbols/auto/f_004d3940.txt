@@ -1,0 +1,2 @@
+0x004d3940 ?SetRecord@RecordOwner_004d3940@@QAEXABURecord_004d6980@@_N@Z
+0x004d69e0 ??4Record_004d6980@@QAEAAU0@ABU0@@Z

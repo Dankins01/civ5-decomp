@@ -1,0 +1,5 @@
+0x00776970 ?RunProtected@LuaHost_00776970@@QAEHXZ
+0x0086a060 ?Lock_0086a060@@YAXXZ
+0x0086a070 ?Unlock_0086a070@@YAXXZ
+0x007761f0 ?ProtectedBody_007761f0@@YAHPAUlua_State@@@Z
+0x0088962a _lua_cpcall

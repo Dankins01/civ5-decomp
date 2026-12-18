@@ -1,0 +1,3 @@
+0x007b96a0 ?Sync@Unk_007b96f0@@QAEXXZ
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4

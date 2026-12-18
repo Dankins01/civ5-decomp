@@ -1,0 +1,2 @@
+0x0055bab0 ?SetScale@HostOwner_0055bab0@@QAEXMM@Z
+0x0084a900 ?SetScale@Scaled_008e4960@@QAEXMM@Z

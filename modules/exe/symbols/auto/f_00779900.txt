@@ -1,0 +1,4 @@
+0x00779900 ?RegisterSteamLib_00779900@@YAHPAUlua_State@@H@Z
+0x00779780 ?LuaOpenSteam_00779780@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x009a047c ??_C@_05FNMLNBMG@Steam?$AA@
