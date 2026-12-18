@@ -1,0 +1,2 @@
+0x00466ff0 ?AllocSlot@FSmallBlockRegion@@QAEPADI@Z
+0x00466ed0 ?CommitSlot@FSmallBlockRegion@@QAEXPAD@Z

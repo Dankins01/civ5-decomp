@@ -350,6 +350,9 @@ def _compare(name, orig_img, orig_va, orig_size, test_img, lmap, syms, obj_refs=
     except ValueError:
         ours = test_img.read(our_va, orig_size)
     ours = ours.rstrip(b"\xcc")
+    # alignment padding can be zeros too; past the original's size it's never code
+    if len(ours) > orig_size and not ours[orig_size:].strip(b"\0\xcc"):
+        ours = ours[:orig_size]
     # the linker may pad with int3; keep at least up to the original size
     orig = orig_img.read(orig_va, orig_size)
 
@@ -442,6 +445,9 @@ def _compare_fp(name, fp, orig_va, test_img, lmap, syms, obj_refs=None, extra=No
     except ValueError:
         ours = test_img.read(our_va, orig_size)
     ours = ours.rstrip(b"\xcc")
+    # alignment padding can be zeros too; past the original's size it's never code
+    if len(ours) > orig_size and not ours[orig_size:].strip(b"\0\xcc"):
+        ours = ours[:orig_size]
     relocs_t = test_img.base_relocs()
 
     # switch tables after the code: same detection as compare()

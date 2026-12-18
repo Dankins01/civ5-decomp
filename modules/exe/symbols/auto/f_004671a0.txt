@@ -1,0 +1,3 @@
+0x004671a0 ?Allocate@FSmallBlockAllocator@@QAEPAXXZ
+0x00466ff0 ?AllocSlot@FSmallBlockRegion@@QAEPADI@Z
+0x00467140 ?AddPage@FSmallBlockAllocator@@QAEXABUPage@1@@Z

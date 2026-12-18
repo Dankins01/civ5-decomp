@@ -2,14 +2,80 @@
 // CivilizationV_DX11.exe; only the fields we have evidence for are named.
 #pragma once
 #include <windows.h>
+#include <stdlib.h>
+
+// src: GUESS (confidence: medium)
+// The reserved address range the pools carve their pages from (FSmallObjectAllocator + 4).
+class FSmallBlockRegion
+{
+public:
+    // src: GUESS (confidence: medium) [0x00466ff0]
+    char* AllocSlot(unsigned int uiBlockSize);
+    // src: GUESS (confidence: medium) [0x00466ed0]
+    void CommitSlot(char* pSlot);
+
+    char*            m_pBase;               // +0x00
+    unsigned short*  m_pSlotBlockSizes;     // +0x04  block size per slot, 0 = free
+    unsigned int     m_uiUsedSlots;         // +0x08
+    unsigned int     m_uiNextSlot;          // +0x0c
+    unsigned int     m_uiFreeInitialPages;  // +0x10
+    unsigned int     m_uiTopPage;           // +0x14
+    unsigned short*  m_pPageSlots;          // +0x18  used slots per page
+    unsigned int     m_uiCommittedPages;    // +0x1c
+    DWORD            m_dwAllocFlags;        // +0x20
+    CRITICAL_SECTION m_cs;                  // +0x24
+    unsigned int     m_uiRegionSize;        // +0x3c
+    unsigned int     m_uiInitialCommit;     // +0x40
+    unsigned int     m_uiPageSize;          // +0x44
+    unsigned int     m_uiSlotSize;          // +0x48
+    char             _unk04c[0x55 - 0x4c];
+    bool             m_bNoPageReuse;        // +0x55
+    char             _unk056[0x5c - 0x56];
+    unsigned int     m_uiNumSlots;          // +0x5c
+    unsigned int     m_uiSlotsPerPage;      // +0x60
+    char             _unk064[0x68 - 0x64];
+    unsigned int     m_uiSearchStartPage;   // +0x68
+    int              m_iSlotShift;          // +0x6c
+    int              m_iPageShift;          // +0x70
+};
 
 // One fixed-size block pool; FSmallObjectAllocator owns an array of these.
 class FSmallBlockAllocator
 {
 public:
-    void* Allocate();                       // 0x0081be80 (this in EAX under LTCG)
+    // src: GUESS (confidence: medium)
+    struct Page
+    {
+        char*          pMem;
+        unsigned short usFreeHead;          // index of the first free block
+        unsigned short usFreeCount;
+    };
 
-    char _unk000[0x40];
+    void* Allocate();                       // 0x004671a0 (this in EAX under LTCG)
+    // src: GUESS (confidence: medium) [0x00467140]
+    void AddPage(const Page& page);
+
+    inline void ReservePages(unsigned int uiCount)
+    {
+        if (uiCount > m_uiPageCapacity)
+        {
+            size_t uiBytes = uiCount * sizeof(Page);
+            m_pPages = (Page*)(!m_pPages ? malloc(uiBytes) : realloc(m_pPages, uiBytes));
+            m_uiPageCapacity = uiCount;
+        }
+    }
+
+    unsigned int       m_uiBlockSize;       // +0x00
+    unsigned short     m_usBlocksPerPage;   // +0x04
+    Page*              m_pPages;            // +0x08
+    unsigned int       m_uiNumPages;        // +0x0c
+    unsigned int       m_uiPageCapacity;    // +0x10
+    Page*              m_pCurrent;          // +0x14
+    Page*              m_pFirstPage;        // +0x18
+    Page*              m_pPending;          // +0x1c
+    FSmallBlockRegion* m_pRegion;           // +0x20
+    CRITICAL_SECTION   m_cs;                // +0x24
+    char               _unk03c[0x40 - 0x3c];
 };
 
 class FSmallObjectAllocator
