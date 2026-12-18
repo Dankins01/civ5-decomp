@@ -3,6 +3,7 @@
 
 #include <vector>
 #include "FCriticalSection.h"
+#include "FSTLBlockAllocatorMT.h"
 
 // src: GUESS (confidence: low)
 struct MessageHeader_007d2800
@@ -68,7 +69,7 @@ public:
     long* PushMessage98();
 
     // src: GUESS (confidence: medium)
-    std::vector<char> m_buffers[2];
+    std::vector<char, FSTLBlockAllocatorMT<char> > m_buffers[2];
     // src: GUESS (confidence: medium)
     unsigned int m_current;
     // src: GUESS (confidence: low)
@@ -84,7 +85,7 @@ public:
 long* MessageQueue_007d2800::PushMessage98()
 {
     m_lock.Enter();
-    std::vector<char>& buffer = m_buffers[m_current & 1];
+    std::vector<char, FSTLBlockAllocatorMT<char> >& buffer = m_buffers[m_current & 1];
     size_t offset = buffer.size();
     buffer.insert(buffer.begin() + offset, 0x60, char(0));
     char* message = &buffer[0] + offset;

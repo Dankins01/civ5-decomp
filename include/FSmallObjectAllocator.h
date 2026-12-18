@@ -39,8 +39,9 @@ public:
     {
         if (uiSize == 0)
             uiSize = 1;
-        if (uiSize & (m_uiGranularity - 1))
-            uiSize = (uiSize & ~(m_uiGranularity - 1)) + m_uiGranularity;
+        unsigned int uiMask = m_uiGranularity - 1;
+        if (uiSize & uiMask)
+            uiSize = (uiSize & ~uiMask) + m_uiGranularity;
         if (uiSize < 2)
             uiSize = 2;
         return uiSize;

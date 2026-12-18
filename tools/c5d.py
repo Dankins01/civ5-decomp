@@ -556,15 +556,21 @@ def link_groups(per_file, syms):
     comps = {}
     for i in range(len(per_file)):
         comps.setdefault(find(i), []).append(i)
-    groups, small = [], []
+    # only groups with the same per-file flags share a link: a /Ob0 file packed with
+    # /Ob1 files gets inlining it doesn't get when linked alone
+    def flag_key(c):
+        return tuple(sorted({tuple(flags_for(per_file[i][0], CFG["cflags"])) for i in c}))
+    groups, small = [], {}
     for c in sorted(comps.values(), key=len, reverse=True):
         if len(c) >= GROUP_FILES:
             groups.append(c)
-        elif small and len(small[-1]) + len(c) <= GROUP_FILES:
-            small[-1] += c
+            continue
+        bins = small.setdefault(flag_key(c), [])
+        if bins and len(bins[-1]) + len(c) <= GROUP_FILES:
+            bins[-1] += c
         else:
-            small.append(list(c))
-    return [sorted(g) for g in groups + small]
+            bins.append(list(c))
+    return [sorted(g) for g in groups + [b for bins in small.values() for b in bins]]
 
 
 def _symbol_graph(per_file, syms):
