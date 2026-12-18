@@ -1,3 +1,4 @@
+// c5d-cflags: -/GL
 #include <new>
 
 // src: GUESS (confidence: low)

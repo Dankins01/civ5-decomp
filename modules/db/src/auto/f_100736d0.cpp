@@ -3,4 +3,4 @@
 #include <string>
 
 // src: LIB 0x100736d0
-template std::list<std::string>::~list();
+template void std::list<std::string>::_Tidy();
