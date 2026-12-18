@@ -532,7 +532,7 @@ def connected_files(per_file, syms, addrs, seeds=()):
     return [pf for i, pf in enumerate(per_file) if i in keep]
 
 
-GROUP_FILES = 1000      # small connected groups are packed into links of up to this many files
+GROUP_FILES = 100       # small connected groups are packed into links of up to this many files
 
 
 def link_groups(per_file, syms):
