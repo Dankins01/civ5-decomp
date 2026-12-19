@@ -110,6 +110,7 @@ section.block { margin: 48px 0 0; }
 .block-head h2 { font: 600 28px/1.1 var(--serif); margin: 0; }
 .block-head p { margin: 0; color: var(--muted); font-size: 14px; flex-basis: 100%; }
 .grid { display: grid; gap: 14px; }
+.grid[hidden] { display: none; }
 .grid.two { grid-template-columns: 1fr 1fr; }
 .grid.three { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
 @media (max-width: 860px) { .grid.two { grid-template-columns: 1fr; } }
