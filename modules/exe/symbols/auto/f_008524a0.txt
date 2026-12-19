@@ -1,0 +1,2 @@
+0x008524a0 ?FindTexture@ParamSource_00852380@@QAEHH@Z
+0x00852310 ?GetInfo@ParamSource_00852380@@QAEXPAHPAPAX@Z

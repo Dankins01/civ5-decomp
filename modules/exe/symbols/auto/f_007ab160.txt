@@ -1,0 +1,2 @@
+0x007ab160 ?WriteStringTable21_007ab160@@YA_NPBQBDAAUPacketWriter_0065c1e0@@@Z
+0x00420b70 ?WriteString@PacketWriter_0065c1e0@@QAE_NPBD@Z
