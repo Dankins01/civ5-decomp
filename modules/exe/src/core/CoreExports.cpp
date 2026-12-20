@@ -1,4 +1,6 @@
-// Small engine exports used by the gameplay DLL.
+// c5d-cflags: -/GL
+// Small engine exports used by the gameplay DLL. Built outside LTCG, so callers can't see
+// GetTempHeap's body and merge its calls.
 #include <stddef.h>
 #include <malloc.h>
 
