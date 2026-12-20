@@ -1,0 +1,5 @@
+0x00715060 ?Lua_RemoveHandler_00715060@@YAHPAUlua_State@@@Z
+0x00700380 ?Handle_00715060@@YAXXZ
+0x0070a300 ?Unregister_00715060@@YAXABUDelegate_00715060@@@Z
+0x00992f1c ?g_szEvent_00715060@@3QBDB
+0x00889654 _lua_rawequal
