@@ -1,0 +1,1 @@
+0x005748c0 ?erase@?$vector@UElement_005748c0@@V?$allocator@UElement_005748c0@@@std@@@std@@QAE?AV?$_Vector_iterator@UElement_005748c0@@V?$allocator@UElement_005748c0@@@std@@@2@V?$_Vector_const_iterator@UElement_005748c0@@V?$allocator@UElement_005748c0@@@std@@@2@0@Z
