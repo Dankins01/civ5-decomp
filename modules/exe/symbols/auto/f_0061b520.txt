@@ -1,0 +1,1 @@
+0x0061b520 ?IsValid@Handle_0061b520@@QBEHXZ

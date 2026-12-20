@@ -1,0 +1,1 @@
+0x0086c620 ?IsWithinLimitY@ScrollRange_0086c5e0@@QBE_NXZ
