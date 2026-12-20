@@ -4,11 +4,11 @@ class View_007bc5b0
 {
 public:
     virtual void v00();  // src: GUESS (confidence: low)
-    virtual void v01();
+    virtual void v01();  // src: GUESS (confidence: low)
     virtual void v02();  // src: GUESS (confidence: low)
-    virtual void v03();
+    virtual void v03();  // src: GUESS (confidence: low)
     virtual void v04();  // src: GUESS (confidence: low)
-    virtual void v05();
+    virtual void v05();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void SetSize(int iWidth, int iHeight);
     // src: GUESS (confidence: low) [0x007ba960]

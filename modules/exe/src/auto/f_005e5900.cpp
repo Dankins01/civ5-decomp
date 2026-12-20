@@ -5,7 +5,7 @@
 struct Grid_005e5900
 {
     int m_i00;  // src: GUESS (confidence: low)
-    int m_i04;
+    int m_i04;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: medium)
     unsigned int m_uiColumns;           // +0x08
     // src: GUESS (confidence: medium)

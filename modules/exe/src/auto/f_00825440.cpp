@@ -4,7 +4,7 @@ class Object_00825440
 {
 public:
     virtual void __stdcall v0();  // src: GUESS (confidence: low)
-    virtual void __stdcall v1();
+    virtual void __stdcall v1();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void __stdcall Release();
 };

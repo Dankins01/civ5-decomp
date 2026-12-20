@@ -3,7 +3,7 @@
 struct Entry_00824010
 {
     int m_i00;  // src: GUESS (confidence: low)
-    int m_i04;
+    int m_i04;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     void* m_pResult;
     int m_i0c;  // src: GUESS (confidence: low)

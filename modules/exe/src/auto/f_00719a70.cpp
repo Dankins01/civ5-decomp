@@ -22,7 +22,7 @@ struct Delegate_00719a70
 struct Event_00719a70
 {
     int m_i00;  // src: GUESS (confidence: low)
-    int m_i04;
+    int m_i04;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     bool m_bRegistered;
 };

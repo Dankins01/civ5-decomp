@@ -1,6 +1,6 @@
 // Makes the list of handlers of one kind of message and puts it in the current context's table.
 // The engine's operator new: size, count, file, line and two memory options.
-// src: GUESS (confidence: low) [0x0045e0a0]
+// src: SDK [0x0045e0a0]
 void* operator new(unsigned int uiSize, int iCount, const char* szFile, int iLine, int iPool, int iFlags);
 
 // src: GUESS (confidence: low)
@@ -26,11 +26,11 @@ struct HandlerList_005f13f0
     HandlerList_005f13f0()
     {
         m_iFirst = 0xfffffff;
-        m_i04 = 0;
-        m_i0c = 0;
-        m_i10 = 0;
-        m_i08 = 0;
-        m_i14 = 0;
+        m_i04 = 0;  // src: GUESS (confidence: low)
+        m_i0c = 0;  // src: GUESS (confidence: low)
+        m_i10 = 0;  // src: GUESS (confidence: low)
+        m_i08 = 0;  // src: GUESS (confidence: low)
+        m_i14 = 0;  // src: GUESS (confidence: low)
         m_i18 = 0xfffffff;
         m_i1c = 0xfffffff;
     }
@@ -58,9 +58,9 @@ struct Contexts_005f13f0
 {
     // src: GUESS (confidence: low)
     int m_iCurrent;
-    int m_i04;
-    int m_i08;
-    int m_i0c;
+    int m_i04;  // src: GUESS (confidence: low)
+    int m_i08;  // src: GUESS (confidence: low)
+    int m_i0c;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     HandlerTable_005f13f0 m_akTables[2];
 };

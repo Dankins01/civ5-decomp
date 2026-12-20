@@ -9,7 +9,7 @@ class Object_00845ca0
 {
 public:
     virtual void v0();  // src: GUESS (confidence: low)
-    virtual void v1();
+    virtual void v1();  // src: GUESS (confidence: low)
     virtual void v2();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void* Query(Context_00845ca0* pContext);

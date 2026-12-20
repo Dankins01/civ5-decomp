@@ -31,7 +31,7 @@ struct Host_008744e0
     // src: GUESS (confidence: low)
     int m_iId;
     int m_i10;  // src: GUESS (confidence: low)
-    int m_i14;
+    int m_i14;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     CriticalSection_008744e0 m_kLock;
 

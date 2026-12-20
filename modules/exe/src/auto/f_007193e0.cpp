@@ -5,13 +5,13 @@
 // src: LIB
 extern "C" int lua_rawequal(lua_State* L, int idx1, int idx2);
 
-struct Event_007193e0;
+struct Event_007193e0;  // src: GUESS (confidence: low)
 
 // A method of the event, as the handler lists store it.
 // src: GUESS (confidence: low)
 struct Delegate_007193e0
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Event_007193e0* m_pEvent;
     // src: GUESS (confidence: low)
@@ -21,8 +21,8 @@ struct Delegate_007193e0
 // src: GUESS (confidence: low)
 struct Event_007193e0
 {
-    int m_i00;
-    int m_i04;
+    int m_i00;  // src: GUESS (confidence: low)
+    int m_i04;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     bool m_bRegistered;
 };

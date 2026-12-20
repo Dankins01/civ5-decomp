@@ -7,7 +7,7 @@ class Buffer_00887550
 {
 public:
     virtual void v0();  // src: GUESS (confidence: low)
-    virtual void v1();
+    virtual void v1();  // src: GUESS (confidence: low)
     virtual void v2();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void Reset();

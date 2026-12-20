@@ -4,37 +4,37 @@ class Object_007bb120
 {
 public:
     virtual void v00();  // src: GUESS (confidence: low)
-    virtual void v01();
+    virtual void v01();  // src: GUESS (confidence: low)
     virtual void v02();  // src: GUESS (confidence: low)
-    virtual void v03();
+    virtual void v03();  // src: GUESS (confidence: low)
     virtual void v04();  // src: GUESS (confidence: low)
-    virtual void v05();
+    virtual void v05();  // src: GUESS (confidence: low)
     virtual void v06();  // src: GUESS (confidence: low)
-    virtual void v07();
+    virtual void v07();  // src: GUESS (confidence: low)
     virtual void v08();  // src: GUESS (confidence: low)
-    virtual void v09();
+    virtual void v09();  // src: GUESS (confidence: low)
     virtual void v0a();  // src: GUESS (confidence: low)
-    virtual void v0b();
+    virtual void v0b();  // src: GUESS (confidence: low)
     virtual void v0c();  // src: GUESS (confidence: low)
-    virtual void v0d();
+    virtual void v0d();  // src: GUESS (confidence: low)
     virtual void v0e();  // src: GUESS (confidence: low)
-    virtual void v0f();
+    virtual void v0f();  // src: GUESS (confidence: low)
     virtual void v10();  // src: GUESS (confidence: low)
-    virtual void v11();
+    virtual void v11();  // src: GUESS (confidence: low)
     virtual void v12();  // src: GUESS (confidence: low)
-    virtual void v13();
+    virtual void v13();  // src: GUESS (confidence: low)
     virtual void v14();  // src: GUESS (confidence: low)
-    virtual void v15();
+    virtual void v15();  // src: GUESS (confidence: low)
     virtual void v16();  // src: GUESS (confidence: low)
-    virtual void v17();
+    virtual void v17();  // src: GUESS (confidence: low)
     virtual void v18();  // src: GUESS (confidence: low)
-    virtual void v19();
+    virtual void v19();  // src: GUESS (confidence: low)
     virtual void v1a();  // src: GUESS (confidence: low)
-    virtual void v1b();
+    virtual void v1b();  // src: GUESS (confidence: low)
     virtual void v1c();  // src: GUESS (confidence: low)
-    virtual void v1d();
+    virtual void v1d();  // src: GUESS (confidence: low)
     virtual void v1e();  // src: GUESS (confidence: low)
-    virtual void v1f();
+    virtual void v1f();  // src: GUESS (confidence: low)
     virtual void v20();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void Accept(int iValue);

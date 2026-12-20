@@ -27,9 +27,9 @@ struct HandlerList_005f4710
     {
         m_iFirst = 0xfffffff;
         m_i04 = 0;  // src: GUESS (confidence: low)
-        m_i0c = 0;
+        m_i0c = 0;  // src: GUESS (confidence: low)
         m_i10 = 0;  // src: GUESS (confidence: low)
-        m_i08 = 0;
+        m_i08 = 0;  // src: GUESS (confidence: low)
         m_i14 = 0;  // src: GUESS (confidence: low)
         m_i18 = 0xfffffff;
         m_i1c = 0xfffffff;
@@ -59,7 +59,7 @@ struct Contexts_005f4710
     // src: GUESS (confidence: low)
     int m_iCurrent;
     int m_i04;  // src: GUESS (confidence: low)
-    int m_i08;
+    int m_i08;  // src: GUESS (confidence: low)
     int m_i0c;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     HandlerTable_005f4710 m_akTables[2];

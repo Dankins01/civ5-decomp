@@ -11,5 +11,9 @@ struct Element_00854900
     std::string m_kText;
 };
 
+// Built elsewhere for the game's own element type, so this is only declared here.
+// src: LIB [0x008533c0]
+template <> void std::_Uninit_fill_n<Element_00854900 *,unsigned int,Element_00854900,std::allocator<Element_00854900> >(Element_00854900 *,unsigned int,Element_00854900 const &,std::allocator<Element_00854900> &,std::_Nonscalar_ptr_iterator_tag,std::_Range_checked_iterator_tag);
+
 // src: LIB [0x00854900]
 template Element_00854900* std::vector<Element_00854900>::_Ufill(Element_00854900*, size_type, const Element_00854900&);

@@ -1,28 +1,33 @@
 // Whether the entry at an index is active.
 #include <vector>
 
+class Entry_0084e1e0;  // src: GUESS (confidence: low)
+// Built elsewhere in the game, so this is only declared here.
+// src: LIB [0x007ddf20]
+template <> void std::vector<Entry_0084e1e0 *,std::allocator<Entry_0084e1e0 *> >::_Xran();
+
 // src: GUESS (confidence: low)
 class Entry_0084e1e0
 {
 public:
     virtual void v00();  // src: GUESS (confidence: low)
-    virtual void v01();
+    virtual void v01();  // src: GUESS (confidence: low)
     virtual void v02();  // src: GUESS (confidence: low)
-    virtual void v03();
+    virtual void v03();  // src: GUESS (confidence: low)
     virtual void v04();  // src: GUESS (confidence: low)
-    virtual void v05();
+    virtual void v05();  // src: GUESS (confidence: low)
     virtual void v06();  // src: GUESS (confidence: low)
-    virtual void v07();
+    virtual void v07();  // src: GUESS (confidence: low)
     virtual void v08();  // src: GUESS (confidence: low)
-    virtual void v09();
+    virtual void v09();  // src: GUESS (confidence: low)
     virtual void v0a();  // src: GUESS (confidence: low)
-    virtual void v0b();
+    virtual void v0b();  // src: GUESS (confidence: low)
     virtual void v0c();  // src: GUESS (confidence: low)
-    virtual void v0d();
+    virtual void v0d();  // src: GUESS (confidence: low)
     virtual void v0e();  // src: GUESS (confidence: low)
-    virtual void v0f();
+    virtual void v0f();  // src: GUESS (confidence: low)
     virtual void v10();  // src: GUESS (confidence: low)
-    virtual void v11();
+    virtual void v11();  // src: GUESS (confidence: low)
     virtual void v12();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual int GetState();

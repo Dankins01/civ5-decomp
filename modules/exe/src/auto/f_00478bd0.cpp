@@ -14,7 +14,7 @@ class Stream_00478bd0
 {
 public:
     virtual void v0();  // src: GUESS (confidence: low)
-    virtual void v1();
+    virtual void v1();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void WriteBytes(int iSize, const char* pcData);
     // src: GUESS (confidence: low) [0x00478f20]

@@ -3,7 +3,7 @@
 struct Cursor_004e2e50
 {
     int m_i00;  // src: GUESS (confidence: low)
-    int m_i04;
+    int m_i04;  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x0047a750]
     bool GetFirst(Cursor_004e2e50* pResult);

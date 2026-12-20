@@ -7,15 +7,15 @@ public:
     // src: GUESS (confidence: low)
     virtual void __stdcall Release();
     virtual void __stdcall v02();  // src: GUESS (confidence: low)
-    virtual void __stdcall v03();
+    virtual void __stdcall v03();  // src: GUESS (confidence: low)
     virtual void __stdcall v04();  // src: GUESS (confidence: low)
-    virtual void __stdcall v05();
+    virtual void __stdcall v05();  // src: GUESS (confidence: low)
     virtual void __stdcall v06();  // src: GUESS (confidence: low)
-    virtual void __stdcall v07();
+    virtual void __stdcall v07();  // src: GUESS (confidence: low)
     virtual void __stdcall v08();  // src: GUESS (confidence: low)
-    virtual void __stdcall v09();
+    virtual void __stdcall v09();  // src: GUESS (confidence: low)
     virtual void __stdcall v0a();  // src: GUESS (confidence: low)
-    virtual void __stdcall v0b();
+    virtual void __stdcall v0b();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual int __stdcall GetValue(int iKey);
 };
@@ -28,23 +28,23 @@ public:
     // src: GUESS (confidence: low)
     virtual void __stdcall Release();
     virtual void __stdcall v02();  // src: GUESS (confidence: low)
-    virtual void __stdcall v03();
+    virtual void __stdcall v03();  // src: GUESS (confidence: low)
     virtual void __stdcall v04();  // src: GUESS (confidence: low)
-    virtual void __stdcall v05();
+    virtual void __stdcall v05();  // src: GUESS (confidence: low)
     virtual void __stdcall v06();  // src: GUESS (confidence: low)
-    virtual void __stdcall v07();
+    virtual void __stdcall v07();  // src: GUESS (confidence: low)
     virtual void __stdcall v08();  // src: GUESS (confidence: low)
-    virtual void __stdcall v09();
+    virtual void __stdcall v09();  // src: GUESS (confidence: low)
     virtual void __stdcall v0a();  // src: GUESS (confidence: low)
-    virtual void __stdcall v0b();
+    virtual void __stdcall v0b();  // src: GUESS (confidence: low)
     virtual void __stdcall v0c();  // src: GUESS (confidence: low)
-    virtual void __stdcall v0d();
+    virtual void __stdcall v0d();  // src: GUESS (confidence: low)
     virtual void __stdcall v0e();  // src: GUESS (confidence: low)
-    virtual void __stdcall v0f();
+    virtual void __stdcall v0f();  // src: GUESS (confidence: low)
     virtual void __stdcall v10();  // src: GUESS (confidence: low)
-    virtual void __stdcall v11();
+    virtual void __stdcall v11();  // src: GUESS (confidence: low)
     virtual void __stdcall v12();  // src: GUESS (confidence: low)
-    virtual void __stdcall v13();
+    virtual void __stdcall v13();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual Target_006682d0* __stdcall GetTarget();
 };

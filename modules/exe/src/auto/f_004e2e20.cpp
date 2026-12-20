@@ -4,7 +4,7 @@
 struct Cursor_004e2e20
 {
     int m_i00;  // src: GUESS (confidence: low)
-    int m_i04;
+    int m_i04;  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x0047a4c0]
     Cursor_004e2e20();

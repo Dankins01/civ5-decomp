@@ -17,7 +17,7 @@ public:
     Base_00865070();
 
     int m_i0c;  // src: GUESS (confidence: low)
-    float m_f10;
+    float m_f10;  // src: GUESS (confidence: low)
     int m_i14;  // src: GUESS (confidence: low)
 };
 

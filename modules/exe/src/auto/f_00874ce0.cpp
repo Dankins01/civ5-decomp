@@ -13,12 +13,12 @@ class Host_00874ce0
 {
 public:
     virtual void v0();  // src: GUESS (confidence: low)
-    virtual void v1();
+    virtual void v1();  // src: GUESS (confidence: low)
     virtual void v2();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void Restart();
     virtual void v4();  // src: GUESS (confidence: low)
-    virtual void v5();
+    virtual void v5();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual bool IsActive();
 
