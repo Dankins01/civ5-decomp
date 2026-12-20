@@ -1,0 +1,2 @@
+0x0047ac20 ?next_sibling_0047ac20@@YGPAUxml_node_0047ac20@@PBU1@PBDI@Z
+0x06027a70 ?g_cNullStr_0047ac20@@3DA

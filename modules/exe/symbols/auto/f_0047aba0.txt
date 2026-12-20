@@ -1,0 +1,2 @@
+0x0047aba0 ?first_node_0047aba0@@YGPAUxml_node_0047aba0@@PBU1@PBDI@Z
+0x06027a70 ?g_cNullStr_0047aba0@@3DA
