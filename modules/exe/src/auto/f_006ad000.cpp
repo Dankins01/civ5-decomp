@@ -1,11 +1,13 @@
 // Lua bindings of MeterControl.
-// c5d-cflags: -/GL
+// c5d-cflags: -/GL -/EHsc
 
 // src: LIB
 struct lua_State;
 // src: LIB
 enum { LUA_TLIGHTUSERDATA = 2, LUA_TTABLE = 5 };
 extern "C" {
+void __cdecl lua_pushstring(lua_State* L, const char* s);  // src: LIB
+int __cdecl lua_checkstack(lua_State* L, int extra);  // src: LIB
 int __cdecl lua_gettop(lua_State* L);  // src: LIB
 void __cdecl lua_settop(lua_State* L, int idx);  // src: LIB
 void __cdecl lua_pushvalue(lua_State* L, int idx);  // src: LIB
@@ -22,9 +24,57 @@ double __cdecl lua_tonumber(lua_State* L, int idx);  // src: LIB
 // src: GUESS (confidence: medium) [0x0086a120]
 void __cdecl LogError(const char* format, ...);
 
+// src: GUESS (confidence: medium)
+struct Vector4 {
+    Vector4(float x_, float y_, float z_, float w_) : x(x_), y(y_), z(z_), w(w_) {}
+    Vector4(const Vector4& o) : x(o.x), y(o.y), z(o.z), w(o.w) {}
+    float x, y, z, w;
+};
+
+// A value kept in the Lua registry.
+// src: GUESS (confidence: medium)
+class LuaObject {
+public:
+    LuaObject();  // src: GUESS (confidence: medium) [0x0086ac60]
+    LuaObject(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086ad10]
+    ~LuaObject();  // src: GUESS (confidence: medium) [0x0086b230]
+    void Set(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086b2e0]
+    bool IsTable() const;  // src: GUESS (confidence: medium) [0x0086b040]
+    lua_State* m_L;  // src: GUESS (confidence: medium)
+    int m_ref;  // src: GUESS (confidence: low)
+};
+
+// One named field of a table.
+// src: GUESS (confidence: medium)
+class LuaField {
+public:
+    LuaField(LuaObject& table, const char* key) : m_table(&table) {
+        lua_State* L = table.m_L;
+        if (L) {
+            lua_checkstack(L, 1);
+            lua_pushstring(L, key);
+            m_value.Set(L, -1);
+            lua_settop(L, -2);
+        }
+    }
+    float ToFloat() const;  // src: GUESS (confidence: medium) [0x00677270]
+    LuaObject* m_table;  // src: GUESS (confidence: medium)
+    LuaObject m_value;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: low)
+inline Vector4 MakeVector4(const LuaField& x, const LuaField& y, const LuaField& z, const LuaField& w) {
+    float x_ = x.ToFloat();
+    float y_ = y.ToFloat();
+    float z_ = z.ToFloat();
+    float w_ = w.ToFloat();
+    return Vector4(x_, y_, z_, w_);
+}
+
 // src: EXE (confidence: high)
 class MeterControl {
 public:
+    void SetShadowColor(Vector4);  // src: EXE (confidence: high) [0x006abe20]
     void SetPercent(float);  // src: EXE (confidence: high) [0x006ac800]
     void SetShadowPercent(float);  // src: EXE (confidence: high) [0x006ac830]
     void SetPercents(float, float);  // src: EXE (confidence: high) [0x006ac860]
@@ -56,6 +106,12 @@ extern const char kTypeNameKey_0097edcc[];  // src: GUESS (confidence: medium) [
 extern const char kUnknownType_0097edd8[];  // src: GUESS (confidence: medium) [0x0097edd8]
 extern const char kTypeNameKey_0097ede4[];  // src: GUESS (confidence: medium) [0x0097ede4]
 extern const char kUnknownType_0097edf0[];  // src: GUESS (confidence: medium) [0x0097edf0]
+extern const char kCalledOnNull_0097ecb0[];  // src: GUESS (confidence: medium) [0x0097ecb0]
+extern const char kWrongArgumentCount_0097ed20[];  // src: GUESS (confidence: medium) [0x0097ed20]
+extern const char kFieldW_0097ee0c[];  // src: GUESS (confidence: medium) [0x0097ee0c]
+extern const char kFieldZ_0097ee10[];  // src: GUESS (confidence: medium) [0x0097ee10]
+extern const char kFieldY_0097ee14[];  // src: GUESS (confidence: medium) [0x0097ee14]
+extern const char kFieldX_0097ee18[];  // src: GUESS (confidence: medium) [0x0097ee18]
 
 // src: GUESS (confidence: medium) [0x006abe80]
 static bool IsMeterControl_006abe80(lua_State* L, int idx) {
@@ -175,4 +231,33 @@ static int CallMeterControl_006ad070(lua_State* L, void (MeterControl::*method)(
 // src: GUESS (confidence: medium) [0x006ad210]
 int __cdecl LuaSetPercents_006ad210(lua_State* L) {
     return CallMeterControl_006ad070(L, &MeterControl::SetPercents, "MeterControl::SetPercents");
+}
+
+// src: GUESS (confidence: medium) [0x006ad330]
+static Vector4 ReadVector4_006ad330(lua_State* L, int idx) {
+    LuaObject table(L, idx);
+    if (table.IsTable())
+        return MakeVector4(LuaField(table, kFieldX_0097ee18), LuaField(table, kFieldY_0097ee14), LuaField(table, kFieldZ_0097ee10), LuaField(table, kFieldW_0097ee0c));
+    return Vector4(0.0f, 0.0f, 0.0f, 0.0f);
+}
+
+// src: GUESS (confidence: medium) [0x006ad590]
+static int CallMeterControl_006ad590(lua_State* L, void (MeterControl::*method)(Vector4), const char* name) {
+    if (lua_gettop(L) == 2) {
+        MeterControl* self = ToMeterControl_006ac590(L, 1);
+        if (self) {
+            Vector4 value = ReadVector4_006ad330(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_0097ecb0, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_0097ed20, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x006ad690]
+int __cdecl LuaSetShadowColor_006ad690(lua_State* L) {
+    return CallMeterControl_006ad590(L, &MeterControl::SetShadowColor, "MeterControl::SetShadowColor");
 }

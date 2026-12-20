@@ -1,11 +1,13 @@
 // Lua bindings of ImageControl.
-// c5d-cflags: -/GL
+// c5d-cflags: -/GL -/EHsc
 
 // src: LIB
 struct lua_State;
 // src: LIB
 enum { LUA_TLIGHTUSERDATA = 2, LUA_TTABLE = 5 };
 extern "C" {
+void __cdecl lua_pushstring(lua_State* L, const char* s);  // src: LIB
+int __cdecl lua_checkstack(lua_State* L, int extra);  // src: LIB
 int __cdecl lua_gettop(lua_State* L);  // src: LIB
 void __cdecl lua_settop(lua_State* L, int idx);  // src: LIB
 void __cdecl lua_pushvalue(lua_State* L, int idx);  // src: LIB
@@ -23,9 +25,55 @@ void __cdecl lua_pushboolean(lua_State* L, int b);  // src: LIB
 // src: GUESS (confidence: medium) [0x0086a120]
 void __cdecl LogError(const char* format, ...);
 
+// src: GUESS (confidence: medium)
+struct Vector2 {
+    Vector2(float x_, float y_) : x(x_), y(y_) {}
+    Vector2(const Vector2& o) : x(o.x), y(o.y) {}
+    float x, y;
+};
+
+// A value kept in the Lua registry.
+// src: GUESS (confidence: medium)
+class LuaObject {
+public:
+    LuaObject();  // src: GUESS (confidence: medium) [0x0086ac60]
+    LuaObject(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086ad10]
+    ~LuaObject();  // src: GUESS (confidence: medium) [0x0086b230]
+    void Set(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086b2e0]
+    bool IsTable() const;  // src: GUESS (confidence: medium) [0x0086b040]
+    lua_State* m_L;  // src: GUESS (confidence: medium)
+    int m_ref;  // src: GUESS (confidence: low)
+};
+
+// One named field of a table.
+// src: GUESS (confidence: medium)
+class LuaField {
+public:
+    LuaField(LuaObject& table, const char* key) : m_table(&table) {
+        lua_State* L = table.m_L;
+        if (L) {
+            lua_checkstack(L, 1);
+            lua_pushstring(L, key);
+            m_value.Set(L, -1);
+            lua_settop(L, -2);
+        }
+    }
+    float ToFloat() const;  // src: GUESS (confidence: medium) [0x00677270]
+    LuaObject* m_table;  // src: GUESS (confidence: medium)
+    LuaObject m_value;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: low)
+inline Vector2 MakeVector2(const LuaField& x, const LuaField& y) {
+    float x_ = x.ToFloat();
+    float y_ = y.ToFloat();
+    return Vector2(x_, y_);
+}
+
 // src: EXE (confidence: high)
 class ImageControl {
 public:
+    void SetTextureOffset(Vector2);  // src: EXE (confidence: high) [0x006a8c10]
     void SetSizeVal(float, float);  // src: EXE (confidence: high) [0x006998e0]
     void SetTextureSizeVal(float, float);  // src: EXE (confidence: high) [0x006a8ed0]
     void SetTextureOffsetVal(float, float);  // src: EXE (confidence: high) [0x006a8db0]
@@ -65,6 +113,10 @@ extern const char kTypeNameKey_0097de64[];  // src: GUESS (confidence: medium) [
 extern const char kUnknownType_0097de70[];  // src: GUESS (confidence: medium) [0x0097de70]
 extern const char kTypeNameKey_0097de7c[];  // src: GUESS (confidence: medium) [0x0097de7c]
 extern const char kUnknownType_0097de88[];  // src: GUESS (confidence: medium) [0x0097de88]
+extern const char kCalledOnNull_0097da5c[];  // src: GUESS (confidence: medium) [0x0097da5c]
+extern const char kWrongArgumentCount_0097db38[];  // src: GUESS (confidence: medium) [0x0097db38]
+extern const char kFieldY_0097dec0[];  // src: GUESS (confidence: medium) [0x0097dec0]
+extern const char kFieldX_0097dec4[];  // src: GUESS (confidence: medium) [0x0097dec4]
 
 // src: GUESS (confidence: medium) [0x006a8c80]
 static bool IsImageControl_006a8c80(lua_State* L, int idx) {
@@ -230,4 +282,33 @@ static int CallImageControl_006a9dc0(lua_State* L, void (ImageControl::*method)(
 // src: GUESS (confidence: medium) [0x006aa000]
 int __cdecl LuaSetTextureHandle_006aa000(lua_State* L) {
     return CallImageControl_006a9dc0(L, &ImageControl::SetTextureHandle, "ImageControl::SetTextureHandle");
+}
+
+// src: GUESS (confidence: medium) [0x006aa1f0]
+static Vector2 ReadVector2_006aa1f0(lua_State* L, int idx) {
+    LuaObject table(L, idx);
+    if (table.IsTable())
+        return MakeVector2(LuaField(table, kFieldX_0097dec4), LuaField(table, kFieldY_0097dec0));
+    return Vector2(0.0f, 0.0f);
+}
+
+// src: GUESS (confidence: medium) [0x006aa530]
+static int CallImageControl_006aa530(lua_State* L, void (ImageControl::*method)(Vector2), const char* name) {
+    if (lua_gettop(L) == 2) {
+        ImageControl* self = ToImageControl_006a9180(L, 1);
+        if (self) {
+            Vector2 value = ReadVector2_006aa1f0(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_0097da5c, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_0097db38, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x006aa620]
+int __cdecl LuaSetTextureOffset_006aa620(lua_State* L) {
+    return CallImageControl_006aa530(L, &ImageControl::SetTextureOffset, "ImageControl::SetTextureOffset");
 }

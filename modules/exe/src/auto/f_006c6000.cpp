@@ -1,11 +1,13 @@
 // Lua bindings of WorldAnchorControl.
-// c5d-cflags: -/GL
+// c5d-cflags: -/GL -/EHsc
 
 // src: LIB
 struct lua_State;
 // src: LIB
 enum { LUA_TLIGHTUSERDATA = 2, LUA_TTABLE = 5 };
 extern "C" {
+void __cdecl lua_pushstring(lua_State* L, const char* s);  // src: LIB
+int __cdecl lua_checkstack(lua_State* L, int extra);  // src: LIB
 int __cdecl lua_gettop(lua_State* L);  // src: LIB
 void __cdecl lua_settop(lua_State* L, int idx);  // src: LIB
 void __cdecl lua_pushvalue(lua_State* L, int idx);  // src: LIB
@@ -23,9 +25,56 @@ int __cdecl lua_tointeger(lua_State* L, int idx);  // src: LIB
 // src: GUESS (confidence: medium) [0x0086a120]
 void __cdecl LogError(const char* format, ...);
 
+// src: GUESS (confidence: medium)
+struct Vector3 {
+    Vector3(float x_, float y_, float z_) : x(x_), y(y_), z(z_) {}
+    Vector3(const Vector3& o) : x(o.x), y(o.y), z(o.z) {}
+    float x, y, z;
+};
+
+// A value kept in the Lua registry.
+// src: GUESS (confidence: medium)
+class LuaObject {
+public:
+    LuaObject();  // src: GUESS (confidence: medium) [0x0086ac60]
+    LuaObject(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086ad10]
+    ~LuaObject();  // src: GUESS (confidence: medium) [0x0086b230]
+    void Set(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086b2e0]
+    bool IsTable() const;  // src: GUESS (confidence: medium) [0x0086b040]
+    lua_State* m_L;  // src: GUESS (confidence: medium)
+    int m_ref;  // src: GUESS (confidence: low)
+};
+
+// One named field of a table.
+// src: GUESS (confidence: medium)
+class LuaField {
+public:
+    LuaField(LuaObject& table, const char* key) : m_table(&table) {
+        lua_State* L = table.m_L;
+        if (L) {
+            lua_checkstack(L, 1);
+            lua_pushstring(L, key);
+            m_value.Set(L, -1);
+            lua_settop(L, -2);
+        }
+    }
+    float ToFloat() const;  // src: GUESS (confidence: medium) [0x00677270]
+    LuaObject* m_table;  // src: GUESS (confidence: medium)
+    LuaObject m_value;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: low)
+inline Vector3 MakeVector3(const LuaField& x, const LuaField& y, const LuaField& z) {
+    float x_ = x.ToFloat();
+    float y_ = y.ToFloat();
+    float z_ = z.ToFloat();
+    return Vector3(x_, y_, z_);
+}
+
 // src: EXE (confidence: high)
 class WorldAnchorControl {
 public:
+    void SetWorldPosition(Vector3);  // src: EXE (confidence: high) [0x006c5c20]
     void SetWorldPositionVal(float, float, float);  // src: EXE (confidence: high) [0x006c5c50]
     void SetHexPosition(int, int);  // src: EXE (confidence: high) [0x006c5c90]
 };
@@ -56,6 +105,11 @@ extern const char kTypeNameKey_009845d4[];  // src: GUESS (confidence: medium) [
 extern const char kUnknownType_009845e0[];  // src: GUESS (confidence: medium) [0x009845e0]
 extern const char kTypeNameKey_009845ec[];  // src: GUESS (confidence: medium) [0x009845ec]
 extern const char kUnknownType_009845f8[];  // src: GUESS (confidence: medium) [0x009845f8]
+extern const char kCalledOnNull_009842fc[];  // src: GUESS (confidence: medium) [0x009842fc]
+extern const char kWrongArgumentCount_00984330[];  // src: GUESS (confidence: medium) [0x00984330]
+extern const char kFieldZ_00984618[];  // src: GUESS (confidence: medium) [0x00984618]
+extern const char kFieldY_0098461c[];  // src: GUESS (confidence: medium) [0x0098461c]
+extern const char kFieldX_00984620[];  // src: GUESS (confidence: medium) [0x00984620]
 
 // src: GUESS (confidence: medium) [0x006c5310]
 static bool IsWorldAnchorControl_006c5310(lua_State* L, int idx) {
@@ -173,4 +227,33 @@ static int CallWorldAnchorControl_006c60a0(lua_State* L, void (WorldAnchorContro
 // src: GUESS (confidence: medium) [0x006c6220]
 int __cdecl LuaSetHexPosition_006c6220(lua_State* L) {
     return CallWorldAnchorControl_006c60a0(L, &WorldAnchorControl::SetHexPosition, "WorldAnchorControl::SetHexPosition");
+}
+
+// src: GUESS (confidence: medium) [0x006c6330]
+static Vector3 ReadVector3_006c6330(lua_State* L, int idx) {
+    LuaObject table(L, idx);
+    if (table.IsTable())
+        return MakeVector3(LuaField(table, kFieldX_00984620), LuaField(table, kFieldY_0098461c), LuaField(table, kFieldZ_00984618));
+    return Vector3(0.0f, 0.0f, 0.0f);
+}
+
+// src: GUESS (confidence: medium) [0x006c6520]
+static int CallWorldAnchorControl_006c6520(lua_State* L, void (WorldAnchorControl::*method)(Vector3), const char* name) {
+    if (lua_gettop(L) == 2) {
+        WorldAnchorControl* self = ToWorldAnchorControl_006c5630(L, 1);
+        if (self) {
+            Vector3 value = ReadVector3_006c6330(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_009842fc, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_00984330, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x006c6610]
+int __cdecl LuaSetWorldPosition_006c6610(lua_State* L) {
+    return CallWorldAnchorControl_006c6520(L, &WorldAnchorControl::SetWorldPosition, "WorldAnchorControl::SetWorldPosition");
 }

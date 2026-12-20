@@ -1,11 +1,13 @@
 // Lua bindings of AlphaAnim, AnimControl, FlipAnim, ScrollAnim, SlideAnim.
-// c5d-cflags: -/GL
+// c5d-cflags: -/GL -/EHsc
 
 // src: LIB
 struct lua_State;
 // src: LIB
 enum { LUA_TLIGHTUSERDATA = 2, LUA_TTABLE = 5 };
 extern "C" {
+void __cdecl lua_pushstring(lua_State* L, const char* s);  // src: LIB
+int __cdecl lua_checkstack(lua_State* L, int extra);  // src: LIB
 int __cdecl lua_gettop(lua_State* L);  // src: LIB
 void __cdecl lua_settop(lua_State* L, int idx);  // src: LIB
 void __cdecl lua_pushvalue(lua_State* L, int idx);  // src: LIB
@@ -68,9 +70,56 @@ class FlipAnim {
 public:
     void SetFrame(int);  // src: EXE (confidence: high) [0x0068b6f0]
 };
+// src: GUESS (confidence: medium)
+struct Vector2 {
+    Vector2(float x_, float y_) : x(x_), y(y_) {}
+    Vector2(const Vector2& o) : x(o.x), y(o.y) {}
+    float x, y;
+};
+
+// A value kept in the Lua registry.
+// src: GUESS (confidence: medium)
+class LuaObject {
+public:
+    LuaObject();  // src: GUESS (confidence: medium) [0x0086ac60]
+    LuaObject(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086ad10]
+    ~LuaObject();  // src: GUESS (confidence: medium) [0x0086b230]
+    void Set(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086b2e0]
+    bool IsTable() const;  // src: GUESS (confidence: medium) [0x0086b040]
+    lua_State* m_L;  // src: GUESS (confidence: medium)
+    int m_ref;  // src: GUESS (confidence: low)
+};
+
+// One named field of a table.
+// src: GUESS (confidence: medium)
+class LuaField {
+public:
+    LuaField(LuaObject& table, const char* key) : m_table(&table) {
+        lua_State* L = table.m_L;
+        if (L) {
+            lua_checkstack(L, 1);
+            lua_pushstring(L, key);
+            m_value.Set(L, -1);
+            lua_settop(L, -2);
+        }
+    }
+    float ToFloat() const;  // src: GUESS (confidence: medium) [0x00677270]
+    LuaObject* m_table;  // src: GUESS (confidence: medium)
+    LuaObject m_value;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: low)
+inline Vector2 MakeVector2(const LuaField& x, const LuaField& y) {
+    float x_ = x.ToFloat();
+    float y_ = y.ToFloat();
+    return Vector2(x_, y_);
+}
+
 // src: EXE (confidence: high)
 class AlphaAnim {
 public:
+    void SetTextureOffset(Vector2);  // src: EXE (confidence: high) [0x0068b420]
+    void SetSize(Vector2);  // src: EXE (confidence: high) [0x006992c0]
     bool SetTexture(const char*);  // src: EXE (confidence: high) [0x0068b8b0]
     void SetTextureOffsetVal(float, float);  // src: EXE (confidence: high) [0x0068be60]
     void SetSizeVal(float, float);  // src: EXE (confidence: high) [0x006998e0]
@@ -78,6 +127,7 @@ public:
 // src: EXE (confidence: high)
 class ScrollAnim {
 public:
+    void SetTextureOffset(Vector2);  // src: EXE (confidence: high) [0x0068b3f0]
     bool SetTexture(const char*);  // src: EXE (confidence: high) [0x0068b5b0]
     bool SetMask(const char*);  // src: EXE (confidence: high) [0x0068b5f0]
     bool SetTextureAndMask(const char*, const char*);  // src: EXE (confidence: high) [0x0068b630]
@@ -157,6 +207,14 @@ extern const char kTypeNameKey_00975890[];  // src: GUESS (confidence: medium) [
 extern const char kUnknownType_0097589c[];  // src: GUESS (confidence: medium) [0x0097589c]
 extern const char kTypeNameKey_009758a8[];  // src: GUESS (confidence: medium) [0x009758a8]
 extern const char kUnknownType_009758b4[];  // src: GUESS (confidence: medium) [0x009758b4]
+extern const char kCalledOnNull_00974f64[];  // src: GUESS (confidence: medium) [0x00974f64]
+extern const char kWrongArgumentCount_00975038[];  // src: GUESS (confidence: medium) [0x00975038]
+extern const char kCalledOnNull_0097510c[];  // src: GUESS (confidence: medium) [0x0097510c]
+extern const char kWrongArgumentCount_009751e8[];  // src: GUESS (confidence: medium) [0x009751e8]
+extern const char kCalledOnNull_00975438[];  // src: GUESS (confidence: medium) [0x00975438]
+extern const char kWrongArgumentCount_009754a0[];  // src: GUESS (confidence: medium) [0x009754a0]
+extern const char kFieldY_009758f4[];  // src: GUESS (confidence: medium) [0x009758f4]
+extern const char kFieldX_009758f8[];  // src: GUESS (confidence: medium) [0x009758f8]
 
 // src: GUESS (confidence: medium) [0x0068b960]
 static bool IsSlideAnim_0068b960(lua_State* L, int idx) {
@@ -737,4 +795,75 @@ int __cdecl LuaSetToEnd_0068ef40(lua_State* L) {
     }
     LogError(kWrongArgumentCount_00974cb8, "AnimControl::SetToEnd", lua_gettop(L));
     return 0;
+}
+
+// src: GUESS (confidence: medium) [0x0068f660]
+static Vector2 ReadVector2_0068f660(lua_State* L, int idx) {
+    LuaObject table(L, idx);
+    if (table.IsTable())
+        return MakeVector2(LuaField(table, kFieldX_009758f8), LuaField(table, kFieldY_009758f4));
+    return Vector2(0.0f, 0.0f);
+}
+
+// src: GUESS (confidence: medium) [0x0068fa30]
+static int CallAlphaAnim_0068fa30(lua_State* L, void (AlphaAnim::*method)(Vector2), const char* name) {
+    if (lua_gettop(L) == 2) {
+        AlphaAnim* self = ToAlphaAnim_0068c660(L, 1);
+        if (self) {
+            Vector2 value = ReadVector2_0068f660(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_00974f64, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_00975038, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x0068fd50]
+int __cdecl LuaSetTextureOffset_0068fd50(lua_State* L) {
+    return CallAlphaAnim_0068fa30(L, &AlphaAnim::SetTextureOffset, "AlphaAnim::SetTextureOffset");
+}
+
+// src: GUESS (confidence: medium) [0x0068fad0]
+static int CallAlphaAnim_0068fad0(lua_State* L, void (AlphaAnim::*method)(Vector2), const char* name) {
+    if (lua_gettop(L) == 2) {
+        AlphaAnim* self = ToAlphaAnim_0068c660(L, 1);
+        if (self) {
+            Vector2 value = ReadVector2_0068f660(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_0097510c, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_009751e8, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x0068fd70]
+int __cdecl LuaSetSize_0068fd70(lua_State* L) {
+    return CallAlphaAnim_0068fad0(L, &AlphaAnim::SetSize, "AlphaAnim::SetSize");
+}
+
+// src: GUESS (confidence: medium) [0x0068fb70]
+static int CallScrollAnim_0068fb70(lua_State* L, void (ScrollAnim::*method)(Vector2), const char* name) {
+    if (lua_gettop(L) == 2) {
+        ScrollAnim* self = ToScrollAnim_0068c710(L, 1);
+        if (self) {
+            Vector2 value = ReadVector2_0068f660(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_00975438, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_009754a0, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x0068fd90]
+int __cdecl LuaSetTextureOffset_0068fd90(lua_State* L) {
+    return CallScrollAnim_0068fb70(L, &ScrollAnim::SetTextureOffset, "ScrollAnim::SetTextureOffset");
 }

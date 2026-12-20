@@ -1,11 +1,13 @@
 // Lua bindings of TextControl.
-// c5d-cflags: -/GL
+// c5d-cflags: -/GL -/EHsc
 
 // src: LIB
 struct lua_State;
 // src: LIB
 enum { LUA_TLIGHTUSERDATA = 2, LUA_TTABLE = 5 };
 extern "C" {
+void __cdecl lua_pushstring(lua_State* L, const char* s);  // src: LIB
+int __cdecl lua_checkstack(lua_State* L, int extra);  // src: LIB
 int __cdecl lua_gettop(lua_State* L);  // src: LIB
 void __cdecl lua_settop(lua_State* L, int idx);  // src: LIB
 void __cdecl lua_pushvalue(lua_State* L, int idx);  // src: LIB
@@ -23,9 +25,57 @@ int __cdecl lua_toboolean(lua_State* L, int idx);  // src: LIB
 // src: GUESS (confidence: medium) [0x0086a120]
 void __cdecl LogError(const char* format, ...);
 
+// src: GUESS (confidence: medium)
+struct Vector4 {
+    Vector4(float x_, float y_, float z_, float w_) : x(x_), y(y_), z(z_), w(w_) {}
+    Vector4(const Vector4& o) : x(o.x), y(o.y), z(o.z), w(o.w) {}
+    float x, y, z, w;
+};
+
+// A value kept in the Lua registry.
+// src: GUESS (confidence: medium)
+class LuaObject {
+public:
+    LuaObject();  // src: GUESS (confidence: medium) [0x0086ac60]
+    LuaObject(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086ad10]
+    ~LuaObject();  // src: GUESS (confidence: medium) [0x0086b230]
+    void Set(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086b2e0]
+    bool IsTable() const;  // src: GUESS (confidence: medium) [0x0086b040]
+    lua_State* m_L;  // src: GUESS (confidence: medium)
+    int m_ref;  // src: GUESS (confidence: low)
+};
+
+// One named field of a table.
+// src: GUESS (confidence: medium)
+class LuaField {
+public:
+    LuaField(LuaObject& table, const char* key) : m_table(&table) {
+        lua_State* L = table.m_L;
+        if (L) {
+            lua_checkstack(L, 1);
+            lua_pushstring(L, key);
+            m_value.Set(L, -1);
+            lua_settop(L, -2);
+        }
+    }
+    float ToFloat() const;  // src: GUESS (confidence: medium) [0x00677270]
+    LuaObject* m_table;  // src: GUESS (confidence: medium)
+    LuaObject m_value;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: low)
+inline Vector4 MakeVector4(const LuaField& x, const LuaField& y, const LuaField& z, const LuaField& w) {
+    float x_ = x.ToFloat();
+    float y_ = y.ToFloat();
+    float z_ = z.ToFloat();
+    float w_ = w.ToFloat();
+    return Vector4(x_, y_, z_, w_);
+}
+
 // src: EXE (confidence: high)
 class TextControl {
 public:
+    void SetColor(Vector4, int);  // src: EXE (confidence: high) [0x006be450]
     void SetColorByName(const char*);  // src: EXE (confidence: high) [0x006be4c0]
     void SetFontByName(const char*);  // src: EXE (confidence: high) [0x006bebd0]
     void SetWrapWidth(int);  // src: EXE (confidence: high) [0x006be510]
@@ -62,6 +112,12 @@ extern const char kTypeNameKey_0098320c[];  // src: GUESS (confidence: medium) [
 extern const char kUnknownType_00983218[];  // src: GUESS (confidence: medium) [0x00983218]
 extern const char kTypeNameKey_009832bc[];  // src: GUESS (confidence: medium) [0x009832bc]
 extern const char kUnknownType_009832c8[];  // src: GUESS (confidence: medium) [0x009832c8]
+extern const char kCalledOnNull_00982e3c[];  // src: GUESS (confidence: medium) [0x00982e3c]
+extern const char kWrongArgumentCount_00982e70[];  // src: GUESS (confidence: medium) [0x00982e70]
+extern const char kFieldW_00983304[];  // src: GUESS (confidence: medium) [0x00983304]
+extern const char kFieldZ_00983308[];  // src: GUESS (confidence: medium) [0x00983308]
+extern const char kFieldY_0098330c[];  // src: GUESS (confidence: medium) [0x0098330c]
+extern const char kFieldX_00983310[];  // src: GUESS (confidence: medium) [0x00983310]
 
 // src: GUESS (confidence: medium) [0x006b9c00]
 static bool IsTextControl_006b9c00(lua_State* L, int idx) {
@@ -210,4 +266,34 @@ int __cdecl LuaSetForceIME_006bab80(lua_State* L) {
 // src: GUESS (confidence: medium) [0x006bac00]
 int __cdecl LuaSetForceNonIME_006bac00(lua_State* L) {
     return CallTextControl_006ba950(L, &TextControl::SetForceNonIME, "TextControl::SetForceNonIME");
+}
+
+// src: GUESS (confidence: medium) [0x006bb460]
+static Vector4 ReadVector4_006bb460(lua_State* L, int idx) {
+    LuaObject table(L, idx);
+    if (table.IsTable())
+        return MakeVector4(LuaField(table, kFieldX_00983310), LuaField(table, kFieldY_0098330c), LuaField(table, kFieldZ_00983308), LuaField(table, kFieldW_00983304));
+    return Vector4(0.0f, 0.0f, 0.0f, 0.0f);
+}
+
+// src: GUESS (confidence: medium) [0x006bc5f0]
+static int CallTextControl_006bc5f0(lua_State* L, void (TextControl::*method)(Vector4, int), const char* name) {
+    if (lua_gettop(L) == 3) {
+        TextControl* self = ToTextControl_006ba7c0(L, 1);
+        if (self) {
+            Vector4 value = ReadVector4_006bb460(L, 2);
+            int flag = lua_tointeger(L, 3);
+            (self->*method)(value, flag);
+            return 0;
+        }
+        LogError(kCalledOnNull_00982e3c, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_00982e70, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x006bed10]
+int __cdecl LuaSetColor_006bed10(lua_State* L) {
+    return CallTextControl_006bc5f0(L, &TextControl::SetColor, "TextControl::SetColor");
 }

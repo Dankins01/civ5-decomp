@@ -1,11 +1,12 @@
 // Lua bindings of GridButtonControl.
-// c5d-cflags: -/GL
+// c5d-cflags: -/GL -/EHsc
 
 // src: LIB
 struct lua_State;
 // src: LIB
 enum { LUA_TLIGHTUSERDATA = 2, LUA_TTABLE = 5 };
 extern "C" {
+int __cdecl lua_checkstack(lua_State* L, int extra);  // src: LIB
 int __cdecl lua_gettop(lua_State* L);  // src: LIB
 void __cdecl lua_settop(lua_State* L, int idx);  // src: LIB
 void __cdecl lua_pushvalue(lua_State* L, int idx);  // src: LIB
@@ -23,9 +24,55 @@ void __cdecl lua_pushstring(lua_State* L, const char* s);  // src: LIB
 // src: GUESS (confidence: medium) [0x0086a120]
 void __cdecl LogError(const char* format, ...);
 
+// src: GUESS (confidence: medium)
+struct Vector2 {
+    Vector2(float x_, float y_) : x(x_), y(y_) {}
+    Vector2(const Vector2& o) : x(o.x), y(o.y) {}
+    float x, y;
+};
+
+// A value kept in the Lua registry.
+// src: GUESS (confidence: medium)
+class LuaObject {
+public:
+    LuaObject();  // src: GUESS (confidence: medium) [0x0086ac60]
+    LuaObject(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086ad10]
+    ~LuaObject();  // src: GUESS (confidence: medium) [0x0086b230]
+    void Set(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086b2e0]
+    bool IsTable() const;  // src: GUESS (confidence: medium) [0x0086b040]
+    lua_State* m_L;  // src: GUESS (confidence: medium)
+    int m_ref;  // src: GUESS (confidence: low)
+};
+
+// One named field of a table.
+// src: GUESS (confidence: medium)
+class LuaField {
+public:
+    LuaField(LuaObject& table, const char* key) : m_table(&table) {
+        lua_State* L = table.m_L;
+        if (L) {
+            lua_checkstack(L, 1);
+            lua_pushstring(L, key);
+            m_value.Set(L, -1);
+            lua_settop(L, -2);
+        }
+    }
+    float ToFloat() const;  // src: GUESS (confidence: medium) [0x00677270]
+    LuaObject* m_table;  // src: GUESS (confidence: medium)
+    LuaObject m_value;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: low)
+inline Vector2 MakeVector2(const LuaField& x, const LuaField& y) {
+    float x_ = x.ToFloat();
+    float y_ = y.ToFloat();
+    return Vector2(x_, y_);
+}
+
 // src: EXE (confidence: high)
 class GridButtonControl {
 public:
+    void SetTextureOffset(Vector2);  // src: EXE (confidence: high) [0x006a3880]
     void SetTextureOffsetVal(float, float);  // src: EXE (confidence: high) [0x006a3660]
     void SetText(const char*);  // src: EXE (confidence: high) [0x006a3c70]
     const char* GetText();  // src: EXE (confidence: high) [0x006a36a0]
@@ -62,6 +109,10 @@ extern const char kTypeNameKey_0097cab8[];  // src: GUESS (confidence: medium) [
 extern const char kUnknownType_0097cac4[];  // src: GUESS (confidence: medium) [0x0097cac4]
 extern const char kTypeNameKey_0097cad8[];  // src: GUESS (confidence: medium) [0x0097cad8]
 extern const char kUnknownType_0097cae4[];  // src: GUESS (confidence: medium) [0x0097cae4]
+extern const char kCalledOnNull_0097c68c[];  // src: GUESS (confidence: medium) [0x0097c68c]
+extern const char kWrongArgumentCount_0097c6c0[];  // src: GUESS (confidence: medium) [0x0097c6c0]
+extern const char kFieldY_0097cb1c[];  // src: GUESS (confidence: medium) [0x0097cb1c]
+extern const char kFieldX_0097cb20[];  // src: GUESS (confidence: medium) [0x0097cb20]
 
 // src: GUESS (confidence: medium) [0x006a3710]
 static bool IsGridButtonControl_006a3710(lua_State* L, int idx) {
@@ -211,4 +262,33 @@ int __cdecl LuaDoAutoSize_006a46a0(lua_State* L) {
     }
     LogError(kWrongArgumentCount_0097ca50, "GridButtonControl::DoAutoSize", lua_gettop(L));
     return 0;
+}
+
+// src: GUESS (confidence: medium) [0x006a4b20]
+static Vector2 ReadVector2_006a4b20(lua_State* L, int idx) {
+    LuaObject table(L, idx);
+    if (table.IsTable())
+        return MakeVector2(LuaField(table, kFieldX_0097cb20), LuaField(table, kFieldY_0097cb1c));
+    return Vector2(0.0f, 0.0f);
+}
+
+// src: GUESS (confidence: medium) [0x006a4d90]
+static int CallGridButtonControl_006a4d90(lua_State* L, void (GridButtonControl::*method)(Vector2), const char* name) {
+    if (lua_gettop(L) == 2) {
+        GridButtonControl* self = ToGridButtonControl_006a39d0(L, 1);
+        if (self) {
+            Vector2 value = ReadVector2_006a4b20(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_0097c68c, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_0097c6c0, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x006a4f00]
+int __cdecl LuaSetTextureOffset_006a4f00(lua_State* L) {
+    return CallGridButtonControl_006a4d90(L, &GridButtonControl::SetTextureOffset, "GridButtonControl::SetTextureOffset");
 }

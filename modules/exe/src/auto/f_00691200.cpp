@@ -1,11 +1,13 @@
 // Lua bindings of BarControl.
-// c5d-cflags: -/GL
+// c5d-cflags: -/GL -/EHsc
 
 // src: LIB
 struct lua_State;
 // src: LIB
 enum { LUA_TLIGHTUSERDATA = 2, LUA_TTABLE = 5 };
 extern "C" {
+void __cdecl lua_pushstring(lua_State* L, const char* s);  // src: LIB
+int __cdecl lua_checkstack(lua_State* L, int extra);  // src: LIB
 int __cdecl lua_gettop(lua_State* L);  // src: LIB
 void __cdecl lua_settop(lua_State* L, int idx);  // src: LIB
 void __cdecl lua_pushvalue(lua_State* L, int idx);  // src: LIB
@@ -22,9 +24,58 @@ double __cdecl lua_tonumber(lua_State* L, int idx);  // src: LIB
 // src: GUESS (confidence: medium) [0x0086a120]
 void __cdecl LogError(const char* format, ...);
 
+// src: GUESS (confidence: medium)
+struct Vector4 {
+    Vector4(float x_, float y_, float z_, float w_) : x(x_), y(y_), z(z_), w(w_) {}
+    Vector4(const Vector4& o) : x(o.x), y(o.y), z(o.z), w(o.w) {}
+    float x, y, z, w;
+};
+
+// A value kept in the Lua registry.
+// src: GUESS (confidence: medium)
+class LuaObject {
+public:
+    LuaObject();  // src: GUESS (confidence: medium) [0x0086ac60]
+    LuaObject(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086ad10]
+    ~LuaObject();  // src: GUESS (confidence: medium) [0x0086b230]
+    void Set(lua_State* L, int idx);  // src: GUESS (confidence: medium) [0x0086b2e0]
+    bool IsTable() const;  // src: GUESS (confidence: medium) [0x0086b040]
+    lua_State* m_L;  // src: GUESS (confidence: medium)
+    int m_ref;  // src: GUESS (confidence: low)
+};
+
+// One named field of a table.
+// src: GUESS (confidence: medium)
+class LuaField {
+public:
+    LuaField(LuaObject& table, const char* key) : m_table(&table) {
+        lua_State* L = table.m_L;
+        if (L) {
+            lua_checkstack(L, 1);
+            lua_pushstring(L, key);
+            m_value.Set(L, -1);
+            lua_settop(L, -2);
+        }
+    }
+    float ToFloat() const;  // src: GUESS (confidence: medium) [0x00677270]
+    LuaObject* m_table;  // src: GUESS (confidence: medium)
+    LuaObject m_value;  // src: GUESS (confidence: medium)
+};
+
+// src: GUESS (confidence: low)
+inline Vector4 MakeVector4(const LuaField& x, const LuaField& y, const LuaField& z, const LuaField& w) {
+    float x_ = x.ToFloat();
+    float y_ = y.ToFloat();
+    float z_ = z.ToFloat();
+    float w_ = w.ToFloat();
+    return Vector4(x_, y_, z_, w_);
+}
+
 // src: EXE (confidence: high)
 class BarControl {
 public:
+    void SetFGColor(Vector4);  // src: EXE (confidence: high) [0x006904b0]
+    void SetBGColor(Vector4);  // src: EXE (confidence: high) [0x006904f0]
     void SetPercent(float);  // src: EXE (confidence: high) [0x00690740]
 };
 
@@ -52,6 +103,12 @@ extern const char kTypeNameKey_009761c8[];  // src: GUESS (confidence: medium) [
 extern const char kUnknownType_009761d4[];  // src: GUESS (confidence: medium) [0x009761d4]
 extern const char kTypeNameKey_009761e0[];  // src: GUESS (confidence: medium) [0x009761e0]
 extern const char kUnknownType_009761ec[];  // src: GUESS (confidence: medium) [0x009761ec]
+extern const char kCalledOnNull_00975fd8[];  // src: GUESS (confidence: medium) [0x00975fd8]
+extern const char kWrongArgumentCount_00976040[];  // src: GUESS (confidence: medium) [0x00976040]
+extern const char kFieldW_00976208[];  // src: GUESS (confidence: medium) [0x00976208]
+extern const char kFieldZ_0097620c[];  // src: GUESS (confidence: medium) [0x0097620c]
+extern const char kFieldY_00976210[];  // src: GUESS (confidence: medium) [0x00976210]
+extern const char kFieldX_00976214[];  // src: GUESS (confidence: medium) [0x00976214]
 
 // src: GUESS (confidence: medium) [0x00690380]
 static bool IsBarControl_00690380(lua_State* L, int idx) {
@@ -144,4 +201,38 @@ static int CallBarControl_00691200(lua_State* L, void (BarControl::*method)(floa
 // src: GUESS (confidence: medium) [0x00691340]
 int __cdecl LuaSetPercent_00691340(lua_State* L) {
     return CallBarControl_00691200(L, &BarControl::SetPercent, "BarControl::SetPercent");
+}
+
+// src: GUESS (confidence: medium) [0x006914b0]
+static Vector4 ReadVector4_006914b0(lua_State* L, int idx) {
+    LuaObject table(L, idx);
+    if (table.IsTable())
+        return MakeVector4(LuaField(table, kFieldX_00976214), LuaField(table, kFieldY_00976210), LuaField(table, kFieldZ_0097620c), LuaField(table, kFieldW_00976208));
+    return Vector4(0.0f, 0.0f, 0.0f, 0.0f);
+}
+
+// src: GUESS (confidence: medium) [0x00691710]
+static int CallBarControl_00691710(lua_State* L, void (BarControl::*method)(Vector4), const char* name) {
+    if (lua_gettop(L) == 2) {
+        BarControl* self = ToBarControl_006909b0(L, 1);
+        if (self) {
+            Vector4 value = ReadVector4_006914b0(L, 2);
+            (self->*method)(value);
+            return 0;
+        }
+        LogError(kCalledOnNull_00975fd8, name);
+        return 0;
+    }
+    LogError(kWrongArgumentCount_00976040, name, lua_gettop(L));
+    return 0;
+}
+
+// src: GUESS (confidence: medium) [0x00691880]
+int __cdecl LuaSetFGColor_00691880(lua_State* L) {
+    return CallBarControl_00691710(L, &BarControl::SetFGColor, "BarControl::SetFGColor");
+}
+
+// src: GUESS (confidence: medium) [0x006918a0]
+int __cdecl LuaSetBGColor_006918a0(lua_State* L) {
+    return CallBarControl_00691710(L, &BarControl::SetBGColor, "BarControl::SetBGColor");
 }
