@@ -1,0 +1,5 @@
+0x007e4090 ??0Shader_007e4090@@QAE@XZ
+0x0082caf0 ?Create@Device_007e4090@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e4090@@3PAVDevice_007e4090@@A
+0x02c713c0 ?g_pConstants0_007e4090@@3PBUResource_007e4090@@B
+0x009c3554 ??_C@_0BC@HHDGINFB@ForkDefaultShader?$AA@

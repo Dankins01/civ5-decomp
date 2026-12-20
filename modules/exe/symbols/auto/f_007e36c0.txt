@@ -1,0 +1,6 @@
+0x007e36c0 ??0Shader_007e36c0@@QAE@XZ
+0x0082caf0 ?Create@Device_007e36c0@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e36c0@@3PAVDevice_007e36c0@@A
+0x00823150 ?FindState@Device_007e36c0@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e36c0@@3QBUResource_007e36c0@@B
+0x009c3498 ??_C@_0BC@EELLHFPC@Leader_LightShape?$AA@

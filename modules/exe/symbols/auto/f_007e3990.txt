@@ -1,0 +1,9 @@
+0x007e3990 ??0Shader_007e3990@@QAE@XZ
+0x0082caf0 ?Create@Device_007e3990@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e3990@@3PAVDevice_007e3990@@A
+0x02c713e4 ?g_pConstants0_007e3990@@3PBUResource_007e3990@@B
+0x02c713ec ?g_pConstants1_007e3990@@3PBUResource_007e3990@@B
+0x02c713cc ?g_pConstants2_007e3990@@3PBUResource_007e3990@@B
+0x00823150 ?FindState@Device_007e3990@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e3990@@3QBUResource_007e3990@@B
+0x009c34d4 ??_C@_0BD@GBJLCPGC@Leader_VFX_Distort?$AA@
