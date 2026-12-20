@@ -6,7 +6,7 @@ namespace Localization {
 
 // src: EXE [0x10009d40]
 bool String::PushArgument(int value) {
-    m_arguments.push_back(Argument(value));
+    m_arguments.push_back(ParameterArgument(value));
     return true;
 }
 

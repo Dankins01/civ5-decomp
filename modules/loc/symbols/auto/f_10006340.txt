@@ -1,0 +1,5 @@
+0x10006340 ?ChoiceFormatGender@ParameterTransforms@Localization@@QBE_NABVParameterArgument@2@ABV?$vector@VParameterArgument@Localization@@V?$allocator@VParameterArgument@Localization@@@std@@@std@@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@5@AAV65@@Z
+0x10001040 ?ChoiceFormat@Localization@@YG_NABVChoiceSelector@1@AAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x100892fc ??_7GenderChoiceSelector@Localization@@6B@
+0x100c5b1c ?g_pLogger_100c5b1c@Localization@@3PAVILogger_100021b0@1@A
+0x1008b19c ??_C@_0DK@MMOEFICE@?8gender?8?5transform?3?5Unsupported?5@

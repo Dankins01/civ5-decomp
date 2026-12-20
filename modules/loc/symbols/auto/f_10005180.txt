@@ -1,1 +1,1 @@
-0x10005180 ??1Argument@String@Localization@@QAE@XZ
+0x10005180 ??1ParameterArgument@Localization@@QAE@XZ
