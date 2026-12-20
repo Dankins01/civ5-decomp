@@ -1,0 +1,2 @@
+0x0048bee0 ?Query@Typed_0048bee0@@QAEPAXABU?$StaticRef_00b897ec@VRegistered_0048ba90@@@@@Z
+0x0048ba90 ?GetInstance_0048ba90@@YAPAU?$StaticRef_00b897ec@VRegistered_0048ba90@@@@XZ

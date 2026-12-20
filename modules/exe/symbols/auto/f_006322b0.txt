@@ -1,0 +1,5 @@
+0x006322b0 ?SetSize@?$FFastVector@UElem_00631690@@$0A@$0DC@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00631690@@$0A@@@@@QAEXI@Z
+0x0062c2e0 ??0?$FFastVector@UElem_0062c2e0@@$00$0DC@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0062c2e0@@$00@@@@QAE@ABV0@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB

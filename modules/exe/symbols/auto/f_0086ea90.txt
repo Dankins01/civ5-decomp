@@ -1,0 +1,2 @@
+0x0086ea90 ?_Destroy@?$vector@VElem_0086f3c0@@V?$allocator@VElem_0086f3c0@@@std@@@std@@IAEXPAVElem_0086f3c0@@0@Z
+0x0085b020 ??1Elem_0086f3c0@@QAE@XZ

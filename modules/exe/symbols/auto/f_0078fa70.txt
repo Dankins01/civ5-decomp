@@ -1,0 +1,5 @@
+0x0078fa70 ?PostDeferred@Poster_0078fa70@@QAEXXZ
+0x0078f9d0 ?PostNetSession_0078f9d0@@YAXH@Z
+0x0078f8c0 ?OnEvent_0078f8c0@Poster_0078fa70@@QAEXH@Z
+0x00722770 ?PostNetSession_00722770@@YAXH@Z
+0x0084d8c0 ?OnEvent_0084d8c0@Poster_0078fa70@@QAEXH@Z

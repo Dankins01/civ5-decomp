@@ -1,0 +1,6 @@
+0x006c7c10 ?GetModulePath_006c7c10@@YAXPAVPathResource_004d6c60@@@Z
+0x02c62d84 ?g_hModule_02c62d84@@3PAUHINSTANCE__@@A
+0x00939388 __imp__GetModuleFileNameW@12
+0x004d6e90 ?Assign@PathResource_004d6c60@@QAEAAV1@PB_W@Z
+0x004d6cf0 ?Reset@Host_007062d0@@QAEXXZ
+0x00889ce2 _memset

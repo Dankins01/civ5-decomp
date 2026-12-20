@@ -1,0 +1,7 @@
+0x0084cf70 ?GetType_FIGrannyTimedTrigger@@YAAAUTypeHandle_0084cf70@@XZ
+0x00480f10 ??0TypeLink_0084cf70@@QAE@XZ
+0x00486fe0 ??0TypeHandle_0084cf70@@QAE@PAUTypeInfo_0084cf70@@@Z
+0x05df4764 ?s_info@?1??GetType_FIGrannyTimedTrigger@@YAAAUTypeHandle_0084cf70@@XZ@4UTypeInfo_0084cf70@@A
+0x05df4760 ?s_handle@?1??GetType_FIGrannyTimedTrigger@@YAAAUTypeHandle_0084cf70@@XZ@4U2@A
+0x05df4778 ?$S1@?1??GetType_FIGrannyTimedTrigger@@YAAAUTypeHandle_0084cf70@@XZ@4IA
+0x009ca6c0 ??_C@_0BF@DGECIKNC@FIGrannyTimedTrigger?$AA@

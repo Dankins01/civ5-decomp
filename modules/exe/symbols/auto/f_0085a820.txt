@@ -1,0 +1,3 @@
+0x0085a820 ?IsFILogFileProvider@TypeId_0085a820@@QBE_NXZ
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z
+0x0085a340 ?GetType_FILogFileProvider@@YAAAUTypeHandle_0085a340@@XZ

@@ -1,0 +1,2 @@
+0x005cd840 ??0RecordHolder_005cd840@@QAE@ABU0@@Z
+0x005cd3e0 ??0Record_005cd3e0@@QAE@ABU0@@Z

@@ -1,0 +1,4 @@
+0x007bf030 ??0NetMessage_007bf030@@QAE@H@Z
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x009bfe84 ??_7NetMessage_007bf030@@6B@
+0x02c63de4 ?g_limit_02c63de4@@3HA

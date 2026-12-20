@@ -1,0 +1,2 @@
+0x006314e0 ?Alloc@?$FFastAllocator@UElem_0062c440@@$00$0DC@$0A@UTempHeapAllocator_0050cdf0@@@@QAEIABUElem_0062c440@@@Z
+0x0062c440 ?GrowSize@?$FFastVector@UElem_0062c440@@$00$0DC@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z

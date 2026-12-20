@@ -1,0 +1,6 @@
+0x0066b4d0 ?_Buynode@?$list@UElem_0066b4d0@@V?$FSTL_Tagged_Allocator@UElem_0066b4d0@@$0A@$0BD@$03@@@std@@IAEPAU_Node@?$_List_nod@UElem_0066b4d0@@V?$FSTL_Tagged_Allocator@UElem_0066b4d0@@$0A@$0BD@$03@@@2@PAU342@0ABUElem_0066b4d0@@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x006685d0 ??0?$FFastVector@UElem_006685d0@@$00$0CN@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_006685d0@@$00@@@@QAE@ABV0@@Z
+0x00668640 ??0?$FFastVector@D$00$0CN@$0A@UFDefaultFastVectorAllocator@?$BaseVector@D$00@@@@QAE@ABV0@@Z
+0x00939600 __imp__strcpy_s

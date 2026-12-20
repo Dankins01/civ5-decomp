@@ -1,0 +1,5 @@
+0x007c26b0 ??0NetMessage_007c26b0@@QAE@HHV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x009c0834 ??_7NetMessage_007c26b0@@6B@
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ

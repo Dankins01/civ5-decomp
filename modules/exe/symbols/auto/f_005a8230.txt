@@ -1,0 +1,2 @@
+0x005a8230 ?FindRecordRun@RecordTable_005a7df0@@QAE_NHHPAI0@Z
+0x005a7df0 ?GetRecordAB@RecordTable_005a7df0@@QAEXIPAH0@Z

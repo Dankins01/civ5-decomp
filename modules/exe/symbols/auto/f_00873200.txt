@@ -1,0 +1,2 @@
+0x00873200 ?_Destroy@?$vector@VOwner_008721b0@@V?$allocator@VOwner_008721b0@@@std@@@std@@IAEXPAVOwner_008721b0@@0@Z
+0x008721b0 ??1Owner_008721b0@@QAE@XZ

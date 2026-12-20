@@ -1,0 +1,2 @@
+0x00866780 ?IsType@Typed_00866780@@QBE_NPBUComparable_00833780@@@Z
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z

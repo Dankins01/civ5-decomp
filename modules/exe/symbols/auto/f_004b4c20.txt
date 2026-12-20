@@ -1,0 +1,6 @@
+0x004b4c20 ?SetMinimizeGrayTiles_004b4c20@@YAX_N@Z
+0x0046b580 ?SetSection@IniFile_0046b580@@QAEXPBD@Z
+0x0046bd20 ?SetBool@IniFile_0046b580@@QAEXPBDAB_N0@Z
+0x00b4f598 ?g_kUserConfig_00b4f598@@3VUserConfig_007d35d0@@A
+0x00b4f47b ?g_staged_00b4f47b@@3_NA
+0x0094a594 ??_C@_0BC@EMOAPPKO@MinimizeGrayTiles?$AA@

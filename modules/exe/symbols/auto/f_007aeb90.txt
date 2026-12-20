@@ -1,0 +1,4 @@
+0x007aeb90 ?AnyActiveModAffectsSavedGames@ModsDatabase_00408ff0@@QAE_NXZ
+0x00408ff0 ?HasActivatedModProperty@ModsDatabase_00408ff0@@QAE_NPBD0@Z
+0x009aaf7c ??_C@_01HIHLOKLC@1?$AA@
+0x009aaf80 ??_C@_0BC@FFNJCGMO@AffectsSavedGames?$AA@

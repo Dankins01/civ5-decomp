@@ -1,0 +1,3 @@
+0x004932d0 ?SetString@UserConfig_007d35d0@@QAE_NPBD000@Z
+0x0046b580 ?SetSection@IniFile_0046b580@@QAEXPBD@Z
+0x0046bf70 ?SetStringValue@IniFile_0046b580@@QAE_NPBD00@Z

@@ -1,0 +1,6 @@
+0x004b4c90 ?SetFadeShadows_004b4c90@@YAX_N@Z
+0x0046b580 ?SetSection@IniFile_0046b580@@QAEXPBD@Z
+0x0046bd20 ?SetBool@IniFile_0046b580@@QAEXPBDAB_N0@Z
+0x00b4f598 ?g_kUserConfig_00b4f598@@3VUserConfig_007d35d0@@A
+0x00b4f479 ?g_staged_00b4f479@@3_NA
+0x0094a5a8 ??_C@_0M@PONFEKPJ@FadeShadows?$AA@

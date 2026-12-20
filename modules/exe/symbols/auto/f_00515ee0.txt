@@ -1,0 +1,7 @@
+0x00515ee0 ?GrowSize@?$FFastVector@G$00$0CL@$0BAJ@UTerrainPieceAllocator_005084e0@@@@QAEXI@Z
+0x005084e0 ?AllocAligned@TerrainPieceAllocator_005084e0@@SAPAXIIII@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004769c0 _GetTempHeap
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x00889ce8 _memcpy
