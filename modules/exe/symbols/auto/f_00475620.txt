@@ -1,0 +1,2 @@
+0x00475620 ?_Rrotate@TreeNode_00475620@@QAEXXZ
+0x060277fc ?g_pTreeHead_00475620@@3PAUTreeNode_00475620@@A
