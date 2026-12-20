@@ -1,0 +1,4 @@
+0x008744e0 ?IsActive@Host_008744e0@@QAEHH@Z
+0x0045e110 ?Enter@CriticalSection_008744e0@@QAEXXZ
+0x0045e120 ?Leave@CriticalSection_008744e0@@QAEXXZ
+0x00874660 ?IsActive@Sound_008744e0@@QAE_NXZ

@@ -1,0 +1,2 @@
+0x007bb120 ?Accept@Host_007bb120@@QAEXHH@Z
+0x007bc060 ?GetId@Object_007bb120@@QAEHXZ

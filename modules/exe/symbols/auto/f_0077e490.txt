@@ -1,0 +1,3 @@
+0x0077e490 ?MakeValue@LuaHost_0077e490@@QAE?AULuaValue_0077e490@@PBD@Z
+0x0086ac60 ??0LuaRef_0077e490@@QAE@XZ
+0x0086b2e0 ?Set@LuaRef_0077e490@@QAEXPAUlua_State@@H@Z

@@ -1,0 +1,3 @@
+0x0047dce0 ?TransferGuid_0047dce0@@YAAAVStream_0047dce0@@AAV1@AAUGuid_0047dce0@@@Z
+0x00478a10 ?SwapBytes_0047dce0@@YAXPAXH@Z
+0x00479570 ?Transfer16@Stream_0047dce0@@QAEXPAX@Z
