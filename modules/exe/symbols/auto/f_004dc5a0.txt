@@ -1,0 +1,1 @@
+0x004dc5a0 ?AddItem@Host_004dc5a0@@QAEXABIABUWeightedItem_004dc5a0@@@Z

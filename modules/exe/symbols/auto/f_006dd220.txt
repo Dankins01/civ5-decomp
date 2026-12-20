@@ -1,0 +1,3 @@
+0x006dd220 ??0LuaValue_006dd220@@QAE@PAULuaHost_006dd220@@I@Z
+0x0086ac60 ??0LuaRef_006dd220@@QAE@XZ
+0x0086b2e0 ?Set@LuaRef_006dd220@@QAEXPAUlua_State@@H@Z

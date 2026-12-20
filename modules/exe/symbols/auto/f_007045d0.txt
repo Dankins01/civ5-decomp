@@ -1,0 +1,4 @@
+0x007045d0 ?l_CallImmediate_007045d0@@YAHPAUlua_State@@@Z
+0x02895780 ?g_iContext_007045d0@@3HA
+0x02895798 ?g_akHandlers_007045d0@@3PAULuaHandlerTable_007045d0@@A
+0x006dc370 ?ReadMessage_007045d0@@YAXPAUlua_State@@PAUData_007045d0@@@Z

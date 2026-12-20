@@ -1,0 +1,2 @@
+0x0086d510 ??BBitReference_0086d510@@QBE_NXZ
+0x0086c820 ?ThrowOutOfRange@BitSet_0086d510@@QBEXXZ

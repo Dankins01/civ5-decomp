@@ -1,0 +1,6 @@
+0x007beb40 ?Describe@Message_007beb40@@QAEXPADI@Z
+0x007d3750 ?GetName@Names_007beb40@@QAEPBDH@Z
+0x02c712e4 ?g_pNames_007beb40@@3PAUNames_007beb40@@A
+0x02c63db8 ?g_iType_007beb40@@3HA
+0x009befd4 ?g_szFormat_007beb40@@3QBDB
+0x00939604 __imp__sprintf_s

@@ -1,0 +1,2 @@
+0x008875a0 ?FreeSlot@Host_008875a0@@QAEXH@Z
+0x00888cb0 ?CloseHandle_008875a0@@YAXPAX@Z

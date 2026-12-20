@@ -1,0 +1,3 @@
+0x00874ce0 ?Start@Host_00874ce0@@QAEXXZ
+0x00884340 ?Reset@Child_00874ce0@@QAEXXZ
+0x00884470 ?Start@Child_00874ce0@@QAEXH@Z

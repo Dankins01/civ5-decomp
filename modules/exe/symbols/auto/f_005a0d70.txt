@@ -1,0 +1,2 @@
+0x005a0d70 ?Handle@Host_005a0d70@@QAEXH@Z
+0x004d7190 ?Handle@Part_005a0d70@@QAEXH@Z

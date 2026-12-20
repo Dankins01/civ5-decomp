@@ -1,0 +1,3 @@
+0x004e2e20 ??0Iteration_004e2e20@@QAE@ABUCursor_004e2e20@@@Z
+0x0047a4c0 ??0Cursor_004e2e20@@QAE@XZ
+0x0047a660 ??0Cursor_004e2e20@@QAE@ABU0@@Z

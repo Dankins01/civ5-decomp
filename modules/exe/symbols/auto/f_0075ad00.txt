@@ -1,0 +1,3 @@
+0x0075ad00 ?Lua_Find_0075ad00@@YAHPAUlua_State@@@Z
+0x00669300 ?Find@Finder_0075ad00@@QAEHH@Z
+0x00b49338 ?g_pEngine_0075ad00@@3PAUEngine_0075ad00@@A

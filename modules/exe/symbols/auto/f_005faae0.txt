@@ -1,0 +1,2 @@
+0x005faae0 ?UpdateAt@Host_005faae0@@QAEXUPosition_005faae0@@H@Z
+0x005faa50 ?Update@Host_005faae0@@QAEXI@Z

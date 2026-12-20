@@ -1,0 +1,2 @@
+0x00773a50 ?Lua_SetValue_00773a50@@YAHPAUlua_State@@@Z
+0x006c7ec0 ?CreateHandle_00773a50@@YA?AUHandle_00773a50@@XZ

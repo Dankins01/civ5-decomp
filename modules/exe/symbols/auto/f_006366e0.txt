@@ -1,0 +1,1 @@
+0x006366e0 ?HasActiveEntry@Host_006366e0@@QBE_NH@Z

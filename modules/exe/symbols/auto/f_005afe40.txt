@@ -1,0 +1,3 @@
+0x005afe40 ??0Data_005afe40@@QAE@ABUFirst_005afe40@@ABUSecond_005afe40@@H@Z
+0x00404c40 ?GetFirstDivisor_005afe40@@YAHXZ
+0x00961af8 ??_7Data_005afe40@@6B@

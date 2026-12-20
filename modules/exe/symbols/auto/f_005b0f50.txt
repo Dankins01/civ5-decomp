@@ -1,0 +1,4 @@
+0x005b0f50 ??0Data_005b0f50@@QAE@ABUFirst_005b0f50@@ABUSecond_005b0f50@@H@Z
+0x00404c40 ?GetFirstDivisor_005b0f50@@YAHXZ
+0x00961b20 ??_7Data_005b0f50@@6B@
+0x005b00a0 ??0Second_005b0f50@@QAE@ABU0@@Z

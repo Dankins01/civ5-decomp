@@ -1,0 +1,2 @@
+0x006682d0 ?GetValue@Host_006682d0@@QAEHH@Z
+0x006c7f30 ?CreateHandle_006682d0@@YA?AUHandle_006682d0@@XZ

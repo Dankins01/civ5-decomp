@@ -1,0 +1,3 @@
+0x0084c200 ??0Object_0084c200@@QAE@XZ
+0x00480f80 ??0Member_0084c200@@QAE@XZ
+0x009ca5a8 ??_7Object_0084c200@@6B@

@@ -1,0 +1,5 @@
+0x005eef30 ?SetUpHandlers_005eef30@@YAXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x01893980 ?g_kContexts_005eef30@@3UContexts_005eef30@@A
+0x00965c28 ?g_szFile_005eef30@@3QBDB
+0x005f3a50 ?HandleMessage_005eef30@@YAXPAX0@Z

@@ -1,0 +1,7 @@
+0x00862d80 ??1Object_00862d80@@QAE@XZ
+0x00486430 ??1Base_00862d80@@QAE@XZ
+0x009ca620 ??_7Object_00862d80@@6BInterfaceE_00862d80@@@
+0x009cbb5c ??_7Object_00862d80@@6BInterfaceA_00862d80@@@
+0x009cbb50 ??_7Object_00862d80@@6BInterfaceB_00862d80@@@
+0x009cbb38 ??_7Object_00862d80@@6BInterfaceC_00862d80@@@
+0x009cbb24 ??_7Object_00862d80@@6BInterfaceD_00862d80@@@

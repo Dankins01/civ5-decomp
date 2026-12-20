@@ -1,0 +1,3 @@
+0x004e2e50 ?Next@Iteration_004e2e50@@QAEPAUCursor_004e2e50@@XZ
+0x0047a750 ?GetFirst@Cursor_004e2e50@@QAE_NPAU1@@Z
+0x0047a7b0 ?GetNext@Cursor_004e2e50@@QAE_NPAU1@@Z
