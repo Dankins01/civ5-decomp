@@ -1,0 +1,3 @@
+0x005afd00 ??0Data_005afd00@@QAE@ABUFirst_005afd00@@ABUSecond_005afd00@@H@Z
+0x00404c40 ?CalcSize_005afd00@@YAHXZ
+0x00961aec ??_7Data_005afd00@@6B@
