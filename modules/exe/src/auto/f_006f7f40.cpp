@@ -1,0 +1,22 @@
+#include "FrameAllocator_004c4620.h"
+
+// src: GUESS (confidence: low)
+struct FrameRecord_006f7f40
+{
+    // src: GUESS (confidence: low)
+    int m_aData[0x48];
+};
+
+// The frame allocator, with one more of its record types (0x47).
+// src: GUESS (confidence: low)
+class FrameAllocator_006f7f40 : public FrameAllocator_004c4620
+{
+public:
+    // src: GUESS (confidence: low) [0x006f7f40]
+    FrameRecord_006f7f40* PushRecord(const FrameRecord_006f7f40& kRecord);
+};
+
+FrameRecord_006f7f40* FrameAllocator_006f7f40::PushRecord(const FrameRecord_006f7f40& kRecord)
+{
+    return PushCopy(kRecord, 0x180, 0x47);
+}

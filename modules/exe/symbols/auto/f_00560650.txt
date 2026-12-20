@@ -1,0 +1,2 @@
+0x00560650 ?GetPaddedCount@Host_00560650@@QBEIXZ
+0x00a1bc6c __real@3f99999a

@@ -1,0 +1,15 @@
+0x00739ad0 ?RegisterMethods_00739ad0@@YAXPAUlua_State@@@Z
+0x0072d3d0 ?l_Add_0072d3d0@@YAHPAUlua_State@@@Z
+0x0098d3dc ?g_szAdd_0098d3dc@@3QBDB
+0x00705150 ?l_Call_00705150@@YAHPAUlua_State@@@Z
+0x0098d3e0 ?g_szCall_0098d3e0@@3QBDB
+0x00705190 ?l_CallImmediate_00705190@@YAHPAUlua_State@@@Z
+0x0098d3e8 ?g_szCallImmediate_0098d3e8@@3QBDB
+0x006e7300 ?l_UpvalueLen_006e7300@@YAHPAUlua_State@@@Z
+0x0098d3f8 ?g_szCount_0098d3f8@@3QBDB
+0x006e7960 ?l_Dispatch_00558a90@@YAHPAUlua_State@@@Z
+0x0098d400 ?g_szDispatch_0098d400@@3QBDB
+0x00718300 ?l_Remove_00718300@@YAHPAUlua_State@@@Z
+0x0098d40c ?g_szRemove_0098d40c@@3QBDB
+0x006ec0e0 ?lClearUpvalueArray_006ec0e0@@YAHPAUlua_State@@@Z
+0x0098d414 ?g_szRemoveAll_0098d414@@3QBDB
