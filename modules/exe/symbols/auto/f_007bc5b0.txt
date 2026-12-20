@@ -1,0 +1,2 @@
+0x007bc5b0 ?SetSource@Host_007bc5b0@@QAEXPAX@Z
+0x007ba960 ?SetSource@View_007bc5b0@@QAEXPAX@Z

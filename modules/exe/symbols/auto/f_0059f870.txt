@@ -1,0 +1,2 @@
+0x0059f870 ?Start@Window_0059f870@@QAEXXZ
+0x00833510 ?Reset@Buffer_0059f870@@QAEXXZ

@@ -1,0 +1,3 @@
+0x0075b360 ?Lua_Has_0075b360@@YAHPAUlua_State@@@Z
+0x004b8320 ?Has@List_0075b360@@QAE_NPBD@Z
+0x00b49338 ?g_pEngine_0075b360@@3PAUEngine_0075b360@@A
