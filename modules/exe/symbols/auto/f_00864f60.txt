@@ -1,0 +1,5 @@
+0x00864f60 ?Construct_00864f60@@YGPAVObject_00864f60@@PAX@Z
+0x0048d2d0 ??0Base_00864f60@@QAE@XZ
+0x009cc824 ??_7Object_00864f60@@6BInterfaceA_00864f60@@@
+0x009cc738 ??_7Object_00864f60@@6BInterfaceB_00864f60@@@
+0x009cc814 ??_7Object_00864f60@@6BInterfaceC_00864f60@@@

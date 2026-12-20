@@ -1,0 +1,2 @@
+0x004fd3a0 ?GetValue@Host_004fd3a0@@QAEHH@Z
+0x004fcd40 ?Split@Host_004fd3a0@@QAE_NHPAI0@Z

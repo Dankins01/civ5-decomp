@@ -1,0 +1,3 @@
+0x007dbc90 ?Write@Host_007dbc90@@QAEXAAUStream_007dbc90@@@Z
+0x00478f20 ?Write@Stream_007dbc90@@QAEXPBH@Z
+0x00478b90 ?WriteEntry@Stream_007dbc90@@QAEXPBX@Z
