@@ -1,0 +1,2 @@
+0x00885c40 ?TakeFinishedSlot@Host_00885c40@@QAEHXZ
+0x00888c80 ?GetState_00885c40@@YAHPAX@Z

@@ -1,0 +1,2 @@
+0x00773960 ?Lua_Enable_00773960@@YAHPAUlua_State@@@Z
+0x006c7ec0 ?CreateHandle_00773960@@YA?AUHandle_00773960@@XZ

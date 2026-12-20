@@ -1,0 +1,2 @@
+0x006673e0 ?Notify@Host_006673e0@@QAEXXZ
+0x006c7f30 ?CreateHandle_006673e0@@YA?AUHandle_006673e0@@XZ

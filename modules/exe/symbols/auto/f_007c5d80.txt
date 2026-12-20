@@ -1,0 +1,4 @@
+0x007c5d80 ??1Event_007c5d80@@UAE@XZ
+0x006c7ea0 ?MakeHandle_007c5d80@@YA?AUHandle_007c5d80@@XZ
+0x009c0870 ??_7Event_007c5d80@@6B@
+0x00a175dc ??_7Base_007c5d80@@6B@

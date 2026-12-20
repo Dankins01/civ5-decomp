@@ -1,0 +1,2 @@
+0x00797a80 ?_Ufill@?$vector@UElement_00797a80@@V?$allocator@UElement_00797a80@@@std@@@std@@IAEPAUElement_00797a80@@PAU3@IABU3@@Z
+0x007977e0 ??$_Uninit_fill_n@PAUElement_00797a80@@IU1@V?$allocator@UElement_00797a80@@@std@@@std@@YAXPAUElement_00797a80@@IABU1@AAV?$allocator@UElement_00797a80@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

@@ -1,0 +1,4 @@
+0x007c8a20 ??1Event_007c8a20@@UAE@XZ
+0x006c7f30 ?CreateHandle_007c8a20@@YA?AUHandle_007c8a20@@XZ
+0x009c08d4 ??_7Event_007c8a20@@6B@
+0x00a175dc ??_7Base_007c8a20@@6B@
