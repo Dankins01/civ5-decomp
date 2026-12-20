@@ -1,0 +1,7 @@
+0x007e5cf0 ??0Shader_007e5cf0@@QAE@XZ
+0x0082caf0 ?Create@Device_007e5cf0@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e5cf0@@3PAVDevice_007e5cf0@@A
+0x02c713ac ?g_pConstants0_007e5cf0@@3PBUResource_007e5cf0@@B
+0x00823150 ?FindState@Device_007e5cf0@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e5cf0@@3QBUResource_007e5cf0@@B
+0x009c37d4 ??_C@_0BB@BCLMBADP@UIShader_Skinned?$AA@

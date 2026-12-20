@@ -1,0 +1,4 @@
+0x004be220 ?Reset@Object_004be220@@QAEPAURecord_004be220@@HH@Z
+0x004ba530 ?AllocRecord_004be220@@YAPAXXZ
+0x004bd4b0 ?Flush@Object_004be220@@QAEXH@Z
+0x004bb630 ?Stop@Object_004be220@@QAEXH@Z

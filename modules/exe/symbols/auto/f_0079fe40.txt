@@ -1,0 +1,4 @@
+0x0079fe40 ?Send@Host_0079fe40@@QAEXPBDABH@Z
+0x004220a0 ??0PacketWriter_0079fe40@@QAE@PAUBuffer_0079fe40@@G@Z
+0x00420b70 ?WriteString@PacketWriter_0079fe40@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_0079fe40@@QAEXXZ

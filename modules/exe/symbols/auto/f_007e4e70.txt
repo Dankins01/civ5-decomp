@@ -1,0 +1,6 @@
+0x007e4e70 ??0Shader_007e4e70@@QAE@XZ
+0x0082caf0 ?Create@Device_007e4e70@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e4e70@@3PAVDevice_007e4e70@@A
+0x00823150 ?FindState@Device_007e4e70@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e4e70@@3QBUResource_007e4e70@@B
+0x009c3690 ??_C@_0BH@MDKJFMBB@LeaderDecompressShader?$AA@

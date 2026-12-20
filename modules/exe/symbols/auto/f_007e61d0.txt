@@ -1,0 +1,7 @@
+0x007e61d0 ??0Shader_007e61d0@@QAE@XZ
+0x0082caf0 ?Create@Device_007e61d0@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e61d0@@3PAVDevice_007e61d0@@A
+0x02c713a8 ?g_pConstants0_007e61d0@@3PBUResource_007e61d0@@B
+0x00823150 ?FindState@Device_007e61d0@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e61d0@@3QBUResource_007e61d0@@B
+0x009c3844 ??_C@_0BG@HIABGOMA@UnitShader_Alpha_CODE?$AA@
