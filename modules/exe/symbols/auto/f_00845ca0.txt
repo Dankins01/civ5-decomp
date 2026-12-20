@@ -1,0 +1,2 @@
+0x00845ca0 ?Query_00845ca0@@YAPAXPAVObject_00845ca0@@@Z
+0x00486270 ?GetContext_00845ca0@@YAPAUContext_00845ca0@@XZ

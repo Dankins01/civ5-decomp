@@ -1,0 +1,2 @@
+0x004a4d50 ?Write_004a4d50@@YAAAUStream_004a4d50@@AAU1@ABD@Z
+0x00478bb0 ?Write@Stream_004a4d50@@QAEXPBD@Z

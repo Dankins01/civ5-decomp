@@ -1,0 +1,2 @@
+0x007b96f0 ?GetState@Host_007b96f0@@QBEHXZ
+0x006a32b0 ?GetValue@Selection_007b96f0@@QBEHXZ

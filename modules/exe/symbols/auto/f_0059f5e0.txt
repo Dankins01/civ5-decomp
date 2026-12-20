@@ -1,0 +1,2 @@
+0x0059f5e0 ?Update@Host_0059f5e0@@QAEXXZ
+0x0085b020 ?DoNothing@Member_0059f5e0@@QAEXXZ

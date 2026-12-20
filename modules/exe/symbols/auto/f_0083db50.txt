@@ -1,0 +1,2 @@
+0x0083db50 ?IsShared@Host_0083db50@@QAE_NXZ
+0x00859cd0 ?IsBusy@Host_0083db50@@QAE_NXZ

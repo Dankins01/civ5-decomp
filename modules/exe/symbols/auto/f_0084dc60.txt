@@ -1,0 +1,2 @@
+0x0084dc60 ?SetEntry@Host_0084dc60@@QAEXIHH@Z
+0x00859f20 ?Set@Entry_0084dc60@@QAEXHH@Z

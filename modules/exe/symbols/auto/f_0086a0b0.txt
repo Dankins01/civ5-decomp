@@ -1,0 +1,2 @@
+0x0086a0b0 ??1ScopedPair_0086a0b0@@QAE@XZ
+0x00776b30 ?GetCurrent_0086a0b0@@YAPAUPair_0086a0b0@@XZ

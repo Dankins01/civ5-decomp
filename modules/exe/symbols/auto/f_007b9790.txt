@@ -1,0 +1,2 @@
+0x007b9790 ?GetCount@Host_007b9790@@QBEHXZ
+0x006a32b0 ?GetValue@Selection_007b9790@@QBEHXZ
