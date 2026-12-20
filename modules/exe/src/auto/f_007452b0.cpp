@@ -1,0 +1,76 @@
+// Lua binding: builds a type-0x38 message from two shorts read from the Lua arguments and pushes it
+// on the current net queue (which takes the queue's lock), then releases the lock.
+
+#include "FCriticalSection.h"
+#include "LuaApi.h"
+
+// src: GUESS (confidence: low) [0x00490310]
+struct CopyStruct_00490310;
+
+// The record the queue's push copies (16 bytes); only named here.
+// src: GUESS (confidence: low)
+struct MessageRecord_006cfa30;
+
+// src: GUESS (confidence: low)
+struct ShortPair_006db2b0
+{
+    // src: GUESS (confidence: low)
+    short a;
+    // src: GUESS (confidence: low)
+    short b;
+};
+
+// src: GUESS (confidence: low) [0x006db2b0]
+void ReadShortPair_006db2b0(lua_State* L, ShortPair_006db2b0* out);
+
+// src: GUESS (confidence: low)
+class MessageQueue_005d9d50
+{
+public:
+    // src: GUESS (confidence: low) [0x006cfa30]
+    MessageRecord_006cfa30* PushMessage38_006cfa30(const MessageRecord_006cfa30& kRecord,
+        const CopyStruct_00490310* pBody);
+    // src: GUESS (confidence: low)
+    char m_pad[0x34];
+};
+
+// src: GUESS (confidence: low) [0x02896388]
+struct NetQueueSlot_007d28b0
+{
+    // src: GUESS (confidence: low)
+    MessageQueue_005d9d50 m_queue;
+    // src: GUESS (confidence: low)
+    FCriticalSection m_lock;
+};
+
+// src: GUESS (confidence: low) [0x02895780]
+extern int g_Idx_00583620;
+// src: GUESS (confidence: low) [0x02896388]
+extern NetQueueSlot_007d28b0 g_netQueues_02896388[];
+
+// The message this binding builds: the serial slot and the two shorts. It is 8 bytes, but the
+// queue's push copies a whole 16-byte record from it.
+// src: GUESS (confidence: low)
+struct LuaPushArgs_007452b0
+{
+    // src: GUESS (confidence: low)
+    long m_serial;
+    // src: GUESS (confidence: low)
+    ShortPair_006db2b0 m_kPair;
+};
+
+// src: GUESS (confidence: low) [0x007452b0]
+int l_Call_007452b0(lua_State* L)
+{
+    LuaPushArgs_007452b0 kArgs;
+    kArgs.m_serial = 0;
+    kArgs.m_kPair.a = 0;
+    kArgs.m_kPair.b = 0;
+    ReadShortPair_006db2b0(L, &kArgs.m_kPair);
+    // The original passes this 8-byte local where a 16-byte record is read, so the
+    // push copies 8 bytes from past its end (the game does this too); the cast keeps that.
+    g_netQueues_02896388[g_Idx_00583620].m_queue.PushMessage38_006cfa30(
+        reinterpret_cast<const MessageRecord_006cfa30&>(kArgs), 0);
+    g_netQueues_02896388[g_Idx_00583620].m_lock.Leave();
+    return 0;
+}

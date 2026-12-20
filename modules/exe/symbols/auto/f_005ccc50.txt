@@ -1,0 +1,2 @@
+0x005ccc50 ??0Owner_005ccc50@@QAE@XZ
+0x004c05a0 ??0TripleTable_004c05a0@@QAE@XZ

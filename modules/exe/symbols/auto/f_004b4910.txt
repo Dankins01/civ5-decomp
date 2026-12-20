@@ -1,0 +1,7 @@
+0x004b4910 ?SetTerrainDetailLevel_004b4910@@YAXH@Z
+0x0046b580 ?SetSection@IniFile_0046b580@@QAEXPBD@Z
+0x0046bd50 ?SetInt@IniFile_0046b580@@QAEXPBDABH0@Z
+0x00b4f598 ?g_kUserConfig_00b4f598@@3VUserConfig_007d35d0@@A
+0x00b4f4e0 ?g_staged_00b4f4e0@@3HA
+0x0094a4bc ??_C@_0BH@JPEPALHJ@GraphicsDetailSettings?$AA@
+0x0094a50c ??_C@_0BD@JBFHMOFO@TerrainDetailLevel?$AA@

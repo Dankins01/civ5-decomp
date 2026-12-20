@@ -1,0 +1,7 @@
+0x005084e0 ?AllocAligned@TerrainPieceAllocator_005084e0@@SAPAXIIII@Z
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x004769c0 _GetTempHeap
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a1a2f8 ?g_szFile_00a1a2f8@@3QBDB
+0x00954f98 ?g_szFile_00954f98@@3QBDB
+0x00b9bb88 ?g_bUseTempHeap_00b9bb88@@3HA

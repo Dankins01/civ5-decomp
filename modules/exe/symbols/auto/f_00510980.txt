@@ -1,0 +1,2 @@
+0x00510980 ?Alloc@?$FFastAllocator@UElem_0050d360@@$00$0CL@$0BAK@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0050d360@@$00@@@@QAEIABUElem_0050d360@@@Z
+0x0050d360 ?GrowSize@?$FFastVector@UElem_0050d360@@$00$0CL@$0BAK@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0050d360@@$00@@@@QAEXI@Z

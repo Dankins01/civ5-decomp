@@ -1,0 +1,2 @@
+0x004e4810 ?FindRecordRun@Table_004e3b80@@QAE_NHHPAI0@Z
+0x004e3b80 ?GetValues@Table_004e3b80@@QBEXIAAH0@Z

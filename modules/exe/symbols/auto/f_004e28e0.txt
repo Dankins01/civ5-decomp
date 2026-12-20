@@ -1,0 +1,2 @@
+0x004e28e0 ??1Owner_004e28e0@@QAE@XZ
+0x0047a500 ?Destroy@Unk_00b8971c@@QAEXXZ

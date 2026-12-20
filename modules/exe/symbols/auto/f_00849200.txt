@@ -1,0 +1,4 @@
+0x00849200 ?InstallHandlers_00849200@@YAXXZ
+0x0091f250 ?SetTwoGlobals_009bbe70@@YAXHH@Z
+0x00848d70 ?Handler_00848d70@@YAXXZ
+0x00848da0 ?Handler_00848da0@@YAXXZ

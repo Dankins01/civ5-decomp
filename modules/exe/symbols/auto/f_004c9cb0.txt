@@ -1,0 +1,6 @@
+0x004c9cb0 ?PostNetSession_004c9cb0@@YAXH@Z
+0x005d10c0 ?Post@NetSession_005d10c0@@QAEXH@Z
+0x02894a00 ?g_handler_02894a00@@3HA
+0x02894a18 ?g_luaHandlers_02894a18@@3PAULuaHandlerTable_02894a18@@A
+0x00b4a3d0 ?s_lock@?1??GetNetSessionLock_00b4a3d0@@YAAAUSpinLock_00b4a410@@XZ@4U2@A
+0x00b4a3e0 ??_B?1??GetNetSessionLock_00b4a3d0@@YAAAUSpinLock_00b4a410@@XZ@51

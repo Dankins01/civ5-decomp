@@ -1,0 +1,3 @@
+0x0079a5d0 ?GetHostRecord_0079a5d0@@YA?AURecord_004d6980@@XZ
+0x004d6980 ??0Record_004d6980@@QAE@ABU0@@Z
+0x02c635d0 ?g_host_02c635d0@@3VHost_007062d0@@A

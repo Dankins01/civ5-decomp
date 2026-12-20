@@ -1,0 +1,6 @@
+0x00745130 ?l_Call_00745130@@YAHPAUlua_State@@@Z
+0x006cff10 ?PushMessage2e_006cff10@MessageQueue_005d9d50@@QAEPAUMessageRecord_006cff10@@ABU2@PBUCopyStruct_00490310@@@Z
+0x006da8d0 ?ReadLuaShortPair_006da8d0@@YAXPAUlua_State@@PAUUnkShortPair_006da8d0@@@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_Idx_00583620@@3HA
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A

@@ -1,0 +1,2 @@
+0x0086d2d0 ?AddUse@EntryTable_0086ceb0@@QAEXPBUHandleOwner_0086d2d0@@_N@Z
+0x0086ceb0 ?GetEntry@EntryTable_0086ceb0@@QBEPBUEntry_0086ceb0@@I_N@Z

@@ -1,0 +1,2 @@
+0x007c2da0 ??$for_each@V?$_Const_iterator@$0A@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@U?$SerializeFromSequenceContainer@$$CBU_GUID@@$$CBV?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@@@@std@@YA?AU?$SerializeFromSequenceContainer@$$CBU_GUID@@$$CBV?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@@@V?$_Const_iterator@$0A@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@0@0U1@@Z
+0x0047dca0 ??6@YAAAVFDataStream@@AAV0@ABU_GUID@@@Z

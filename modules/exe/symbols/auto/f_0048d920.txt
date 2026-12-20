@@ -1,0 +1,2 @@
+0x0048d920 ?Query@Host_0048d920@@UAEPAXABU?$StaticRef_00b897ec@VRegistered_0048cb60@@@@@Z
+0x0048cb60 ?GetInstance_0048cb60@@YAPAU?$StaticRef_00b897ec@VRegistered_0048cb60@@@@XZ

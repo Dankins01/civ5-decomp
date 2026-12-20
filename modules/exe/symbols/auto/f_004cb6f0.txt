@@ -1,0 +1,4 @@
+0x004cb6f0 ?QueueMessage_004cb6f0@@YAPAUMessageBody0f_004cabf0@@XZ
+0x004cabf0 ?PushMessage0f@MessageQueue_005d9d50@@QAEPAUMessageBody0f_004cabf0@@XZ
+0x02894a00 ?g_handler_02894a00@@3HA
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A

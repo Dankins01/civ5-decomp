@@ -1,0 +1,7 @@
+0x005fdb90 ?Alloc@?$FFastAllocator@UElem_005fb110@@$0A@$0DH@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005fb110@@$0A@@@@@QAEIABUElem_005fb110@@@Z
+0x005fb110 ?GrowSize@?$FFastVector@UElem_005fb110@@$0A@$0DH@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005fb110@@$0A@@@@@QAEXI@Z
+0x005fa520 ??0Elem_005fb110@@QAE@ABU0@@Z
+0x00456380 ??0Handle_0051be00@@QAE@ABU0@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB

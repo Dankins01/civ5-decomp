@@ -1,0 +1,2 @@
+0x007b7060 ?CheckCrtError_007b7060@@YAHH@Z
+0x007b7030 ?RaiseHResult_007b7030@@YAXJ@Z

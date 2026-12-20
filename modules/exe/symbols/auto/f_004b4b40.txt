@@ -1,0 +1,7 @@
+0x004b4b40 ?SetNumberContinents_004b4b40@@YAXH@Z
+0x0046b580 ?SetSection@IniFile_0046b580@@QAEXPBD@Z
+0x0046bd50 ?SetInt@IniFile_0046b580@@QAEXPBDABH0@Z
+0x00b4f598 ?g_kUserConfig_00b4f598@@3VUserConfig_007d35d0@@A
+0x00c1650c ?g_pending_00c1650c@@3HA
+0x00b4f4b8 ?g_staged_00b4f4b8@@3HA
+0x0094a570 ??_C@_0BB@KFIPOHIF@NumberContinents?$AA@

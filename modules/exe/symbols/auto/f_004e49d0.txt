@@ -1,0 +1,5 @@
+0x004e49d0 ?Init@Owner_004e49d0@@QAEXHPAVRenderer_008eb570@@H@Z
+0x004e3940 ?GrowSize@?$FStaticVector@UElem_004e3940@@$0EA@$00$0BF@$0A@@@QAEXI@Z
+0x008511d0 ?Attach@Host_008eb570@@QAEXPAVRenderer_008eb570@@H@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00889ce8 _memcpy

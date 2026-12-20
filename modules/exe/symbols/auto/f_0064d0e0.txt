@@ -1,0 +1,7 @@
+0x0064d0e0 ?GetType_FGrannyContextTrigger@@YAAAUTypeHandle_0064d0e0@@XZ
+0x00480f10 ??0TypeLink_0064d0e0@@QAE@XZ
+0x00486fe0 ??0TypeHandle_0064d0e0@@QAE@PAUTypeInfo_0064d0e0@@@Z
+0x02bf5824 ?s_info@?1??GetType_FGrannyContextTrigger@@YAAAUTypeHandle_0064d0e0@@XZ@4UTypeInfo_0064d0e0@@A
+0x02bf5820 ?s_handle@?1??GetType_FGrannyContextTrigger@@YAAAUTypeHandle_0064d0e0@@XZ@4U2@A
+0x02bf5838 ?$S1@?1??GetType_FGrannyContextTrigger@@YAAAUTypeHandle_0064d0e0@@XZ@4IA
+0x0096b158 ??_C@_0BG@OFGFDMCC@FGrannyContextTrigger?$AA@
