@@ -3,7 +3,7 @@
 // src: GUESS (confidence: low)
 struct Shared_0083e4f0
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iRefs;
 };
@@ -16,7 +16,7 @@ public:
     Base_0083e4f0();
     virtual ~Base_0083e4f0();
 
-    int m_i04;
+    int m_i04;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

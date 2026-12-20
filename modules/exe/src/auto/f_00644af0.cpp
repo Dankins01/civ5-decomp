@@ -5,7 +5,7 @@
 // src: GUESS (confidence: low)
 struct Element_00644af0
 {
-    int m_aiData[4];
+    int m_aiData[4];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low)
     Element_00644af0(const Element_00644af0& rhs);

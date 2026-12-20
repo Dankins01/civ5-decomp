@@ -10,13 +10,13 @@ struct Node_00656150
     unsigned int m_uiPrev;              // +0x00
     // src: GUESS (confidence: medium)
     unsigned int m_uiNext;              // +0x04
-    char m_pad08[0xfc - 8];
+    char m_pad08[0xfc - 8];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Pool_00656150
 {
-    char m_pad00[8];
+    char m_pad00[8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Node_00656150* m_pNodes;            // +0x08
 };

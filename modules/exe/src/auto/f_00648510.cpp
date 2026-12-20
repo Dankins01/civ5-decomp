@@ -13,22 +13,22 @@ struct PackedId_00648510
 // src: GUESS (confidence: low)
 struct Entry_00648510
 {
-    char m_pad00[0x8c];
+    char m_pad00[0x8c];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iIndex;                       // +0x8c
-    char m_pad90[0x158 - 0x90];
+    char m_pad90[0x158 - 0x90];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Slot_00648510
 {
-    char m_pad0000[0x54];
+    char m_pad0000[0x54];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Entry_00648510 m_akEntries[32];     // +0x54
-    char m_pad2b54[0x2cac - 0x2b54];
+    char m_pad2b54[0x2cac - 0x2b54];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iNumObjects;                  // +0x2cac
-    char m_pad2cb0[0x2d38 - 0x2cb0];
+    char m_pad2cb0[0x2d38 - 0x2cb0];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iSlotIndex;                   // +0x2d38
 };

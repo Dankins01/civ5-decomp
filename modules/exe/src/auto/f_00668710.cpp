@@ -3,7 +3,7 @@
 class Item_00668710
 {
 public:
-    virtual void __stdcall v0();
+    virtual void __stdcall v0();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void __stdcall Release();
 };
@@ -12,9 +12,9 @@ public:
 class Source_00668710
 {
 public:
-    virtual void __stdcall v0();
+    virtual void __stdcall v0();  // src: GUESS (confidence: low)
     virtual void __stdcall v1();
-    virtual void __stdcall v2();
+    virtual void __stdcall v2();  // src: GUESS (confidence: low)
     virtual void __stdcall v3();
     // src: GUESS (confidence: low)
     virtual Item_00668710* __stdcall GetItem();

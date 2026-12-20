@@ -16,9 +16,9 @@ public:
     // src: GUESS (confidence: low) [0x0048d2d0]
     Base_00865470();
 
-    int m_i0c;
+    int m_i0c;  // src: GUESS (confidence: low)
     float m_f10;
-    int m_i14;
+    int m_i14;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
@@ -30,12 +30,12 @@ public:
     virtual void b0();
     virtual void c0();
 
-    int m_i18;
+    int m_i18;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     float m_fValue;
     // src: GUESS (confidence: low)
     bool m_bFlag;
-    char m_pad21[0xf];
+    char m_pad21[0xf];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

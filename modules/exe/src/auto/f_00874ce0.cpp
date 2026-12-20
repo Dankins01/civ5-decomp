@@ -12,25 +12,25 @@ struct Child_00874ce0
 class Host_00874ce0
 {
 public:
-    virtual void v0();
+    virtual void v0();  // src: GUESS (confidence: low)
     virtual void v1();
-    virtual void v2();
+    virtual void v2();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void Restart();
-    virtual void v4();
+    virtual void v4();  // src: GUESS (confidence: low)
     virtual void v5();
     // src: GUESS (confidence: low)
     virtual bool IsActive();
 
     // src: GUESS (confidence: low)
     int m_iState;
-    char m_pad08[0x10];
+    char m_pad08[0x10];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned char m_ucFlags;
-    char m_pad19[0xf];
+    char m_pad19[0xf];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     bool m_bEnabled;
-    char m_pad29[0x23];
+    char m_pad29[0x23];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Child_00874ce0* m_pChild;
 

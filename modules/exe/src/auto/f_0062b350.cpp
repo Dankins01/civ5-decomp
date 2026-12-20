@@ -1,5 +1,5 @@
 // Passes a member to a method of a global object.
-struct Member_0062b350;
+struct Member_0062b350;  // src: GUESS (confidence: low)
 
 // src: GUESS (confidence: low)
 struct Object_0062b350
@@ -14,7 +14,7 @@ extern Object_0062b350 g_kObject_0062b350;
 // src: GUESS (confidence: low)
 struct Host_0062b350
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iMember;
 

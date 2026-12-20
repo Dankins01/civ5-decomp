@@ -11,7 +11,7 @@ void SetCallbackB_00885fb0(void* pCallback);
 // src: GUESS (confidence: low)
 struct System_00885fb0
 {
-    char m_pad00[0x38];
+    char m_pad00[0x38];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     void* m_pHandle;
 
@@ -27,7 +27,7 @@ bool System_00885fb0::Shutdown()
     if (m_pHandle)
     {
         Close_00885fb0(m_pHandle);
-        m_pHandle = 0;
+        m_pHandle = 0;  // src: GUESS (confidence: low)
     }
     Stop_00885fb0();
     SetCallbackA_00885fb0(0);

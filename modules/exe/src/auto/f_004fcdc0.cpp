@@ -12,7 +12,7 @@ struct Entry_004fcdc0
 // src: GUESS (confidence: low)
 struct Host_004fcdc0
 {
-    char m_pad000[0x120];
+    char m_pad000[0x120];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Entry_004fcdc0* m_pEntries;         // +0x120
     // src: GUESS (confidence: low)

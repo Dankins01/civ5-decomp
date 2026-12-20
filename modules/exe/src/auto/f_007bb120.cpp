@@ -3,39 +3,39 @@
 class Object_007bb120
 {
 public:
-    virtual void v00();
+    virtual void v00();  // src: GUESS (confidence: low)
     virtual void v01();
-    virtual void v02();
+    virtual void v02();  // src: GUESS (confidence: low)
     virtual void v03();
-    virtual void v04();
+    virtual void v04();  // src: GUESS (confidence: low)
     virtual void v05();
-    virtual void v06();
+    virtual void v06();  // src: GUESS (confidence: low)
     virtual void v07();
-    virtual void v08();
+    virtual void v08();  // src: GUESS (confidence: low)
     virtual void v09();
-    virtual void v0a();
+    virtual void v0a();  // src: GUESS (confidence: low)
     virtual void v0b();
-    virtual void v0c();
+    virtual void v0c();  // src: GUESS (confidence: low)
     virtual void v0d();
-    virtual void v0e();
+    virtual void v0e();  // src: GUESS (confidence: low)
     virtual void v0f();
-    virtual void v10();
+    virtual void v10();  // src: GUESS (confidence: low)
     virtual void v11();
-    virtual void v12();
+    virtual void v12();  // src: GUESS (confidence: low)
     virtual void v13();
-    virtual void v14();
+    virtual void v14();  // src: GUESS (confidence: low)
     virtual void v15();
-    virtual void v16();
+    virtual void v16();  // src: GUESS (confidence: low)
     virtual void v17();
-    virtual void v18();
+    virtual void v18();  // src: GUESS (confidence: low)
     virtual void v19();
-    virtual void v1a();
+    virtual void v1a();  // src: GUESS (confidence: low)
     virtual void v1b();
-    virtual void v1c();
+    virtual void v1c();  // src: GUESS (confidence: low)
     virtual void v1d();
-    virtual void v1e();
+    virtual void v1e();  // src: GUESS (confidence: low)
     virtual void v1f();
-    virtual void v20();
+    virtual void v20();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void Accept(int iValue);
     // src: GUESS (confidence: low) [0x007bc060]
@@ -45,10 +45,10 @@ public:
 // src: GUESS (confidence: low)
 struct Host_007bb120
 {
-    char m_pad00[8];
+    char m_pad00[8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Object_007bb120* m_pSecond;
-    int m_i0c;
+    int m_i0c;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Object_007bb120* m_pFirst;
 

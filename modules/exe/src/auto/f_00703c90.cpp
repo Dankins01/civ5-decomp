@@ -11,7 +11,7 @@ struct Message_00703c90
 // src: GUESS (confidence: low)
 struct Ring_00703c90
 {
-    char m_acData[0x800180];
+    char m_acData[0x800180];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x006f69e0]
     void* Push(const Message_00703c90& kMessage);

@@ -2,17 +2,17 @@
 // src: GUESS (confidence: low)
 struct Entry_00824010
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     int m_i04;
     // src: GUESS (confidence: low)
     void* m_pResult;
-    int m_i0c;
+    int m_i0c;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Source_00824010
 {
-    int m_aiData[5];
+    int m_aiData[5];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x00823c40]
     void* Build(Entry_00824010* pEntry);

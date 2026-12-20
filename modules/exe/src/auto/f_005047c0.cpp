@@ -6,7 +6,7 @@ struct Part_005047c0
     // src: GUESS (confidence: low) [0x0084b2d0]
     Part_005047c0(int iA, int iB, int iC);
 
-    int m_aiData[3];
+    int m_aiData[3];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
@@ -23,18 +23,18 @@ struct Point_005047c0
 // src: GUESS (confidence: low)
 struct Object_005047c0
 {
-    char m_pad000[0x204];
+    char m_pad000[0x204];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Point_005047c0 m_kPos;
     // src: GUESS (confidence: low)
     int m_i20c;
     // src: GUESS (confidence: low)
     int m_i210;
-    int m_i214;
+    int m_i214;  // src: GUESS (confidence: low)
     int m_i218;
     // src: GUESS (confidence: low)
     float m_fScale;
-    int m_i220;
+    int m_i220;  // src: GUESS (confidence: low)
     int m_i224;
     // src: GUESS (confidence: low)
     Part_005047c0 m_kPart;

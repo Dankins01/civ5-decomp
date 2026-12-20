@@ -2,7 +2,7 @@
 // src: GUESS (confidence: low)
 struct CriticalSection_008744e0
 {
-    int m_aiData[6];
+    int m_aiData[6];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x0045e110]
     void Enter();
@@ -13,7 +13,7 @@ struct CriticalSection_008744e0
 // src: GUESS (confidence: low)
 struct Sound_008744e0
 {
-    char m_pad00[0x18];
+    char m_pad00[0x18];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned char m_ucFlags;
 
@@ -24,13 +24,13 @@ struct Sound_008744e0
 // src: GUESS (confidence: low)
 struct Host_008744e0
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Sound_008744e0* m_pSound;
-    int m_i08;
+    int m_i08;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iId;
-    int m_i10;
+    int m_i10;  // src: GUESS (confidence: low)
     int m_i14;
     // src: GUESS (confidence: low)
     CriticalSection_008744e0 m_kLock;

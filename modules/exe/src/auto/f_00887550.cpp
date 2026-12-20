@@ -6,9 +6,9 @@ void CloseHandle_00887550(void* pHandle);
 class Buffer_00887550
 {
 public:
-    virtual void v0();
+    virtual void v0();  // src: GUESS (confidence: low)
     virtual void v1();
-    virtual void v2();
+    virtual void v2();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void Reset();
 
@@ -31,7 +31,7 @@ struct Slot_00887550
     // src: GUESS (confidence: low)
     void Free()
     {
-        m_pHandle = 0;
+        m_pHandle = 0;  // src: GUESS (confidence: low)
         m_bFree = true;
         m_kBuffer.Reset();
         m_b248 = false;
@@ -41,10 +41,10 @@ struct Slot_00887550
 // src: GUESS (confidence: low)
 struct Host_00887550
 {
-    char m_pad00[0x8];
+    char m_pad00[0x8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iNumSlots;
-    char m_pad0c[0x50];
+    char m_pad0c[0x50];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Slot_00887550* m_pSlots;
 

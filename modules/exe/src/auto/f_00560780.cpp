@@ -3,7 +3,7 @@
 // src: GUESS (confidence: low)
 struct Record_00560780
 {
-    char m_pad000[0x2b4];
+    char m_pad000[0x2b4];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iFormat;
 };
@@ -23,16 +23,16 @@ int GetNumBits_00560780(int iFormat);
 // src: GUESS (confidence: low)
 struct Entry_00560780
 {
-    char m_pad00[0x40];
+    char m_pad00[0x40];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned int m_uiRecord;
-    char m_pad44[0xc];
+    char m_pad44[0xc];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Host_00560780
 {
-    char m_pad00000[0x40c2c];
+    char m_pad00000[0x40c2c];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Entry_00560780* m_pEntries;
     // src: GUESS (confidence: low)

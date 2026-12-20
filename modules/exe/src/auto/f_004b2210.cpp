@@ -6,7 +6,7 @@
 // src: GUESS (confidence: low)
 struct Element_004b2210
 {
-    int m_aiData[35];
+    int m_aiData[35];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     std::string m_kText;
 };

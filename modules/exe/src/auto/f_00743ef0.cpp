@@ -5,13 +5,13 @@
 // src: GUESS (confidence: low)
 struct Message_00743ef0
 {
-    char m_cEmpty;
+    char m_cEmpty;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Ring_00743ef0
 {
-    char m_acData[0x28];
+    char m_acData[0x28];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x00722fb0]
     void* Push(const Message_00743ef0& kMessage);

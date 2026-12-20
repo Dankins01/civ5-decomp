@@ -20,7 +20,7 @@ public:
     // src: GUESS (confidence: low) [0x007995d0]
     virtual ~Stream_007995d0();
 
-    char m_pad04[0x84];
+    char m_pad04[0x84];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     char m_acStream[0x38];
     // src: GUESS (confidence: low)

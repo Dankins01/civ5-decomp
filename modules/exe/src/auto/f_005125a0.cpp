@@ -7,7 +7,7 @@ struct Slot_005125a0
     unsigned int m_bUsed : 1;           // +0x00, low bit
     // src: GUESS (confidence: medium)
     unsigned int m_uiNextFree : 31;     // +0x00
-    char m_pad04[0x18 - 4];
+    char m_pad04[0x18 - 4];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: medium)
     bool IsUsed() const { return m_bUsed; }

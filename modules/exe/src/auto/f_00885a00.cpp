@@ -8,10 +8,10 @@ public:
     Base_00885a00();
     virtual ~Base_00885a00();
 
-    int m_aiData04[6];
+    int m_aiData04[6];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_i1c;
-    int m_aiData20[20];
+    int m_aiData20[20];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
@@ -29,5 +29,5 @@ public:
 Object_00885a00::Object_00885a00()
     : m_fVolume(1.0f)
 {
-    m_i1c = 0;
+    m_i1c = 0;  // src: GUESS (confidence: low)
 }

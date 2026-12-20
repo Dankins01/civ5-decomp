@@ -7,7 +7,7 @@ unsigned short GetHeight_00561e30(const char* szText);
 // src: GUESS (confidence: low)
 struct Entry_00561e30
 {
-    char m_pad00[8];
+    char m_pad00[8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned short m_usHeight;
     // src: GUESS (confidence: low)
@@ -19,7 +19,7 @@ struct Entry_00561e30
 // src: GUESS (confidence: low)
 struct Host_00561e30
 {
-    char m_pad0000[0x13cc];
+    char m_pad0000[0x13cc];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned int m_uiMaxHeight;
 

@@ -3,20 +3,20 @@
 class Object_00667430
 {
 public:
-    virtual void __stdcall v00();
+    virtual void __stdcall v00();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void __stdcall Release();
-    virtual void __stdcall v02();
+    virtual void __stdcall v02();  // src: GUESS (confidence: low)
     virtual void __stdcall v03();
-    virtual void __stdcall v04();
+    virtual void __stdcall v04();  // src: GUESS (confidence: low)
     virtual void __stdcall v05();
-    virtual void __stdcall v06();
+    virtual void __stdcall v06();  // src: GUESS (confidence: low)
     virtual void __stdcall v07();
-    virtual void __stdcall v08();
+    virtual void __stdcall v08();  // src: GUESS (confidence: low)
     virtual void __stdcall v09();
-    virtual void __stdcall v0a();
+    virtual void __stdcall v0a();  // src: GUESS (confidence: low)
     virtual void __stdcall v0b();
-    virtual void __stdcall v0c();
+    virtual void __stdcall v0c();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void __stdcall Notify();
 };
@@ -38,7 +38,7 @@ struct Handle_00667430
     Object_00667430* Detach()
     {
         Object_00667430* pObject = m_pObject;
-        m_pObject = 0;
+        m_pObject = 0;  // src: GUESS (confidence: low)
         return pObject;
     }
 };
@@ -49,7 +49,7 @@ Handle_00667430 CreateHandle_00667430();
 // src: GUESS (confidence: low)
 struct Host_00667430
 {
-    char m_pad000[0x1e0];
+    char m_pad000[0x1e0];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iCount;
 
@@ -62,6 +62,6 @@ void Host_00667430::Notify()
     Object_00667430* pObject = CreateHandle_00667430().Detach();
     pObject->Notify();
     if (--m_iCount < 0)
-        m_iCount = 0;
+        m_iCount = 0;  // src: GUESS (confidence: low)
     pObject->Release();
 }

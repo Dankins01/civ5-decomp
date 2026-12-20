@@ -11,7 +11,7 @@ struct Finder_0075ad00
 // src: GUESS (confidence: low)
 struct Engine_0075ad00
 {
-    char m_pad00[0xd0];
+    char m_pad00[0xd0];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Finder_0075ad00* m_pFinder;
 };

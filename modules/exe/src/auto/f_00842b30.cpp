@@ -13,11 +13,11 @@ struct Value_00842b30
 // An allocator that holds one word of its own, such as a name or a heap.
 // src: GUESS (confidence: low)
 template <class T>
-struct Allocator_00842b30 : public std::allocator<T>
+struct Allocator_00842b30 : public std::allocator<T>  // src: GUESS (confidence: low)
 {
     // src: GUESS (confidence: low)
     template <class U>
-    struct rebind
+    struct rebind  // src: GUESS (confidence: low)
     {
         typedef Allocator_00842b30<U> other;
     };

@@ -18,7 +18,7 @@ extern const char g_szFormat_007beb40[];
 // src: GUESS (confidence: low)
 struct Message_007beb40
 {
-    char m_pad00[0x30];
+    char m_pad00[0x30];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iValue;
 

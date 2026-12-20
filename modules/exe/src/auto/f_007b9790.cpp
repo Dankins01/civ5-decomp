@@ -11,15 +11,15 @@ struct Selection_007b9790
 // src: GUESS (confidence: low)
 struct Host_007b9790
 {
-    char m_pad000[0x108];
+    char m_pad000[0x108];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Selection_007b9790* m_pSelection;
-    int m_i10c;
+    int m_i10c;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     std::vector<int> m_kSelected;
     // src: GUESS (confidence: low)
     std::vector<int> m_kNormal;
-    char m_pad130[0x198 - 0x130];
+    char m_pad130[0x198 - 0x130];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iValue;
 

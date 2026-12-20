@@ -42,7 +42,7 @@ struct SharedPtr_008598b0
 // src: GUESS (confidence: low)
 struct Source_008598b0
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     SharedPtr_008598b0 m_pShared;
 };
@@ -55,7 +55,7 @@ public:
     Base_008598b0(const Source_008598b0* pSource);
     virtual ~Base_008598b0();
 
-    int m_aiData[3];
+    int m_aiData[3];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

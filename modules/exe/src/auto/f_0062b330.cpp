@@ -17,7 +17,7 @@ extern Object_0062b330 g_kObject_0062b330;
 // src: GUESS (confidence: low)
 struct Host_0062b330
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iMember;
 

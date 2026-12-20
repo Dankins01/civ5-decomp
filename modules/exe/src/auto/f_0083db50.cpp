@@ -2,7 +2,7 @@
 // src: GUESS (confidence: low)
 struct Shared_0083db50
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iRefs;
 
@@ -13,7 +13,7 @@ struct Shared_0083db50
 // src: GUESS (confidence: low)
 struct Host_0083db50
 {
-    char m_pad00[0x18];
+    char m_pad00[0x18];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Shared_0083db50* m_pShared;
 

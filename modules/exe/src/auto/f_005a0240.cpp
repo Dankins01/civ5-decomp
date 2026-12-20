@@ -5,7 +5,7 @@
 // src: GUESS (confidence: low)
 struct Element_005a0240
 {
-    int m_aiData[4];
+    int m_aiData[4];  // src: GUESS (confidence: low)
 };
 
 namespace std

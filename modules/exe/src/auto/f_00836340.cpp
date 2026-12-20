@@ -3,13 +3,13 @@
 // src: GUESS (confidence: low)
 struct Element_00836340
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned char m_ucMask;             // +0x04
-    char m_pad05[0x32 - 5];
+    char m_pad05[0x32 - 5];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned short m_usIndex;           // +0x32
-    char m_pad34[0x40 - 0x34];
+    char m_pad34[0x40 - 0x34];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

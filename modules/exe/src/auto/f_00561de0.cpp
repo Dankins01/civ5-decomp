@@ -3,7 +3,7 @@
 // src: GUESS (confidence: low)
 struct Host_00561de0
 {
-    char m_pad0000[0x13d0];
+    char m_pad0000[0x13d0];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iValue13d0;
     // src: GUESS (confidence: low)

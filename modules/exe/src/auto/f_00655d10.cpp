@@ -3,10 +3,10 @@
 // src: GUESS (confidence: low)
 struct IdList_00655d10
 {
-    char m_pad00[5];
+    char m_pad00[5];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: medium)
     unsigned char m_ucCount;            // +0x05
-    char m_pad06[0x20 - 6];
+    char m_pad06[0x20 - 6];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: medium)
     unsigned short m_ausIds[16];        // +0x20
 

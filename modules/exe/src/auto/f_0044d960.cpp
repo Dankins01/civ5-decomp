@@ -27,7 +27,7 @@ struct Rect_0044d960
 // src: GUESS (confidence: low)
 struct Host_0044d960
 {
-    char m_pad00[0x8c];
+    char m_pad00[0x8c];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Rect_0044d960* m_pRects;            // +0x8c
     // src: GUESS (confidence: low)

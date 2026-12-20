@@ -9,7 +9,7 @@ extern const char g_szNoGroup_0086e550[];
 // src: GUESS (confidence: low)
 struct Group_0086e550
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iCount;
 
@@ -20,7 +20,7 @@ struct Group_0086e550
 // src: GUESS (confidence: low)
 struct Host_0086e550
 {
-    char m_pad000[0xa38];
+    char m_pad000[0xa38];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     std::vector<Group_0086e550*> m_kGroups;
 

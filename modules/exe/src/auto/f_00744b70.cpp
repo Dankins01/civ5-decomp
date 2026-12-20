@@ -12,13 +12,13 @@ struct Message_00744b70
     bool m_bB;
 };
 
-struct Body_00744b70;
+struct Body_00744b70;  // src: GUESS (confidence: low)
 
 // Adds messages; a push takes the lock and leaves it held.
 // src: GUESS (confidence: low)
 struct Queue_00744b70
 {
-    char m_acData[0x34];
+    char m_acData[0x34];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x00724ab0]
     void* Push(const Message_00744b70& kMessage, const Body_00744b70* pBody);
@@ -27,7 +27,7 @@ struct Queue_00744b70
 // src: GUESS (confidence: low)
 struct Lock_00744b70
 {
-    int m_aiData[6];
+    int m_aiData[6];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x0045e120]
     void Leave();

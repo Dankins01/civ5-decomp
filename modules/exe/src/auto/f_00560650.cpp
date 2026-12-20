@@ -4,7 +4,7 @@
 // src: GUESS (confidence: low)
 struct Host_00560650
 {
-    char m_pad00000[0x40c10];
+    char m_pad00000[0x40c10];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned int m_uiCount;             // +0x40c10
 

@@ -1,5 +1,5 @@
 // Adds every part of an item to the global queue.
-struct Item_008334e0;
+struct Item_008334e0;  // src: GUESS (confidence: low)
 
 // src: GUESS (confidence: low)
 struct Queue_008334e0
@@ -14,7 +14,7 @@ extern Queue_008334e0* g_pQueue_008334e0;
 // src: GUESS (confidence: low)
 struct Item_008334e0
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned int m_uiNumParts;
 

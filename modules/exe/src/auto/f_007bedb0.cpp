@@ -24,7 +24,7 @@ void SampleStats_007bedb0::Update()
     if (m_iNumSamples > 0)
     {
         m_iMin = 10000;
-        m_iMax = 0;
+        m_iMax = 0;  // src: GUESS (confidence: low)
         for (int i = m_iNumSamples; i != 0;)
         {
             --i;

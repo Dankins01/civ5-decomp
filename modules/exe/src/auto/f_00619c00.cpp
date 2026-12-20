@@ -18,16 +18,16 @@ struct Values_00619c00
 // src: GUESS (confidence: low)
 struct Data_00619c00
 {
-    char m_pad000[0x2e8];
+    char m_pad000[0x2e8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Values_00619c00 m_kValues;          // +0x2e8
-    char m_pad2fc[0x33c - 0x2fc];
+    char m_pad2fc[0x33c - 0x2fc];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Entry_00619c00
 {
-    int m_iData00;
+    int m_iData00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned int m_uiOther : 31;        // +0x04
     // src: GUESS (confidence: low)
@@ -42,7 +42,7 @@ struct Entry_00619c00
 // src: GUESS (confidence: medium)
 struct EntryArray_00619c00
 {
-    char m_pad00[8];
+    char m_pad00[8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: medium)
     Entry_00619c00* m_pEntries;         // +0x08
     // src: GUESS (confidence: medium)
@@ -60,7 +60,7 @@ struct EntryArray_00619c00
 // src: GUESS (confidence: low)
 struct Host_00619c00
 {
-    char m_pad00[0xc8];
+    char m_pad00[0xc8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     EntryArray_00619c00 m_kEntries;     // +0xc8
 

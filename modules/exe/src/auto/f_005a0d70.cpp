@@ -2,7 +2,7 @@
 // src: GUESS (confidence: low)
 struct Part_005a0d70
 {
-    char m_pad00[0xa4];
+    char m_pad00[0xa4];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iCount;
 
@@ -13,10 +13,10 @@ struct Part_005a0d70
 // src: GUESS (confidence: low)
 struct Entry_005a0d70
 {
-    char m_pad000[0x84c];
+    char m_pad000[0x84c];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Part_005a0d70 m_kPart;
-    int m_i8f4;
+    int m_i8f4;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     bool m_bMarked;
 };
@@ -24,10 +24,10 @@ struct Entry_005a0d70
 // src: GUESS (confidence: low)
 struct Host_005a0d70
 {
-    char m_pad00[0xc];
+    char m_pad00[0xc];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Entry_005a0d70* m_pEntries;
-    char m_pad10[0x17de4 - 0x10];
+    char m_pad10[0x17de4 - 0x10];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iCurrent;
 

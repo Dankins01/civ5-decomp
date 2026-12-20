@@ -11,13 +11,13 @@ struct Child_00874620
 // src: GUESS (confidence: low)
 struct Host_00874620
 {
-    int m_i00;
+    int m_i00;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iState;
-    char m_pad08[0x28 - 8];
+    char m_pad08[0x28 - 8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     bool m_bEnabled;
-    char m_pad29[0x4c - 0x29];
+    char m_pad29[0x4c - 0x29];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Child_00874620* m_pChild;
 

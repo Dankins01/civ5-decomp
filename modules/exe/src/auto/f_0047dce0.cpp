@@ -19,11 +19,11 @@ void SwapBytes_0047dce0(void* pData, int iSwap);
 class Stream_0047dce0
 {
 public:
-    virtual void v0();
+    virtual void v0();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void Transfer(int iSize, void* pData);
 
-    int m_i04;
+    int m_i04;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iSwap;
 

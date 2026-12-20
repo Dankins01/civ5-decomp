@@ -1,5 +1,5 @@
 // Finds the child of a node with the given id.
-struct Node_008609a0;
+struct Node_008609a0;  // src: GUESS (confidence: low)
 // src: GUESS (confidence: low) [0x007fd470]
 int GetNumChildren_008609a0(Node_008609a0* pNode);
 // src: GUESS (confidence: low) [0x007fdd40]

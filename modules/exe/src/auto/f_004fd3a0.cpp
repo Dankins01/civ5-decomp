@@ -2,10 +2,10 @@
 // src: GUESS (confidence: low)
 struct Entry_004fd3a0
 {
-    char m_pad000[0x88];
+    char m_pad000[0x88];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iValue;
-    char m_pad08c[0xa4];
+    char m_pad08c[0xa4];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

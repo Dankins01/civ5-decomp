@@ -8,7 +8,7 @@ public:
     Base_0079ed70();
     virtual ~Base_0079ed70();
 
-    int m_aiData[5];
+    int m_aiData[5];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
@@ -26,7 +26,7 @@ struct Path_0079ed70
     // src: GUESS (confidence: low) [0x005cc5b0]
     Path_0079ed70();
 
-    int m_iData;
+    int m_iData;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

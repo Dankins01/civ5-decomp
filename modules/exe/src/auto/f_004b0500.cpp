@@ -13,7 +13,7 @@ struct __declspec(align(8)) Part_004b0500
     // src: GUESS (confidence: low) [0x004af340]
     Part_004b0500& operator=(const Part_004b0500& rhs);
 
-    int m_aiData[0x1e];
+    int m_aiData[0x1e];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

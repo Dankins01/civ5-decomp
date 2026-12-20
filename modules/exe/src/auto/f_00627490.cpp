@@ -35,7 +35,7 @@ Layers_00627490::Layers_00627490()
         m_akColors[i].g = 1.0f;
         m_akColors[i].b = 1.0f;
         m_akColors[i].a = 1.0f;
-        m_aiValues[i] = 0;
+        m_aiValues[i] = 0;  // src: GUESS (confidence: low)
         m_abFlags[i] = false;
     }
 }

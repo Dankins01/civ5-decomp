@@ -4,22 +4,22 @@
 class Target_007c86a0
 {
 public:
-    virtual void __stdcall v00();
+    virtual void __stdcall v00();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void __stdcall Release();
-    virtual void __stdcall v02();
+    virtual void __stdcall v02();  // src: GUESS (confidence: low)
     virtual void __stdcall v03();
-    virtual void __stdcall v04();
+    virtual void __stdcall v04();  // src: GUESS (confidence: low)
     virtual void __stdcall v05();
-    virtual void __stdcall v06();
+    virtual void __stdcall v06();  // src: GUESS (confidence: low)
     virtual void __stdcall v07();
-    virtual void __stdcall v08();
+    virtual void __stdcall v08();  // src: GUESS (confidence: low)
     virtual void __stdcall v09();
-    virtual void __stdcall v0a();
+    virtual void __stdcall v0a();  // src: GUESS (confidence: low)
     virtual void __stdcall v0b();
-    virtual void __stdcall v0c();
+    virtual void __stdcall v0c();  // src: GUESS (confidence: low)
     virtual void __stdcall v0d();
-    virtual void __stdcall v0e();
+    virtual void __stdcall v0e();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void __stdcall Accept(int iValue);
 };
@@ -28,26 +28,26 @@ public:
 class Object_007c86a0
 {
 public:
-    virtual void __stdcall v00();
+    virtual void __stdcall v00();  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     virtual void __stdcall Release();
-    virtual void __stdcall v02();
+    virtual void __stdcall v02();  // src: GUESS (confidence: low)
     virtual void __stdcall v03();
-    virtual void __stdcall v04();
+    virtual void __stdcall v04();  // src: GUESS (confidence: low)
     virtual void __stdcall v05();
-    virtual void __stdcall v06();
+    virtual void __stdcall v06();  // src: GUESS (confidence: low)
     virtual void __stdcall v07();
-    virtual void __stdcall v08();
+    virtual void __stdcall v08();  // src: GUESS (confidence: low)
     virtual void __stdcall v09();
-    virtual void __stdcall v0a();
+    virtual void __stdcall v0a();  // src: GUESS (confidence: low)
     virtual void __stdcall v0b();
-    virtual void __stdcall v0c();
+    virtual void __stdcall v0c();  // src: GUESS (confidence: low)
     virtual void __stdcall v0d();
-    virtual void __stdcall v0e();
+    virtual void __stdcall v0e();  // src: GUESS (confidence: low)
     virtual void __stdcall v0f();
-    virtual void __stdcall v10();
+    virtual void __stdcall v10();  // src: GUESS (confidence: low)
     virtual void __stdcall v11();
-    virtual void __stdcall v12();
+    virtual void __stdcall v12();  // src: GUESS (confidence: low)
     virtual void __stdcall v13();
     // src: GUESS (confidence: low)
     virtual Target_007c86a0* __stdcall GetTarget();
@@ -70,7 +70,7 @@ struct Handle_007c86a0
     Object_007c86a0* Detach()
     {
         Object_007c86a0* pObject = m_pObject;
-        m_pObject = 0;
+        m_pObject = 0;  // src: GUESS (confidence: low)
         return pObject;
     }
 };
@@ -92,7 +92,7 @@ public:
     // src: GUESS (confidence: low) [0x007c86a0]
     virtual ~Event_007c86a0();
 
-    char m_pad04[0x34];
+    char m_pad04[0x34];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iValue;
 };

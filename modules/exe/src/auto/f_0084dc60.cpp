@@ -11,7 +11,7 @@ struct Entry_0084dc60
 // src: GUESS (confidence: low)
 struct Host_0084dc60
 {
-    char m_pad00[0x4c];
+    char m_pad00[0x4c];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     std::vector<Entry_0084dc60*> m_kEntries;
 

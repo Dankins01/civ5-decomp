@@ -14,7 +14,7 @@ struct Vec3_0085e580
 // src: GUESS (confidence: low)
 struct Host_0085e580
 {
-    char m_pad00[0x88];
+    char m_pad00[0x88];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Vec3_0085e580 m_kVec88;
     // src: GUESS (confidence: low)

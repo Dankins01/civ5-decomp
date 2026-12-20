@@ -13,10 +13,10 @@ struct Position_005faae0
 // src: GUESS (confidence: low)
 struct Host_005faae0
 {
-    char m_pad000[0xc8];
+    char m_pad000[0xc8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Position_005faae0 m_akPositions[12];
-    char m_padf8[2];
+    char m_padf8[2];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned char m_aucTypes[10];
     // src: GUESS (confidence: low)

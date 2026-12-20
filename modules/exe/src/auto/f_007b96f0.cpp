@@ -9,15 +9,15 @@ struct Selection_007b96f0
 // src: GUESS (confidence: low)
 struct Host_007b96f0
 {
-    char m_pad000[0x108];
+    char m_pad000[0x108];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Selection_007b96f0* m_pSelection;
-    char m_pad10c[0x130 - 0x10c];
+    char m_pad10c[0x130 - 0x10c];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iSelected;
     // src: GUESS (confidence: low)
     int m_iNormal;
-    char m_pad138[0x198 - 0x138];
+    char m_pad138[0x198 - 0x138];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iValue;
 

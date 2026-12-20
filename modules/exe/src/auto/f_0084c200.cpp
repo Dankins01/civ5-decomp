@@ -2,7 +2,7 @@
 // src: GUESS (confidence: low)
 struct Member_0084c200
 {
-    int m_aiData[4];
+    int m_aiData[4];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x00480f80]
     Member_0084c200();

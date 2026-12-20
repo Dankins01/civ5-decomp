@@ -12,7 +12,7 @@ Random_008757f0* GetRandom_008757f0();
 // src: GUESS (confidence: low)
 struct Info_008757f0
 {
-    char m_pad00[0x1e];
+    char m_pad00[0x1e];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned char m_ucFlags;
 };
@@ -20,7 +20,7 @@ struct Info_008757f0
 // src: GUESS (confidence: low)
 struct Host_008757f0
 {
-    char m_pad00[0x50];
+    char m_pad00[0x50];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Info_008757f0* m_pInfo;
 

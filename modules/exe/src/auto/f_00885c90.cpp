@@ -9,19 +9,19 @@ struct Slot_00885c90
     bool m_bOpen;
     // src: GUESS (confidence: low)
     void* m_pHandle;
-    int m_i08;
+    int m_i08;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Host_00885c90
 {
-    char m_pad00[0xc];
+    char m_pad00[0xc];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iNumSlots;
-    char m_pad10[0x8];
+    char m_pad10[0x8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iNumOpen;
-    char m_pad1c[0x3c];
+    char m_pad1c[0x3c];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Slot_00885c90* m_pSlots;
 

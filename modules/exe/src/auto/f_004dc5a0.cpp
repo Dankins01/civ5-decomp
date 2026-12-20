@@ -27,20 +27,20 @@ enum { MAX_ITEMS_004dc5a0 = 20 };
 // src: GUESS (confidence: low)
 struct Entry_004dc5a0
 {
-    char m_pad000[0x304];
+    char m_pad000[0x304];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     Item_004dc5a0 m_akItems[MAX_ITEMS_004dc5a0]; // +0x304
     // src: GUESS (confidence: low)
     float m_afWeights[MAX_ITEMS_004dc5a0]; // +0x3f4
-    char m_pad444[0x4a9 - 0x444];
+    char m_pad444[0x4a9 - 0x444];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: medium)
     unsigned char m_ucNumItems;         // +0x4a9
-    char m_pad4aa[0x4b8 - 0x4aa];
+    char m_pad4aa[0x4b8 - 0x4aa];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned int m_uiOther : 31;        // +0x4b8
     // src: GUESS (confidence: low)
     unsigned int m_bFree : 1;           // +0x4b8, top bit
-    char m_pad4bc[0x4f0 - 0x4bc];
+    char m_pad4bc[0x4f0 - 0x4bc];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low)
     bool IsFree() const { return m_bFree; }
@@ -66,7 +66,7 @@ struct EntryArray_004dc5a0
 // src: GUESS (confidence: low)
 struct Host_004dc5a0
 {
-    char m_pad00000[0x1f9b4];
+    char m_pad00000[0x1f9b4];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     EntryArray_004dc5a0 m_kEntries;     // +0x1f9b4
 

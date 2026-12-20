@@ -13,28 +13,28 @@ extern Engine_00885610* g_pEngine_00885610;
 class Sound_00885610
 {
 public:
-    virtual void v00();
+    virtual void v00();  // src: GUESS (confidence: low)
     virtual void v01();
-    virtual void v02();
+    virtual void v02();  // src: GUESS (confidence: low)
     virtual void v03();
-    virtual void v04();
+    virtual void v04();  // src: GUESS (confidence: low)
     virtual void v05();
-    virtual void v06();
+    virtual void v06();  // src: GUESS (confidence: low)
     virtual void v07();
-    virtual void v08();
+    virtual void v08();  // src: GUESS (confidence: low)
     virtual void v09();
-    virtual void v0a();
+    virtual void v0a();  // src: GUESS (confidence: low)
     virtual void v0b();
-    virtual void v0c();
+    virtual void v0c();  // src: GUESS (confidence: low)
     virtual void v0d();
-    virtual void v0e();
+    virtual void v0e();  // src: GUESS (confidence: low)
     virtual void v0f();
     // src: GUESS (confidence: low)
     virtual bool Test(int iValue);
     // src: GUESS (confidence: low) [0x00885610]
     bool CanPlay(int iValue);
 
-    char m_pad04[0x14];
+    char m_pad04[0x14];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned char m_ucFlags;
 };

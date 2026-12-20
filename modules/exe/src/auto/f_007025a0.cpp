@@ -26,7 +26,7 @@ extern LuaHandlerTable_007025a0 g_akHandlers_007025a0[];
 // src: GUESS (confidence: low)
 struct Message_007025a0
 {
-    char m_cEmpty;
+    char m_cEmpty;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low) [0x0085b020]

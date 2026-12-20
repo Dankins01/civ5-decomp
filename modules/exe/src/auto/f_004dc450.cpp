@@ -17,22 +17,22 @@ struct Params_004dc450
 // src: GUESS (confidence: low)
 struct Entry_004dc450
 {
-    char m_pad000[0x4b8];
+    char m_pad000[0x4b8];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     unsigned int m_uiOther : 31;        // +0x4b8
     // src: GUESS (confidence: low)
     unsigned int m_bFree : 1;           // +0x4b8, top bit
-    char m_pad4bc[0x10];
+    char m_pad4bc[0x10];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     int m_iX;                           // +0x4cc
     // src: GUESS (confidence: low)
     int m_iY;                           // +0x4d0
     // src: GUESS (confidence: low)
     int m_iZ;                           // +0x4d4
-    int m_iPad4d8;
+    int m_iPad4d8;  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     bool m_bFlag;                       // +0x4dc
-    char m_pad4dd[0x4f0 - 0x4dd];
+    char m_pad4dd[0x4f0 - 0x4dd];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low)
     bool IsFree() const { return m_bFree; }
@@ -58,10 +58,10 @@ struct EntryArray_004dc450
 // src: GUESS (confidence: low)
 struct Host_004dc450
 {
-    char m_pad00000[0x19];
+    char m_pad00000[0x19];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     bool m_bChanged;                    // +0x19
-    char m_pad0001a[0x1f9b4 - 0x1a];
+    char m_pad0001a[0x1f9b4 - 0x1a];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     EntryArray_004dc450 m_kEntries;     // +0x1f9b4
 

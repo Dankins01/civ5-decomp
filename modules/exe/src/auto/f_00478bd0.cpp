@@ -13,7 +13,7 @@ struct String_00478bd0
 class Stream_00478bd0
 {
 public:
-    virtual void v0();
+    virtual void v0();  // src: GUESS (confidence: low)
     virtual void v1();
     // src: GUESS (confidence: low)
     virtual void WriteBytes(int iSize, const char* pcData);

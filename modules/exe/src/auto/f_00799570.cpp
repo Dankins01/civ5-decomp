@@ -10,13 +10,13 @@ public:
     Base_00799570();
     virtual ~Base_00799570();
 
-    char m_pad04[0x10];
+    char m_pad04[0x10];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)
 struct Digest_00799570
 {
-    int m_aiData[0x1b];
+    int m_aiData[0x1b];  // src: GUESS (confidence: low)
 
     // src: GUESS (confidence: low) [0x00485820]
     void Init();

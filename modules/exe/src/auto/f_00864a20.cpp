@@ -16,9 +16,9 @@ public:
     // src: GUESS (confidence: low) [0x0048d2d0]
     Base_00864a20();
 
-    int m_i0c;
+    int m_i0c;  // src: GUESS (confidence: low)
     float m_f10;
-    int m_i14;
+    int m_i14;  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

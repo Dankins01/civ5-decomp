@@ -10,7 +10,7 @@ struct LuaRef_006dd220
     // src: GUESS (confidence: low) [0x0086b2e0]
     void Set(lua_State* L, int iIndex);
 
-    int m_aiData[2];
+    int m_aiData[2];  // src: GUESS (confidence: low)
 };
 
 // src: GUESS (confidence: low)

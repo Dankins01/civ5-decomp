@@ -11,7 +11,7 @@ struct List_0075b360
 // src: GUESS (confidence: low)
 struct Engine_0075b360
 {
-    char m_pad00[0x9c0];
+    char m_pad00[0x9c0];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
     List_0075b360 m_kList;
 };
