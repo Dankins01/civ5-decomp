@@ -1,0 +1,2 @@
+0x00856f40 ??$_Ucopy@PBUElement_00856f40@@@?$vector@UElement_00856f40@@V?$allocator@UElement_00856f40@@@std@@@std@@IAEPAUElement_00856f40@@PBU2@0PAU2@@Z
+0x00854110 ??$_Uninit_copy@PBUElement_00856f40@@PAU1@V?$allocator@UElement_00856f40@@@std@@@std@@YAPAUElement_00856f40@@PBU1@0PAU1@AAV?$allocator@UElement_00856f40@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
