@@ -1,3 +1,3 @@
 0x007053b0 ?l_CallImmediate_007053b0@@YAHPAUlua_State@@@Z
 0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
-0x006db770 ?ReadMessage_007053b0@@YAXPAUlua_State@@PAUMessage_007053b0@@@Z
+0x006db770 ?TechAcquiredFromLua@@YAXPAUlua_State@@PAX@Z

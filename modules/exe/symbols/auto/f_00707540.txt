@@ -1,5 +1,5 @@
 0x00707540 ?Lua_Send_00707540@@YAHPAUlua_State@@@Z
 0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
-0x006db7f0 ?ReadMessage_00707540@@YAXPAUlua_State@@PAH@Z
+0x006db7f0 ?ShouldNotHappenFromLua@@YAXPAUlua_State@@PAX@Z
 0x006f7d00 ?Push@Ring_00707540@@QAEPAXABUMessage_00707540@@@Z
 0x01894600 ?g_akRings_00707540@@3PAURing_00707540@@A
