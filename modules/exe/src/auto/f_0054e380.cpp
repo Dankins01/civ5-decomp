@@ -1,5 +1,6 @@
 // c5d-cflags: -/arch:SSE2 +/arch:SSE
 #include <algorithm>
+#include <functional>
 
 // A 12-byte heap entry ordered by key, then by score.
 // src: GUESS (confidence: low)
@@ -21,5 +22,5 @@ struct HeapEntry_0054e380
 };
 
 // std::_Push_heap for these entries, emitted on its own.
-template void std::_Push_heap<HeapEntry_0054e380*, int, HeapEntry_0054e380>(
-    HeapEntry_0054e380*, int, int, HeapEntry_0054e380);
+template void std::_Push_heap<HeapEntry_0054e380*, int, HeapEntry_0054e380, std::less<HeapEntry_0054e380> >(
+    HeapEntry_0054e380*, int, int, HeapEntry_0054e380, std::less<HeapEntry_0054e380>);

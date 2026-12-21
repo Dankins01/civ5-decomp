@@ -1,4 +1,5 @@
 #include <algorithm>
+#include <functional>
 
 // src: GUESS (confidence: low)
 struct HeapEntry40_004d8a60
@@ -11,5 +12,5 @@ struct HeapEntry40_004d8a60
 };
 
 // The std::push_heap helper for these entries, emitted on its own.
-template void std::_Push_heap<HeapEntry40_004d8a60*, int, HeapEntry40_004d8a60>(
-    HeapEntry40_004d8a60*, int, int, HeapEntry40_004d8a60);
+template void std::_Push_heap<HeapEntry40_004d8a60*, int, HeapEntry40_004d8a60, std::less<HeapEntry40_004d8a60> >(
+    HeapEntry40_004d8a60*, int, int, HeapEntry40_004d8a60, std::less<HeapEntry40_004d8a60>);
