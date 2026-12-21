@@ -1,0 +1,2 @@
+0x0065f400 ?Restart@Object_0065f2c0@@QAEXXZ
+0x0065f2c0 ?PassHandlers@Object_0065f2c0@@QAEXXZ
