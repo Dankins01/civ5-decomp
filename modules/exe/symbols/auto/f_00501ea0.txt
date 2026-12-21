@@ -1,0 +1,2 @@
+0x00501ea0 ?Forward@Net_00501ea0@@QAEXHH@Z
+0x0084e8a0 ?Forward@Host_0084dc60@@QAEXHH@Z

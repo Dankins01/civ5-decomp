@@ -1,0 +1,5 @@
+0x004b3ec0 ?ClampSetting_004b3ec0@@YAXXZ
+0x00563c60 ?Apply_00563c60@@YAXXZ
+0x00c16534 ?g_srcA_00c16534@@3HA
+0x02cd2d88 ?g_enabledMask_02cd2d88@@3IA
+0x02cdad9c ?g_valB_004b5060@@3HA

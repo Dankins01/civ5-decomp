@@ -1,0 +1,3 @@
+0x0050cee0 ??1Holder_0050cee0@@QAE@XZ
+0x00468f80 ??1Base_0050cee0@@QAE@XZ
+0x0050cdf0 ??1Owner_0050cdf0@@QAE@XZ

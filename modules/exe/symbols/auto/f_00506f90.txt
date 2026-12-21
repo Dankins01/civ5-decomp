@@ -1,0 +1,3 @@
+0x00506f90 ?Update@View_00506f90@@QAEXXZ
+0x005059d0 ?UpdateFull@View_00506f90@@QAEXXZ
+0x005066e0 ?UpdateEmpty@View_00506f90@@QAEXXZ
