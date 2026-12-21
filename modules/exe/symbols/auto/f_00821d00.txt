@@ -1,0 +1,10 @@
+0x00821d00 ?AddVertexShader@ShaderLibrary_00821d00@@QAEHPBXKI@Z
+0x008218d0 ?CreateInputLayouts@ShaderLibrary_00821d00@@QAEXHPBXKI@Z
+0x00821d80 ?AddHullShader@ShaderLibrary_00821d00@@QAEHPBXK@Z
+0x00821dd0 ?AddDomainShader@ShaderLibrary_00821d00@@QAEHPBXK@Z
+0x02e96e28 ?g_aulVertexShaderCodeLength_00821d00@@3PAKA
+0x02e97e28 ?g_apVertexShaderCode_00821d00@@3PAPBXA
+0x02e9be28 ?g_apDomainShaders_00821dd0@@3PAPAUID3D11DomainShader@@A
+0x02e9ce28 ?g_apHullShaders_00821d80@@3PAPAUID3D11HullShader@@A
+0x02e9fe28 ?g_apVertexShaders_00821d00@@3PAPAUID3D11VertexShader@@A
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A

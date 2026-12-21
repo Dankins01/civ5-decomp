@@ -1,0 +1,3 @@
+0x00823160 ?UpdateRenderer_00823160@@YAXXZ
+0x00835ee0 ?Update@Renderer_00823160@@QAEXXZ
+0x04bacb80 ?g_kRenderer_00823160@@3VRenderer_00823160@@A
