@@ -1,2 +1,2 @@
 0x0084f990 ?DestroyRecords_0084f990@@YAXPAURecord_0084f990@@0@Z
-0x0045e080 ??3@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

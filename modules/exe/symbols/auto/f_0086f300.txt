@@ -1,3 +1,3 @@
-0x0086f300 ?_Tidy@?$vector@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@std@@IAEXXZ
+0x0086f300 ?_Tidy@?$vector@VElem_0086f300@@V?$FSTL_Tagged_Allocator@VElem_0086f300@@$0A@$0A@$03@@@std@@IAEXXZ
 0x0085b020 ??1Elem_0086f300@@QAE@XZ
-0x0045e080 ??3@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

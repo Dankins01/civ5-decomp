@@ -1,2 +1,2 @@
-0x00680970 ?remove@?$list@HV?$allocator@H@std@@@std@@QAEXABH@Z
-0x0045e080 ??3@YAXPAX@Z
+0x00680970 ?remove@?$list@HV?$FSTL_Tagged_Allocator@H$0A@$0A@$03@@@std@@QAEXABH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

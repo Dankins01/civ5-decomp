@@ -1,2 +1,2 @@
-0x004f1510 ?erase@?$list@IV?$allocator@I@std@@@std@@QAE?AV?$_Iterator@$0A@@12@V?$_Const_iterator@$0A@@12@@Z
-0x0045e080 ??3@YAXPAX@Z
+0x004f1510 ?erase@?$list@IV?$FSTL_Tagged_Allocator@I$0A@$0A@$03@@@std@@QAE?AV?$_Iterator@$0A@@12@V?$_Const_iterator@$0A@@12@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

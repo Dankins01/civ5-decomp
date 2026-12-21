@@ -1,2 +1,2 @@
-0x005a7b20 ?_Tidy@?$list@IV?$allocator@I@std@@@std@@IAEXXZ
-0x0045e080 ??3@YAXPAX@Z
+0x005a7b20 ?_Tidy@?$list@IV?$FSTL_Tagged_Allocator@I$0A@$0A@$03@@@std@@IAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

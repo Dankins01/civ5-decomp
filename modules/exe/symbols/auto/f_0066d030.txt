@@ -1,2 +1,2 @@
-0x0066d030 ?clear@?$list@UElem_0066d030@@V?$allocator@UElem_0066d030@@@std@@@std@@QAEXXZ
-0x0045e080 ??3@YAXPAX@Z
+0x0066d030 ?clear@?$list@UElem_0066d030@@V?$FSTL_Tagged_Allocator@UElem_0066d030@@$0A@$0A@$03@@@std@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

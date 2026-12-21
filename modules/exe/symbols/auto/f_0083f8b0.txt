@@ -1,4 +1,4 @@
-0x0083f8b0 ?clear@?$list@UElem_0083f8b0@@V?$allocator@UElem_0083f8b0@@@std@@@std@@QAEXXZ
-0x0045e080 ??3@YAXPAX@Z
+0x0083f8b0 ?clear@?$list@UElem_0083f8b0@@V?$FSTL_Tagged_Allocator@UElem_0083f8b0@@$0A@$0A@$03@@@std@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
 0x0045e060 ?FStringFree@@YAXPAX@Z
 0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
