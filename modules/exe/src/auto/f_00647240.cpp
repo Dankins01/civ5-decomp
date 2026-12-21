@@ -83,7 +83,7 @@ struct Elem_00647240
     bool operator<(const Elem_00647240& kOther) const { return m_aui[0] < kOther.m_aui[0]; }
 };
 
-// src: LIB [0x00676a50]
+// src: LIB [0x00646fc0]
 template std::_Tree<std::_Tset_traits<Elem_00647240, std::less<Elem_00647240>,
     FSTL_Tagged_Allocator<Elem_00647240, 0, 19>, false> >::iterator
 std::_Tree<std::_Tset_traits<Elem_00647240, std::less<Elem_00647240>,

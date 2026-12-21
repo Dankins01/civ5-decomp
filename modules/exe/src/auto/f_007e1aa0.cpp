@@ -23,7 +23,7 @@ public:
 
 // src: GUESS (confidence: low) [0x02ea1430]
 extern Device_007e1aa0* g_pDevice_007e1aa0;
-// src: GUESS (confidence: low) [0x02c713a8]
+// src: GUESS (confidence: low) [0x02c713bc]
 extern const Resource_007e1aa0* g_pConstants0_007e1aa0;
 
 // src: GUESS (confidence: low)

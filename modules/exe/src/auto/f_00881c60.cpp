@@ -23,8 +23,8 @@ struct RankLess_00881c60
 // src: LIB
 typedef std::vector<Ranked_00881c60*>::iterator RankedIter_0048f790;
 
-// _Med3 is f_0048f790.cpp's; only referenced here.
-// src: LIB [0x0048f790]
+// _Med3 is the one at 0x00881b90; only referenced here.
+// src: LIB [0x00881b90]
 extern template void std::_Med3<RankedIter_0048f790, RankLess_00881c60>(
     RankedIter_0048f790, RankedIter_0048f790, RankedIter_0048f790, RankLess_00881c60);
 

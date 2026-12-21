@@ -25,7 +25,7 @@ public:
 
 // src: GUESS (confidence: low) [0x02ea1430]
 extern Device_007e1890* g_pDevice_007e1890;
-// src: GUESS (confidence: low) [0x02c7138c]
+// src: GUESS (confidence: low) [0x02c713bc]
 extern const Resource_007e1890* g_pConstants0_007e1890;
 
 // The resource records; the states are numbered by the device.
