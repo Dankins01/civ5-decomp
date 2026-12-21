@@ -1,0 +1,5 @@
+0x0045e0a0 ??2@YAPAXI@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x0093967c __imp__malloc
