@@ -1,0 +1,2 @@
+0x00646b30 ?Move@VectorVector_00646b30@@QAEPAUVector_00646140@@PAU2@00@Z
+0x00646140 ?UninitMove_00646140@@YAPAUVector_00646140@@PAU1@00AAV?$allocator@UVector_00646140@@@std@@U_Swap_move_tag@3@U_Range_checked_iterator_tag@3@@Z

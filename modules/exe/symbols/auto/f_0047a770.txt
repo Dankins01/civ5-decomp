@@ -1,0 +1,2 @@
+0x0047a770 ?FirstChild@XmlReader_0047a770@@QBE_NPAUXmlNodeRef_0047a770@@PBDI@Z
+0x0047aba0 ?first_node_0047aba0@@YGPAUxml_node_0047aba0@@PBU1@PBDI@Z

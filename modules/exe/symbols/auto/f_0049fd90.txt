@@ -1,0 +1,2 @@
+0x0049fd90 ?Get@LazyRef_0049fd90@@QAEHXZ
+0x00889a70 ?Resolve_00889a70@@YGHH@Z

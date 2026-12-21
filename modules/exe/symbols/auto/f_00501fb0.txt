@@ -1,0 +1,3 @@
+0x00501fb0 ?SetHost@Net_00501fb0@@QAEXIHH@Z
+0x0084dc30 ?ClearHost@HostList_0084dc30@@QAEXI@Z
+0x0084dc60 ?SetEntry@Host_0084dc60@@QAEXIHH@Z

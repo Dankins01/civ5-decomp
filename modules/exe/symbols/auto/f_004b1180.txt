@@ -1,0 +1,2 @@
+0x004b1180 ?Copy@ElementVector_004b1180@@QAEPAUElement_004b04a0@@PAU2@00@Z
+0x004b04a0 ?UninitCopy_004b04a0@@YAPAUElement_004b04a0@@PAU1@00AAV?$allocator@UElement_004b04a0@@@std@@U_Nonscalar_ptr_iterator_tag@3@U_Range_checked_iterator_tag@3@@Z

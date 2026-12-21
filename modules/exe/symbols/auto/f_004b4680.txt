@@ -1,0 +1,6 @@
+0x004b4680 ?ResetSettings_004b4680@@YAXXZ
+0x00494d50 ?UpdateCursorClip@CursorWindow_00494d50@@QAEXXZ
+0x004b44a0 ??4Record_004b44a0@@QAEAAU0@ABU0@@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00b4f5e0 ?g_kDefaultSettings_004b4680@@3URecord_004b44a0@@A
+0x00b4f6e8 ?g_kSettings_004b4680@@3URecord_004b44a0@@A

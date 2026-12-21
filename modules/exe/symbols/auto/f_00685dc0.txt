@@ -1,0 +1,2 @@
+0x00685dc0 ?ReleaseAndUnloadTexture_00685dc0@UIManager@@QAEXPAUTexture_00685dc0@@@Z
+0x00683760 ?ReleaseAndUnloadTextureByName@UIManager@@QAEXPBD@Z

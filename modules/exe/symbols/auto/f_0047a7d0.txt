@@ -1,0 +1,2 @@
+0x0047a7d0 ?NextSibling@XmlReader_0047a7d0@@QBE_NPAUXmlNodeRef_0047a7d0@@PBDI@Z
+0x0047ac20 ?next_sibling_0047ac20@@YGPAUxml_node_0047ac20@@PBU1@PBDI@Z
