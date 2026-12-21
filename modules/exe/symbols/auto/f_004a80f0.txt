@@ -1,0 +1,2 @@
+0x004a80f0 ??4UnitCombatArt_004a80f0@@QAEAAU0@ABU0@@Z
+0x004a7f30 ??4UnitWeaponArt_004a80f0@@QAEAAU0@ABU0@@Z
