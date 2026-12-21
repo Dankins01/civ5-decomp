@@ -1,0 +1,2 @@
+0x0058c210 ??$_Make_heap@PAURankedEntry_0058c210@@HU1@URankedEntryLess_0058c210@@@std@@YAXPAURankedEntry_0058c210@@0URankedEntryLess_0058c210@@PAH0@Z
+0x0058b980 ??$_Adjust_heap@PAURankedEntry_0058c210@@HU1@URankedEntryLess_0058c210@@@std@@YAXPAURankedEntry_0058c210@@HHU1@URankedEntryLess_0058c210@@@Z
