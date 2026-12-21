@@ -1,6 +1,8 @@
+// c5d-cflags: -/EHsc +/GS-
 // An XML document as the engine's data loaders use it: a parsed node tree (rapidxml style) whose
 // allocations come from a pool with a 1 KB block built in, plus the text buffer it was parsed from.
 #include "FMemory.h"
+#include <string>
 
 // src: GUESS (confidence: medium) [0x0045dc20]
 bool TryFreeSmallObject_0045dc20(void* p);
@@ -72,6 +74,66 @@ struct XmlDocumentData_00479720 : public XmlNode_00479720, public XmlPool_004797
 // src: GUESS (confidence: low) [0x0047ae70]
 void __stdcall ClearPool_0047ae70(XmlPoolBlock_00479720** ppBlock);
 
+// A handle on one element of a document.
+// src: GUESS (confidence: low)
+struct XmlElementRef_00479720
+{
+    // src: GUESS (confidence: low)
+    void* m_pVtable;
+    // src: GUESS (confidence: low)
+    XmlNode_00479720* m_pNode;
+};
+
+// The child of pNode with the given name, or null.
+// src: GUESS (confidence: low) [0x0047aaa0]
+XmlNode_00479720* FindChild_0047aaa0(XmlNode_00479720* pNode, const std::string& strName);
+
+// An open file of the engine's file system.
+// src: GUESS (confidence: low)
+class IFile_00479980
+{
+public:
+    // src: GUESS (confidence: low)
+    virtual ~IFile_00479980();
+    // src: GUESS (confidence: low)
+    virtual void Slot1();
+    // Opens the path; zero on success.
+    // src: GUESS (confidence: low)
+    virtual int Open(const char* pszPath, int iMode, int iArg3, int iArg4);
+    virtual void Slot3();
+    virtual void Slot4();
+    virtual void Slot5();
+    virtual void Slot6();
+    virtual void Slot7();
+    // src: GUESS (confidence: low)
+    virtual unsigned int GetSize();
+    virtual void Slot9();
+    virtual void Slot10();
+    virtual void Slot11();
+    virtual void Slot12();
+    virtual void Slot13();
+    virtual void Slot14();
+    virtual void Slot15();
+    virtual void Slot16();
+    virtual void Slot17();
+    // Reads up to uiSize bytes; the count read.
+    // src: GUESS (confidence: low)
+    virtual unsigned int Read(void* pBuffer, unsigned int uiSize);
+};
+
+// src: GUESS (confidence: low)
+class IFileSystem_00479980
+{
+public:
+    // src: GUESS (confidence: low)
+    virtual void Slot0();
+    // src: GUESS (confidence: low)
+    virtual IFile_00479980* CreateFile(int iArg1, int iArg2, int iArg3, int iArg4);
+};
+
+// src: GUESS (confidence: low) [0x00486930]
+IFileSystem_00479980* GetFileSystem_00486930();
+
 // src: GUESS (confidence: low)
 class XmlDocument_00479720
 {
@@ -94,6 +156,15 @@ public:
     // Drops the parsed tree and the text it came from.
     // src: GUESS (confidence: low) [0x00479920]
     void Close();
+    // Reads and parses the file at pszPath.
+    // src: GUESS (confidence: low) [0x00479980]
+    bool Load(const char* pszPath);
+    // Parses pszText in place.
+    // src: GUESS (confidence: low) [0x00479bf0]
+    bool Parse(char* pszText);
+    // Points kOut at the top-level element named pszName.
+    // src: GUESS (confidence: low) [0x00479c80]
+    bool GetRoot(XmlElementRef_00479720* pOut, const char* pszName);
 
     // src: GUESS (confidence: low)
     char* m_pszText;
@@ -120,4 +191,51 @@ XmlDocument_00479720::~XmlDocument_00479720()
         if (!TryFreeSmallObject_0045dc20(pData))
             free(pData);
     }
+}
+
+bool XmlDocument_00479720::Load(const char* pszPath)
+{
+    Close();
+    IFile_00479980* pFile = GetFileSystem_00486930()->CreateFile(0, 1, 0, 0);
+    if (pFile->Open(pszPath, 1, 0, 0) != 0)
+    {
+        delete pFile;
+        return false;
+    }
+    unsigned int uiSize = pFile->GetSize();
+    size_t uiAlloc = uiSize + 1;
+    if (uiAlloc == 0)
+        uiAlloc = 1;
+    m_pszText = (char*)FMalloc(uiAlloc);
+    if (m_pszText)
+    {
+        unsigned int uiRead = 0;
+        do
+            uiRead += pFile->Read(m_pszText + uiRead, uiSize - uiRead);
+        while (uiRead < uiSize);
+        m_pszText[uiSize] = 0;
+        if (m_pszText)
+        {
+            bool bParsed = Parse(m_pszText);
+            delete pFile;
+            return bParsed;
+        }
+    }
+    delete pFile;
+    return false;
+}
+
+bool XmlDocument_00479720::GetRoot(XmlElementRef_00479720* pOut, const char* pszName)
+{
+    XmlNode_00479720* pNode;
+    {
+        std::string strName(pszName);
+        pNode = FindChild_0047aaa0(m_pData, strName);
+    }
+    if (pNode)
+    {
+        pOut->m_pNode = pNode;
+        return true;
+    }
+    return false;
 }

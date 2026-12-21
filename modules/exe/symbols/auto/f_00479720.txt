@@ -8,7 +8,14 @@
 0x00479700 ?FireFree_00479700@@YAXPAX@Z
 0x004798e0 ??1XmlDocument_00479720@@UAE@XZ
 0x00479920 ?Close@XmlDocument_00479720@@QAEXXZ
+0x00479980 ?Load@XmlDocument_00479720@@QAE_NPBD@Z
+0x00479bf0 ?Parse@XmlDocument_00479720@@QAE_NPAD@Z
+0x00479c80 ?GetRoot@XmlDocument_00479720@@QAE_NPAUXmlElementRef_00479720@@PBD@Z
+0x0047aaa0 ?FindChild_0047aaa0@@YAPAUXmlNode_00479720@@PAU1@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
 0x0047ae70 ?ClearPool_0047ae70@@YGXPAPAUXmlPoolBlock_00479720@@@Z
+0x00486930 ?GetFileSystem_00486930@@YAPAVIFileSystem_00479980@@XZ
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
 0x00939678 __imp__free
 0x0093967c __imp__malloc
 0x00a1b428 ??_7XmlDocument_00479720@@6B@
