@@ -1,0 +1,2 @@
+0x006bd950 ?push_back@?$vector@UElement_006bd7c0@@V?$allocator@UElement_006bd7c0@@@std@@@std@@QAEXABUElement_006bd7c0@@@Z
+0x006bd7c0 ?insert@?$vector@UElement_006bd7c0@@V?$allocator@UElement_006bd7c0@@@std@@@std@@QAE?AV?$_Vector_iterator@UElement_006bd7c0@@V?$allocator@UElement_006bd7c0@@@std@@@2@V?$_Vector_const_iterator@UElement_006bd7c0@@V?$allocator@UElement_006bd7c0@@@std@@@2@ABUElement_006bd7c0@@@Z
