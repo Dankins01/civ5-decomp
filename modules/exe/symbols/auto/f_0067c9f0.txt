@@ -1,0 +1,4 @@
+0x0067c9f0 ?SetupProjection@View2D_0067c9f0@@QAEXXZ
+0x006c54f0 ?ResetViewSettings_006c54f0@@YAXXZ
+0x0080e784 _D3DXMatrixOrthoOffCenterRH@28
+0x00a1bd54 __real@41200000

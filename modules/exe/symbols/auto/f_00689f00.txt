@@ -1,0 +1,2 @@
+0x00689f00 ?SetMode@Selector_00689f00@@QAEXH@Z
+0x00689d40 ?Apply@Selector_00689f00@@QAEXH@Z

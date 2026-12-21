@@ -1,0 +1,4 @@
+0x007bba30 ?Release@GdiSurface_007bba30@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00939204 __imp__DeleteObject@4
+0x00939208 __imp__DeleteDC@4

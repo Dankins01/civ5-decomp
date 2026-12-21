@@ -1,0 +1,4 @@
+0x006c4dc0 ?SetTextures@Scaler_006c38e0@@QAEXPAUTexture_006871e0@@0@Z
+0x006c38e0 ?UpdateScales@Scaler_006c38e0@@QAEXXZ
+0x006871e0 ?ReleaseTexture_006871e0@UIManager@@QAEXPAUTexture_006871e0@@@Z
+0x02c5941c ?g_pUIManager_02c5941c@@3PAVUIManager@@A
