@@ -37,7 +37,7 @@ struct Ref_00688990
 };
 
 // src: GUESS (confidence: low)
-class Batch_00688990
+class DrawBatch_006888e0
 {
 public:
     // src: GUESS (confidence: low) [0x00688990]
@@ -70,7 +70,7 @@ public:
     int m_iStart;                       // +0x13c
 };
 
-void Batch_00688990::AddAdditive(const Key_00688990& kKey, int iValue, unsigned char ucFlags)
+void DrawBatch_006888e0::AddAdditive(const Key_00688990& kKey, int iValue, unsigned char ucFlags)
 {
     Entry_00688990& kEntry = m_pEntries[m_iEntryCount];
     kEntry.m_sStart = (short)m_iStart;
