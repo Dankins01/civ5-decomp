@@ -1,6 +1,0 @@
-0x006bc6f0 ??0?$vector@UElem_006bc6f0@@V?$FSTL_Tagged_Allocator@UElem_006bc6f0@@$0A@$0M@$03@@@std@@QAE@ABV01@@Z
-0x006bb010 ??$_Uninit_copy@V?$_Vector_const_iterator@UElem_006bc6f0@@V?$FSTL_Tagged_Allocator@UElem_006bc6f0@@$0A@$0M@$03@@@std@@PAUElem_006bc6f0@@V?$FSTL_Tagged_Allocator@UElem_006bc6f0@@$0A@$0M@$03@@@std@@YAPAUElem_006bc6f0@@V?$_Vector_const_iterator@UElem_006bc6f0@@V?$FSTL_Tagged_Allocator@UElem_006bc6f0@@$0A@$0M@$03@@@0@0PAU1@AAV?$FSTL_Tagged_Allocator@UElem_006bc6f0@@$0A@$0M@$03@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
-0x006baf40 ?_Buy@?$vector@UElem_006bc6f0@@V?$FSTL_Tagged_Allocator@UElem_006bc6f0@@$0A@$0M@$03@@@std@@IAE_NI@Z
-0x004da4f0 ?_Xlen@?$vector@UElem_006bc6f0@@V?$FSTL_Tagged_Allocator@UElem_006bc6f0@@$0A@$0M@$03@@@std@@KAXXZ
-0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
-0x00a16e20 ?g_szFile_00a16e20@@3QBDB

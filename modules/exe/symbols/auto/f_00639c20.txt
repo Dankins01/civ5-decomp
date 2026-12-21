@@ -1,2 +1,0 @@
-0x00639c20 ??$_Make_heap@PAURankedEntry_00639c20@@HU1@URankedEntryLess_00639c20@@@std@@YAXPAURankedEntry_00639c20@@0URankedEntryLess_00639c20@@PAH0@Z
-0x00637b30 ??$_Adjust_heap@PAURankedEntry_00639c20@@HU1@URankedEntryLess_00639c20@@@std@@YAXPAURankedEntry_00639c20@@HHU1@URankedEntryLess_00639c20@@@Z

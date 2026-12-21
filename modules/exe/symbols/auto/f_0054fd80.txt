@@ -1,2 +1,0 @@
-0x0054fd80 ??$_Make_heap@PAURankedEntry_0054fd80@@HU1@URankedEntryLess_0054fd80@@@std@@YAXPAURankedEntry_0054fd80@@0URankedEntryLess_0054fd80@@PAH0@Z
-0x0054ed00 ??$_Adjust_heap@PAURankedEntry_0054fd80@@HU1@URankedEntryLess_0054fd80@@@std@@YAXPAURankedEntry_0054fd80@@HHU1@URankedEntryLess_0054fd80@@@Z
