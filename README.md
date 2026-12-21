@@ -185,6 +185,9 @@ instead (`tools/fingerprint.py`):
   parent's FuncInfo shape, and its funclets' addresses, sizes and hashes). No game code:
   hashes can't be turned back into bytes. A module takes part in CI once its fingerprints
   are committed; without an `eh.json` its funclets just aren't checked.
+  It also writes `modules/<id>/data/conventions.csv`, the functions LTCG gave a custom
+  calling convention: `match` leaves those to their callers instead of forcing them into the
+  link, which would give them the standard one.
 - `python tools/c5d.py match --fingerprints` (automatic when the exe isn't there) links as
   usual, rewrites every reference in our code to the address the original must have there
   (from the symbols files), and compares hashes. Equal hashes mean the same code and the same

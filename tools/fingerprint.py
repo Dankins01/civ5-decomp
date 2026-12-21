@@ -5,6 +5,8 @@
     data/fingerprints.csv   address, size, code hash, extent length, extent hash
     data/fingerprints.json  image base, build hash (setup_env.build_hash), the import table (IAT slot -> name)
                             and the export table (name -> address)
+    data/conventions.csv    the functions with an LTCG custom calling convention, and the
+                            registers they read on entry (used by c5d.py ltcg_link)
     data/eh.json            exception-handling funclets by parent function: FuncInfo's shape and
                             each funclet's address, size and hash (tools/eh.py)
 
@@ -29,6 +31,7 @@ import config  # noqa: E402  (tools/ is on sys.path wherever these run)
 ROOT = Path(__file__).resolve().parent.parent
 CSV_PATH = config.module().data / "fingerprints.csv"
 META_PATH = config.module().data / "fingerprints.json"
+CONV_PATH = config.module().data / "conventions.csv"
 EH_PATH = config.module().data / "eh.json"         # EH funclets by parent (tools/eh.py)
 MAX_EXTENT = 4096          # switch tables live right after the code; cap the hashed tail
 SALT = b"c5d-fp1"
@@ -114,6 +117,32 @@ def export(image, rows, build_hash):
     }
     META_PATH.write_text(json.dumps(meta, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     return len(out)
+
+
+def export_conventions(image, rows):
+    """Write the custom-convention functions of `rows` to conventions.csv. Returns the count."""
+    import capstone
+    import workqueue
+    md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
+    md.detail = True
+    out = []
+    for va, size in sorted(config.function_sizes(rows).items()):
+        _callees, conv, regs = workqueue.analyse(image, va, size, md)
+        if conv == "custom":
+            out.append((f"0x{va:08x}", regs))
+    with open(CONV_PATH, "w", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["address", "regs"])
+        w.writerows(out)
+    return len(out)
+
+
+def custom_conventions(path=CONV_PATH):
+    """Addresses of the original's custom-convention functions (empty without the file)."""
+    if not Path(path).exists():
+        return set()
+    with open(path, newline="") as fh:
+        return {int(r["address"], 16) for r in csv.DictReader(fh)}
 
 
 class FingerprintImage:
