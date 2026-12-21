@@ -105,3 +105,13 @@ def test_computed_include_and_search_flags_fall_back_to_all_headers(tmp_path):
     touch(root / "include/U.h", "// unrelated, edited\n")
     assert key(root, "src/auto/macro.cpp") != k_macro
     assert key(root, "src/auto/plain.cpp", FLAGS + ["/Iextra"]) != k_flag
+
+
+def test_prune_keeps_what_other_modules_used_since_the_last_runs(tmp_path):
+    now = objcache.time.time()
+    for name, hours in {"other_module.obj": 14, "stale.obj": 24 * 4}.items():
+        p = tmp_path / name
+        p.write_bytes(b"x")
+        os.utime(p, (now - hours * 3600,) * 2)
+    assert objcache.prune(tmp_path) == (1, 1)
+    assert [p.name for p in tmp_path.iterdir()] == ["other_module.obj"]

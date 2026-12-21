@@ -804,7 +804,7 @@ def cmd_match(args):
         record_status(results, Path(args.status_out))     # also a partial (--around) run
     if not args.sources and not args.addr and not args.obj and not args.flag and not around:
         # every source went through both compiles (plain and /GL) with the normal flags,
-        # so anything else in the cache is stale; see objcache.prune
+        # so anything else in the cache is stale or another module's; see objcache.prune
         import objcache
         n, freed = objcache.prune(OBJ_CACHE)
         if n:

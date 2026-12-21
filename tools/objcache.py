@@ -25,7 +25,10 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
-PRUNE_GRACE = 3600          # seconds: entries used this recently are kept (other workers)
+# seconds: entries used this recently are kept. The cache is shared, and a run only knows
+# what its own module used, so this must outlast the gap between full runs of every module
+# (CI: twice a day); too short, and each module deletes the others' objects.
+PRUNE_GRACE = 3 * 24 * 3600
 _used = set()               # cache entries returned in this process
 _used_lock = threading.Lock()
 
@@ -202,7 +205,7 @@ def prune(cache_dir, grace=PRUNE_GRACE):
         try:
             st = p.stat()
             if st.st_mtime >= cutoff:
-                continue                 # recent: another worker may be using it
+                continue                 # recent: another module or worker uses it
             p.unlink()
         except OSError:
             continue                     # gone already, or open in another process
