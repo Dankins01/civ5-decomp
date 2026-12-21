@@ -14,6 +14,8 @@ public:
     unsigned int Acquire();
 };
 
+// c5d-review: volatile because f_00828970.cpp declares the lock that way; it keeps one name
+// (?g_poolLock_030bce00@@3JC) for the address.
 // src: GUESS (confidence: low) [0x02f4dcc0]
 extern volatile LONG g_poolLock_030bce00;
 
