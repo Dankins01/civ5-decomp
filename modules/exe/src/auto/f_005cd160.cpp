@@ -79,9 +79,9 @@ inline bool operator==(const FSTL_Tagged_Allocator<T, uBlockCountT, pool_typeT, 
 struct Elem_005cd160
 {
     // src: GUESS (confidence: low)
-    int m_ai[1];
+    unsigned int m_aui[1];
 
-    bool operator<(const Elem_005cd160& kOther) const { return m_ai[0] < kOther.m_ai[0]; }
+    bool operator<(const Elem_005cd160& kOther) const { return m_aui[0] < kOther.m_aui[0]; }
 };
 
 // src: LIB [0x005cd160]

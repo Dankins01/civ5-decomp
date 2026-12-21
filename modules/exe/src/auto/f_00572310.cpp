@@ -80,14 +80,14 @@ struct Elem_00572310
 {
     // The original copies the three fields one at a time rather than as one 12-byte block.
     Elem_00572310(const Elem_00572310& kOther)
-        : m_i0(kOther.m_i0), m_i4(kOther.m_i4), m_i8(kOther.m_i8)
+        : m_ui0(kOther.m_ui0), m_i4(kOther.m_i4), m_i8(kOther.m_i8)
     {
     }
 
-    bool operator<(const Elem_00572310& kOther) const { return m_i0 < kOther.m_i0; }
+    bool operator<(const Elem_00572310& kOther) const { return m_ui0 < kOther.m_ui0; }
 
     // src: GUESS (confidence: low)
-    int m_i0;
+    unsigned int m_ui0;
     // src: GUESS (confidence: low)
     int m_i4;
     // src: GUESS (confidence: low)

@@ -107,10 +107,10 @@ struct RefPtr_00843500
 // src: GUESS (confidence: low)
 struct Elem_00843c00
 {
-    bool operator<(const Elem_00843c00& kOther) const { return m_i0 < kOther.m_i0; }
+    bool operator<(const Elem_00843c00& kOther) const { return m_ui0 < kOther.m_ui0; }
 
     // src: GUESS (confidence: low)
-    int m_i0;
+    unsigned int m_ui0;
     // src: GUESS (confidence: low)
     RefPtr_00843500 m_pRef;
 };
