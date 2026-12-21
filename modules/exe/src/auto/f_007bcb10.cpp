@@ -3,6 +3,8 @@
 #include <windows.h>
 #include <string.h>
 
+// c5d-review: #pragma function(memset) keeps memset a call into the CRT, as in the original,
+// instead of the compiler's inline version.
 #pragma function(memset)
 
 // src: GUESS (confidence: low)

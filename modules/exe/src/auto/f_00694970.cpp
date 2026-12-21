@@ -10,7 +10,7 @@ void __stdcall OnEvent_005850d0(int event)
     {
     case 2:
         {
-            MessageHandler* handler = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[0x16];
+            MessageHandler* handler = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[0x17];
             handler->m_pfnHandle(&event, handler->m_pContext);
         }
         break;

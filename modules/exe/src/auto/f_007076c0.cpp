@@ -31,7 +31,7 @@ int LuaDispatch_007076c0(lua_State* L)
 {
     LuaMsg_007076c0 msg;
     RejectFromLua_006a9030(L, (int)&msg);
-    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[34];
+    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[35];
     h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

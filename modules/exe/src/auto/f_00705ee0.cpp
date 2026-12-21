@@ -14,7 +14,7 @@ int l_CallImmediate_00705ee0(lua_State* L)
 {
     float value;
     GetLuaFloat_0046d5e0(L, &value);
-    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[((0x1893ee0 - 0x1893998) / 8) + 1];
+    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[0xab];
     h->m_pfnHandle(&value, h->m_pContext);
     return 0;
 }

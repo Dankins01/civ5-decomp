@@ -33,7 +33,7 @@ int l_CallImmediate_00703460(lua_State* L)
     msg.m_kVec.y = 0.0f;
     msg.m_kVec.z = 0.0f;
     ReadFirstVector3_006dad70(L, msg.m_kVec);
-    MessageHandler* h = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[129];
+    MessageHandler* h = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[130];
     h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

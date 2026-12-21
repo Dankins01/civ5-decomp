@@ -20,7 +20,7 @@ int LuaDispatch_00708200(lua_State* L)
     msg.m_f00 = 0;
     msg.m_f02 = 0;
     ReadData_0042f810(L, &msg);
-    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[86];
+    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[87];
     h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

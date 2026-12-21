@@ -23,7 +23,7 @@ int l_CallImmediate_007082a0(lua_State* L)
     kMessage.m_s00 = 0;
     kMessage.m_s02 = 0;
     ReadMessage_007082a0(L, &kMessage);
-    MessageHandler* pHandler = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[87];
+    MessageHandler* pHandler = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[88];
     pHandler->m_pfnHandle(&kMessage, pHandler->m_pContext);
     return 0;
 }

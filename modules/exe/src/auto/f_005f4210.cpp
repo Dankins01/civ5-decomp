@@ -49,7 +49,7 @@ void SetName_005f4210(int iKind, const char* szName);
 void SetUpHandlers_005f4210(const char* szName)
 {
     HandlerList_005f4210* pList = new (1, g_szFile_005f4210, 878, 0x1f, 0) HandlerList_005f4210;
-    g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[8].m_pfnHandle = HandleMessage_005f4210;
-    g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[8].m_pContext = pList;
+    g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[9].m_pfnHandle = HandleMessage_005f4210;
+    g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[9].m_pContext = pList;
     SetName_005f4210(9, szName);
 }

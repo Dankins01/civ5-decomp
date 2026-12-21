@@ -1,5 +1,7 @@
 // Reads two values from a copy of a record's info block (left unset for an invalid id).
 
+// c5d-review: #pragma pack(4) keeps a record at 0x84 bytes; the double would otherwise pad it
+// to 0x88.
 #pragma pack(push, 4)
 // src: GUESS (confidence: low)
 struct Info_004e3b80

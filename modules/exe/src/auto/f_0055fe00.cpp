@@ -40,6 +40,6 @@ void PostNetSession_0055fe00(int value)
 {
     SpinLock_00b4a410& lock = GetNetSessionLock_00b4a410();
     lock.Lock();
-    static_cast<NetSession_005d10c0*>(g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[0xf].m_pContext)->Post(value);
+    static_cast<NetSession_005d10c0*>(g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[0x10].m_pContext)->Post(value);
     lock.Unlock();
 }

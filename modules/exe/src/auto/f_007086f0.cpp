@@ -14,7 +14,7 @@ int l_CallImmediate_007086f0(lua_State* L)
 {
     bool value;
     ReadBool_006dbe10(L, &value);
-    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[((0x1893d48 - 0x1893998) / 8) + 1];
+    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[0x78];
     h->m_pfnHandle(&value, h->m_pContext);
     return 0;
 }

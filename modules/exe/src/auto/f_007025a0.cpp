@@ -18,7 +18,7 @@ int l_CallImmediate_007025a0(lua_State* L)
     Message_007025a0 kMessage;
     // The reader does nothing here. It gets the address just past the empty message.
     ReadMessage_007025a0(L, (char*)(&kMessage + 1));
-    MessageHandler* pHandler = &g_kMessageHandlers_02894a00.m_akTables[g_kMessageHandlers_02894a00.m_iCurrent].m_akHandlers[0];
+    MessageHandler* pHandler = &g_kMessageHandlers_02894a00.m_akTables[g_kMessageHandlers_02894a00.m_iCurrent].m_akHandlers[1];
     pHandler->m_pfnHandle(&kMessage, pHandler->m_pContext);
     return 0;
 }

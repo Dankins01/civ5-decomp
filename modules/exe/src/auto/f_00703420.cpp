@@ -30,7 +30,7 @@ int l_CallImmediate_00703420(lua_State* L)
     Record_006dbfc0 msg;
     msg.m_i00 = 0;
     ReadLuaPosition_006dbfc0(L, &msg);
-    MessageHandler* h = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[24];
+    MessageHandler* h = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[25];
     h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

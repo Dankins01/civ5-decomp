@@ -40,7 +40,7 @@ void SetNetLock_007d28e0(bool lock, bool notify)
         g_bFlag_02de0447 = false;
         if (notify)
         {
-            MessageHandler* s = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[0x97];
+            MessageHandler* s = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[0x98];
             NotifyResult_007d28e0 result;
             s->m_pfnHandle(&result, s->m_pContext);
         }

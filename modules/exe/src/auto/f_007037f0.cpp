@@ -37,7 +37,7 @@ int l_CallImmediate_007037f0(lua_State* L)
     LuaMsg_007037f0 msg;
     msg.m_00 = 0;
     ReadIntPairMatrix_006db310(L, &msg.m_kValue);
-    MessageHandler* h = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[30];
+    MessageHandler* h = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[31];
     h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

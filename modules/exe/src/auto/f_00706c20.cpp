@@ -23,7 +23,7 @@ int l_CallImmediate_00706c20(lua_State* L)
     Message_00706c20 kMessage;
     kMessage.m_i00 = 0;
     RejectFromLua_0050f580(L, &kMessage.m_i04);
-    MessageHandler* pHandler = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[130];
+    MessageHandler* pHandler = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[131];
     pHandler->m_pfnHandle(&kMessage, pHandler->m_pContext);
     return 0;
 }

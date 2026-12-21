@@ -21,7 +21,7 @@ int l_CallImmediate_007028c0(lua_State* L)
     LuaMsg_007028c0 msg;
     // The no-op argument check gets the address just past the message (that is what the matching code passes).
     LuaNoOp_0085b020(L, (char*)(&msg + 1));
-    MessageHandler* h = &g_kMessageHandlers_02894a00.m_akTables[g_kMessageHandlers_02894a00.m_iCurrent].m_akHandlers[((0x2894a70 - 0x2894a18) / 8) + 1];
+    MessageHandler* h = &g_kMessageHandlers_02894a00.m_akTables[g_kMessageHandlers_02894a00.m_iCurrent].m_akHandlers[0xd];
     h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

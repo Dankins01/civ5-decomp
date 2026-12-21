@@ -47,6 +47,6 @@ void HandleMessage_005ee440(void* pMessage, void* pContext);
 void SetUpHandlers_005ee440()
 {
     HandlerList_005ee440* pList = new (1, g_szFile_005ee440, 200, 0x1f, 0) HandlerList_005ee440;
-    g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[42].m_pfnHandle = HandleMessage_005ee440;
-    g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[42].m_pContext = pList;
+    g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[43].m_pfnHandle = HandleMessage_005ee440;
+    g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[43].m_pContext = pList;
 }
