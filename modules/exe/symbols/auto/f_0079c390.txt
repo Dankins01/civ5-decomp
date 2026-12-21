@@ -1,0 +1,3 @@
+0x0079c390 ?SetViewport@Camera_0079c390@@QAEXABUViewportSize_0079c390@@@Z
+0x0084ab70 ?CalcSpanDeg@Camera_0079c390@@QBENXZ
+0x0084a8e0 ?SetProjection@Camera_0079c390@@QAEXMM@Z
