@@ -1,0 +1,2 @@
+0x0046f5e0 ?SetName@Named_0046f5e0@@QAEXPBD@Z
+0x00422de0 ?Assign@CountedString_0046f5e0@@QAEXPBD@Z

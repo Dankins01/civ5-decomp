@@ -1,0 +1,2 @@
+0x0047a6d0 ?FirstAttribute@XmlReader_0047a6d0@@QBE_NPAUXmlAttributeRef_0047a6d0@@PBDI@Z
+0x0047aca0 ?first_attribute_0047aca0@@YGPAUxml_attribute_0047aca0@@PBUxml_node_0047aca0@@PBDI@Z

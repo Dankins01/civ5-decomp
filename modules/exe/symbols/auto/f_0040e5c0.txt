@@ -1,0 +1,2 @@
+0x0040e5c0 ?Move@StringVector_0040e5c0@@QAEPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PAV23@00@Z
+0x0040ec90 ?UninitMove_0040ec90@@YAPAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PAV12@00AAV?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@U_Swap_move_tag@2@U_Range_checked_iterator_tag@2@@Z
