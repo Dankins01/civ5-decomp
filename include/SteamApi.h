@@ -33,6 +33,15 @@ public:
     } m_steamid;
 };
 
+// Who can find and join a lobby.
+// src: SDK
+enum ELobbyType
+{
+    k_ELobbyTypePrivate = 0,
+    k_ELobbyTypeFriendsOnly = 1,
+    k_ELobbyTypePublic = 2
+};
+
 // src: SDK
 class ISteamMatchmaking
 {
@@ -71,6 +80,8 @@ public:
     virtual void v31() = 0;
     // src: SDK
     virtual int GetLobbyMemberLimit(CSteamID steamIDLobby) = 0;
+    // src: SDK
+    virtual bool SetLobbyType(CSteamID steamIDLobby, ELobbyType eLobbyType) = 0;
 };
 
 // src: SDK
