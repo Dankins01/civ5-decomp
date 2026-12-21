@@ -1,0 +1,5 @@
+0x00743cf0 ?l_QueueMessage06_00743cf0@@YAHPAUlua_State@@@Z
+0x00722bd0 ?PushMessage06@MessageQueue_005d9d50@@QAEPAUMessageBody06_00743cf0@@ABU2@@Z
+0x02894a00 ?g_handler_02894a00@@3HA
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A
+0x006dbf40 ?GetLuaInt_00599900@@YAXPAUlua_State@@PAH@Z

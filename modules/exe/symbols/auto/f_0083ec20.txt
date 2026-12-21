@@ -1,0 +1,3 @@
+0x0083ec20 ??_GHolder_0083ec20@@UAEPAXI@Z
+0x00a1b844 ??_7Base_0083ec20@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

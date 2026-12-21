@@ -1,0 +1,8 @@
+0x00863230 ??_GObject_00863230@@UAEPAXI@Z
+0x00486430 ??1Base_00863230@@UAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x009cbcdc ??_7Object_00863230@@6BInterfaceA_00863230@@@
+0x009cbcd0 ??_7Object_00863230@@6BInterfaceB_00863230@@@
+0x009cbcb8 ??_7Object_00863230@@6BInterfaceC_00863230@@@
+0x009cbca4 ??_7Object_00863230@@6BInterfaceD_00863230@@@
+0x009ca620 ??_7Object_00863230@@6BInterfaceE_00863230@@@
