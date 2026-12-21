@@ -1,5 +1,6 @@
 // Lua: sends argument 1 to the current context's ring.
 #include "LuaApi.h"
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low)
 struct Message_00706850
@@ -19,8 +20,6 @@ struct Ring_00706850
 
 // src: GUESS (confidence: low) [0x01894600]
 extern Ring_00706850 g_akRings_00706850[];
-// src: GUESS (confidence: low) [0x01893980]
-extern int g_iContext_00706850;
 // src: GUESS (confidence: low) [0x006dbf40]
 void ReadMessage_00706850(lua_State* L, int* piValue);
 
@@ -29,6 +28,6 @@ int Lua_Send_00706850(lua_State* L)
 {
     Message_00706850 kMessage;
     ReadMessage_00706850(L, &kMessage.m_iValue);
-    g_akRings_00706850[g_iContext_00706850].Push(kMessage);
+    g_akRings_00706850[g_kMessageHandlers_01893980.m_iCurrent].Push(kMessage);
     return 0;
 }

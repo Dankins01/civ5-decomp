@@ -1,3 +1,5 @@
+#include "MessageHandlers.h"
+
 // Makes the list of handlers of one kind of message and puts it in the current context's table.
 // The engine's operator new: size, count, file, line and two memory options.
 // src: SDK [0x0045e0a0]
@@ -36,37 +38,6 @@ struct HandlerList_005f8590
     }
 };
 
-// src: GUESS (confidence: low)
-struct Handler_005f8590
-{
-    // src: GUESS (confidence: low)
-    void (*m_pfnHandle)(void* pMessage, void* pContext);
-    // src: GUESS (confidence: low)
-    void* m_pContext;
-};
-
-// src: GUESS (confidence: low)
-struct HandlerTable_005f8590
-{
-    // src: GUESS (confidence: low)
-    Handler_005f8590 m_akHandlers[0xc0];
-};
-
-// The current context and every context's table.
-// src: GUESS (confidence: low)
-struct Contexts_005f8590
-{
-    // src: GUESS (confidence: low)
-    int m_iCurrent;
-    int m_i04;  // src: GUESS (confidence: low)
-    int m_i08;  // src: GUESS (confidence: low)
-    int m_i0c;  // src: GUESS (confidence: low)
-    // src: GUESS (confidence: low)
-    HandlerTable_005f8590 m_akTables[2];
-};
-
-// src: GUESS (confidence: low) [0x02895780]
-extern Contexts_005f8590 g_kContexts_005f8590;
 // src: GUESS (confidence: low) [0x00966f20]
 extern const char g_szFile_005f8590[];
 // src: GUESS (confidence: low) [0x005f3a50]
@@ -78,7 +49,7 @@ void SetName_005f8590(int iKind, const char* szName);
 void SetUpHandlers_005f8590(const char* szName)
 {
     HandlerList_005f8590* pList = new (1, g_szFile_005f8590, 878, 0x1f, 0) HandlerList_005f8590;
-    g_kContexts_005f8590.m_akTables[g_kContexts_005f8590.m_iCurrent].m_akHandlers[148].m_pfnHandle = HandleMessage_005f8590;
-    g_kContexts_005f8590.m_akTables[g_kContexts_005f8590.m_iCurrent].m_akHandlers[148].m_pContext = pList;
+    g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[148].m_pfnHandle = HandleMessage_005f8590;
+    g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[148].m_pContext = pList;
     SetName_005f8590(149, szName);
 }

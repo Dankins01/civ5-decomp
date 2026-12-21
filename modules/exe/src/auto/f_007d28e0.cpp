@@ -1,13 +1,6 @@
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
-
-// src: GUESS (confidence: low) [0x02895c48]
-struct Slot_007d28e0
-{
-    void (*fn)(void*, void*);
-    void* ctx;
-    char pad[0x600 - 8];
-};
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low) [0x007d28e0]
 struct NotifyResult_007d28e0
@@ -17,10 +10,6 @@ struct NotifyResult_007d28e0
     int m_data;
 };
 
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_Idx_0053c4c0;
-// src: GUESS (confidence: low) [0x02895c48]
-extern Slot_007d28e0 g_Slots_007d28e0[];
 // src: GUESS (confidence: low) [0x02896480]
 extern volatile LONG g_netSpin_02896480;
 // src: GUESS (confidence: low) [0x02c712d7]
@@ -51,9 +40,9 @@ void SetNetLock_007d28e0(bool lock, bool notify)
         g_bFlag_02de0447 = false;
         if (notify)
         {
-            Slot_007d28e0* s = &g_Slots_007d28e0[g_Idx_0053c4c0];
+            MessageHandler* s = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[0x97];
             NotifyResult_007d28e0 result;
-            s->fn(&result, s->ctx);
+            s->m_pfnHandle(&result, s->m_pContext);
         }
         else
         {

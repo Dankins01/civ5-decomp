@@ -1,5 +1,5 @@
 0x00704f60 ?Lua_Send_00704f60@@YAHPAUlua_State@@@Z
-0x01893980 ?g_iContext_00704f60@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x006dbf40 ?ReadMessage_00704f60@@YAXPAUlua_State@@PAH@Z
 0x006f6c80 ?Push@Ring_00704f60@@QAEPAXABUMessage_00704f60@@@Z
 0x01894600 ?g_akRings_00704f60@@3PAURing_00704f60@@A

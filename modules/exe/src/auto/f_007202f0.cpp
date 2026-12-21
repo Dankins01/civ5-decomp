@@ -2,6 +2,7 @@
 // use), posts the value to the session in one handler slot of the per-context table.
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low) [0x005d10c0]
 class NetSession_005d10c0
@@ -10,23 +11,6 @@ public:
     // src: GUESS (confidence: low) [0x005d10c0]
     void Post(int value);
 };
-
-// One entry per context, 0x600 bytes apart; this slot holds a callback and a session.
-// src: GUESS (confidence: low)
-struct Slot_00583620
-{
-    // src: GUESS (confidence: low)
-    void (*fn)(void*, void*);
-    // src: GUESS (confidence: low)
-    NetSession_005d10c0* session;
-    // src: GUESS (confidence: low)
-    char pad[0x600 - 8];
-};
-
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_Idx_00583620;
-// src: GUESS (confidence: low) [0x02895850]
-extern Slot_00583620 g_Slots_00583620[];
 
 // src: GUESS (confidence: low)
 struct SpinLock_00b4a410
@@ -56,6 +40,6 @@ void PostNetSession_007202f0(int value)
 {
     SpinLock_00b4a410& lock = GetNetSessionLock_00b4a410();
     lock.Lock();
-    g_Slots_00583620[g_Idx_00583620].session->Post(value);
+    static_cast<NetSession_005d10c0*>(g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[0x18].m_pContext)->Post(value);
     lock.Unlock();
 }

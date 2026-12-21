@@ -1,5 +1,5 @@
 0x00744b70 ?Lua_Send_00744b70@@YAHPAUlua_State@@@Z
-0x02895780 ?g_iContext_00744b70@@3HA
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
 0x006db900 ?ReadMessage_00744b70@@YAXPAUlua_State@@PAH@Z
 0x00724ab0 ?Push@Queue_00744b70@@QAEPAXABUMessage_00744b70@@PBUBody_00744b70@@@Z
 0x0045e120 ?Leave@Lock_00744b70@@QAEXXZ

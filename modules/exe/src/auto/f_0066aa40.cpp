@@ -1,3 +1,5 @@
+#include "MessageHandlers.h"
+
 // c5d-cflags: -/EHsc +/GS-
 // Posts trace records for the owner's target: record 2 when the owner is inactive or has no target,
 // otherwise record 0 and then, for each item the target can see (its own, or on a plot the target
@@ -37,8 +39,6 @@ struct TraceRing_00668db0 : TraceRing_00668e70
     char m_pad800104[0x7c];
 };
 
-// src: GUESS (confidence: low) [0x01893980]
-extern int g_currentHandler_00668db0;
 // src: GUESS (confidence: low) [0x01894600]
 extern TraceRing_00668db0 g_traceRings_00668db0[];
 
@@ -278,7 +278,7 @@ void TraceSource_0066aa40::PostVisibleItems()
     Target_0066aa40* pTarget = GetTarget();
     if (m_bActive && pTarget)
     {
-        g_traceRings_00668db0[g_currentHandler_00668db0].AllocatePayload()->m_00 = 0;
+        g_traceRings_00668db0[g_kMessageHandlers_01893980.m_iCurrent].AllocatePayload()->m_00 = 0;
         const int iCount = MakeHandle_0066a390()->GetItemCount();
         for (int i = 0; i < iCount; ++i)
         {
@@ -290,7 +290,7 @@ void TraceSource_0066aa40::PostVisibleItems()
                 pItem->GetPlot(&iX, &iY);
                 if (pItem->GetOwner() == pTarget->GetId() || pTarget->IsPlotVisible(iX, iY, true))
                 {
-                    TracePayload_00668e70* pPayload = g_traceRings_00668db0[g_currentHandler_00668db0].AllocatePayload();
+                    TracePayload_00668e70* pPayload = g_traceRings_00668db0[g_kMessageHandlers_01893980.m_iCurrent].AllocatePayload();
                     pPayload->m_00 = 1;
                     const int iCopyY = iY;
                     pPayload->m_04 = iX;
@@ -302,7 +302,7 @@ void TraceSource_0066aa40::PostVisibleItems()
     }
     else
     {
-        g_traceRings_00668db0[g_currentHandler_00668db0].AllocatePayload()->m_00 = 2;
+        g_traceRings_00668db0[g_kMessageHandlers_01893980.m_iCurrent].AllocatePayload()->m_00 = 2;
     }
     if (pTarget)
         pTarget->Release();

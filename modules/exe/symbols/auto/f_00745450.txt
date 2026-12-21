@@ -2,5 +2,5 @@
 0x006cfca0 ?PushMessage3c_006cfca0@MessageQueue_005d9d50@@QAEPAUMessageRecord_006cfca0@@ABU2@PBUCopyStruct_00490310@@@Z
 0x006db2b0 ?ReadShortPair_006db2b0@@YAXPAUlua_State@@PAUShortPair_006db2b0@@@Z
 0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
-0x02895780 ?g_Idx_00583620@@3HA
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
 0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A

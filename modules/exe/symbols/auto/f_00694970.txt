@@ -1,3 +1,2 @@
 0x00694970 ?OnEvent_005850d0@@YGXH@Z
-0x01893980 ?g_currentHandler_01a0e400@@3HA
-0x01893a40 ?g_handlers_01a0e4c0@@3PAUHandler_005850d0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A

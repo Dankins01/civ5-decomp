@@ -1,4 +1,3 @@
 0x00703460 ?l_CallImmediate_00703460@@YAHPAUlua_State@@@Z
-0x02895780 ?g_Idx_00583620@@3HA
-0x02895798 ?g_luaHandlers_02895798@@3PAULuaHandlerTable_02895798@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
 0x006dad70 ?ReadFirstVector3_006dad70@@YAXPAUlua_State@@AAUVector3_006da7d0@@@Z

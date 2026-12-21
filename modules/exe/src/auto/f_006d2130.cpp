@@ -2,6 +2,7 @@
 // then releases the lock and returns the new message's serial number.
 
 #include "FCriticalSection.h"
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low)
 struct CopyStruct_00490310;
@@ -35,15 +36,13 @@ struct NetQueueSlot_007d28b0
     FCriticalSection m_lock;
 };
 
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_Idx_00583620;
 // src: GUESS (confidence: low) [0x02896388]
 extern NetQueueSlot_007d28b0 g_netQueues_02896388[];
 
 // src: GUESS (confidence: low)
 inline NetQueueSlot_007d28b0& CurrentNetQueue()
 {
-    return g_netQueues_02896388[g_Idx_00583620];
+    return g_netQueues_02896388[g_kMessageHandlers_02895780.m_iCurrent];
 }
 
 long MessageRecord_006cf7c0::Post(const CopyStruct_00490310* pBody)

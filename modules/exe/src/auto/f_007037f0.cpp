@@ -1,25 +1,5 @@
 #include "LuaApi.h"
-
-// src: GUESS (confidence: low)
-struct LuaHandler_02895798
-{
-    // src: GUESS (confidence: low)
-    void (*m_fn)(void* msg, void* ctx);
-    // src: GUESS (confidence: low)
-    void* m_ctx;
-};
-
-// src: GUESS (confidence: low)
-struct LuaHandlerTable_02895798
-{
-    // src: GUESS (confidence: low)
-    LuaHandler_02895798 m_handlers[0xc0];
-};
-
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_Idx_00583620;
-// src: GUESS (confidence: low) [0x02895798]
-extern LuaHandlerTable_02895798 g_luaHandlers_02895798[];
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low)
 struct Matrix44_006da690
@@ -57,7 +37,7 @@ int l_CallImmediate_007037f0(lua_State* L)
     LuaMsg_007037f0 msg;
     msg.m_00 = 0;
     ReadIntPairMatrix_006db310(L, &msg.m_kValue);
-    LuaHandler_02895798* h = &g_luaHandlers_02895798[g_Idx_00583620].m_handlers[29];
-    h->m_fn(&msg, h->m_ctx);
+    MessageHandler* h = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[30];
+    h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

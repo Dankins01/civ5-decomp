@@ -3,6 +3,7 @@
 
 #include "FCriticalSection.h"
 #include "LuaApi.h"
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low) [0x00490310]
 struct CopyStruct_00490310;
@@ -43,8 +44,6 @@ struct NetQueueSlot_007d28b0
     FCriticalSection m_lock;
 };
 
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_Idx_00583620;
 // src: GUESS (confidence: low) [0x02896388]
 extern NetQueueSlot_007d28b0 g_netQueues_02896388[];
 
@@ -69,8 +68,8 @@ int l_Call_007452b0(lua_State* L)
     ReadShortPair_006db2b0(L, &kArgs.m_kPair);
     // The original passes this 8-byte local where a 16-byte record is read, so the
     // push copies 8 bytes from past its end (the game does this too); the cast keeps that.
-    g_netQueues_02896388[g_Idx_00583620].m_queue.PushMessage38_006cfa30(
+    g_netQueues_02896388[g_kMessageHandlers_02895780.m_iCurrent].m_queue.PushMessage38_006cfa30(
         reinterpret_cast<const MessageRecord_006cfa30&>(kArgs), 0);
-    g_netQueues_02896388[g_Idx_00583620].m_lock.Leave();
+    g_netQueues_02896388[g_kMessageHandlers_02895780.m_iCurrent].m_lock.Leave();
     return 0;
 }

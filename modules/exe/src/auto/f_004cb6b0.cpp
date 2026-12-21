@@ -1,5 +1,7 @@
+#include "MessageHandlers.h"
+
 // Pushes a message on the current context's message queue: MessageQueue_005d9d50::PushMessage0d
-// on entry [g_handler_02894a00] of g_msgQueues_02895008.
+// on entry [g_kMessageHandlers_02894a00.m_iCurrent] of g_msgQueues_02895008.
 
 // src: GUESS (confidence: low)
 struct MessageBody0d_004caae0;
@@ -16,13 +18,11 @@ public:
     char m_pad[0x28];
 };
 
-// src: GUESS (confidence: low) [0x02894a00]
-extern int g_handler_02894a00;
 // src: GUESS (confidence: low) [0x02895008]
 extern MessageQueue_005d9d50 g_msgQueues_02895008[];
 
 // src: GUESS (confidence: low) [0x004cb6b0]
 MessageBody0d_004caae0* QueueMessage_004cb6b0()
 {
-    return g_msgQueues_02895008[g_handler_02894a00].PushMessage0d();
+    return g_msgQueues_02895008[g_kMessageHandlers_02894a00.m_iCurrent].PushMessage0d();
 }

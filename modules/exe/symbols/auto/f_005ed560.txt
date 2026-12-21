@@ -1,5 +1,5 @@
 0x005ed560 ?SetUpHandlers_005ed560@@YAXXZ
 0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
-0x01893980 ?g_kContexts_005ed560@@3UContexts_005ed560@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x00965c28 ?g_szFile_005ed560@@3QBDB
 0x005f3a50 ?HandleMessage_005ed560@@YAXPAX0@Z

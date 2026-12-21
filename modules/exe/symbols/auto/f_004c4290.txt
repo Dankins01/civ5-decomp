@@ -1,4 +1,4 @@
 0x004c4290 ?Trace_004c4290@@YAXXZ
 0x00939414 __imp__InterlockedExchangeAdd@8
-0x01893980 ?g_currentHandler_004c4290@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x01894600 ?g_traceRings_004c4290@@3PAUTraceRing_004c4290@@A

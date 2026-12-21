@@ -1,4 +1,5 @@
 #include <new>
+#include "MessageHandlers.h"
 
 extern "C" {
 // src: LIB
@@ -30,14 +31,12 @@ struct TraceCmd93_007d5750 {
     int m_value;
 };
 
-// src: GUESS (confidence: low) [0x01893980]
-extern int g_currentHandler_007d5750;
 // src: GUESS (confidence: low) [0x01894600]
 extern TraceRing_007d5750 g_traceRings_007d5750[];
 
 // src: GUESS (confidence: medium) [0x007d5750]
 TraceCmd93_007d5750* AllocTrace_007d5750() {
-    TraceRing_007d5750* ring = &g_traceRings_007d5750[g_currentHandler_007d5750];
+    TraceRing_007d5750* ring = &g_traceRings_007d5750[g_kMessageHandlers_01893980.m_iCurrent];
     TraceRing_007d5750::Bank* bank = &ring->m_banks[ring->m_active & 1];
     long off = InterlockedExchangeAdd(&bank->m_offset, 0x80);
     TraceEntry_007d5750* entry = (TraceEntry_007d5750*)(bank->m_data + off);

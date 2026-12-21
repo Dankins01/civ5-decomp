@@ -1,3 +1,2 @@
-0x02895780 ?g_Idx_0053c4c0@@3HA
-0x02895858 ?g_Slots_0053c4c0@@3PAUSlot_0053c4c0@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
 0x005d7790 ?Call_0053c4c0@@YAXPAX@Z

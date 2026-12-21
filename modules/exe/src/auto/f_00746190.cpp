@@ -1,5 +1,6 @@
 // Lua: sends an empty message to the current context's queue.
 #include "LuaApi.h"
+#include "MessageHandlers.h"
 
 // A message without data.
 // src: GUESS (confidence: low)
@@ -19,8 +20,6 @@ struct Ring_00746190
 
 // src: GUESS (confidence: low) [0x02895008]
 extern Ring_00746190 g_akRings_00746190[];
-// src: GUESS (confidence: low) [0x02894a00]
-extern int g_iContext_00746190;
 // src: GUESS (confidence: low) [0x0085b020]
 void ReadMessage_00746190(lua_State* L, char* pcMessage);
 
@@ -30,6 +29,6 @@ int Lua_Send_00746190(lua_State* L)
     Message_00746190 kMessage;
     // The reader does nothing here. It gets the address just past the empty message.
     ReadMessage_00746190(L, (char*)(&kMessage + 1));
-    g_akRings_00746190[g_iContext_00746190].Push(kMessage);
+    g_akRings_00746190[g_kMessageHandlers_02894a00.m_iCurrent].Push(kMessage);
     return 0;
 }

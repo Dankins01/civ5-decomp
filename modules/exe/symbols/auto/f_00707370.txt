@@ -1,5 +1,4 @@
 0x00707370 ?LuaDispatch_00707370@@YAHPAUlua_State@@@Z
-0x01893980 ?g_currentHandler_00668d60@@3HA
-0x01893998 ?g_luaHandlers_01893998@@3PAULuaHandlerTable_01893998@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x006db480 ?ReadFloatInt_006db480@@YAXPAUlua_State@@PAUFloatInt_006db480@@@Z
 0x00a1bc50 __real@3f800000
