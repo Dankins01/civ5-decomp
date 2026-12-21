@@ -1,0 +1,2 @@
+0x006baab0 ??$copy@PBURecord_006b9e70@@PAU1@@std@@YAPAURecord_006b9e70@@PBU1@0PAU1@@Z
+0x006b9e70 ??$_Copy_opt@PBURecord_006b9e70@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURecord_006b9e70@@PBU1@0PAU1@Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

@@ -1,0 +1,4 @@
+0x0087e3a0 ?SetTarget@Fade_0087e3a0@@QAEXM@Z
+0x0086bf70 ?GetFieldc8@Fieldc8Holder_009061a0@@QBEMXZ
+0x05efc9b0 ?g_pTimer_05efc9b0@@3PAVFieldc8Holder_009061a0@@A
+0x00a1bd28 __real@bf800000

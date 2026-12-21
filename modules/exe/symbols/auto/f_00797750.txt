@@ -1,0 +1,2 @@
+0x00797750 ??$copy@PAUTextRecord_00797270@@PAU1@@std@@YAPAUTextRecord_00797270@@PAU1@00@Z
+0x00797270 ??$_Copy_opt@PAUTextRecord_00797270@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUTextRecord_00797270@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

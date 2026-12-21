@@ -77,7 +77,8 @@ public:
     virtual void v28() = 0;
     virtual void v29() = 0;
     virtual void v30() = 0;
-    virtual void v31() = 0;
+    // src: SDK
+    virtual bool SetLobbyMemberLimit(CSteamID steamIDLobby, int cMaxMembers) = 0;
     // src: SDK
     virtual int GetLobbyMemberLimit(CSteamID steamIDLobby) = 0;
     // src: SDK
