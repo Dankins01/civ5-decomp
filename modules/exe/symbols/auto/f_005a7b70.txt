@@ -1,0 +1,6 @@
+0x005a7b70 ?Release@Renderer_005a7b70@@QAEXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0093e228 ?g_szFile_005a7b70@@3QBDB
+0x00844730 ??0Manager_005a7b70@@QAE@H@Z
+0x008449a0 ?Forget@Manager_005a7b70@@QAEXPAVResource_005a7b70@@HM@Z
+0x00b4a3c0 ?ms_pInstance@Manager_005a7b70@@2PAV1@A

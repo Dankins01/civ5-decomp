@@ -1,0 +1,6 @@
+0x005c42c0 ?Release@Renderer_005c42c0@@QAEXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0093e228 ?g_szFile_005c42c0@@3QBDB
+0x00844730 ??0Manager_005c42c0@@QAE@H@Z
+0x008449a0 ?Forget@Manager_005c42c0@@QAEXPAVResource_005c42c0@@HM@Z
+0x00b4a3c0 ?ms_pInstance@Manager_005c42c0@@2PAV1@A

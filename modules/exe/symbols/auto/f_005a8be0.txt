@@ -1,0 +1,5 @@
+0x005a8be0 ?Create@Renderer_005a8be0@@QAE_NPAPAUGroup_005a8be0@@I@Z
+0x00849850 ?CollectItems_005a8be0@@YAHPBUGroup_005a8be0@@PAPAUResource_005a8be0@@HH@Z
+0x005a81d0 ?Reset@Renderer_005a8be0@@QAEXXZ
+0x00851160 ?CreateResources@Renderer_005a8be0@@QAE_NPAPAUResource_005a8be0@@H@Z
+0x005a8700 ?Finish@Renderer_005a8be0@@QAE_NXZ

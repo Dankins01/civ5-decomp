@@ -1,0 +1,8 @@
+0x007e4810 ??0Shader_007e4810@@QAE@XZ
+0x0082caf0 ?Create@Device_007e4810@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e4810@@3PAVDevice_007e4810@@A
+0x02c713c4 ?g_pConstants0_007e4810@@3PBUResource_007e4810@@B
+0x02c713c8 ?g_pConstants1_007e4810@@3PBUResource_007e4810@@B
+0x00823150 ?FindState@Device_007e4810@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e4810@@3QBUResource_007e4810@@B
+0x009c35fc ??_C@_0BB@BODIHNMJ@FXShader_Skinned?$AA@

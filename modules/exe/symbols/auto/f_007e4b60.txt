@@ -1,0 +1,5 @@
+0x007e4b60 ??0Shader_007e4b60@@QAE@XZ
+0x0082caf0 ?Create@Device_007e4b60@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e4b60@@3PAVDevice_007e4b60@@A
+0x02c71354 ?g_pConstants0_007e4b60@@3PBUResource_007e4b60@@B
+0x009c3644 ??_C@_09DGKGPKFG@IceShader?$AA@

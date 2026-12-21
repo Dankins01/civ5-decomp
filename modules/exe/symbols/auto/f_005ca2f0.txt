@@ -1,0 +1,12 @@
+0x005ca2f0 ?PassHandlers@Object_005ca2f0@@QAEXXZ
+0x005c7bd0 ?Handle0_005ca2f0@@YAXXZ
+0x005c7e80 ?Handle1_005ca2f0@@YAXXZ
+0x005c9f80 ?Handle2_005ca2f0@@YAXXZ
+0x0084d8c0 ?Handle3_005ca2f0@@YAXXZ
+0x005c7bf0 ?Handle4_005ca2f0@@YAXXZ
+0x00505db0 ?Attach0_005ca2f0@@YAXABUDelegate_005ca2f0@@@Z
+0x004dfba0 ?Attach1_005ca2f0@@YAXABUDelegate_005ca2f0@@@Z
+0x004e01a0 ?Attach2_005ca2f0@@YAXABUDelegate_005ca2f0@@@Z
+0x005c9e80 ?Attach3_005ca2f0@@YAXABUDelegate_005ca2f0@@@Z
+0x005062b0 ?Attach4_005ca2f0@@YAXABUDelegate_005ca2f0@@@Z
+0x004c7550 ?Attach5_005ca2f0@@YAXABUDelegate_005ca2f0@@@Z

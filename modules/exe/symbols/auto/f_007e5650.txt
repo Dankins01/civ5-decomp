@@ -1,0 +1,8 @@
+0x007e5650 ??0Shader_007e5650@@QAE@XZ
+0x0082caf0 ?Create@Device_007e5650@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e5650@@3PAVDevice_007e5650@@A
+0x02c713d0 ?g_pConstants0_007e5650@@3PBUResource_007e5650@@B
+0x02c713b0 ?g_pConstants1_007e5650@@3PBUResource_007e5650@@B
+0x00823150 ?FindState@Device_007e5650@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e5650@@3QBUResource_007e5650@@B
+0x009c3740 ??_C@_0O@NDBNOHJJ@TerrainShader?$AA@

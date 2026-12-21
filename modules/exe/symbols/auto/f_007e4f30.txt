@@ -1,0 +1,6 @@
+0x007e4f30 ??0Shader_007e4f30@@QAE@XZ
+0x0082caf0 ?Create@Device_007e4f30@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e4f30@@3PAVDevice_007e4f30@@A
+0x00823150 ?FindState@Device_007e4f30@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e4f30@@3QBUResource_007e4f30@@B
+0x009c36a8 ??_C@_0BE@IGOFCOCH@LeaderResolveShader?$AA@

@@ -1,0 +1,7 @@
+0x007e5340 ??0Shader_007e5340@@QAE@XZ
+0x0082caf0 ?Create@Device_007e5340@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e5340@@3PAVDevice_007e5340@@A
+0x02c71380 ?g_pConstants0_007e5340@@3PBUResource_007e5340@@B
+0x00823150 ?FindState@Device_007e5340@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e5340@@3QBUResource_007e5340@@B
+0x009c36fc ??_C@_0M@MJLMKAGM@RiverShader?$AA@

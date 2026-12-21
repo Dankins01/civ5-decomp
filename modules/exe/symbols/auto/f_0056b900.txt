@@ -1,0 +1,2 @@
+0x0056b900 ?Free@Pools_0056b900@@QAEXPAUElement_0056b900@@@Z
+0x0056b7a0 ?FreeNext@Pools_0056b900@@QAEXPAUElement_0056b900@@@Z

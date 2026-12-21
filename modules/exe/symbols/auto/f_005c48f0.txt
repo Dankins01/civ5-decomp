@@ -1,0 +1,2 @@
+0x005c48f0 ?Reset@Object_005c48f0@@QAEXXZ
+0x005c42c0 ?ResetParts@Object_005c48f0@@QAEXXZ

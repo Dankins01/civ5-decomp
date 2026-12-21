@@ -1,0 +1,2 @@
+0x004f1fa0 ?Clear@Table_004f1fa0@@QAEXXZ
+0x004f1e20 ?Erase@Table_004f1fa0@@QAE?AUPosition_004f1fa0@@ABHPAUNode_004f1fa0@@@Z

@@ -1,0 +1,7 @@
+0x007e5270 ??0Shader_007e5270@@QAE@XZ
+0x0082caf0 ?Create@Device_007e5270@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e5270@@3PAVDevice_007e5270@@A
+0x02c71384 ?g_pConstants0_007e5270@@3PBUResource_007e5270@@B
+0x00823150 ?FindState@Device_007e5270@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e5270@@3QBUResource_007e5270@@B
+0x009c36ec ??_C@_0BA@FMCPOEFI@ReplayMapShader?$AA@

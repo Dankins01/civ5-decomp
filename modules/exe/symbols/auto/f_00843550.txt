@@ -1,0 +1,2 @@
+0x00843550 ??$_Unchecked_move_backward@PAUElement_00843550@@PAU1@@stdext@@YAPAUElement_00843550@@PAU1@00@Z
+0x008430a0 ??$_Copy_backward_opt@PAUElement_00843550@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUElement_00843550@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

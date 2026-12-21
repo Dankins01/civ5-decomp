@@ -1,0 +1,5 @@
+0x005a99f0 ?Draw@Renderer_005a99f0@@QAEXPAUItem_005a99f0@@PAUTarget_005a99f0@@_N2@Z
+0x008512e0 ?FindResource@Renderer_005a99f0@@QAEPAXH@Z
+0x005a9820 ?Prepare@Renderer_005a99f0@@QAEXPAUItem_005a99f0@@_N@Z
+0x005a7600 ?IsDrawn@Renderer_005a99f0@@QAE_NPAUItem_005a99f0@@PAUTarget_005a99f0@@@Z
+0x005a93d0 ?Submit@Renderer_005a99f0@@QAEXPAUItem_005a99f0@@PAUTarget_005a99f0@@_N@Z

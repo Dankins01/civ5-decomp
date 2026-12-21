@@ -1,0 +1,10 @@
+0x007e3420 ??0Shader_007e3420@@QAE@XZ
+0x0082caf0 ?Create@Device_007e3420@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e3420@@3PAVDevice_007e3420@@A
+0x02c713f8 ?g_pConstants0_007e3420@@3PBUResource_007e3420@@B
+0x02c713f4 ?g_pConstants1_007e3420@@3PBUResource_007e3420@@B
+0x02c713e8 ?g_pConstants2_007e3420@@3PBUResource_007e3420@@B
+0x02c713f0 ?g_pConstants3_007e3420@@3PBUResource_007e3420@@B
+0x00823150 ?FindState@Device_007e3420@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e3420@@3QBUResource_007e3420@@B
+0x009c3450 ??_C@_0BJ@PGAHGLIH@Leader_Transparent_Matte?$AA@

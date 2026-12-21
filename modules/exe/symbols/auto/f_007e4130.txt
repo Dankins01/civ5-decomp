@@ -1,0 +1,7 @@
+0x007e4130 ??0Shader_007e4130@@QAE@XZ
+0x0082caf0 ?Create@Device_007e4130@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e4130@@3PAVDevice_007e4130@@A
+0x02c713c0 ?g_pConstants0_007e4130@@3PBUResource_007e4130@@B
+0x00823150 ?FindState@Device_007e4130@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e4130@@3QBUResource_007e4130@@B
+0x009c3568 ??_C@_0P@DNHCAFOE@ForkGlowShader?$AA@

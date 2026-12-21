@@ -1,0 +1,6 @@
+0x007e3550 ??0Shader_007e3550@@QAE@XZ
+0x0082caf0 ?Create@Device_007e3550@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e3550@@3PAVDevice_007e3550@@A
+0x00823150 ?FindState@Device_007e3550@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e3550@@3QBUResource_007e3550@@B
+0x009c346c ??_C@_0BF@PBJJODIO@Leader_QUAD_SkinBlur?$AA@

@@ -1,0 +1,4 @@
+0x0086dc70 ?SetBit@Host_0086dc70@@QAEXI@Z
+0x00880800 ?Notify@Global_0086dc70@@QAEXXZ
+0x05efca20 ?g_pGlobal_0086dc70@@3PAUGlobal_0086dc70@@A
+0x0086c820 ?_Xran@?$bitset@$0IA@@std@@ABEXXZ

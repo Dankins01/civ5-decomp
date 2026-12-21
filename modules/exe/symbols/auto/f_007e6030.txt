@@ -1,0 +1,7 @@
+0x007e6030 ??0Shader_007e6030@@QAE@XZ
+0x0082caf0 ?Create@Device_007e6030@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e6030@@3PAVDevice_007e6030@@A
+0x02c713a8 ?g_pConstants0_007e6030@@3PBUResource_007e6030@@B
+0x00823150 ?FindState@Device_007e6030@@QAEHHH@Z
+0x04daec48 ?g_akStates_007e6030@@3QBUResource_007e6030@@B
+0x009c381c ??_C@_0BI@OOFENJCJ@UnitShader_SkinnedAlpha?$AA@
