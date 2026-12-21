@@ -1,0 +1,2 @@
+0x006662d0 ?NewRecord4f@TraceRing_006662d0@@QAEPAUPayload_006662d0@@XZ
+0x00939414 __imp__InterlockedExchangeAdd@8
