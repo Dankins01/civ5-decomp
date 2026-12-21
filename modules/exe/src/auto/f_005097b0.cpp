@@ -2,11 +2,13 @@
 #include <stdlib.h>
 #include <algorithm>
 
-// Declared in full in f_00508820.cpp; only the method this file calls is listed.
+// Declared in full in f_00508820.cpp; only the method this file calls is listed. The one it calls
+// is the linker's second copy of SetWrappedCell (0x00508820), at 0x00509580.
 // src: GUESS (confidence: low)
 struct GridBounds
 {
-    void __thiscall SetWrappedCell(int x, int y);
+    // src: GUESS (confidence: low) [0x00509580]
+    void __thiscall SetWrappedCell_00509580(int x, int y);
 };
 
 // src: GUESS (confidence: low) [0x005097b0]
@@ -31,9 +33,9 @@ void MarkLine_005097b0(int x0, int y0, int x1, int y1, GridBounds* pGrid)
     for (int x = x0; x != x1 + 1; ++x)
     {
         if (bSteep)
-            pGrid->SetWrappedCell(y0, x);
+            pGrid->SetWrappedCell_00509580(y0, x);
         else
-            pGrid->SetWrappedCell(x, y0);
+            pGrid->SetWrappedCell_00509580(x, y0);
         iError -= iDeltaY;
         if (iError < 0)
         {
