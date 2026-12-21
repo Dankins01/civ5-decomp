@@ -1,0 +1,2 @@
+0x005097b0 ?MarkLine_005097b0@@YAXHHHHPAUGridBounds@@@Z
+0x00509580 ?SetWrappedCell@GridBounds@@QAEXHH@Z
