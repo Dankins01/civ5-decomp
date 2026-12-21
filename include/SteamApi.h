@@ -119,6 +119,69 @@ public:
 extern "C" __declspec(dllimport) ISteamUser* SteamUser();
 
 // src: SDK
+typedef unsigned __int64 SteamAPICall_t;
+
+// The base of Steam callbacks and call results.
+// src: SDK
+class CCallbackBase
+{
+public:
+    // src: SDK
+    virtual void Run(void* pvParam) = 0;
+    // src: SDK
+    virtual void Run(void* pvParam, bool bIOFailure, SteamAPICall_t hSteamAPICall) = 0;
+    // src: SDK
+    virtual int GetCallbackSizeBytes() = 0;
+
+protected:
+    // src: SDK
+    unsigned char m_nCallbackFlags;
+    // src: SDK
+    int m_iCallback;
+};
+
+// src: SDK
+extern "C" __declspec(dllimport) void SteamAPI_RegisterCallResult(CCallbackBase* pCallback, SteamAPICall_t hAPICall);
+// src: SDK
+extern "C" __declspec(dllimport) void SteamAPI_UnregisterCallResult(CCallbackBase* pCallback, SteamAPICall_t hAPICall);
+
+// Calls T::func(P*, bool) when the Steam call hAPICall completes.
+// src: SDK
+template <class T, class P>
+class CCallResult : private CCallbackBase
+{
+public:
+    typedef void (T::*func_t)(P*, bool);
+
+    // src: SDK
+    void Set(SteamAPICall_t hAPICall, T* p, func_t func)
+    {
+        if (m_hAPICall)
+            SteamAPI_UnregisterCallResult(this, m_hAPICall);
+        m_hAPICall = hAPICall;
+        m_pObj = p;
+        m_Func = func;
+        if (hAPICall)
+            SteamAPI_RegisterCallResult(this, hAPICall);
+    }
+
+private:
+    // src: SDK
+    virtual void Run(void* pvParam);
+    // src: SDK
+    virtual void Run(void* pvParam, bool bIOFailure, SteamAPICall_t hSteamAPICall);
+    // src: SDK
+    virtual int GetCallbackSizeBytes();
+
+    // src: SDK
+    SteamAPICall_t m_hAPICall;
+    // src: SDK
+    T* m_pObj;
+    // src: SDK
+    func_t m_Func;
+};
+
+// src: SDK
 class ISteamUserStats
 {
 public:
@@ -135,6 +198,19 @@ public:
     virtual void v09() = 0;
     // src: SDK
     virtual bool StoreStats() = 0;
+    virtual void v11() = 0;
+    virtual void v12() = 0;
+    virtual void v13() = 0;
+    virtual void v14() = 0;
+    virtual void v15() = 0;
+    virtual void v16() = 0;
+    virtual void v17() = 0;
+    virtual void v18() = 0;
+    virtual void v19() = 0;
+    virtual void v20() = 0;
+    // The only one-string call in the stats interface that returns a call handle.
+    // src: SDK
+    virtual SteamAPICall_t FindLeaderboard(const char* pchLeaderboardName) = 0;
 };
 
 // src: SDK

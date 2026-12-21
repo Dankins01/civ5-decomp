@@ -1,0 +1,6 @@
+0x004b1990 ?Find@Leaderboard_004b1990@@QAEXXZ
+0x004b1920 ?OnFindLeaderboard@Leaderboard_004b1990@@QAEXPAULeaderboardFindResult_t@@_N@Z
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x00939e3c __imp__SteamUserStats
+0x00939e40 __imp__SteamAPI_RegisterCallResult
+0x00939e44 __imp__SteamAPI_UnregisterCallResult

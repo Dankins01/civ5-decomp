@@ -1,0 +1,5 @@
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z
+0x0082bca0 ?Acquire@HandlePool_00829330@@QAEIXZ
+0x02f4dcc0 ?g_poolLock_030bce00@@3JC
+0x02fced48 ?g_records_0313de88@@3PAUUnkRecord80_0313de88@@A
+0x00889ce2 _memset

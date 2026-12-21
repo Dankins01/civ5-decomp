@@ -1,0 +1,15 @@
+0x00412a70 ??$GetChild@$0L@@XmlElement_00412a70@@QBE_NAAV0@AAY0L@$$CBD@Z
+0x00412af0 ??$GetChild@$0N@@XmlElement_00412a70@@QBE_NAAV0@AAY0N@$$CBD@Z
+0x00412b70 ??$GetChild@$03@XmlElement_00412a70@@QBE_NAAV0@AAY03$$CBD@Z
+0x00412bf0 ??$GetAttribute@$02@XmlElement_00412a70@@QBE_NAAVXmlAttribute_00412a70@@AAY02$$CBD@Z
+0x00412c70 ??$GetAttribute@$05@XmlElement_00412a70@@QBE_NAAVXmlAttribute_00412a70@@AAY05$$CBD@Z
+0x00412cf0 ??$NextSibling@$03@XmlElement_00412a70@@QAE_NAAY03$$CBD@Z
+0x00412d70 ??$GetChild@$04@XmlElement_00412a70@@QBE_NAAV0@AAY04$$CBD@Z
+0x00412df0 ??$GetAttribute@$0L@@XmlElement_00412a70@@QBE_NAAVXmlAttribute_00412a70@@AAY0L@$$CBD@Z
+0x00412e70 ??$NextSibling@$04@XmlElement_00412a70@@QAE_NAAY04$$CBD@Z
+0x00412ef0 ??$GetChild@$06@XmlElement_00412a70@@QBE_NAAV0@AAY06$$CBD@Z
+0x00412f70 ??$GetChild@$05@XmlElement_00412a70@@QBE_NAAV0@AAY05$$CBD@Z
+0x00412ff0 ??$GetAttribute@$03@XmlElement_00412a70@@QBE_NAAVXmlAttribute_00412a70@@AAY03$$CBD@Z
+0x00413070 ??$GetChild@$07@XmlElement_00412a70@@QBE_NAAV0@AAY07$$CBD@Z
+0x004130f0 ??$GetChild@$0M@@XmlElement_00412a70@@QBE_NAAV0@AAY0M@$$CBD@Z
+0x00413170 ??$GetAttribute@$04@XmlElement_00412a70@@QBE_NAAVXmlAttribute_00412a70@@AAY04$$CBD@Z
