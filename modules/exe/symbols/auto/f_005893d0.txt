@@ -1,0 +1,2 @@
+0x005893d0 ?RefreshIfDirty@Owner_005893d0@@QAEXXZ
+0x00595820 ?Refresh@Part_005893d0@@QAEXXZ

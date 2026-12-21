@@ -1,0 +1,3 @@
+0x005f3510 ?UpdatePart_005f3510@@YAXXZ
+0x006c9360 ?Update@Part_005f3510@@QAEXXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

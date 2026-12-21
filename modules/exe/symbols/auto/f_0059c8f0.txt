@@ -1,0 +1,2 @@
+0x0059c8f0 ?Forward_0059c8f0@Owner_0059c8f0@@QAEXXZ
+0x005a5a40 ?Method_005a5a40@Inner_0059c8f0@@QAEXXZ

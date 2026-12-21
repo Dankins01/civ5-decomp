@@ -1,0 +1,2 @@
+0x005ab0a0 ?Reset@Owner_005ab0a0@@QAEXXZ
+0x005aee60 ?Update@Part_005ab0a0@@QAEXXZ
