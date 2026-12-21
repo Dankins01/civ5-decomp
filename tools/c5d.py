@@ -639,9 +639,11 @@ def _lib_context(libs, src, cache):
 def ltcg_link(image, syms, sources, per_file, flags, extra_objs=()):
     """/GL + /LTCG link of `sources` (plus prebuilt `extra_objs`) into a throwaway DLL.
     Returns (test_img, lmap)."""
+    import fingerprint
     import ltcg
     from binfmt import PEImage
     exports = image.exports()
+    custom = fingerprint.custom_conventions()
     # file statics can't be /INCLUDEd (the linker only sees them inside their object), and
     # asking for one makes a placeholder stub of the same name; they're kept anyway when a
     # kept function in their object uses them
@@ -652,13 +654,17 @@ def ltcg_link(image, syms, sources, per_file, flags, extra_objs=()):
     try:
         dll, mapf = ltcg.build(ctx, sources, keep, extra_objs, syms)
         lmap = ltcg.LinkMap(mapf)
-        # Targets nothing in src/ calls yet get dropped by /OPT:REF. Re-link
-        # forcing just those; called functions keep their LTCG conventions.
-        orphans = sorted(n for n in defined
-                         if n in syms and n not in lmap.by_name and n not in keep)
-        if orphans:
-            dll, mapf = ltcg.build(ctx, sources, keep + orphans, extra_objs, syms)
-            lmap = ltcg.LinkMap(mapf)
+        # /OPT:REF drops what no export reaches. Re-link forcing just those; the rest keep
+        # their LTCG conventions. /INCLUDE pins the standard convention, so functions that
+        # are custom in the original are left to their callers first, and forced only if
+        # still missing (nothing in src/ calls them yet).
+        for skip in (custom, ()):
+            orphans = sorted(n for n in defined if n in syms and n not in lmap.by_name
+                             and n not in keep and syms[n] not in skip)
+            if orphans:
+                keep += orphans
+                dll, mapf = ltcg.build(ctx, sources, keep, extra_objs, syms)
+                lmap = ltcg.LinkMap(mapf)
     except RuntimeError as e:
         sys.exit(str(e))
     return PEImage(dll), lmap
@@ -879,6 +885,8 @@ def cmd_fingerprint(_args):
     n = fingerprint.export(image, rows, CFG["target_build_hash"])
     print(f"wrote {n} fingerprints to {fingerprint.CSV_PATH.relative_to(ROOT)} "
           f"(+ {fingerprint.META_PATH.relative_to(ROOT)})")
+    n = fingerprint.export_conventions(image, rows)
+    print(f"wrote {n} custom conventions to {fingerprint.CONV_PATH.relative_to(ROOT)}")
     n = eh.export(image, [(int(r["entry"], 16), int(r["size"])) for r in rows],
                   fingerprint.EH_PATH, CFG["target_build_hash"])
     print(f"wrote {n} exception-handling parents to {fingerprint.EH_PATH.relative_to(ROOT)}")

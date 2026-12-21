@@ -148,7 +148,8 @@ def main(argv=None):
     report.append(f"pairs confirmed by the trial match (not identical in the map): {confirmed}")
 
     # 1. the old build's own files
-    for f in ("functions.csv", "callgraph.csv", "fingerprints.csv", "fingerprints.json"):
+    for f in ("functions.csv", "callgraph.csv", "fingerprints.csv", "fingerprints.json",
+              "conventions.csv"):
         mv(m.data / f, leg / "data" / f, dry)
     mv(m.boundary_overrides, leg / "boundary_overrides.txt", dry)
     mv(m.status_csv, leg / "progress" / "status.csv", dry)

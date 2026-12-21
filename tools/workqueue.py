@@ -38,6 +38,23 @@ SUBREG = {x86.X86_REG_AL: x86.X86_REG_EAX, x86.X86_REG_AX: x86.X86_REG_EAX,
           x86.X86_REG_SI: x86.X86_REG_ESI, x86.X86_REG_DI: x86.X86_REG_EDI}
 
 
+def _overwritten(ins):
+    """The register `ins` sets to a fixed value (xor/sbb r,r; or r,-1; and r,0), or None:
+    capstone lists it as read, but its old value isn't used."""
+    if len(ins.operands) != 2 or ins.operands[0].type != x86.X86_OP_REG:
+        return None
+    dst, src = ins.operands
+    if ins.id in (x86.X86_INS_XOR, x86.X86_INS_SBB):
+        fixed = src.type == x86.X86_OP_REG and src.reg == dst.reg
+    elif ins.id == x86.X86_INS_OR:
+        fixed = src.type == x86.X86_OP_IMM and src.imm & 0xFFFFFFFF == 0xFFFFFFFF
+    elif ins.id == x86.X86_INS_AND:
+        fixed = src.type == x86.X86_OP_IMM and src.imm == 0
+    else:
+        fixed = False
+    return SUBREG.get(dst.reg, dst.reg) if fixed else None
+
+
 def analyse(img, addr, size, md):
     """-> (callees set, convention, regs read on entry)"""
     try:
@@ -57,10 +74,8 @@ def analyse(img, addr, size, md):
             if ins.id in (x86.X86_INS_PUSH,) and ins.operands and ins.operands[0].type == x86.X86_OP_REG \
                     and ins.operands[0].reg in (x86.X86_REG_EBX, x86.X86_REG_ESI, x86.X86_REG_EDI, x86.X86_REG_EBP):
                 pass                       # callee-saved register spill, not a use
-            elif ins.id == x86.X86_INS_XOR and len(ins.operands) == 2 and \
-                    ins.operands[0].type == ins.operands[1].type == x86.X86_OP_REG and \
-                    ins.operands[0].reg == ins.operands[1].reg:
-                written.add(SUBREG.get(ins.operands[0].reg, ins.operands[0].reg))
+            elif _overwritten(ins) is not None:
+                written.add(_overwritten(ins))
             else:
                 regs_read, regs_write = ins.regs_access()
                 for r in regs_read:
