@@ -66,7 +66,7 @@ public:
     // src: GUESS (confidence: low)
     unsigned int m_uiFlags; // +0x40
     // src: GUESS (confidence: low)
-    float m_fScale; // +0x44
+    float m_fAlpha; // +0x44
     char m_pad48[0x78 - 0x48];
     // src: GUESS (confidence: low)
     ControlList_0069ad50* m_pChildren; // +0x78
@@ -77,7 +77,7 @@ void Control_0069ad50::PassEvent1C(int iEvent, const Point2_0069ad50* pPoint, co
 {
     if (m_pChildren != 0 && m_pChildren->m_uiCount > 0)
     {
-        float fScale = m_fScale * *pfScale;
+        float fScale = m_fAlpha * *pfScale;
         Point2_0069ad50 kPoint = *pPoint + m_kOffset;
         Control_0069ad50** ppEnd = m_pChildren->End();
         for (Control_0069ad50** pp = m_pChildren->Begin(); pp != ppEnd; ++pp)

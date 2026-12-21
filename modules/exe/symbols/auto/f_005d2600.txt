@@ -1,6 +1,5 @@
 0x005d2600 ?PostNetSession_005d2600@@YAXH@Z
 0x005d10c0 ?Post@NetSession_005d10c0@@QAEXH@Z
-0x01893980 ?g_currentHandler_00668db0@@3HA
-0x01893998 ?g_luaHandlers_01893998@@3PAULuaHandlerTable_01893998@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x00b4a3f0 ?s_lock@?1??GetNetSessionLock_00b4a3f0@@YAAAUSpinLock_00b4a410@@XZ@4U2@A
 0x00b4a400 ??_B?1??GetNetSessionLock_00b4a3f0@@YAAAUSpinLock_00b4a410@@XZ@51

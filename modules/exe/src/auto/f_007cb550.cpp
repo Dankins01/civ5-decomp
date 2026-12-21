@@ -1,3 +1,5 @@
+#include "MessageHandlers.h"
+
 // Reserves a 0x180-byte entry of type 0x9b in the current handler's trace ring and returns
 // the space after its 16-byte header (same pattern as the other trace ring allocators, e.g.
 // f_004b0410.cpp).
@@ -32,14 +34,12 @@ struct TraceRing_00668db0 {
     char m_pad800104[0x7c];
 };
 
-// src: GUESS (confidence: low) [0x01893980]
-extern int g_currentHandler_00668db0;
 // src: GUESS (confidence: low) [0x01894600]
 extern TraceRing_00668db0 g_traceRings_00668db0[];
 
 // src: GUESS (confidence: medium) [0x007cb550]
 void* AllocTrace_007cb550() {
-    TraceRing_00668db0* ring = &g_traceRings_00668db0[g_currentHandler_00668db0];
+    TraceRing_00668db0* ring = &g_traceRings_00668db0[g_kMessageHandlers_01893980.m_iCurrent];
     TraceRing_00668db0::Bank* bank = &ring->m_banks[ring->m_active & 1];
     long off = InterlockedExchangeAdd(&bank->m_offset, 0x180);
     TraceEntry_00668db0* entry = (TraceEntry_00668db0*)(bank->m_data + off);

@@ -25,7 +25,11 @@ struct PairF8Less_005424a0
     bool operator()(const PairF8_00541b10& a, const PairF8_00541b10& b) const { return a < b; }
 };
 
-// std::_Adjust_heap over PairF8_00541b10, emitted on its own; it calls std::_Push_heap at
-// 0x00541b10.
+// std::_Push_heap for this element is the function at 0x00541b10 (its own file); this file
+// only refers to it, so the compiler doesn't emit a second copy here.
+extern template void std::_Push_heap<PairF8_00541b10*, int, PairF8_00541b10, PairF8Less_005424a0>(
+    PairF8_00541b10*, int, int, PairF8_00541b10, PairF8Less_005424a0);
+
+// std::_Adjust_heap over PairF8_00541b10, emitted on its own; it calls the std::_Push_heap above.
 template void std::_Adjust_heap<PairF8_00541b10*, int, PairF8_00541b10, PairF8Less_005424a0>(
     PairF8_00541b10*, int, int, PairF8_00541b10, PairF8Less_005424a0);

@@ -1,4 +1,3 @@
 0x00706f00 ?LuaDispatch_00706f00@@YAHPAUlua_State@@@Z
-0x02895780 ?g_Idx_00583620@@3HA
-0x02895798 ?g_luaHandlers_02895798@@3PAULuaHandlerTable_02895798@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
 0x006dbd70 ?ReadData_004fc420@@YAXPAUlua_State@@PAUUnk_004fc420@@@Z

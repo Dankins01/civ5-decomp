@@ -7,7 +7,7 @@
 extern const char kDontCallThis_0050f580[] = "Don't call this";
 
 // src: GUESS (confidence: low) [0x0050f580]
-void RejectFromLua_0050f580(lua_State* L, int idx)
+void RejectFromLua_0050f580(lua_State* L, void* pMessage)
 {
     luaL_error(L, kDontCallThis_0050f580);
 }

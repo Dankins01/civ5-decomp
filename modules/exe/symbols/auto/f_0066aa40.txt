@@ -1,5 +1,5 @@
 0x0066aa40 ?PostVisibleItems@TraceSource_0066aa40@@QAEXXZ
 0x00668e70 ?AllocatePayload@TraceRing_00668e70@@QAEPAUTracePayload_00668e70@@XZ
 0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
-0x01893980 ?g_currentHandler_00668db0@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A

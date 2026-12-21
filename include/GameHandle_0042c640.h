@@ -11,7 +11,9 @@ public:
     virtual void __stdcall v02();
     // src: GUESS (confidence: low) [0x007d2150]
     virtual int __stdcall GetValue0C();
-    virtual void __stdcall v04();
+    // 0x0078dfb0 passes it to CreateHandle_006c8e00.
+    // src: GUESS (confidence: low)
+    virtual int __stdcall GetValue10();
     // src: GUESS (confidence: low) [0x007d2270]
     virtual int __stdcall GetValue14();
     virtual void __stdcall v06();
@@ -49,7 +51,9 @@ public:
     virtual void __stdcall v26();
     virtual void __stdcall v27();
     virtual void __stdcall v28();
-    virtual void __stdcall v29();
+    // 0x004adaa0 passes it a value from the CreateHandle_005d1de0 object.
+    // src: GUESS (confidence: low)
+    virtual void __stdcall SetValueA4(int value);
     virtual void __stdcall v2a();
     virtual void __stdcall v2b();
     virtual void __stdcall v2c();
@@ -74,7 +78,9 @@ public:
     virtual void __stdcall Release();
     virtual void __stdcall v02();
     virtual void __stdcall v03();
-    virtual void __stdcall v04();
+    // 0x004adaa0 calls it on every player slot.
+    // src: GUESS (confidence: low)
+    virtual void __stdcall DoAction10();
     virtual void __stdcall v05();
     // src: GUESS (confidence: low) [0x007d22c0]
     virtual bool __stdcall GetFlag18();
@@ -104,7 +110,9 @@ public:
     virtual void __stdcall v1b();
     virtual void __stdcall v1c();
     virtual void __stdcall v1d();
-    virtual void __stdcall v1e();
+    // 0x0078dfb0 passes it to the CreateHandle_006c8e00 object's slot 10.
+    // src: GUESS (confidence: low)
+    virtual int __stdcall GetValue78();
     virtual void __stdcall v1f();
     virtual void __stdcall v20();
     virtual void __stdcall v21();
@@ -113,7 +121,9 @@ public:
     virtual void __stdcall v24();
     virtual void __stdcall v25();
     virtual void __stdcall v26();
-    virtual void __stdcall v27();
+    // 0x006c84e0 calls it with the second int of its argument.
+    // src: GUESS (confidence: low)
+    virtual int __stdcall GetValue9C(int iArg);
     virtual void __stdcall v28();
     virtual void __stdcall v29();
     virtual void __stdcall v2a();
@@ -142,6 +152,9 @@ public:
     virtual void __stdcall SetValueF0(int value, bool b);
     // src: GUESS (confidence: low) [0x00667530]
     virtual bool __stdcall CanSetValueF4(int value);
+    // 0x00667740 calls it on the active player.
+    // src: GUESS (confidence: low)
+    virtual void __stdcall DoActionF8();
 };
 
 // src: GUESS (confidence: low) [0x0075e5d0]
@@ -194,7 +207,9 @@ public:
     virtual void __stdcall v17();
     virtual void __stdcall v18();
     virtual void __stdcall v19();
-    virtual void __stdcall v1a();
+    // CvEngineUtilityImpl::endTurnTimerLength (0x006cbdf0) returns this value as is.
+    // src: GUESS (confidence: medium)
+    virtual float __stdcall GetEndTurnTimerLength();
     // src: GUESS (confidence: medium) [0x007c5720]
     virtual int __stdcall GetEra();
     virtual void __stdcall v1c();
@@ -370,7 +385,9 @@ public:
     virtual void __stdcall vb6();
     virtual void __stdcall vb7();
     virtual void __stdcall vb8();
-    virtual void __stdcall vb9();
+    // Lua PreGame.SetVictory (0x00774060) forwards to it.
+    // src: GUESS (confidence: medium)
+    virtual void __stdcall SetVictory(int iVictory, bool bValue);
     virtual void __stdcall vba();
     virtual void __stdcall vbb();
     virtual void __stdcall vbc();

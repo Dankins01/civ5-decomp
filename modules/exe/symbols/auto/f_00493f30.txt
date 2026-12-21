@@ -1,4 +1,4 @@
 0x00493f30 ??0HandlerScope_00493f30@@QAE@H@Z
-0x01893980 ?g_currentHandler_00668d60@@3HA
-0x02894a00 ?g_handler_02894a00@@3HA
-0x02895780 ?g_Idx_006726b0@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A

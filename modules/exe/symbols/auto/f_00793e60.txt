@@ -1,0 +1,4 @@
+0x00793e60 ??0Named_00793e20@@QAE@PBD@Z
+0x0086ac60 ?Reset@Class_00904e90@@QAEPAV1@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

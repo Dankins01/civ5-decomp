@@ -1,4 +1,4 @@
 0x0067fb70 ?PushDefaultRecords_0067fb70@@YAXXZ
 0x00666270 ?AllocRecord314@FrameAllocator_004c4620@@QAEPAUFrameRecord314_004c4620@@XZ
-0x01893980 ?g_currentHandler_00668d60@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x01894600 ?g_frameSlots_01894600@@3PAUFrameSlot_0067fb70@@A

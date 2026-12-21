@@ -1,0 +1,4 @@
+0x0040a700 ??_GUnk_00b84494@@UAEPAXI@Z
+0x00a15fbc ??_7Unk_00b84494@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

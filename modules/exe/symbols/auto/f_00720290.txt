@@ -1,6 +1,5 @@
 0x00720290 ?PostNetSession_00720290@@YAXH@Z
 0x005d10c0 ?Post@NetSession_005d10c0@@QAEXH@Z
-0x02895780 ?g_Idx_00583620@@3HA
-0x02895848 ?g_Slots_005426b0@@3PAUSlot_005426b0@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
 0x00b4a410 ?s_lock@?1??GetNetSessionLock_00b4a410@@YAAAUSpinLock_00b4a410@@XZ@4U2@A
 0x00b4a420 ??_B?1??GetNetSessionLock_00b4a410@@YAAAUSpinLock_00b4a410@@XZ@51

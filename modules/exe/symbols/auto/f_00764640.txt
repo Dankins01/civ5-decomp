@@ -1,0 +1,5 @@
+0x00764640 ?l_GetFriendList_00413390@@YAHPAUlua_State@@@Z
+0x00939e48 __imp__SteamFriends
+0x0099a0c8 ??_C@_0L@PKDOJJBF@playerName?$AA@
+0x0099a0d4 ??_C@_07HOFMJBFJ@steamID?$AA@
+0x0099a0dc ??_C@_08LHLHKGK@isOnline?$AA@

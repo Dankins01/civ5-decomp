@@ -1,5 +1,5 @@
 0x00705d00 ?Lua_Send_00705d00@@YAHPAUlua_State@@@Z
-0x01893980 ?g_iContext_00705d00@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x0085b020 ?ReadMessage_00705d00@@YAXPAUlua_State@@PAD@Z
 0x006f6f80 ?Push@Ring_00705d00@@QAEPAXABUMessage_00705d00@@@Z
 0x01894600 ?g_akRings_00705d00@@3PAURing_00705d00@@A

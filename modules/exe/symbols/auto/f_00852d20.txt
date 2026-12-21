@@ -1,0 +1,1 @@
+0x00852d20 ?FindIndex@Unk_008ed270@@QAEHPBD@Z

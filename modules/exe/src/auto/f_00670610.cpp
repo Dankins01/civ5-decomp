@@ -1,6 +1,7 @@
 // Pushes a default message on the current net queue (which takes its lock), then releases the lock.
 
 #include "FCriticalSection.h"
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low)
 class MessageQueue_005d9d50
@@ -21,14 +22,12 @@ struct NetQueueSlot_007d28b0
     FCriticalSection m_lock;
 };
 
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_Idx_00583620;
 // src: GUESS (confidence: low) [0x02896388]
 extern NetQueueSlot_007d28b0 g_netQueues_02896388[];
 
 // src: GUESS (confidence: low) [0x00670610]
 void NetUnlock_00670610()
 {
-    g_netQueues_02896388[g_Idx_00583620].m_queue.PushMessage6b_0066ead0();
-    g_netQueues_02896388[g_Idx_00583620].m_lock.Leave();
+    g_netQueues_02896388[g_kMessageHandlers_02895780.m_iCurrent].m_queue.PushMessage6b_0066ead0();
+    g_netQueues_02896388[g_kMessageHandlers_02895780.m_iCurrent].m_lock.Leave();
 }

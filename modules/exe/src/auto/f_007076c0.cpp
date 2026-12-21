@@ -1,23 +1,6 @@
 // c5d-cflags: -/GL
 #include "LuaApi.h"
-
-// src: GUESS (confidence: low)
-struct LuaHandler_02895798
-{
-    void (*m_fn)(void* msg, void* ctx);
-    void* m_ctx;
-};
-
-// src: GUESS (confidence: low)
-struct LuaHandlerTable_01893998
-{
-    LuaHandler_02895798 m_handlers[0xc0];
-};
-
-// src: GUESS (confidence: low) [0x01893980]
-extern int g_currentHandler_007d5750;
-// src: GUESS (confidence: low) [0x01893998]
-extern LuaHandlerTable_01893998 g_luaHandlers_01893998[];
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low) [0x006a9030]
 void RejectFromLua_006a9030(lua_State* L, int idx);
@@ -48,7 +31,7 @@ int LuaDispatch_007076c0(lua_State* L)
 {
     LuaMsg_007076c0 msg;
     RejectFromLua_006a9030(L, (int)&msg);
-    LuaHandler_02895798* h = &g_luaHandlers_01893998[g_currentHandler_007d5750].m_handlers[33];
-    h->m_fn(&msg, h->m_ctx);
+    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[35];
+    h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

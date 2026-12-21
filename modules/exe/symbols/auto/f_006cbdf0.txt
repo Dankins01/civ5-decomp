@@ -1,0 +1,2 @@
+0x006cbdf0 ?endTurnTimerLength@CvEngineUtilityImpl@@UAEMXZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ

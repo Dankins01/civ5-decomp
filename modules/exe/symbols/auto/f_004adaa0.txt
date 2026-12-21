@@ -1,0 +1,7 @@
+0x004adaa0 ?ResetPlayers_004adaa0@@YAXXZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUOwnedHandle_005d1de0@@XZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x007bf020 ?GetFlag_02dd2f5f@@YA_NXZ
+0x007bf2d0 ?GetFlag_02dd2f5b@@YA_NXZ
+0x007d12e0 ?ResetNetState_007d12e0@@YAXXZ

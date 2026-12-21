@@ -1,3 +1,5 @@
+#include "MessageHandlers.h"
+
 // Makes the list of handlers of one kind of message and puts it in the current context's table.
 // The engine's operator new: size, count, file, line and two memory options.
 // src: SDK [0x0045e0a0]
@@ -36,37 +38,6 @@ struct HandlerList_005efd30
     }
 };
 
-// src: GUESS (confidence: low)
-struct Handler_005efd30
-{
-    // src: GUESS (confidence: low)
-    void (*m_pfnHandle)(void* pMessage, void* pContext);
-    // src: GUESS (confidence: low)
-    void* m_pContext;
-};
-
-// src: GUESS (confidence: low)
-struct HandlerTable_005efd30
-{
-    // src: GUESS (confidence: low)
-    Handler_005efd30 m_akHandlers[0xc0];
-};
-
-// The current context and every context's table.
-// src: GUESS (confidence: low)
-struct Contexts_005efd30
-{
-    // src: GUESS (confidence: low)
-    int m_iCurrent;
-    int m_i04;  // src: GUESS (confidence: low)
-    int m_i08;  // src: GUESS (confidence: low)
-    int m_i0c;  // src: GUESS (confidence: low)
-    // src: GUESS (confidence: low)
-    HandlerTable_005efd30 m_akTables[2];
-};
-
-// src: GUESS (confidence: low) [0x01893980]
-extern Contexts_005efd30 g_kContexts_005efd30;
 // src: GUESS (confidence: low) [0x00965c28]
 extern const char g_szFile_005efd30[];
 // src: GUESS (confidence: low) [0x005f3a50]
@@ -76,6 +47,6 @@ void HandleMessage_005efd30(void* pMessage, void* pContext);
 void SetUpHandlers_005efd30()
 {
     HandlerList_005efd30* pList = new (1, g_szFile_005efd30, 200, 0x1f, 0) HandlerList_005efd30;
-    g_kContexts_005efd30.m_akTables[g_kContexts_005efd30.m_iCurrent].m_akHandlers[98].m_pfnHandle = HandleMessage_005efd30;
-    g_kContexts_005efd30.m_akTables[g_kContexts_005efd30.m_iCurrent].m_akHandlers[98].m_pContext = pList;
+    g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[99].m_pfnHandle = HandleMessage_005efd30;
+    g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[99].m_pContext = pList;
 }

@@ -1,4 +1,4 @@
 0x004cb710 ?QueueMessage_004cb710@@YAPAUMessageBody10_004cac50@@XZ
 0x004cac50 ?PushMessage10@MessageQueue_005d9d50@@QAEPAUMessageBody10_004cac50@@XZ
-0x02894a00 ?g_handler_02894a00@@3HA
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
 0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A

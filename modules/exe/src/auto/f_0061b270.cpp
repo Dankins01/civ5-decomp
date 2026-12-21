@@ -1,3 +1,5 @@
+#include "MessageHandlers.h"
+
 // c5d-cflags: -/arch:SSE2 +/arch:SSE
 // src: GUESS (confidence: low)
 struct TraceVec4_0061b270
@@ -44,8 +46,6 @@ struct TraceRing_0061b270
     unsigned char m_pad[0x800180 - sizeof(Pool_00619670)];
 };
 
-// src: GUESS (confidence: low) [0x01893980]
-extern int g_currentHandler_007d5750;
 // src: GUESS (confidence: low) [0x01894600]
 extern TraceRing_0061b270 g_traceRings_0061b270[];
 
@@ -64,7 +64,7 @@ struct TraceSource_0061b270
 // src: GUESS (confidence: low) [0x0061b270]
 void __stdcall TracePosition_0061b270(TraceSource_0061b270* src)
 {
-    Item_00619670* item = g_traceRings_0061b270[g_currentHandler_007d5750].m_pool.Alloc();
+    Item_00619670* item = g_traceRings_0061b270[g_kMessageHandlers_01893980.m_iCurrent].m_pool.Alloc();
     item->m_pos = TraceVec4_0061b270(src->m_x, src->m_y, src->m_z, 0.0f);
     item->m_f0 = src->m_id0;
     item->m_f4 = src->m_id1;

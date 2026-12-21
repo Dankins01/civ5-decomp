@@ -1,4 +1,4 @@
 0x0061b270 ?TracePosition_0061b270@@YGXPAUTraceSource_0061b270@@@Z
 0x00619670 ?Alloc@Pool_00619670@@QAEPAUItem_00619670@@XZ
-0x01893980 ?g_currentHandler_007d5750@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x01894600 ?g_traceRings_0061b270@@3PAUTraceRing_0061b270@@A

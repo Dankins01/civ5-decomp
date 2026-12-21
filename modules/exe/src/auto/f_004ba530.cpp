@@ -1,3 +1,5 @@
+#include "MessageHandlers.h"
+
 extern "C" {
 // src: LIB
 __declspec(dllimport) long __stdcall InterlockedExchangeAdd(volatile long* Addend, long Value);
@@ -22,14 +24,12 @@ struct TraceRing_00845d00 {
     char m_pad800104[0x7c];
 };
 
-// src: GUESS (confidence: low) [0x01a0e400]
-extern int g_currentHandler_01a0e400;
 // src: GUESS (confidence: low) [0x01a0f080]
 extern TraceRing_00845d00 g_traceRings_01a0f080[];
 
 // src: GUESS (confidence: medium) [0x00845d00]
 void* AllocTrace_00845d00() {
-    TraceRing_00845d00* ring = &g_traceRings_01a0f080[g_currentHandler_01a0e400];
+    TraceRing_00845d00* ring = &g_traceRings_01a0f080[g_kMessageHandlers_01893980.m_iCurrent];
     TraceRing_00845d00::Bank* bank = &ring->m_banks[ring->m_active & 1];
     long off = InterlockedExchangeAdd(&bank->m_offset, 0x80);
     TraceEntry_00845d00* entry = (TraceEntry_00845d00*)(bank->m_data + off);

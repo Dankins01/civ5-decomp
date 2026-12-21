@@ -1,5 +1,5 @@
 0x00707e10 ?Lua_Send_00707e10@@YAHPAUlua_State@@@Z
-0x01893980 ?g_iContext_00707e10@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
 0x0085b020 ?ReadMessage_00707e10@@YAXPAUlua_State@@PAD@Z
 0x006f8180 ?Push@Ring_00707e10@@QAEPAXABUMessage_00707e10@@@Z
 0x01894600 ?g_akRings_00707e10@@3PAURing_00707e10@@A

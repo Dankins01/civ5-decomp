@@ -1,4 +1,3 @@
 0x00706c20 ?l_CallImmediate_00706c20@@YAHPAUlua_State@@@Z
-0x02895780 ?g_iContext_00706c20@@3HA
-0x02895798 ?g_akHandlers_00706c20@@3PAULuaHandlerTable_00706c20@@A
-0x006dba60 ?ReadMessage_00706c20@@YAXPAUlua_State@@PAH@Z
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x006dba60 ?RejectFromLua_0050f580@@YAXPAUlua_State@@PAX@Z

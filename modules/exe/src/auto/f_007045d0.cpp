@@ -1,26 +1,6 @@
 // Reads a message from Lua and sends it to one handler slot of the current context.
 #include "LuaApi.h"
-
-// src: GUESS (confidence: low)
-struct LuaHandler_007045d0
-{
-    // src: GUESS (confidence: low)
-    void (*m_pfnHandle)(void* pMessage, void* pContext);
-    // src: GUESS (confidence: low)
-    void* m_pContext;
-};
-
-// src: GUESS (confidence: low)
-struct LuaHandlerTable_007045d0
-{
-    // src: GUESS (confidence: low)
-    LuaHandler_007045d0 m_akHandlers[0xc0];
-};
-
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_iContext_007045d0;
-// src: GUESS (confidence: low) [0x02895798]
-extern LuaHandlerTable_007045d0 g_akHandlers_007045d0[];
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low)
 struct Data_007045d0
@@ -64,7 +44,7 @@ int l_CallImmediate_007045d0(lua_State* L)
 {
     Message_007045d0 kMessage;
     ReadMessage_007045d0(L, &kMessage.m_kData);
-    LuaHandler_007045d0* pHandler = &g_akHandlers_007045d0[g_iContext_007045d0].m_akHandlers[70];
+    MessageHandler* pHandler = &g_kMessageHandlers_02895780.m_akTables[g_kMessageHandlers_02895780.m_iCurrent].m_akHandlers[72];
     pHandler->m_pfnHandle(&kMessage, pHandler->m_pContext);
     return 0;
 }

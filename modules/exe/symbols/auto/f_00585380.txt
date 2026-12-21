@@ -1,1 +1,1 @@
-0x00585380 ??$_Push_heap@PAIHI@std@@YAXPAIHHI@Z
+0x00585380 ??$_Push_heap@PAIHIU?$less@I@std@@@std@@YAXPAIHHIU?$less@I@0@@Z

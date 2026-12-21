@@ -1,4 +1,5 @@
 #include <algorithm>
+#include <functional>
 
 // A 16-byte heap entry ordered by priority, then by score.
 // src: GUESS (confidence: low)
@@ -24,5 +25,5 @@ struct HeapEntry_00860d10
 };
 
 // std::_Push_heap for these entries, emitted on its own.
-template void std::_Push_heap<HeapEntry_00860d10*, int, HeapEntry_00860d10>(
-    HeapEntry_00860d10*, int, int, HeapEntry_00860d10);
+template void std::_Push_heap<HeapEntry_00860d10*, int, HeapEntry_00860d10, std::less<HeapEntry_00860d10> >(
+    HeapEntry_00860d10*, int, int, HeapEntry_00860d10, std::less<HeapEntry_00860d10>);

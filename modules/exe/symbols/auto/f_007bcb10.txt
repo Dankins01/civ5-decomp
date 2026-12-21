@@ -1,0 +1,6 @@
+0x007bcb10 ?SetFontFace@FontOwner_007bcb10@@QAEXPBD@Z
+0x00889ce2 _memset
+0x009391e4 __imp__GetObjectA@12
+0x00939204 __imp__DeleteObject@4
+0x00939808 __imp__strncpy_s
+0x009391bc __imp__CreateFontIndirectA@4

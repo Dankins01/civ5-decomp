@@ -1,9 +1,4 @@
-// src: GUESS (confidence: low)
-extern int g_currentHandler_00668d60;
-// src: GUESS (confidence: low)
-extern int g_handler_02894a00;
-// src: GUESS (confidence: low)
-extern int g_Idx_006726b0;
+#include "MessageHandlers.h"
 
 // Sets a global for the guard's lifetime and remembers the old value.
 // src: GUESS (confidence: low)
@@ -31,8 +26,8 @@ struct HandlerScope_00493f30 {
 };
 
 HandlerScope_00493f30::HandlerScope_00493f30(int iHandler)
-    : m_kFirst(g_currentHandler_00668d60, iHandler),
-      m_kSecond(g_handler_02894a00, iHandler),
-      m_kThird(g_Idx_006726b0, iHandler)
+    : m_kFirst(g_kMessageHandlers_01893980.m_iCurrent, iHandler),
+      m_kSecond(g_kMessageHandlers_02894a00.m_iCurrent, iHandler),
+      m_kThird(g_kMessageHandlers_02895780.m_iCurrent, iHandler)
 {
 }

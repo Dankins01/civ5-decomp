@@ -1,28 +1,9 @@
+#include "MessageHandlers.h"
+
 // Sends an empty message to one handler slot of the current context's handler table.
 
 // src: GUESS (confidence: low)
 struct lua_State;
-
-// src: GUESS (confidence: low)
-struct LuaHandler_02895798
-{
-    // src: GUESS (confidence: low)
-    void (*m_fn)(void* msg, void* ctx);
-    // src: GUESS (confidence: low)
-    void* m_ctx;
-};
-
-// src: GUESS (confidence: low)
-struct LuaHandlerTable_01893998
-{
-    // src: GUESS (confidence: low)
-    LuaHandler_02895798 m_handlers[0xc0];
-};
-
-// src: GUESS (confidence: low) [0x01893980]
-extern int g_currentHandler_00668db0;
-// src: GUESS (confidence: low) [0x01893998]
-extern LuaHandlerTable_01893998 g_luaHandlers_01893998[];
 
 // src: GUESS (confidence: low) [0x0085b020]
 void LuaNoOp_0085b020(void* L, char* out);
@@ -40,7 +21,7 @@ int l_CallImmediate_00703bd0(lua_State* L)
     LuaMsg_00703bd0 msg;
     // The no-op argument check gets the address just past the message (that is what the matching code passes).
     LuaNoOp_0085b020(L, (char*)(&msg + 1));
-    LuaHandler_02895798* h = &g_luaHandlers_01893998[g_currentHandler_00668db0].m_handlers[(0x1893d60 - 0x1893998) / 8];
-    h->m_fn(&msg, h->m_ctx);
+    MessageHandler* h = &g_kMessageHandlers_01893980.m_akTables[g_kMessageHandlers_01893980.m_iCurrent].m_akHandlers[0x7b];
+    h->m_pfnHandle(&msg, h->m_pContext);
     return 0;
 }

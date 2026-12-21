@@ -1,5 +1,6 @@
 // Lua: sends a message through the current context's queue.
 #include "LuaApi.h"
+#include "MessageHandlers.h"
 
 // src: GUESS (confidence: low)
 struct Message_00744b70
@@ -44,8 +45,6 @@ struct QueueSlot_00744b70
 
 // src: GUESS (confidence: low) [0x02896388]
 extern QueueSlot_00744b70 g_akQueues_00744b70[];
-// src: GUESS (confidence: low) [0x02895780]
-extern int g_iContext_00744b70;
 // src: GUESS (confidence: low) [0x006db900]
 void ReadMessage_00744b70(lua_State* L, int* piValue);
 
@@ -55,7 +54,7 @@ int Lua_Send_00744b70(lua_State* L)
     Message_00744b70 kMessage;
     kMessage.m_iSerial = 0;
     ReadMessage_00744b70(L, (int*)&kMessage.m_bA);
-    g_akQueues_00744b70[g_iContext_00744b70].m_kQueue.Push(kMessage, 0);
-    g_akQueues_00744b70[g_iContext_00744b70].m_kLock.Leave();
+    g_akQueues_00744b70[g_kMessageHandlers_02895780.m_iCurrent].m_kQueue.Push(kMessage, 0);
+    g_akQueues_00744b70[g_kMessageHandlers_02895780.m_iCurrent].m_kLock.Leave();
     return 0;
 }

@@ -1,2 +1,2 @@
 0x00681a60 ?RemoveListener@GlobalState_0055bbf0@@QAEXPAUListener_00681a60@@@Z
-0x00680970 ?remove@?$list@PAUListener_00681a60@@V?$allocator@PAUListener_00681a60@@@std@@@std@@QAEXABQAUListener_00681a60@@@Z
+0x00680970 ?remove@?$list@PAUListener_00681a60@@V?$FSTL_Tagged_Allocator@PAUListener_00681a60@@$0A@$0A@$03@@@std@@QAEXABQAUListener_00681a60@@@Z

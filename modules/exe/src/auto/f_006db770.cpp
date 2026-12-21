@@ -3,7 +3,7 @@
 #include "LuaApi.h"
 
 // src: GUESS (confidence: low) [0x00669650]
-void TechAcquiredFromLua(lua_State* L, int idx)
+void TechAcquiredFromLua(lua_State* L, void* pMessage)
 {
     luaL_error(L, "FromLua called on TechAcquired - this shouldn't happen.");
 }

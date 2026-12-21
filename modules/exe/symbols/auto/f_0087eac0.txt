@@ -1,2 +1,2 @@
 0x0087eac0 ??1TwoVectors_0087eac0@@QAE@XZ
-0x0045e080 ??3@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
