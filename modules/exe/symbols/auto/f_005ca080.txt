@@ -1,0 +1,5 @@
+0x005ca080 ?BeginStep@Stepper_005ca080@@QAEXM@Z
+0x004c3dd0 ?Reset@Buffer_004c3dd0@@QAEXXZ
+0x004c3e20 ?Reset@Pool_004c3e20@@QAEXXZ
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ
+0x005c8250 ?RefreshLayer@Stepper_005ca080@@QAEXH@Z

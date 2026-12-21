@@ -1,0 +1,2 @@
+0x007682c0 ?lSetModSystemSetting_007682c0@@YAHPAUlua_State@@@Z
+0x0099bdf0 ??_C@_0ED@LDNICLNM@INSERT?5OR?5REPLACE?5INTO?5ModSystem@
