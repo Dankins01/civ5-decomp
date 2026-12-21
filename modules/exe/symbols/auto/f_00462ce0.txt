@@ -1,0 +1,7 @@
+0x00462ce0 ?FindOwnerOfPath_00462ce0@@YA_NPBD_NPAPAUUnk_0046f570@@@Z
+0x0046f570 ?StartsWithAnyPrefix_0046f570@@YG_NPAUUnk_0046f570@@PBD_N@Z
+0x060274dc ?g_pExtraOwners_060274dc@@3PAV?$vector@PAUUnk_0046f570@@V?$allocator@PAUUnk_0046f570@@@std@@@std@@A
+0x060274e0 ?g_pMainOwner_060274e0@@3PAUUnk_0046f570@@A
+0x00464910 ?_Xran@?$vector@PAUUnk_0046f570@@V?$allocator@PAUUnk_0046f570@@@std@@@std@@KAXXZ
+0x00939668 __imp__strncmp
+0x00939670 __imp___strnicmp
