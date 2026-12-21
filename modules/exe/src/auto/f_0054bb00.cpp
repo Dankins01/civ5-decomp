@@ -2,7 +2,7 @@
 #include <algorithm>
 
 // src: GUESS (confidence: low)
-struct Triple_00637a80
+struct Triple_0054bb00
 {
     // src: GUESS (confidence: low)
     int m_a;
@@ -13,12 +13,12 @@ struct Triple_00637a80
 };
 
 // src: GUESS (confidence: low)
-typedef bool (*TripleLess_00637a80)(const Triple_00637a80&, const Triple_00637a80&);
+typedef bool (*TripleLess_0054bb00)(const Triple_0054bb00&, const Triple_0054bb00&);
 
-// _Med3 is f_00637a80.cpp's; only referenced here.
+// _Med3 is at 0x0054b640; only referenced here.
 // src: LIB [0x00637a80]
-extern template void std::_Med3<Triple_00637a80*, TripleLess_00637a80>(Triple_00637a80*, Triple_00637a80*, Triple_00637a80*, TripleLess_00637a80);
+extern template void std::_Med3<Triple_0054bb00*, TripleLess_0054bb00>(Triple_0054bb00*, Triple_0054bb00*, Triple_0054bb00*, TripleLess_0054bb00);
 
 // The std sort helper that puts the median of three (or of nine, for long ranges) first.
 // src: LIB [0x0054bb00]
-template void std::_Median<Triple_00637a80*, TripleLess_00637a80>(Triple_00637a80*, Triple_00637a80*, Triple_00637a80*, TripleLess_00637a80);
+template void std::_Median<Triple_0054bb00*, TripleLess_0054bb00>(Triple_0054bb00*, Triple_0054bb00*, Triple_0054bb00*, TripleLess_0054bb00);
