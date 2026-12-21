@@ -12,6 +12,10 @@ function that isn't a MATCH now although --base-status (the base branch's
 progress/status.csv) doesn't list it as anything else. That is what stops a layout
 change in include/ from silently breaking functions that already match.
 
+The other files built around the PR's fail on a regression too (only what --base-status
+has as MATCH), and so does a symbol name the PR's symbols files give a second address:
+the build uses one address per name, so the functions at the other one break.
+
 --regressions-only (with --changed; a legacy build, whose symbols are view-only): the
 PR's own functions needn't MATCH; it fails only if a function in a file this run built
 matched in --base-status and doesn't now.
@@ -118,6 +122,20 @@ def regressions(rows, base_rows, sources=None, strict_unknown=False):
     return bad
 
 
+def symbol_clashes(files, changed, rel):
+    """[(name, {address: [path, ...]})]: names given two addresses, where one of the files
+    doing so is in `changed`. rel: symbols file -> repo-relative path."""
+    import c5d
+    clashes = {}
+    c5d.read_symbol_files(files, clashes)
+    out = []
+    for name, by in sorted(clashes.items()):
+        paths = {va: [rel(f) for f in fs] for va, fs in sorted(by.items())}
+        if any(f in changed for fs in paths.values() for f in fs):
+            out.append((name, paths))
+    return out
+
+
 def _regression_table(regressed):
     return (["| Address | Function | Status | File | Why |", "|---|---|---|---|---|"]
             + [f"| `{r['address']}` | `{r['symbol']}` | ❌ {r['status']} | `{r['source']}` | {why} |"
@@ -186,6 +204,21 @@ def main():
                 rc = 1
             else:
                 out += ["No function that matched before stopped matching.", ""]
+        others = {r["source"] for r in rows} - changed - set(affected)
+        regressed = regressions(rows, base_rows, sources=others)
+        if regressed:
+            out += [f"### Regressions in other files: {len(regressed)}", ""]
+            out += _regression_table(regressed)
+            out += ["", "This PR doesn't edit these files, but they matched before it.", ""]
+            rc = 1
+        clashes = symbol_clashes([m.symbols_txt, *sorted(m.symbols_dir.rglob("*.txt"))], changed, m.rel)
+        if clashes:
+            out += [f"### Symbol names with more than one address: {len(clashes)}", "",
+                    "| Function | Address | Files |", "|---|---|---|"]
+            out += [f"| `{name}` | `0x{va:08x}` | {', '.join(f'`{f}`' for f in fs)} |"
+                    for name, by in clashes for va, fs in by.items()]
+            out += ["", "Rename the one this PR adds (e.g. add an address suffix).", ""]
+            rc = 1
     else:
         # main: anything that matched before and doesn't now is a regression, whoever
         # pushed it (the commit is already in, so this turns a silent break into a red run)
