@@ -1,0 +1,3 @@
+0x008823a0 ??$_Sort_heap@V?$_Vector_iterator@PAVP_008823a0@@V?$allocator@PAVP_008823a0@@@std@@@std@@ULt_008823a0@@@std@@YAXV?$_Vector_iterator@PAVP_008823a0@@V?$allocator@PAVP_008823a0@@@std@@@0@0ULt_008823a0@@@Z
+0x00882260 ??$_Adjust_heap@V?$_Vector_iterator@PAVP_008823a0@@V?$allocator@PAVP_008823a0@@@std@@@std@@HPAVP_008823a0@@ULt_008823a0@@@std@@YAXV?$_Vector_iterator@PAVP_008823a0@@V?$allocator@PAVP_008823a0@@@std@@@0@HHPAVP_008823a0@@ULt_008823a0@@@Z
+0x00866b20 ??$_Push_heap@V?$_Vector_iterator@PAVP_008823a0@@V?$allocator@PAVP_008823a0@@@std@@@std@@HPAVP_008823a0@@ULt_008823a0@@@std@@YAXV?$_Vector_iterator@PAVP_008823a0@@V?$allocator@PAVP_008823a0@@@std@@@0@HHPAVP_008823a0@@ULt_008823a0@@@Z
