@@ -1,0 +1,3 @@
+0x005c8bd0 ?Draw@Batches_005c8ee0@@QAEXHHHHHHHPBD@Z
+0x005c8ee0 ?Draw@Landmarks_005c8ee0@@QAEXH@Z
+0x009636d8 ??_C@_09PIONBLKF@Landmarks?$AA@

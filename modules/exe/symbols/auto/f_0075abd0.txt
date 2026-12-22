@@ -1,0 +1,3 @@
+0x0066a810 ?Has@Items_0075abd0@@QBE_NI@Z
+0x00b49338 ?g_pkGame_0075abd0@@3PAUGame_0075abd0@@A
+0x0075abd0 ?Lua_Has_0075abd0@@YAHPAUlua_State@@@Z

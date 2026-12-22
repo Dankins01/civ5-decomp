@@ -1,0 +1,7 @@
+0x004205b0 ?Close@Windows_007a9ec0@@QAEXUWindowId_007a9ec0@@@Z
+0x02c63830 ?g_pkWindows_007a9ec0@@3PAVWindows_007a9ec0@@A
+0x008255b0 ?DeleteTask@Queue_007a9ec0@@QAEHPAX@Z
+0x02ea1430 ?g_pkQueue_007a9ec0@@3PAVQueue_007a9ec0@@A
+0x005ece30 ?ClearSlot@Slots_007a9ec0@@QAEXI@Z
+0x01893958 ?g_kSlots_007a9ec0@@3VSlots_007a9ec0@@A
+0x007a9ec0 ?Close@View_007a9ec0@@QAEXXZ
