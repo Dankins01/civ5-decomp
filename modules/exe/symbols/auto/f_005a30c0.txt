@@ -1,0 +1,3 @@
+0x00c2ea54 ?g_pkCurrent_005a30c0@@3PAVLayers_005a30c0@@A
+0x005a30c0 ?Begin@Layers_005a30c0@@QAEXHMMM@Z
+0x005a2190 ?Prepare@Layers_005a30c0@@AAEXH@Z
