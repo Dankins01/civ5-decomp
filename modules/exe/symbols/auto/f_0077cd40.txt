@@ -1,0 +1,4 @@
+0x0086b230 ??1LuaObject_0077cd40@@QAE@XZ
+0x0086b680 ?GetValue@LuaObject_0077cd40@@QBE?AUValue_0077cd40@@XZ
+0x0086b430 ?Get@Table_0077cd40@@QBE?AVLuaObject_0077cd40@@ABH@Z
+0x0077cd40 ?GetValue@Slot_0077cd40@@QBE?AUValue_0077cd40@@XZ

@@ -1,0 +1,2 @@
+0x00438940 ?Send@Lobby_00446ff0@@QAEXHH@Z
+0x00446ff0 ?Send@Session_00446ff0@@QAEXHH@Z

@@ -1,0 +1,4 @@
+0x0082a0e0 ?Release@Queue_005e9d20@@QAEHI@Z
+0x02ea1430 ?g_pkQueue_005e9d20@@3PAVQueue_005e9d20@@A
+0x01891d40 ?g_auiHandles_005e9d20@@3PAIA
+0x005e9d20 ?ReleaseHandles_005e9d20@@YAXXZ

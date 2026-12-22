@@ -1,0 +1,5 @@
+0x0082bf60 ?New@Table_0082cba0@@QAEHXZ
+0x04b9b8c0 ?g_kTable_0082cba0@@3VTable_0082cba0@@A
+0x00833e70 ??0Item_0082cba0@@QAE@HHH@Z
+0x04b9ca18 ?g_akItems_0082cba0@@3PAVItem_0082cba0@@A
+0x0082cba0 ?CreateItem_0082cba0@@YGPAVItem_0082cba0@@HH@Z

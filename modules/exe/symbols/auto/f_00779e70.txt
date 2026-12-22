@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree_00779e70@@YAXPAX@Z
+0x00777390 ?Remove@Registry_00779e70@@QAEXH@Z
+0x02c62ec8 ?g_pkRegistry_00779e70@@3PAVRegistry_00779e70@@A
+0x009a0c98 ??_7Object_00779e70@@6B@
+0x00779e70 ??_GObject_00779e70@@UAEPAXI@Z
