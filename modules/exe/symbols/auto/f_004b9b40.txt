@@ -1,0 +1,12 @@
+0x004b9b40 ?OpenLog@Benchmark_004b9b40@@QAEXPAVPath_004b9b40@@_N1@Z
+0x005cc5b0 ?GetText@Path_004b9b40@@QAEPB_WXZ
+0x00939400 __imp__GetFileAttributesW@4
+0x0093961c __imp___wfopen
+0x00939960 __imp__MessageBoxA@16
+0x00939618 __imp__fprintf
+0x0094b3b4 ??_C@_13FNCBLAIF@?$AAa?$AA?$AA@
+0x0094b43c ??_C@_13CIFDLIMG@?$AAw?$AA?$AA@
+0x0094b440 ??_C@_04NANIGCEK@Oops?$AA@
+0x0094b448 ??_C@_0CD@JMDBDJPH@Unable?5to?5open?5benchmark?5log?5fil@
+0x0094b470 ??_C@_0MI@CNMCONBM@DateTime?0MachineName?0OS?0CPU?0GPU?0@
+0x0094b538 ??_C@_0JE@IPMDCKEM@DateTime?0MachineName?0OS?0CPU?0GPU?0@

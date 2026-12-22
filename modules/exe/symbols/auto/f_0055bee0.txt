@@ -1,0 +1,2 @@
+0x0055bee0 ?HitGround@Ray_0055bee0@@QBEXAAUVec3_0055bee0@@@Z
+0x0084a9f0 ?GetPoint@PointSet_0055bee0@@QBEXAAUVec3_0055bee0@@H@Z

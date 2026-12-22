@@ -1,0 +1,3 @@
+0x005facd0 ??0Record_005facd0@@QAE@ABU0@@Z
+0x005fabe0 ??0Entry_005facd0@@QAE@ABU0@@Z
+0x0045ac70 ??__G@YGXPAX0IHP6EPAX00@Z@Z

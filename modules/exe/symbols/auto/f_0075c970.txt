@@ -1,0 +1,4 @@
+0x0075c970 ?l_GetCurrent_0075c970@@YAHPAX@Z
+0x006c7ea0 ?GetGame_0075c970@@YA?AU?$Handle_0075c970@UGame_0075c970@@@@XZ
+0x006c7f60 ?GetFactory_0075c970@@YA?AU?$Handle_0075c970@UFactory_0075c970@@@@XZ
+0x00b49338 ?g_pEngine_0075c970@@3PAUEngine_0075c970@@A
