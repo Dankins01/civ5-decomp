@@ -1,0 +1,3 @@
+0x005553e0 ?Contains@Region_005b61b0@@QAE_NABUPosition_005b61b0@@@Z
+0x005b61b0 ?OnEvent@Tracker_005b61b0@@QAEXPBUEvent_005b61b0@@@Z
+0x005b60e0 ?Move@Tracker_005b61b0@@AAEXUPosition_005b61b0@@HH@Z

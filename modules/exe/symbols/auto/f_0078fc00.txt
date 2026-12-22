@@ -1,0 +1,4 @@
+0x00b49338 ?g_pkGlobal_0078fc00@@3PAUGlobal_0078fc00@@A
+0x00785740 ?Post@Poster_0078fc00@@QAEXXZ
+0x0078fc00 ?Restart@Scene_0078fc00@@QAEXXZ
+0x0078fb30 ?Advance@Scene_0078fc00@@AAEXM@Z
