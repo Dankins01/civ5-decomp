@@ -1,0 +1,1 @@
+0x0048c000 ?Erase@Vector_0048c000@@QAG?AUIterator_0048c000@@PAH0@Z
