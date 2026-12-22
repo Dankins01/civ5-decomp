@@ -1,0 +1,2 @@
+0x006dbc60 ?PushFloatRecord_006dbc60@@YAXPAUlua_State@@PBUFloatRecord_006dbc60@@@Z
+0x00889558 _lua_pushnumber

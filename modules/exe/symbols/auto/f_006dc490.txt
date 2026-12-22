@@ -1,0 +1,2 @@
+0x006dc490 ?ReadLuaRecord_006dc490@@YAXPAUlua_State@@PAULuaRecord_006dc490@@@Z
+0x0088954c _lua_tointeger

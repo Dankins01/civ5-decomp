@@ -1,0 +1,3 @@
+0x0076bd60 ?lSetValues120_0076bd60@@YAHPAUlua_State@@@Z
+0x0088954c _lua_tointeger
+0x00b49338 ?g_pEngineOwner_0076bd60@@3PAUEngineOwner_0076bd60@@A
