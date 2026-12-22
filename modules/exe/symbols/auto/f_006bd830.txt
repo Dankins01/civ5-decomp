@@ -1,0 +1,2 @@
+0x006bcae0 ?Assign@Record_006bd830@@QAEXABV1@@Z
+0x006bd830 ?Fill_006bd830@@YAXPAVRecord_006bd830@@0ABV1@@Z

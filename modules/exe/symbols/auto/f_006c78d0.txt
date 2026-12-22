@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree_006c78d0@@YAXPAX@Z
+0x006c7710 ?Clear@List_006c78d0@@AAEXXZ
+0x009848fc ??_7Owner_006c78d0@@6B@
+0x006c78d0 ??1Owner_006c78d0@@UAE@XZ

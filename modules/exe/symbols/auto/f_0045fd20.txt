@@ -1,0 +1,2 @@
+0x0045fd20 ?Grow@Text_0045fd20@@QAEXH@Z
+0x00460580 ?SetLength@Text_0045fd20@@AAEXH@Z

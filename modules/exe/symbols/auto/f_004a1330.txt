@@ -1,0 +1,2 @@
+0x004a1330 ?Request@Stats_004a1330@@QAEXPB_K@Z
+0x004a12e0 ?RequestFor@Stats_004a1330@@AAEX_K@Z
