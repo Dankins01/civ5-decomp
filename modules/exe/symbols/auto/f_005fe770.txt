@@ -1,0 +1,2 @@
+0x005fd8c0 ?Find@Map_005fe770@@QAEPAUSides_005fe770@@ABH@Z
+0x005fe770 ?Mark@World_005fe770@@QAEXPBUCell_005fe770@@@Z

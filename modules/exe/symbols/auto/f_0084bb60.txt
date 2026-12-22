@@ -1,0 +1,4 @@
+0x0083f1a0 ?RemoveId_0084bb60@@YAXPAX@Z
+0x0045e060 ?FStringFree_0084bb60@@YAXPAX@Z
+0x00480fe0 ?Clear@Part_0084bb60@@QAEXXZ
+0x0084bb60 ?Close@Buffer_0084bb60@@QAE_NXZ

@@ -1,0 +1,2 @@
+0x007de1d0 ?Close@Connection_007de1d0@@QAEXXZ
+0x007de030 ?Stop@Connection_007de1d0@@AAEXXZ

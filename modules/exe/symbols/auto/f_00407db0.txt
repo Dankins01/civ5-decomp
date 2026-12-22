@@ -1,0 +1,3 @@
+0x0045dc20 ?TryFreeSmallObject_00407db0@@YA_NPAX@Z
+0x00a15f6c ??_7Object_00407db0@@6B@
+0x00407db0 ??_GObject_00407db0@@UAEPAXI@Z
