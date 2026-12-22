@@ -1,0 +1,4 @@
+0x004d99f0 ??1Lists_004d99f0@@QAE@XZ
+0x00838b40 ?Clear@Lists_004d99f0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0082a120 ??1TextureRef_004d99f0@@QAE@XZ

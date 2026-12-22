@@ -1,0 +1,4 @@
+0x00622f10 ?DeleteItems_00622f10@@YAXXZ
+0x02bf5134 ?g_kItems_02bf5134@@3UItemList_00622f10@@A
+0x00622e00 ??1Item_00622f10@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

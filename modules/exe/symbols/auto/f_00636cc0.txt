@@ -1,0 +1,3 @@
+0x00636cc0 ?Update@Object_00636cc0@@QAE_NM@Z
+0x00636bd0 ?UpdateItems@Object_00636cc0@@QAEXXZ
+0x00a1bc94 __real@3a83126f

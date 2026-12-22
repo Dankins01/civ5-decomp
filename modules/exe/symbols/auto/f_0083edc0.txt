@@ -1,0 +1,6 @@
+0x0083edc0 ?Visit@Collector_0083edc0@@QAEXABVElement_0083edc0@@@Z
+0x0047a4c0 ??0Attribute_0083edc0@@QAE@XZ
+0x0047a500 ??1Attribute_0083edc0@@QAE@XZ
+0x0047a660 ??0Element_0083edc0@@QAE@ABV0@@Z
+0x0047a6d0 ?FirstAttribute@Element_0083edc0@@QBE_NPAVAttribute_0083edc0@@PBDI@Z
+0x0083dc80 ?Grow@ElementList_0083edc0@@QAEXI@Z

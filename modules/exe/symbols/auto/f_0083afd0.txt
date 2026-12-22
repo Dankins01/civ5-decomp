@@ -1,0 +1,3 @@
+0x0083afd0 ?ReadChannels@Decoder_0083afd0@@QAEXAAH@Z
+0x0083ae70 ?Remove@Decoder_0083afd0@@QAEXII@Z
+0x0083aad0 ?Store_0083aad0@@YAXPBEPAGHH@Z
