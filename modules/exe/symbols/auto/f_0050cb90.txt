@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree_0050cb90@@YAXPAX@Z
+0x0050b530 ??1Owner_0050cb90@@QAE@XZ
+0x0050ca90 ?Reset@Part_0050cb90@@QAEXXZ
+0x0050cb90 ?Close@Screen_0050cb90@@QAEXXZ

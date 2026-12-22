@@ -1,0 +1,4 @@
+0x0086c2c0 ?Set@Host_00841b00@@QAEXHM@Z
+0x05de5df4 ?g_iReady_00841b00@@3HA
+0x05efc9b0 ?g_pkHost_00841b00@@3PAVHost_00841b00@@A
+0x00841b00 ?Set@View_00841b00@@QAEXHM@Z

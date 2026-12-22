@@ -1,0 +1,3 @@
+0x004d73d0 ?Exchange@Cells_004d73d0@@QAEDHD@Z
+0x004d7220 ?Find@Cells_004d73d0@@AAEPADH@Z
+0x004d71b0 ?Set@Cells_004d73d0@@AAEXHABD@Z

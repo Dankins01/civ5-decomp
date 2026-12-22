@@ -1,0 +1,3 @@
+0x0043c9c0 ?GetSocket@Session_00435db0@@QAEHXZ
+0x00436d30 ?Send_00435db0@@YGXHHPAXH@Z
+0x00435db0 ?Send@Sender_00435db0@@QAEXPAVSession_00435db0@@@Z

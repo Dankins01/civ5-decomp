@@ -1,0 +1,2 @@
+0x00645780 ?Assign@Record_00645cd0@@QAEXABU1@@Z
+0x00645cd0 ?CopyRecords_00645cd0@@YAPAURecord_00645cd0@@PBU1@0PAU1@@Z

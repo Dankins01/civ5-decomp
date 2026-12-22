@@ -1,0 +1,4 @@
+0x060274c8 ?g_kEmpty_0047efa0@@3NA
+0x0045f8c0 ?Format_0047efa0@@YAXAAUText_0047efa0@@PBDZZ
+0x0047efa0 ?GetDate@Clock_0047efa0@@QBE?AUText_0047efa0@@XZ
+0x009f7bf4 ??_C@_08EAFBBLEB@?$CFd?1?$CFd?1?$CFd?$AA@
