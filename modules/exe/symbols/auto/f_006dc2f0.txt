@@ -1,0 +1,4 @@
+0x006dc2f0 ?PushLuaRecord_006dc2f0@@YAXPAUlua_State@@PBULuaRecord_006dc2a0@@@Z
+0x00889540 _lua_pushinteger
+0x0088953a _lua_pushboolean
+0x00889558 _lua_pushnumber
