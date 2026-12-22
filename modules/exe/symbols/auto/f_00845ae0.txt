@@ -1,0 +1,5 @@
+0x009c9a58 ??_7Handler_00845ae0@@6B@
+0x004e1830 ?Register_00845ae0@@YAXPAVHandler_00845ae0@@@Z
+0x00845ae0 ?Init@Owner_00845ae0@@QAE_NXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x009c9a30 ??_C@_0BO@KBADFKCE@?4?4?2FGrannyDecisionTreeMgr?4cpp?$AA@

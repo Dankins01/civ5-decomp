@@ -1,0 +1,3 @@
+0x0082cba0 ?CreateItem@Queue_004da450@@QAEPAUItem_004da450@@HI@Z
+0x02ea1430 ?g_pkQueue_004da450@@3PAVQueue_004da450@@A
+0x004da450 ?Grow@Pool_004da450@@QAEXXZ

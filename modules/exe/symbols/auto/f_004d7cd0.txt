@@ -1,0 +1,3 @@
+0x004d7cd0 ?GetMetrics@Font_004d7cd0@@QAEPBUMetrics_004d7cd0@@_W@Z
+0x004d7550 ?GetGlyphIndex@Font_004d7cd0@@AAEI_W@Z
+0x004d7860 ?LoadGlyph@Font_004d7cd0@@AAEHI@Z
