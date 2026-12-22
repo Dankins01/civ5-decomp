@@ -1,0 +1,2 @@
+0x005fc6a0 ?GetCell@MapGrid_004b68e0@@QAEAAFABUCoord_004b68e0@@@Z
+0x004c0480 ?WrapCoord@MapGrid_004b68e0@@QBE?AUCoord_004b68e0@@HH@Z
