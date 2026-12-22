@@ -1,0 +1,2 @@
+0x0079a4f0 ?Check_0079a890@@YG_NH@Z
+0x0079a890 ?IsValid_0079a890@@YG_NH@Z

@@ -1,0 +1,2 @@
+0x007880e0 ?OnEvent@Window_007880e0@@QAEXH@Z
+0x00786150 ?Rebuild@Window_007880e0@@AAEXXZ

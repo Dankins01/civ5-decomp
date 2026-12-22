@@ -1,0 +1,2 @@
+0x00598cf0 ?Build@Layout_00598cf0@@QAEXH@Z
+0x00598920 ?BuildWith@Layout_00598cf0@@AAEXHH@Z

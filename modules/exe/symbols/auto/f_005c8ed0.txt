@@ -1,0 +1,2 @@
+0x005c8d10 ?Reset@Part_005c8ed0@@QAEXH@Z
+0x005c8ed0 ?ResetPart@Owner_005c8ed0@@QAEXXZ

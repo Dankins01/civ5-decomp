@@ -1,0 +1,2 @@
+0x007bc130 ?Get@Tracker_007bc130@@QAEHXZ
+0x007bc090 ?Compute@Tracker_007bc130@@AAEHPAH@Z
