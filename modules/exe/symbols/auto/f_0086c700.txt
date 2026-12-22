@@ -1,0 +1,2 @@
+0x0086c700 ?Create@Engine_0086c700@@QAE_NH@Z
+0x00879400 ?CreateEngine_0086c700@@YA_NPAVEngine_0086c700@@H@Z

@@ -1,0 +1,3 @@
+0x00953141 ?g_szEmpty_004fc6b0@@3QBDB
+0x004817f0 ?Find@Map_004fc6b0@@QAEPBDH@Z
+0x004fc6b0 ?GetText@Table_004fc6b0@@QAEPBDH@Z

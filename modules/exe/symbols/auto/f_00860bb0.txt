@@ -1,0 +1,2 @@
+0x00860bb0 ?Draw@Mesh_00860bb0@@QAEXHHH@Z
+0x00860a80 ?DrawWith@Mesh_00860bb0@@AAEXHHHH@Z
