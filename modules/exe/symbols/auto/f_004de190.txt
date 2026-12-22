@@ -1,0 +1,2 @@
+0x004de190 ?Alloc@Pool_004de190@@QAEIABUElem_004de190@@@Z
+0x004ddb40 ?push_back@Vector_004de190@@QAEIABUElem_004de190@@@Z

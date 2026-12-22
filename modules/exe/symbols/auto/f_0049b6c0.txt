@@ -1,0 +1,2 @@
+0x0049b6c0 ?HandleRecords_0049b6c0@@YGXPAVRecordBuffer_0049b6c0@@UIterator_0049b6c0@@PBUHandler_0049b6c0@@@Z
+0x0049b490 ?End@RecordBuffer_0049b6c0@@QAEPAURecord_0049b6c0@@XZ

@@ -1,0 +1,6 @@
+0x0057c620 ?DrawStencil@LightDrawer_0057c620@@QAEXPAX0HH@Z
+0x008337a0 ?BeginBatch@BatchQueue_0057c620@@QAEIPAX0II0PBDUColor_0057c620@@MEEI@Z
+0x00833ba0 ?Commit@BatchQueue_0057c620@@QAEHXZ
+0x0057c410 ?DrawShape@LightDrawer_0057c620@@QAEXHHABUColor_0057c620@@@Z
+0x00a1bc50 __real@3f800000
+0x0095d894 ??_C@_0BC@JGBONELJ@lightstencil_fast?$AA@

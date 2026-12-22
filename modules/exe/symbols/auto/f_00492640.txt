@@ -1,0 +1,3 @@
+0x00492640 ?FlushInput@Application_00492640@@QAEXXZ
+0x004668e0 ?OnQuit@Application_00492640@@QAEXXZ
+0x009399a0 __imp__PeekMessageW@20

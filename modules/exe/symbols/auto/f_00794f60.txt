@@ -1,0 +1,10 @@
+0x00794f60 ??0Automation_00794f60@@QAE@XZ
+0x00793db0 ?Init@Set_00794f60@@QAEXXZ
+0x00793ab0 ??0List_00794f60@@QAE@XZ
+0x02c635b8 ?g_strSession_02c635b8@@3VSaveString_007975e0@@A
+0x0047ee40 ??0DateTime_00794f60@@QAE@XZ
+0x0047ee70 ??1DateTime_00794f60@@QAE@XZ
+0x0047ef10 ?SetToCurrentLocal@DateTime_00794f60@@QAE_NXZ
+0x0045f8c0 ?Format@SaveString_007975e0@@QAAXPBDZZ
+0x00794c10 ?Start@Automation_00794f60@@QAEXXZ
+0x009a5f40 ??_C@_0CE@FIHADBDP@Automation_?$CF04d?$CF02d?$CF02d?$CF02d?$CF02d?$CF@

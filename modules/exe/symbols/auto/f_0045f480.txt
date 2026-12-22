@@ -1,0 +1,4 @@
+0x0045f480 ?RemoveAll@String_0045f480@@QAEHPBD@Z
+0x00421980 ?SafeStrlen_005d7380@@YAIPBD@Z
+0x0045f410 ?Delete@String_0045f480@@QAEHHH@Z
+0x0093987c __imp__strstr

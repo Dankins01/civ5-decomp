@@ -1,0 +1,4 @@
+0x00875ba0 ?Start@Sound_00875ba0@@QAE_NH_N0@Z
+0x008757c0 ?Resume@Sound_00875ba0@@QAEXXZ
+0x00874e70 ?UpdateLoop@Sound_00875ba0@@QAEXXZ
+0x00a1bc68 ?g_minPositive_00a0b4ec@@3MA

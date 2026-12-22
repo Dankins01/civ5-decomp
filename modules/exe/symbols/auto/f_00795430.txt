@@ -1,0 +1,8 @@
+0x00795430 ?DumpMemoryAfterLuaCollect_00795430@@YAXHH@Z
+0x004715e0 ?GetMemTracker@@YAPAVFMemTracker@@XZ
+0x004721f0 ?Mark@FMemTracker@@QAEXPBD@Z
+0x00471aa0 ?Dump@FMemTracker@@QAEXPAVWriter_00795430@@HH@Z
+0x02c62ec8 ?g_pLuaHost_02dd207c@@3PAUUnkLuaHost_02dd207c@@A
+0x008895ee _lua_gc
+0x009a676c ??_7Writer_00795430@@6B@
+0x009a64b4 ??_C@_0BE@MLLBFDIL@LUA?5Garbage?5Collect?$AA@

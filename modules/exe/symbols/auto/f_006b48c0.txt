@@ -1,0 +1,7 @@
+0x006b48c0 ?Initialize@ScrollPanel_006b48c0@@QAEXXZ
+0x006b3e40 ?OnFirstButton_006b3e40@@YAXXZ
+0x006b3e60 ?OnSecondButton_006b3e60@@YAXXZ
+0x006b3e80 ?OnScroll_006b3e80@@YAXXZ
+0x0069a930 ?InitializeBase@ScrollPanel_006b48c0@@QAEXXZ
+0x006b4380 ?CalculateInternalSize@ScrollPanel_006b48c0@@QAEXXZ
+0x00699ac0 ?Finish@ScrollPanel_006b48c0@@QAEXXZ

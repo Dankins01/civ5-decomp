@@ -1,0 +1,4 @@
+0x005ce230 ?OnMessage@Object_005ce230@@QAEXABUMessage_005ce230@@@Z
+0x004c0190 ?Apply@Transform_005ce540@@QBE?AUHex_005ce540@@ABU2@@Z
+0x00c166e0 ?g_kMapView_005ce540@@3UMapView_005ce540@@A
+0x005cdf50 ?OnPlot@Object_005ce230@@QAEXABUCoord_005ce230@@@Z

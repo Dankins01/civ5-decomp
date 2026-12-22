@@ -1,0 +1,13 @@
+0x0086a6b0 ?RunText_0086a6b0@@YA_NPAUlua_State@@PBD@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x05efc994 ?g_lock_05efc994@@3VFCriticalSection@@A
+0x008895b2 _lua_checkstack
+0x008896e4 _luaL_loadstring
+0x00889564 _lua_tolstring
+0x00889576 _lua_settop
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0086a2a0 ?CallFunction_0086a2a0@@YA_NPAUlua_State@@HH@Z
+0x009cd0fc ??_C@_09BOOFBHDC@Error?3?5?$CFs?$AA@
+0x009cd0e0 ??_C@_0BM@CAPGEJMI@Memory?5Allocation?5Error?3?5?$CFs?$AA@
+0x009cd0cc ??_C@_0BB@ECBIOPN@Syntax?5Error?3?5?$CFs?$AA@

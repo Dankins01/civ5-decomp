@@ -1,0 +1,5 @@
+0x0068b8f0 ?PushTable@Library_0068b8f0@@QAEXPAUlua_State@@@Z
+0x00889534 _lua_createtable
+0x0088956a _lua_pushcclosure
+0x0086a5e0 ?Describe_0086a5e0@@YAXPAUlua_State@@PBD@Z
+0x00889528 _lua_setfield

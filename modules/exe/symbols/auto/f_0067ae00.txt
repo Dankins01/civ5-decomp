@@ -1,0 +1,2 @@
+0x0067ae00 ?HandleAll@Handler_0067ae00@@QAEXXZ
+0x006c7f60 ?CreateCollection_0067ae00@@YA?AUCreated_0067ae00@@XZ

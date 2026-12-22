@@ -1,0 +1,4 @@
+0x007906b0 ?Start_007906b0@@YGXPAHPBURequest_007906b0@@@Z
+0x00841870 ?Start@Manager_007906b0@@QAEHHMMHMHHH@Z
+0x05de5df4 ?g_pManager_05de5df4@@3PAVManager_007906b0@@A
+0x00a1bd28 __real@bf800000

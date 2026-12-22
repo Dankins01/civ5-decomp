@@ -1,0 +1,4 @@
+0x005595b0 ?Add@List_005595b0@@QAEIABUTextureRef_005595b0@@@Z
+0x004e4a70 ?Grow@List_005595b0@@QAEXI@Z
+0x008289b0 ?AddRef@Renderer_00580e70@@QAEHH@Z
+0x02ea1430 ?g_pRenderer_00580e70@@3PAVRenderer_00580e70@@A

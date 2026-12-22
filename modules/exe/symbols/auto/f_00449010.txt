@@ -1,0 +1,6 @@
+0x00449010 ?GetTransportLog_00449010@@YAPAVFILogFile@@XZ
+0x00468360 ?GetLogFileMgr_00468360@@YAPAVFLogFileMgr@@XZ
+0x06028880 ?$S1@?1??GetTransportLog_00449010@@YAPAVFILogFile@@XZ@4IA
+0x0602887c ?pManager@?1??GetTransportLog_00449010@@YAPAVFILogFile@@XZ@4PAVFLogFileMgr@@A
+0x06028878 ?pLog@?1??GetTransportLog_00449010@@YAPAVFILogFile@@XZ@4PAV2@A
+0x00a1a0f0 ??_C@_0BI@CECGGMDM@net_transport_debug?4log?$AA@
