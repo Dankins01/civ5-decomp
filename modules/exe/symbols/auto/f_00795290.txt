@@ -1,0 +1,3 @@
+0x00795290 ?clear@StringList_00795290@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_00795290@@SAPAXXZ

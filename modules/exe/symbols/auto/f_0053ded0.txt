@@ -1,0 +1,5 @@
+0x0053ded0 ?Create@Overlay_0053ded0@@QAEXXZ
+0x02ea1430 ?g_pRenderer_0053ded0@@3PAVRenderer_0053ded0@@A
+0x007f7760 ?SetUpFilter_007f7760@@YAXHPAX@Z
+0x00822ea0 ?CreateSampler@Renderer_0053ded0@@QAEHHHHHHHHHABUColor_0053ded0@@@Z
+0x0053dba0 ?CreateBuffers@Overlay_0053ded0@@QAEXXZ

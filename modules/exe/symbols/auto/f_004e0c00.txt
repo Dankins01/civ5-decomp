@@ -1,0 +1,3 @@
+0x004e0c00 ?push_back@NodeList_004e0c00@@QAEHABUElement_004e0c00@@@Z
+0x004de190 ?Allocate@NodeList_004e0c00@@QAEHABUNode_004e0c00@@@Z
+0x00655fd0 ?InsertAfter@NodeList_004e0c00@@QAEXHH@Z

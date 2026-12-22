@@ -1,0 +1,1 @@
+0x008339b0 ?BeginBatch@DrawBatchQueue_008339b0@@QAEIPAX0000I00M_N1I@Z

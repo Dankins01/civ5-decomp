@@ -1,0 +1,7 @@
+0x0079d520 ?Attach@View_0079d520@@QAEXPAUHWND__@@@Z
+0x0079c390 ?SetViewport@Camera_0079c390@@QAEXABUViewportSize_0079c390@@@Z
+0x00420450 ?Find@TargetTable_007a9f00@@QAE?AUTarget_007a9f00@@PAUHWND__@@H@Z
+0x00823180 ?CreateBuffers@Renderer_007a9f00@@QAEPAXHHHH@Z
+0x02c63830 ?g_pTargets_02c63830@@3PAVTargetTable_007a9f00@@A
+0x02ea1430 ?g_pRenderer_02ea1430@@3PAVRenderer_007a9f00@@A
+0x00939950 __imp__GetClientRect@8

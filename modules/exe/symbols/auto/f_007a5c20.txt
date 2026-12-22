@@ -1,0 +1,5 @@
+0x007a5c20 ?OnResize@View_007a5c20@@QAEXXZ
+0x0079c390 ?SetViewport@Camera_0079c390@@QAEXABUViewportSize_0079c390@@@Z
+0x00420610 ?Resize@TargetTable_007a5c20@@QAEXPAX@Z
+0x02c63830 ?g_pTargets_007a5c20@@3PAVTargetTable_007a5c20@@A
+0x00939950 __imp__GetClientRect@8

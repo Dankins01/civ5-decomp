@@ -1,0 +1,2 @@
+0x00660220 ??0RangeTables_00660220@@QAE@XZ
+0x0065fe40 ??0Tables_0065fe40@@QAE@XZ

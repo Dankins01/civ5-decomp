@@ -1,0 +1,6 @@
+0x006d5280 ?SendObjectChange_006d5280@@YGXPAVObject_006d5280@@HH@Z
+0x006c7f30 ?CreateGameHandle_006d5280@@YA?AUGameHandle_006d5280@@XZ
+0x006ceb90 ?PushMessage48_006ceb90@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ceb90@@ABU2@PBUCopyStruct_00490310@@@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_Idx_00583620@@3HA
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A

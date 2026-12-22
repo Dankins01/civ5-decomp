@@ -1,0 +1,9 @@
+0x005c8fa0 ??4?$vector@PAVObject_005c8fa0@@V?$FSTL_Tagged_Allocator@PAVObject_005c8fa0@@$0A@$0BN@$03@@@std@@QAEAAV01@ABV01@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x0084e4e0 ?clear@?$vector@PAVObject_005c8fa0@@V?$FSTL_Tagged_Allocator@PAVObject_005c8fa0@@$0A@$0BN@$03@@@std@@QAEXXZ
+0x00570d10 ??$unchecked_copy@PAPAVObject_005c8fa0@@PAPAV1@@stdext@@YAPAPAVObject_005c8fa0@@PAPAV1@00@Z
+0x00783030 ??$_Ucopy@PAPAVObject_005c8fa0@@@?$vector@PAVObject_005c8fa0@@V?$FSTL_Tagged_Allocator@PAVObject_005c8fa0@@$0A@$0BN@$03@@@std@@IAEPAPAVObject_005c8fa0@@PAPAV2@00@Z
+0x005c8560 ?_Buy@?$vector@PAVObject_005c8fa0@@V?$FSTL_Tagged_Allocator@PAVObject_005c8fa0@@$0A@$0BN@$03@@@std@@IAE_NI@Z
+0x004da4f0 ?_Xlen@?$vector@PAVObject_005c8fa0@@V?$FSTL_Tagged_Allocator@PAVObject_005c8fa0@@$0A@$0BN@$03@@@std@@KAXXZ

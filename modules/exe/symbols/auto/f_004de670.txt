@@ -1,0 +1,7 @@
+0x004de670 ?DrawMeshOverlay_004de670@@YAXPBUModel_004de670@@HPBUD3DXMATRIX@@EAAV?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@@Z
+0x004db5a0 ?GrowSize@?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x004db6e0 ?SetSize@?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x0062afd0 ?AddTriangles@Overlay_004de670@@QAEXUTriangleList_004de670@@H_N@Z
+0x00a348ec ?g_kOverlay_004de670@@3VOverlay_004de670@@A
+0x0080e778 _D3DXVec3Transform@12
+0x00a1bc50 __real@3f800000

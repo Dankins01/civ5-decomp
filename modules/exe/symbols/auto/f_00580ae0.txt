@@ -1,0 +1,5 @@
+0x00580ae0 ?DrawBlurWidth@BlurDrawer_00580ae0@@QAEXPAX00@Z
+0x008337a0 ?BeginBatch@BatchQueue_00580ae0@@QAEIPAX0II0PBDUColor_00580ae0@@MEEI@Z
+0x00833ba0 ?Commit@BatchQueue_00580ae0@@QAEHXZ
+0x0057f360 ?DrawQuad@BlurDrawer_00580ae0@@QAEXPAXHHHHH@Z
+0x0095d7d0 ??_C@_0N@IBNLCOLC@DOFBlurWidth?$AA@

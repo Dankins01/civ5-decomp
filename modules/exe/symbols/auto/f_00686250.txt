@@ -1,0 +1,6 @@
+0x00686250 ?SetCursorType@CursorOwner_00686250@@QAEII@Z
+0x00685a30 ?OnCursorChanged@CursorOwner_00686250@@QAEXXZ
+0x00b49338 ?g_pEngine_00686250@@3PAUEngine_00686250@@A
+0x00939920 __imp__SetClassLongA@12
+0x00939924 __imp__DefWindowProcW@16
+0x0093995c __imp__SetCursor@4

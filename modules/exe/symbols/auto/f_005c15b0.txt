@@ -1,0 +1,7 @@
+0x005c15b0 ?Check_005c15b0@@YA_NABUHex_005c15b0@@@Z
+0x004c0190 ?Apply@Transform_005c15b0@@QBE?AUHex_005c15b0@@ABU2@@Z
+0x00c166e0 ?g_kTransform_005c15b0@@3VTransform_005c15b0@@A
+0x00b49338 ?g_pEngineOwner_005c15b0@@3PAUEngineOwner_0076c1c0@@A
+0x006c7f30 ?CreateGame_005c15b0@@YA?AU?$Created_005c15b0@VGame_005c15b0@@@@XZ
+0x006c7f60 ?CreateMap_005c15b0@@YA?AU?$Created_005c15b0@VMap_005c15b0@@@@XZ
+0x00667800 ?CanDoAt@Interface_005c15b0@@QAE_NPAVPlot_005c15b0@@@Z

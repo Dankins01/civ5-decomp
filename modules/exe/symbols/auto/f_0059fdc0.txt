@@ -1,0 +1,5 @@
+0x0059fdc0 ?SetConstants@Drawer_0059fdc0@@QAEXH@Z
+0x007e1320 ?Map@ConstantBuffer_0059fdc0@@QAEPAUConstants_0059fdc0@@H@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_0059fdc0@@QAEXH@Z
+0x04daec48 ?g_akBuffers_0059fdc0@@3PAVConstantBuffer_0059fdc0@@A
+0x0085e550 ?GetItem@ItemList_0059fdc0@@QAEPAUMatrix_0059fdc0@@H@Z

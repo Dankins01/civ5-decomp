@@ -1,0 +1,4 @@
+0x007c8800 ?Execute@Command_007c8800@@UAEXH@Z
+0x006c7f30 ?CreateGameHandle_007c8800@@YA?AUGameHandle_007c8800@@XZ
+0x006c7fd0 ?CreatePlayerHandle_007c8800@@YA?AUPlayerHandle_007c8800@@H@Z
+0x00b49338 ?g_pEngineOwner_00cc8e74@@3PAUEngineOwner_0076c180@@A
