@@ -1,0 +1,3 @@
+0x00850da0 ?Destroy@First_00566ee0@@QAEXXZ
+0x00851010 ?Destroy@Second_00566ee0@@QAEXXZ
+0x00566ee0 ?Destroy@Owner_00566ee0@@QAEXXZ

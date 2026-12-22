@@ -1,0 +1,4 @@
+0x007ba950 ??1Part_007bc530@@QAE@XZ
+0x007badb0 ??1Base_007bc530@@UAE@XZ
+0x009b7ce0 ??_7Derived_007bc530@@6B@
+0x007bc530 ??1Derived_007bc530@@UAE@XZ

@@ -1,0 +1,2 @@
+0x0055a7e0 ?Attach@Player_0055b150@@QAEXPAVGame_0055b150@@@Z
+0x0055b150 ?AttachPlayer@Game_0055b150@@QAEXH@Z

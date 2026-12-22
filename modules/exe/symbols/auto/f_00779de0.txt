@@ -1,0 +1,2 @@
+0x007582c0 ?Seek_00779de0@@YAXHH@Z
+0x00779de0 ?Seek@Holder_00779de0@@QAEHH@Z

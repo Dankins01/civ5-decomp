@@ -1,0 +1,3 @@
+0x008859e0 ?Remove@Resource_008859e0@@QAEXXZ
+0x00870ad0 ?Remove@Pool_008859e0@@QAEXPAVResource_008859e0@@@Z
+0x05efca44 ?g_kPool_008859e0@@3VPool_008859e0@@A
