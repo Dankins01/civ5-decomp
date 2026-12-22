@@ -1,0 +1,2 @@
+0x0045e650 ?IsEqual@Text_00621ad0@@QBE_NABV1@H@Z
+0x00621ad0 ?Find@List_00621ad0@@QBEPAVText_00621ad0@@ABV2@@Z

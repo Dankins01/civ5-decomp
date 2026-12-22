@@ -1,0 +1,3 @@
+0x00401a70 ?Allocate_00404ce0@@YAPAXI@Z
+0x00a14080 ??_7CapturedException_00404ce0@@6B@
+0x00404ce0 ?Move@CapturedException_00404ce0@@QAEPAV1@XZ

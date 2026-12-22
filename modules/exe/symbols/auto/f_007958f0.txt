@@ -1,0 +1,5 @@
+0x007958a0 ?DisplayPools_007958f0@@YAXXZ
+0x0086a120 ?LogError_007958f0@@YAXPBDZZ
+0x007958f0 ?Lua_DisplayPools_007958f0@@YAHPAUlua_State@@@Z
+0x009a646c ??_C@_0BH@MABIDJJE@MemTrackerDisplayPools?$AA@
+0x009a6730 ??_C@_0DM@EKELHBEA@?$CFs?5could?5not?5be?5called?3?5takes?5no@

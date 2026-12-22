@@ -1,0 +1,3 @@
+0x007bbd30 ?Create@Canvas_007bbd30@@QAEJXZ
+0x007bba00 ?CreateContext@Canvas_007bbd30@@AAEJXZ
+0x007bbb60 ?CreateBitmap@Canvas_007bbd30@@AAEJH@Z

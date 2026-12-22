@@ -1,0 +1,2 @@
+0x0047a120 ?Read@Reader_0047a120@@QAE_NAAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x0047a0c0 ?Read@Reader_0047a120@@AAE_NAAPBDAAI@Z
