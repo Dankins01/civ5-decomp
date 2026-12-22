@@ -1,0 +1,3 @@
+0x00479120 ?WriteLong@Stream_0047dca0@@QAEXABK@Z
+0x004791a0 ?WriteShort@Stream_0047dca0@@QAEXABG@Z
+0x0047dca0 ?WriteGuid_0047dca0@@YAAAVStream_0047dca0@@AAV1@ABUGuid_0047dca0@@@Z

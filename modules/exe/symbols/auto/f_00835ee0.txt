@@ -1,0 +1,2 @@
+0x00835d20 ?Init@Item_00835ee0@@QAEXHH@Z
+0x00835ee0 ?Init@Items_00835ee0@@QAEXHH@Z

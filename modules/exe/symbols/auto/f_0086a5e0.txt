@@ -1,0 +1,2 @@
+0x0086a500 ?PushTable_0086a5e0@@YAXPAUlua_State@@@Z
+0x0086a5e0 ?SetFunction_0086a5e0@@YAXPAUlua_State@@P6AH0@Z@Z
