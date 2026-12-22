@@ -23,6 +23,9 @@ public:
 // src: EXE [0x004715e0]
 FMemTracker* GetMemTracker();
 
+// "%s could not be called: requires 1 argument but received %i."; the exe has this text twice.
+extern const char g_szRequiresOneArgument_009a659c[]; // src: EXE [0x009a659c]
+
 // src: GUESS (confidence: low) [0x007954e0]
 int LuaMemTrackerEnable_007954e0(lua_State* L)
 {
@@ -34,6 +37,6 @@ int LuaMemTrackerEnable_007954e0(lua_State* L)
             pTracker->m_bEnabled = bEnable;
         return 0;
     }
-    LogError("%s could not be called: requires 1 argument but received %i.", "MemTrackerEnable", lua_gettop(L));
+    LogError(g_szRequiresOneArgument_009a659c, "MemTrackerEnable", lua_gettop(L));
     return 0;
 }

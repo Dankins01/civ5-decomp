@@ -10,7 +10,7 @@ typedef int (__stdcall* FARPROC)();
 // FireWorks' malloc (inlined here): small blocks from the small-object allocator, the rest from
 // the CRT.
 // src: GUESS (confidence: low)
-inline void* FireMalloc_00490cb0(size_t uiSize)
+__forceinline void* FireMalloc_00490cb0(size_t uiSize)
 {
     if (uiSize == 0)
         uiSize = 1;
