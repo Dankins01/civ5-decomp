@@ -1,0 +1,5 @@
+0x0045e0a0 ?FireMalloc_0086a0d0@@YAPAXIHPBDHHH@Z
+0x00b32868 ?g_lOwner_0086a0d0@@3JA
+0x05dfb990 ?g_acScratch_0086a0d0@@3PADA
+0x0086a0d0 ?AllocScratch_0086a0d0@@YGPAXI@Z
+0x009cd87c ??_C@_0BJ@HMIOEIPM@?4?4?2Source?2FLuaCommon?4cpp?$AA@

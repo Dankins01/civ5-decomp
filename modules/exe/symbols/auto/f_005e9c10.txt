@@ -1,0 +1,8 @@
+0x0082c180 ?CreateFirst@Queue_005e9c10@@QAEHHHHH@Z
+0x0082c320 ?CreateSecond@Queue_005e9c10@@QAEHHHHH@Z
+0x02ea1430 ?g_pkQueue_005e9c10@@3PAVQueue_005e9c10@@A
+0x01891d1c ?g_iFirstKind_005e9c10@@3HA
+0x01891d18 ?g_iSecondKind_005e9c10@@3HA
+0x01891d0c ?g_iThird_005e9c10@@3HA
+0x01891d08 ?g_iFourth_005e9c10@@3HA
+0x005e9c10 ?CreateBuffers_005e9c10@@YAXXZ

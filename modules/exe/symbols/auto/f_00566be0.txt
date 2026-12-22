@@ -1,0 +1,3 @@
+0x00564e00 ?GetRecordSize_00566be0@@YAHH@Z
+0x00566be0 ?Write@Writer_00566be0@@QAEXPBURequest_00566be0@@@Z
+0x00566a70 ?Lock@Writer_00566be0@@AAEPAXHHHHH@Z

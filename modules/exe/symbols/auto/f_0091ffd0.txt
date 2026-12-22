@@ -1,0 +1,2 @@
+0x00905910 ?Process_0091ffd0@@YAXPAUOptions_0091ffd0@@HHHH@Z
+0x0091ffd0 ?ProcessDefault_0091ffd0@@YAXHHHH@Z

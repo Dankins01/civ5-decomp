@@ -1,0 +1,5 @@
+0x060274d8 ?g_kEmpty_0046cc20@@3NA
+0x00464ce0 ??0FixedBuffer_0046cc20@@QAE@AAVStringBase_0046cc20@@@Z
+0x00a1a3b4 ??_7File_0046cc20@@6B@
+0x0046cc20 ??0File_0046cc20@@QAE@PB_WHHH@Z
+0x0046ccc0 ?Open@File_0046cc20@@AAE_NPB_WHHH@Z
