@@ -1,0 +1,4 @@
+0x10003890 ?FormatNumber_10003890@@YA_NPBX00PAX@Z
+0x100c5148 ?g_iCurrentLanguage_10003890@@3HA
+0x100c5ba4 ?g_pLanguages_10003890@@3PAULanguage_10003890@@A
+0x10005930 ?FormatNumber@Transforms_10003890@@QBE_NPBX00PAX@Z
