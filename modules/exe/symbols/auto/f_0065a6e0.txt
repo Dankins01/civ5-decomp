@@ -1,0 +1,3 @@
+0x0065a6e0 ?Find@Owner_0065a6e0@@QAEXHHHHH@Z
+0x005c4cd0 ?FindFirst@Finder_0065a6e0@@QAEHHHHHHPAUList_0065a6e0@@@Z
+0x005c4f00 ?FindSecond@Finder_0065a6e0@@QAEHHHHHHPAUList_0065a6e0@@@Z

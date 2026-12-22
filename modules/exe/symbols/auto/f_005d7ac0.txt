@@ -1,0 +1,4 @@
+0x005d7ac0 ?GetView@Camera_005d7ac0@@QAEXPAX@Z
+0x005d7490 ?UpdateView@Camera_005d7ac0@@QAEXPBUScene_005d7ac0@@PAVView_005d7ac0@@@Z
+0x0044db40 ?CopyTo@View_005d7ac0@@QAEXPAX@Z
+0x00b49338 ?g_pEngine_005d7ac0@@3PAUEngine_005d7ac0@@A

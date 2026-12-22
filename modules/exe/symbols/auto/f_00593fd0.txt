@@ -1,0 +1,2 @@
+0x00593fd0 ??$_Sort_heap@PAPAUItem_00593fd0@@@std@@YAXPAPAUItem_00593fd0@@0@Z
+0x005914e0 ??$_Adjust_heap@PAPAUItem_00593fd0@@HPAU1@@std@@YAXPAPAUItem_00593fd0@@HHPAU1@@Z

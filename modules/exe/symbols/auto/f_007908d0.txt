@@ -1,0 +1,9 @@
+0x007908d0 ?lSaveAudioOptions_007908d0@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x0086a120 ?LogError@@YAXPBDZZ
+0x009a5d18 ?g_szFormat_009a5d18@@3QBDB
+0x009a547c ??_C@_0BB@DLOBBBDH@SaveAudioOptions?$AA@
+0x00b4f550 ?g_kAudioOptions_00b4f550@@3UAudioOptions_00b4f550@@A
+0x02c63570 ?g_uiAudioFlags_02c63570@@3IA
+0x05df4758 ?g_pInstance_05df4758@@3PAVClass_0091c800@@A
+0x0084a020 ?SaveOptions@Class_0091c800@@QAEXPAUAudioOptions_00b4f550@@@Z

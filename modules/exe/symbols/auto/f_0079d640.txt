@@ -1,0 +1,4 @@
+0x0079d640 ?Send@Sender_0079d640@@QAEXPBDABM11@Z
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007d9a10@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ

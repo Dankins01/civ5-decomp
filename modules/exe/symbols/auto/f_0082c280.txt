@@ -1,0 +1,9 @@
+0x0082c280 ?CreateDynamicVertexBuffer_0082c280@@YGHHHH@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0082bbf0 ?Allocate@HandlePool_0082bbf0@@QAEHXZ
+0x02ea5140 ?g_kVertexBufferHandles_02ea5140@@3VHandlePool_0082bbf0@@A
+0x02eb1700 ?g_akVertexBuffers_02eb1700@@3PAUVertexBuffer_0082c280@@A
+0x02eab5c8 ?g_apBuffers_02eab5c8@@3PAPAUID3D11Buffer@@A
+0x02cdae28 ?g_aiVertexSizes_02cdae28@@3PAHA
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x009c80e0 ?g_szFile_009c80e0@@3QBDB

@@ -1,0 +1,7 @@
+0x00795660 ?LuaMemTrackerDump_00795660@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x00889564 _lua_tolstring
+0x0086a120 ?LogError@@YAXPBDZZ
+0x007953e0 ?MemTrackerDump_007953e0@@YAXPBD@Z
+0x009a6424 ??_C@_0P@BBMHAKKE@MemTrackerDump?$AA@
+0x009a6624 ?kWrongArgumentCount_009a6624@@3QBDB

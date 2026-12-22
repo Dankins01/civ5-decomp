@@ -1,0 +1,3 @@
+0x0086eef0 ?StopAll@SoundOwner_0086eef0@@QAEXXZ
+0x008852a0 ?Stop@Sound_0086eef0@@QAEXXZ
+0x00939800 __imp__memmove_s

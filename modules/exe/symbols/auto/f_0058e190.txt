@@ -1,0 +1,4 @@
+0x0058e190 ?EraseRange@Tree_0058e190@@QAE?AUIterator_0058e190@@U2@0@Z
+0x0058d480 ?Erase@Tree_0058e190@@QAE?AUIterator_0058e190@@U2@@Z
+0x0058d830 ?EraseSubtree@Tree_0058e190@@QAEXPAUNode_0058e190@@@Z
+0x0058b680 ?Next@Iterator_0058e190@@QAEXXZ

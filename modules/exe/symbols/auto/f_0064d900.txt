@@ -1,0 +1,9 @@
+0x0064d900 ??_GObject_0064d900@@UAEPAXI@Z
+0x0084d1e0 ??1Base_0064d900@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0096b638 ??_7Object_0064d900@@6BInterfaceA_0064d900@@@
+0x0096b62c ??_7Object_0064d900@@6BInterfaceB_0064d900@@@
+0x0096b614 ??_7Object_0064d900@@6BInterfaceC_0064d900@@@
+0x0096b600 ??_7Object_0064d900@@6BInterfaceD_0064d900@@@
+0x0096b5dc ??_7Object_0064d900@@6BInterfaceE_0064d900@@@
+0x0096b5cc ??_7Object_0064d900@@6BInterfaceF_0064d900@@@

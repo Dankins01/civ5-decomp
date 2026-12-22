@@ -1,0 +1,7 @@
+0x0058b4b0 ?GetTexture@Object_0058b4b0@@QAEPAXXZ
+0x0082f020 ?Create@TextureData_005e4310@@QAEXHHHHHHHHH@Z
+0x0082f4f0 ?FreeBuffer@TextureData_005e4310@@QAEXXZ
+0x008328a0 ?SetCallback@TextureData_005e4310@@QAEXP6AXPAX@Z0@Z
+0x0082c4f0 ?CreateTexture@Renderer_005e4310@@QAEPAXPAVTextureData_005e4310@@@Z
+0x02ea1430 ?g_pRenderer_005e4310@@3PAVRenderer_005e4310@@A
+0x0055b300 ?OnCellEvent_0055b300@@YAXPAX@Z

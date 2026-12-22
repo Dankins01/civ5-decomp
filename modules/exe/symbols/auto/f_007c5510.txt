@@ -1,0 +1,4 @@
+0x007c5510 ?Write@Message_007c5510@@QBEXAAVFDataStream@@@Z
+0x00423440 ?Write@MessageBase_007c5510@@QBEXAAVFDataStream@@@Z
+0x00478c10 ?WriteString_00478c10@FDataStream@@QAEXABUString_007c5510@@@Z
+0x004a4d90 ?WriteInt_004a4d90@@YAAAVFDataStream@@AAV1@ABH@Z

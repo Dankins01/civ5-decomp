@@ -1,0 +1,13 @@
+0x004b3e30 ?ApplyDriverWorkarounds_004b3e30@@YAXXZ
+0x004b3d80 ?GetDriverWorkarounds_004b3d80@@YAHXZ
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x00c16499 ?g_flagC_004b5060@@3_NA
+0x00c164c2 ?g_pending_00c164c2@@3_NA
+0x00c164c1 ?g_bOldDecompress_00c164c1@@3_NA
+0x00c16533 ?g_bAllowRebase_00c16533@@3_NA
+0x00c16524 ?g_pending_00c16524@@3HA
+0x00c164d4 ?g_iTerrainBlending_00c164d4@@3HA
+0x009476e4 ??_C@_0DB@CBPJFFHG@HW?1driver?5workaround?3?5Forcing?5of@
+0x00947718 ??_C@_0DM@KCDCMCON@HW?1driver?5workaround?3?5Forcing?5ol@
+0x00947754 ??_C@_0CM@DNJLPLEB@HW?1driver?5workaround?3?5Disallowin@
+0x00947780 ??_C@_0DM@IKMMGJFL@HW?1driver?5workaround?3?5Disabling?5@

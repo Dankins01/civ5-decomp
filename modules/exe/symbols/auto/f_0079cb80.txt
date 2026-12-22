@@ -1,0 +1,7 @@
+0x0079cb80 ?InitTargets_0079cb80@@YAXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0093e288 ?g_szFile_0093e288@@3QBDB
+0x00420370 ?Init@TargetTable_007a9f00@@QAEXXZ
+0x02c63830 ?g_pTargets_02c63830@@3PAVTargetTable_007a9f00@@A
+0x0079cb50 ?FreeTargets_0079cb50@@YAXXZ
+0x00889d93 _atexit

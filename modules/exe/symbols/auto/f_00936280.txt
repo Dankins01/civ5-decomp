@@ -1,0 +1,12 @@
+0x00936280 ??__Eg_kFiles_05efca68@@YAXXZ
+0x009386c0 ??__Fg_kFiles_05efca68@@YAXXZ
+0x05efca68 ?g_kFiles_05efca68@@3UFileSet_00936280@@A
+0x0046cc20 ??0FileBase_00936280@@QAE@PBDHHH@Z
+0x00a1a40c ??_7File_00936280@@6B@
+0x00889d93 _atexit
+0x0046cc70 ?Close@FileBase_00936280@@QAEXXZ
+0x00461ba0 ?Finish@File_00936280@@QAEXXZ
+0x00a1a3b4 ??_7FileBase_00936280@@6B@
+0x004605d0 ?GetInitData@FStringW@@SAPAUFStringInitData@@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00a1a35c ??_7Stream_00936280@@6B@

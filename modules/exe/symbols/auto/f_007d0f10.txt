@@ -1,0 +1,5 @@
+0x007d0f10 ?AddValue@Message_007d0f10@@QAEXPBDH@Z
+0x007ca7d0 ??0Elem_007ca7a0@@QAE@PBDH@Z
+0x007d0de0 ?Add@List_007d0f10@@QAEXABUElem_007ca7a0@@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

@@ -1,0 +1,6 @@
+0x00790fb0 ?IsPlaying@Object_00790fb0@@QAE_NH@Z
+0x008744e0 ?IsActive@Host_00790fb0@@QAEEH@Z
+0x05efc9b0 ?g_pSounds_007912b0@@3PAVSoundManager_007912b0@@A
+0x05efc9ec ?g_pHost_05efc9ec@@3PAVHost_00790fb0@@A
+0x00790ee0 ?GetSound@Object_00790fb0@@QAEHH@Z
+0x00790b00 ?GetMainSound@Object_00790fb0@@QAEHXZ

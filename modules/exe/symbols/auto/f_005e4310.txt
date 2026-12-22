@@ -1,0 +1,10 @@
+0x005e4310 ?CreateResources@RiverSystem_005e4310@@QAEXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x007e63e0 ??0Shader_007e63e0@@QAE@XZ
+0x0082f020 ?Create@TextureData_005e4310@@QAEXHHHHHHHHH@Z
+0x0082f4f0 ?FreeBuffer@TextureData_005e4310@@QAEXXZ
+0x00823180 ?CreateBuffers@Renderer_005e4310@@QAEPAXHHHH@Z
+0x0082c4f0 ?CreateTexture@Renderer_005e4310@@QAEPAXPAVTextureData_005e4310@@@Z
+0x00889ce2 _memset
+0x02ea1430 ?g_pRenderer_005e4310@@3PAVRenderer_005e4310@@A
+0x00965574 ??_C@_0CC@GKHICIAJ@?4?2App?2Graphics?2RiverVisSystem?4cp@

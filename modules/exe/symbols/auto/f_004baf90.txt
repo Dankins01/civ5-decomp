@@ -1,0 +1,6 @@
+0x004baf90 ?Leave@Screen_004baf90@@QAEXXZ
+0x007d12d0 ?IsNonZero_02de044c@@YA_NXZ
+0x007d12b0 ?UpdateRef_00769fb0@@YAX_N@Z
+0x004baef0 ?Trace_004baef0@@YAXXZ
+0x00c27d00 ?g_kView_00c27d00@@3VView_004baf90@@A
+0x00589760 ?SetTarget@View_004baf90@@QAEXH@Z

@@ -1,0 +1,4 @@
+0x0058b450 ?SetActive@View_0058b450@@QAEX_N@Z
+0x0082c560 ?Create_0082c560@Renderer_0058b450@@QAEHHHH@Z
+0x02ea1430 ?g_pkRenderer_0058b450@@3PAVRenderer_0058b450@@A
+0x02df6cfd ?g_bAllowed_0058b450@@3_NA

@@ -1,0 +1,4 @@
+0x00860c90 ?Reload@Loader_00860c90@@QAE_NPBDPAUEntry_00860c90@@H@Z
+0x00860bd0 ?Clear@Loader_00860c90@@QAEXPAUEntry_00860c90@@@Z
+0x00860a80 ?Load@Loader_00860c90@@QAE_NPBDPAUEntry_00860c90@@H_N@Z
+0x00939878 __imp__strncpy

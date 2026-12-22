@@ -1,0 +1,5 @@
+0x007d5bc0 ?JoinViaLobby@Session_007d5bc0@@QAEHH@Z
+0x00468360 ?GetLogFileMgr_00468360@@YAPAVFLogFileMgr@@XZ
+0x007d5630 ?AllocTrace_007d5630@@YAPAXXZ
+0x009c13f0 ??_C@_0O@MBKFPMAA@init_join?4log?$AA@
+0x009c1400 ??_C@_0CC@IPFAMEEK@Multiplayer?5Init?$CIJoin?5via?5Lobby?$CJ@

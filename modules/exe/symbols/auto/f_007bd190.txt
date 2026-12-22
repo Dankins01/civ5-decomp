@@ -1,0 +1,4 @@
+0x007bd190 ?Restart@Player_007bd190@@QAEXXZ
+0x007bd020 ?Reset@Player_007bd190@@QAEXXZ
+0x007bcd10 ?Load@Player_007bd190@@QAEXPBD@Z
+0x00939408 __imp__GetTickCount@0

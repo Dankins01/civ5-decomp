@@ -1,0 +1,4 @@
+0x004371e0 ?SetRule@NetSteamServer_004371e0@@QAEXABUString_004371e0@@H@Z
+0x00939838 __imp___itoa
+0x00939e14 __imp__SteamGameServer
+0x0043ae50 ?Set@Rules_004371e0@@QAEXPBD0@Z

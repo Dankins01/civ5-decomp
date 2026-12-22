@@ -1,0 +1,4 @@
+0x008367b0 ?SetSize@?$FFastVector@UElem_008367b0@@$0A@$0BN@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00836630 ?Alloc@?$FFastVector@UElem_008367b0@@$0A@$0BN@$0A@UTempHeapAllocator_0050cdf0@@@@QAEPAUElem_008367b0@@I@Z
+0x00836680 ?Free@?$FFastVector@UElem_008367b0@@$0A@$0BN@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXPAUElem_008367b0@@I@Z
+0x004da420 ?Copy@Elem_008367b0@@QAEXABU1@@Z

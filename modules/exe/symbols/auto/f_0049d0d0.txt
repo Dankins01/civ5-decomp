@@ -1,0 +1,6 @@
+0x0049d0d0 ?HandleMessage@Window_0049d0d0@@QAE_NHHHH@Z
+0x0049c160 ?Dispatch@Window_0049d0d0@@QAE_NHHHH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00496140 ?AllocateBlock@DoubleArena_00496140@@QAEPAUBlockBody_00496140@@XZ
+0x01894600 ?g_akArenas_01894600@@3PAUDoubleArena_00496140@@A
+0x01893980 ?g_currentHandler_00668db0@@3HA

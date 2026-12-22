@@ -1,0 +1,5 @@
+0x0064f2e0 ?SetInfo@Decal_0064f2e0@@QAEXABUInfo_0064f2e0@@@Z
+0x0080e766 _D3DXMatrixInverse@12
+0x00c2e918 ?g_kScene_00c2e918@@3VScene_0064f2e0@@A
+0x0059ca40 ?GetOwners@Scene_0064f2e0@@QBEPAVOwnerList_0064f2e0@@XZ
+0x005a60e0 ?Find@OwnerList_0064f2e0@@QAEPAUOwner_0064f2e0@@H@Z

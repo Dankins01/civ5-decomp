@@ -1,0 +1,7 @@
+0x0087cba0 ?DescribeSize_0087cba0@@YA?AVSaveString_007975e0@@PBD_K@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045f8c0 ?Format@SaveString_007975e0@@QAAXPBDZZ
+0x0045e5f0 ?Insert@SaveString_007975e0@@QAEXHHPBDH@Z
+0x009d1d0c ?g_szNewLine_009d1d0c@@3QBDB
+0x0094c58c __real@35800000
+0x009d1cf0 ??_C@_0BJ@FGINEAG@?$CFs?5?$DN?5?$CF?42f?5MB?5?5?$CI?$CFd?5bytes?$CJ?$AA@

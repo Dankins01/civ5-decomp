@@ -1,0 +1,2 @@
+0x005d7540 ?GetObject@Owner_005d7540@@QAE?AVObjectRef_005d7540@@XZ
+0x006c8540 ?FindObject_005d7540@@YA?AVObjectRef_005d7540@@ABUEntry_005d7540@@@Z

@@ -1,0 +1,2 @@
+0x00699ee0 ?SetSize@ControlBase_00699ee0@@QAEXUVector2@@@Z
+0x00699ac0 ?ReprocessAnchoring@ControlBase_00699ee0@@QAEXXZ

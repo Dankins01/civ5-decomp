@@ -1,0 +1,5 @@
+0x006451f0 ?Shutdown@Object_006451f0@@QAEXXZ
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ
+0x00939800 __imp__memmove_s
+0x00644b30 ?ReleaseRest@Object_006451f0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

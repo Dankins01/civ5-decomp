@@ -1,0 +1,4 @@
+0x004d6d90 ?MakePath_004d6d90@@YA?AUPathResource_004d6d90@@PBD@Z
+0x004d6c60 ?Clear@PathResource_004d6d90@@QAEXXZ
+0x00889ce2 _memset
+0x009393a0 __imp__MultiByteToWideChar@24

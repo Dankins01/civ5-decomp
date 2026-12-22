@@ -1,0 +1,12 @@
+0x004bb7c0 ?Shutdown@Screen_004bb7c0@@QAEXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0093e228 ?g_szFile_004e4390@@3QBDB
+0x00844730 ??0Manager_004e4390@@QAE@H@Z
+0x00844a50 ?Reset@Manager_004e4390@@QAEXHM@Z
+0x00b4a3c0 ?ms_pInstance@Manager_004e4390@@2PAV1@A
+0x00586b70 ??1Scene_004bb7c0@@QAE@XZ
+0x00589760 ?SetTarget@View_004baf90@@QAEXH@Z
+0x00589360 ?Detach@View_004baf90@@QAEXPAVScene_004bb7c0@@@Z
+0x00589350 ?Refresh@View_004baf90@@QAEXXZ
+0x00c27d00 ?g_kView_00c27d00@@3VView_004baf90@@A

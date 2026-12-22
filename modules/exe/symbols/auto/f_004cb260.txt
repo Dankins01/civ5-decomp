@@ -1,0 +1,9 @@
+0x004cb260 ?RegisterHandlers@Screen_004cb260@@QAEXXZ
+0x004c9a70 ?Register_004c9a70@@YAXABUDelegate_004cb260@@@Z
+0x004c9ad0 ?Register_004c9ad0@@YAXABUDelegate_004cb260@@@Z
+0x004c9a10 ?Register_004c9a10@@YAXABUDelegate_004cb260@@@Z
+0x004c9b30 ?Register_004c9b30@@YAXABUDelegate_004cb260@@@Z
+0x00611cc0 ?OnMessage_00611cc0@Screen_004cb260@@QAEXPBX@Z
+0x00611e20 ?OnMessage_00611e20@Screen_004cb260@@QAEXPBX@Z
+0x004bf960 ?OnMessage_004bf960@Screen_004cb260@@QAEXPBX@Z
+0x004c0ec0 ?OnMessage_004c0ec0@Screen_004cb260@@QAEXPBX@Z

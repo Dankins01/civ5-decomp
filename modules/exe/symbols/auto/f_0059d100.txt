@@ -1,0 +1,3 @@
+0x0059d100 ?Erase@HashIndex_0059cc00@@QAE?AUIterator_0059d100@@U2@@Z
+0x0059cc00 ?GetBucket@HashIndex_0059cc00@@QBEIABUHashKey_0059cc00@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

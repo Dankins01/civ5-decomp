@@ -1,0 +1,7 @@
+0x008429e0 ??1Owner_00842780@@UAE@XZ
+0x009c9820 ??_7Owner_00842780@@6B@
+0x00842810 ?Clear@Owner_00842780@@QAEXXZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x005a7b20 ?_Tidy@?$list@U?$pair@$$CBHUValue_008426a0@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_008426a0@@@std@@$0A@$0M@$0A@@@@std@@IAEXXZ

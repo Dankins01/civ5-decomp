@@ -1,0 +1,5 @@
+0x004e8e90 ?ReadUIntAttribute@XmlReader_0047a6d0@@QBE_NPAIPBDI@Z
+0x0047a4c0 ??0XmlAttributeRef_0047a6d0@@QAE@XZ
+0x0047a500 ??1XmlAttributeRef_0047a6d0@@QAE@XZ
+0x0047a330 ?ReadUInt@XmlAttributeRef_0047a6d0@@QAE_NPAI@Z
+0x0047a6d0 ?FirstAttribute@XmlReader_0047a6d0@@QBE_NPAUXmlAttributeRef_0047a6d0@@PBDI@Z
