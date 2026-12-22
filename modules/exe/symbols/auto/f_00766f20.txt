@@ -1,0 +1,17 @@
+0x00766f20 ?Lua_Func_00766f20@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_global_0076d110@@3PAUGlobal_0076d110@@A
+0x0099b04c ?g_szID_0099b04c@@3QBDB
+0x0099b050 ?g_szVersion_0099b050@@3QBDB
+0x0088951c _lua_pushstring
+0x00889522 _lua_rawseti
+0x00889528 _lua_setfield
+0x00889534 _lua_createtable
+0x00889540 _lua_pushinteger
+0x00939050 __imp_?GetInt@Results@Database@@QAEHH@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x00939078 __imp_?GetText@Results@Database@@QAEPBDH@Z
+0x00939084 __imp_??1Results@Database@@UAE@XZ
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x0088952e _lua_gettop
+0x0099b010 ??_C@_0DJ@ECMDMOJK@SELECT?5ModID?0?5Version?5from?5Mods?5@

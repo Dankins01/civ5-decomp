@@ -1,0 +1,5 @@
+0x0088ab3d ?Init@CritSec_0088ab3d@@QAEJXZ
+0x0088a4f0 __SEH_prolog4
+0x0088a535 __SEH_epilog4
+0x00939308 __imp__InitializeCriticalSection@4
+0x00a1d058 __sehtable$?Init@CritSec_0088ab3d@@QAEJXZ
