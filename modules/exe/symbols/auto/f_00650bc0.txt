@@ -1,0 +1,3 @@
+0x005ca620 ?Reserve@Buffer_00650bc0@@QAEXI@Z
+0x00650bc0 ?Open@Writer_00650bc0@@QAEXXZ
+0x00650ac0 ?Close@Writer_00650bc0@@AAEXXZ

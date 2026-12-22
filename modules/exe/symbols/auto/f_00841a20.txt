@@ -1,0 +1,3 @@
+0x00872d50 ?Update@Engine_00841a20@@QAE_NUHandle_00841a20@@HH@Z
+0x05efc9b0 ?g_pkEngine_00841a20@@3PAVEngine_00841a20@@A
+0x00841a20 ?Update_00841a20@@YG_NHHH@Z
