@@ -1,0 +1,6 @@
+0x00422eb0 ?AssertMsg_008711e0@@YA_NHPBDZZ
+0x00870a70 ?Allocate@Pool_008711e0@@QAEPAVSound_008711e0@@XZ
+0x05efca44 ?g_kPool_008711e0@@3VPool_008711e0@@A
+0x009cf3c8 ?g_szNotReady_008711e0@@3QBDB
+0x008711e0 ?Allocate2D@Manager_008711e0@@QAEPAVSound_008711e0@@XZ
+0x009cf3e0 ??_C@_0DJ@GHFGIEGM@ERROR?3?5Could?5not?5alloc?52D?5sound?5@

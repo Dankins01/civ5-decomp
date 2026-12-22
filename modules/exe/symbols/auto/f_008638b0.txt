@@ -1,0 +1,4 @@
+0x004f1d70 ?Find@Table_008638b0@@QAEHH@Z
+0x00842a60 ?GetTable@Data_008638b0@@QAEPAVTable_008638b0@@XZ
+0x05de5df0 ?g_pkSource_008638b0@@3PAVSource_008638b0@@A
+0x008638b0 ?SetSecond@Object_008638b0@@QAEXH@Z

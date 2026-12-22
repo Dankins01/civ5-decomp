@@ -1,0 +1,2 @@
+0x00881f90 ?Fade@Channel_0086c7e0@@QAEXHM@Z
+0x0086c7e0 ?Fade@Manager_0086c7e0@@QAEXHM@Z

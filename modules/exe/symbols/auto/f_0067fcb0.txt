@@ -1,0 +1,2 @@
+0x0067fcb0 ?FindVisible@Context_0067fcb0@@QAEPAUControl_0067fcb0@@H@Z
+0x0067e5d0 ?Find@Context_0067fcb0@@AAEPAUControl_0067fcb0@@HH@Z

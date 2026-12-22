@@ -1,0 +1,4 @@
+0x05efc9b0 ?g_pkEngine_00872f10@@3PAUEngine_00872f10@@A
+0x00872f10 ?Resume@Manager_00872f10@@QAEX_N@Z
+0x0086dcc0 ?SetPaused@Manager_00872f10@@AAEXH@Z
+0x00872d50 ?Update@Manager_00872f10@@AAE_NHHH@Z
