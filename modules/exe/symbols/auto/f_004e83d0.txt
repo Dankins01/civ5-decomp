@@ -1,0 +1,2 @@
+0x004e7c50 ?Assign@List_004e83d0@@QAEXABV1@@Z
+0x004e83d0 ?Assign@Record_004e83d0@@QAEXABV1@@Z

@@ -1,0 +1,3 @@
+0x0043a5a0 ?Close@Host_007d3e70@@QAEXH@Z
+0x060273e8 ?g_pkHost_007d3e70@@3PAVHost_007d3e70@@A
+0x007d3e70 ?Close@Handle_007d3e70@@QAEXXZ

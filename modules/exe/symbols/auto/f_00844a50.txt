@@ -1,0 +1,2 @@
+0x00844a50 ?SetAll@Channels_00844a50@@QAE_NHM@Z
+0x008448a0 ?Set@Channels_00844a50@@AAE_NHHHM@Z

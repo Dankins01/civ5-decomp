@@ -1,0 +1,3 @@
+0x0045e060 ?FStringFree_004c70a0@@YAXPAX@Z
+0x004c70a0 ?Close@Buffer_004c70a0@@QAEXXZ
+0x004c2810 ?Reset@Buffer_004c70a0@@AAEXXZ
