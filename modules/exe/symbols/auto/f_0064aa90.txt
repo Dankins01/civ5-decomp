@@ -1,0 +1,2 @@
+0x0064aa90 ?Update@Owner_0064aa90@@QAEXH@Z
+0x004817f0 ?Update@Part_0064aa90@@QAEXH@Z

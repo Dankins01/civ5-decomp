@@ -1,0 +1,2 @@
+0x005958a0 ?RefreshIfSet@Part_005958a0@@QAEXXZ
+0x00595820 ?Refresh@Part_005958a0@@AAEXXZ

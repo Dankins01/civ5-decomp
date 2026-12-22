@@ -1,0 +1,3 @@
+0x0064c8c0 ??1Derived_0064c8c0@@UAE@XZ
+0x00846330 ??1Base_0064c8c0@@UAE@XZ
+0x0096afa0 ??_7Derived_0064c8c0@@6B@
