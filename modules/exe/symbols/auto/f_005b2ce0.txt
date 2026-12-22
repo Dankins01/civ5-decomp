@@ -1,0 +1,3 @@
+0x00468f80 ?Destroy@Part_005b2ce0@@QAEXXZ
+0x005b2ce0 ?Destroy@Owner_005b2ce0@@QAEXXZ
+0x005b21f0 ?Close@Owner_005b2ce0@@AAEXXZ

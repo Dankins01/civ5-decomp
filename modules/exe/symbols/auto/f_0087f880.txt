@@ -1,0 +1,3 @@
+0x0087f880 ?Register@Resource_0087f880@@QAEXXZ
+0x0086c3e0 ?Add@Engine_0087f880@@QAEXPAVResource_0087f880@@@Z
+0x05efc9b0 ?g_pkEngine_0087f880@@3PAVEngine_0087f880@@A

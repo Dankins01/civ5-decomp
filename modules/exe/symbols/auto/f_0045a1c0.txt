@@ -1,0 +1,4 @@
+0x00444310 ??1Base_0045a1c0@@UAE@XZ
+0x00a1a40c ??_7Derived_0045a1c0@@6B@
+0x0045a1c0 ??1Derived_0045a1c0@@UAE@XZ
+0x00461ba0 ?Close@Derived_0045a1c0@@AAEXXZ
