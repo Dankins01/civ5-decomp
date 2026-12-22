@@ -1,0 +1,2 @@
+0x00867b70 ?push_back@?$vector@PAUElem_00867b70@@V?$allocator@PAUElem_00867b70@@@std@@@std@@QAEXABQAUElem_00867b70@@@Z
+0x00867220 ?_Insert_n@?$vector@PAUElem_00867b70@@V?$allocator@PAUElem_00867b70@@@std@@@std@@IAEXV?$_Vector_const_iterator@PAUElem_00867b70@@V?$allocator@PAUElem_00867b70@@@std@@@2@IABQAUElem_00867b70@@@Z
