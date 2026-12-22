@@ -1,0 +1,2 @@
+0x0053db90 ?Mark@Table_0053db90@@QAEXH@Z
+0x0053d990 ?Find@Table_0053db90@@AAEPAUEntry_0053db90@@H@Z

@@ -1,0 +1,2 @@
+0x0086b7c0 ?Build@Text_0086b9f0@@QAEXPBVItem_0086b9f0@@@Z
+0x0086b9f0 ?Fill@Item_0086b9f0@@QAEPAVText_0086b9f0@@PAV2@@Z

@@ -1,0 +1,3 @@
+0x0042a520 ?Update@SteamHost_0042a520@@QAEXXZ
+0x0042c600 ?AfterCallbacks_0042a520@@YGXPAVSteamHost_0042a520@@@Z
+0x00939e28 __imp__SteamAPI_RunCallbacks

@@ -1,0 +1,2 @@
+0x008855f0 ?Change@Device_008855f0@@QAEXXZ
+0x00874760 ?Apply@Device_008855f0@@AAEXXZ

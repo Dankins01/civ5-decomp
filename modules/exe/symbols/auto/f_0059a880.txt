@@ -1,0 +1,2 @@
+0x0059a880 ?Update@Layout_0059a880@@QAEXXZ
+0x0059a670 ?Rebuild@Layout_0059a880@@AAEXXZ
