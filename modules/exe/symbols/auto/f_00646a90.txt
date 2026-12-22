@@ -1,0 +1,2 @@
+0x00646a90 ?_Ufill@?$vector@VElem_00646a90@@V?$allocator@VElem_00646a90@@@std@@@std@@IAEPAVElem_00646a90@@PAV3@IABV3@@Z
+0x006460a0 ??$_Uninit_fill_n@PAVElem_00646a90@@IV1@V?$allocator@VElem_00646a90@@@std@@@std@@YAXPAVElem_00646a90@@IABV1@AAV?$allocator@VElem_00646a90@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

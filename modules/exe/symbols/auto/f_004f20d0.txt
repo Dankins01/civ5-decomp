@@ -1,0 +1,5 @@
+0x004f1d70 ?Find@Table_004f20d0@@QAEHH@Z
+0x00842a60 ?GetTable@Holder_004f20d0@@QAEPAVTable_004f20d0@@XZ
+0x05de5df0 ?g_pkSource_004f20d0@@3PAVSource_004f20d0@@A
+0x004f20d0 ?AddKey@List_004f20d0@@QAEXH@Z
+0x004f2070 ?Add@List_004f20d0@@AAEXABH@Z
