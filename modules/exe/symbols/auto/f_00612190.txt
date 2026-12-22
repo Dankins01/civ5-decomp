@@ -1,0 +1,2 @@
+0x00612190 ?IsZero@Vector2_00612190@@QBEHXZ
+0x00a1bc68 ?g_minPositive_00a0b4ec@@3MA

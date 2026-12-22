@@ -1,0 +1,3 @@
+0x004d0ca0 ?GetOppositeEdge_004d0ca0@@YAXABUHexEdge_004d0ca0@@AAU1@@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB

@@ -1,0 +1,4 @@
+0x00404d20 ?destroy@CapturedException_00404d20@@QAEXXZ
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14080 ??_7CapturedException_00404d20@@6B@
+0x00b42424 ?g_free_00b42424@@3P6AXPAX@ZA
