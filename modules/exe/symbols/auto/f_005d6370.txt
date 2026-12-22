@@ -1,0 +1,4 @@
+0x005d6370 ?GetValue@Fade_005d6370@@QBEMPBVUnk_0055bad0@@@Z
+0x0055bad0 ?GetFraction@Unk_0055bad0@@QBEMXZ
+0x00889ec6 __CIpow
+0x00964b00 __real@3ff8000000000000

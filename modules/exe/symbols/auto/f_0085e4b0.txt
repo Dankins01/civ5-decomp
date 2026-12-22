@@ -1,0 +1,3 @@
+0x0085e4b0 ?Check@Class_0085e4b0@@QAEDH@Z
+0x0085e440 ?CheckKind2@Class_0085e4b0@@QAEHXZ
+0x0085e410 ?CheckKind3@Class_0085e4b0@@QAEHXZ

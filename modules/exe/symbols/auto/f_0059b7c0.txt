@@ -1,0 +1,2 @@
+0x0059b7c0 ?Submit@Batch_0059b7c0@@QAEXPAVCmdQueue_008ccd80@@PAUEntryTable_0059b7c0@@H@Z
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z

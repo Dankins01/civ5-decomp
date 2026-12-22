@@ -1,0 +1,3 @@
+0x00425390 ??0Connection_00425390@@QAE@XZ
+0x00a17c60 ??_7Connection_00425390@@6B@
+0x00a1b438 ??_7Settings_00425390@@6B@

@@ -1,0 +1,3 @@
+0x004d4c50 ?AddFilterByClsid_004d4c50@@YAJPAUFilterGraph_004d4c50@@ABU_GUID@@PAPAUFilter_004d4c50@@PB_W@Z
+0x009c7d28 ?IID_Filter_004d4c50@@3U_GUID@@B
+0x00939dec __imp__CoCreateInstance@20

@@ -1,0 +1,2 @@
+0x00821450 ?Reset@Unk_00821450@@QAEXXZ
+0x00889ce2 _memset

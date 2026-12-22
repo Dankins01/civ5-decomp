@@ -1,0 +1,1 @@
+0x00666560 ?GetValue@Owner_00666560@@QAEHXZ

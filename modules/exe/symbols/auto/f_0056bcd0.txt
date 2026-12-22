@@ -1,0 +1,1 @@
+0x0056bcd0 ?LengthSquared@Vector3_0056bcd0@@QBEMXZ

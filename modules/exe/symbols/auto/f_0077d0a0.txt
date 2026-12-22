@@ -1,0 +1,4 @@
+0x0077d0a0 ?SendText@Connection_0077d0a0@@QAEXHPBD_N@Z
+0x009a2519 ?g_szEmpty_0077d0a0@@3QBDB
+0x009a26f0 ??_C@_04ICFLDMFF@ERR?3?$AA@
+0x00889ce8 _memcpy

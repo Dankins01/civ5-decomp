@@ -1,0 +1,2 @@
+0x00512810 ?Next_00512810@GridIterator_005124d0@@QAEXXZ
+0x005124d0 ?SkipEmpty@GridIterator_005124d0@@QAEXXZ

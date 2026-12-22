@@ -1,0 +1,1 @@
+0x00420cd0 ?CloseAll@Owner_00420cd0@@QAEXXZ

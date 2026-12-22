@@ -1,0 +1,5 @@
+0x004c5090 ?PostViewMatrices_004c5090@@YAXXZ
+0x00c165a0 ?g_kScreenMatrix_0050d010@@3UD3DXMATRIX@@A
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x00c16574 ?g_iUnk_004c5090@@3HA
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A

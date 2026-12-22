@@ -1,0 +1,1 @@
+0x0078a3e0 ?GetLast@Queue_0078a3e0@@QAEAAHXZ
