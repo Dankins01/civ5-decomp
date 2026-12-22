@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00586b70 ??1Layout_004bcf70@@QAE@XZ
+0x004bc9a0 ?Rebuild@View_004bcf70@@QAEXHH@Z
+0x004bcf70 ?Toggle@View_004bcf70@@QAEXHH@Z

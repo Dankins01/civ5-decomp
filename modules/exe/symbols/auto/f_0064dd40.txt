@@ -1,0 +1,8 @@
+0x0096b908 ??_7Object_0064dd40@@6BIA_0064dd40@@@
+0x0096b8fc ??_7Object_0064dd40@@6BIB_0064dd40@@@
+0x0096b8e4 ??_7Object_0064dd40@@6BIC_0064dd40@@@
+0x0096b8d0 ??_7Object_0064dd40@@6BID_0064dd40@@@
+0x0096b8ac ??_7Object_0064dd40@@6BIE_0064dd40@@@
+0x0096b89c ??_7Object_0064dd40@@6BIF_0064dd40@@@
+0x0084d310 ??0Base_0064dd40@@QAE@XZ
+0x0064dd40 ??0Object_0064dd40@@QAE@XZ

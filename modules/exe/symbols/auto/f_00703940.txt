@@ -1,0 +1,2 @@
+0x006df4d0 ?ReadMessage_00703940@@YAXPAUlua_State@@PAUData_00703940@@@Z
+0x00703940 ?Lua_Send_00703940@@YAHPAUlua_State@@@Z

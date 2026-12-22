@@ -1,0 +1,2 @@
+0x006e06a0 ?ReadMessage_007077b0@@YAXPAUlua_State@@PAUMessage_007077b0@@@Z
+0x007077b0 ?Lua_Send_007077b0@@YAHPAUlua_State@@@Z

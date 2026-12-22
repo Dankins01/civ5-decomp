@@ -1,0 +1,7 @@
+0x0098593c ?g_szName_006da580@@3QBDB
+0x00985944 ?g_szNameAgain_006da580@@3QBDB
+0x006da4d0 ?Lua_Open_006da580@@YAHPAUlua_State@@@Z
+0x0086ac00 ?LoadLibrary_006da580@@YA_NPAUlua_State@@P6AH0@ZI@Z
+0x0077c9d0 ?FindThreadKey_006da580@@YAXPAUlua_State@@0@Z
+0x0077c960 ?CopyTableInto_006da580@@YAXPAUlua_State@@H@Z
+0x006da580 ?Lua_Bind_006da580@@YAHPAUlua_State@@@Z

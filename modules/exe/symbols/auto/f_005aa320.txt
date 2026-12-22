@@ -1,0 +1,7 @@
+0x00850e90 ?HasEntries@Entry_005aa320@@QBE_NXZ
+0x00851f30 ?SetItems@Base_005aa320@@QAEXPAH@Z
+0x00851530 ?GetItems@Base_005aa320@@QAEPAPAXXZ
+0x005a8be0 ?Create@Renderer_005aa320@@QAE_NPAPAXI@Z
+0x005aa000 ?Build@Renderer_005aa320@@QAEXPAUEntry_005aa320@@PAH111H@Z
+0x005a8db0 ?Finish@Renderer_005aa320@@QAEXPAUEntry_005aa320@@@Z
+0x005aa320 ?Initialize@Renderer_005aa320@@QAE_NPAUEntry_005aa320@@HH@Z
