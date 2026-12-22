@@ -1,0 +1,3 @@
+0x007bbfa0 ?HandleError@HandleUser_007bbf10@@QAEII@Z
+0x007bbf10 ?CloseHandle@HandleUser_007bbf10@@QAEXXZ
+0x00889881 ?ServiceThunk_009263db@@YGKK@Z

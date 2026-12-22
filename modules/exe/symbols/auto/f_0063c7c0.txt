@@ -1,0 +1,3 @@
+0x0063c7c0 ?AddPoint@Mover_0063c7c0@@QAEXPAUObject_0063c7c0@@ABUVec3_0063c7c0@@H@Z
+0x0063c760 ?push_back@Path_0063c7c0@@QAEXABUPoint_0063c7c0@@@Z
+0x0063a660 ?Start@Mover_0063c7c0@@QAEXPAUObject_0063c7c0@@@Z

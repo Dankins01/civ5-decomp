@@ -1,0 +1,3 @@
+0x0049b4f0 ?Erase@RecordBuffer_0049b4f0@@QAE?AUiterator@1@U21@0@Z
+0x0049b490 ?End@RecordBuffer_0049b4f0@@QAEPAURecord_0049b4f0@@XZ
+0x00939800 __imp__memmove_s

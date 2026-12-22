@@ -1,0 +1,3 @@
+0x00870de0 ?AllocateHandle_00870de0@@YAPAHXZ
+0x008707a0 ?Grow@HandleTable_00870de0@@QAEXI@Z
+0x05efca24 ?g_kHandles_05efca24@@3VHandleTable_00870de0@@A

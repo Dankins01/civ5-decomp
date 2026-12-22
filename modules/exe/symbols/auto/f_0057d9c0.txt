@@ -1,0 +1,5 @@
+0x0057d9c0 ?RecreateBuffers@Owner_0057d9c0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00832da0 ??1Buffers_0057d9c0@@QAE@XZ
+0x00823180 ?CreateBuffers@Renderer_0057d9c0@@QAEPAVBuffers_0057d9c0@@HHHH@Z
+0x02ea1430 ?g_pRenderer_0057d9c0@@3PAVRenderer_0057d9c0@@A

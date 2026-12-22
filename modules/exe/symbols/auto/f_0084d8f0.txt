@@ -1,0 +1,3 @@
+0x0084d8f0 ?Reserve@AssetInstance_0084d8f0@@QAE_NI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x009ca860 ??_C@_0BM@PODNEKKN@?4?4?2FGrannyAssetInstance?4cpp?$AA@

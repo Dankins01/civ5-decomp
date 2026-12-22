@@ -1,0 +1,5 @@
+0x005d5e30 ??0Context_005d5e30@@QAE@XZ
+0x00a1bc50 __real@3f800000
+0x009393fc __imp__QueryPerformanceCounter@4
+0x00457b50 ??0State_00457b50@@QAE@XZ
+0x0044cf60 ??0StateUser_0044cf60@@QAE@PAUState_00457b50@@@Z

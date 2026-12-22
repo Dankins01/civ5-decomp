@@ -1,0 +1,4 @@
+0x005d7490 ?UpdateView@Map_005d7490@@QBEXPBVCamera_005d7490@@PAUView_005d7490@@@Z
+0x0055bee0 ?GetGroundPoint@Camera_005d7490@@QBEXPAUVec3_005d7490@@@Z
+0x005d6370 ?GetHeight@Map_005d7490@@QBEMPBVCamera_005d7490@@@Z
+0x00a1bcd0 __mask@@NegFloat@

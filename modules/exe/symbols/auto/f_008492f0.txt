@@ -1,0 +1,6 @@
+0x008492f0 ?GetLayout_008492f0@@YAPAULayout_008492f0@@H@Z
+0x02ea1430 ?g_pRenderer_008492f0@@3PAVRenderer_008492f0@@A
+0x00b310c8 ?g_akDecls_008492f0@@3QBUVertexDecl_008492f0@@B
+0x05de5e60 ?g_akLayouts_05de5e60@@3PAULayout_008492f0@@A
+0x05df466c ?g_abBuilt_05df466c@@3PA_NA
+0x00848f40 ?BuildLayout_00848f40@@YAXPBXIPAULayout_008492f0@@@Z

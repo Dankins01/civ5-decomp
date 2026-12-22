@@ -1,0 +1,4 @@
+0x005ce540 ?AddHex@Object_005ce540@@QAEXABUPlot_005ce540@@@Z
+0x004c0190 ?Apply@Transform_005ce540@@QBE?AUHex_005ce540@@ABU2@@Z
+0x005cda60 ?insert@PlotSet_005ce540@@QAE?AUInsertResult_005ce540@@ABUPlot_005ce540@@@Z
+0x00c166e0 ?g_kMapView_005ce540@@3UMapView_005ce540@@A

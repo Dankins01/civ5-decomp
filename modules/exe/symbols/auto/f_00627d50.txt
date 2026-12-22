@@ -1,0 +1,6 @@
+0x00627d50 ?FindRecord_00627d50@@YA_NHPAURecord_00627c80@@H@Z
+0x00627c80 ?FindRecord@Owner_00627c80@@QBE_NHPAURecord_00627c80@@H@Z
+0x02bf536c ?g_kRecords_02bf536c@@3V?$map@IUTreeVal_00426bb0@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUTreeVal_00426bb0@@@std@@@3@@std@@B
+0x02bf537c ?g_ppOwnersBegin_02bf537c@@3PAPAVOwner_00627c80@@A
+0x02bf5380 ?g_ppOwnersEnd_02bf5380@@3PAPAVOwner_00627c80@@A
+0x00669f00 ?find@?$_Tree@V?$_Tmap_traits@IUTreeVal_00426bb0@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUTreeVal_00426bb0@@@std@@@3@$0A@@std@@@std@@QBE?AVconst_iterator@12@ABI@Z

@@ -1,0 +1,3 @@
+0x00645f00 ?Add@List_00645f00@@QAEXPAVItem_007bae90@@@Z
+0x00645e80 ?Update@List_00645f00@@QAEXXZ
+0x00644cc0 ?_Insert_n@?$vector@PAVItem_007bae90@@V?$Allocator_007bae90@PAVItem_007bae90@@@@@std@@IAEXV?$_Vector_const_iterator@PAVItem_007bae90@@V?$Allocator_007bae90@PAVItem_007bae90@@@@@2@IABQAVItem_007bae90@@@Z

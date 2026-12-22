@@ -1,0 +1,3 @@
+0x00912be0 ?FindEntry_00912be0@@YAPAUEntry_00912be0@@HHPBD0HHH@Z
+0x008ff380 ?CompareStrings_008ff380@@YAHPBD0@Z
+0x05f006c0 ?g_pRoot_05f006c0@@3PAUEntry_00912be0@@A

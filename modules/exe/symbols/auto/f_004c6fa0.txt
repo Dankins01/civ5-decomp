@@ -1,0 +1,2 @@
+0x004c6fa0 ?remove@?$list@UElem_004c6fa0@@V?$FSTL_Tagged_Allocator@UElem_004c6fa0@@$0A@$0BD@$03@@@std@@QAEXABUElem_004c6fa0@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

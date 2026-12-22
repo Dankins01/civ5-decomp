@@ -1,0 +1,13 @@
+0x007ad9b0 ?StopSystems_007ad9b0@@YAXXZ
+0x0049d660 ?StopHost@SystemA_007ad9b0@@QAEXXZ
+0x0049d7a0 ?StopClient@SystemA_007ad9b0@@QAEXXZ
+0x0049d900 ?Stop@SystemA_007ad9b0@@QAEXXZ
+0x0049c3c0 ?StopHost@SystemB_007ad9b0@@QAEXXZ
+0x0049c4b0 ?StopClient@SystemB_007ad9b0@@QAEXXZ
+0x0049c5c0 ?Stop@SystemB_007ad9b0@@QAEXXZ
+0x004958b0 ?Stop@SystemC_007ad9b0@@QAEXXZ
+0x02896500 ?g_pSessionA_02896500@@3PAUSession_007ad9b0@@A
+0x02895180 ?g_pSessionB_02895180@@3PAUSession_007ad9b0@@A
+0x02895780 ?g_kSystemA_02895780@@3VSystemA_007ad9b0@@A
+0x02894a00 ?g_kSystemB_02894a00@@3VSystemB_007ad9b0@@A
+0x01893980 ?g_kSystemC_01893980@@3VSystemC_007ad9b0@@A

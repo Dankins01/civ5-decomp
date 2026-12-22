@@ -1,0 +1,4 @@
+0x007b7410 ??_GClass_007b7410@@UAEPAXI@Z
+0x009ac720 ??_7Class_007b7410@@6B@
+0x00939204 __imp__DeleteObject@4
+0x0045e060 ?FStringFree@@YAXPAX@Z

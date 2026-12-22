@@ -1,0 +1,2 @@
+0x00870ad0 ?Free@Pool_00870ad0@@QAEXPAUObject_00870ad0@@@Z
+0x0086fb30 ?_Insert_n@?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0M@$03@@@std@@IAEXV?$_Vector_const_iterator@IV?$FSTL_Tagged_Allocator@I$0A@$0M@$03@@@2@IABI@Z

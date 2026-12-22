@@ -1,0 +1,4 @@
+0x0048fd70 ??0Object_0048fd70@@QAE@XZ
+0x00464fe0 ?Reserve@List_0048fd70@@QAEXI@Z
+0x060274c8 ?g_empty_00435a30@@3DA
+0x00a1a704 ??_7Table_0048fd70@@6B@

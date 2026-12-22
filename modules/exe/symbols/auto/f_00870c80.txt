@@ -1,0 +1,2 @@
+0x00870c80 ?Allocate@Pool_00870c80@@QAEPAUObject_00870c80@@XZ
+0x00870b50 ?Grow@Pool_00870c80@@QAEXI@Z

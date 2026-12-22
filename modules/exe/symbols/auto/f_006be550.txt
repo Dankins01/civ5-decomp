@@ -1,0 +1,5 @@
+0x006be550 ?SetSource@Control_006be550@@QAEXPAVMemberGetter_006d0c40@@@Z
+0x006be3a0 ?Refresh@Control_006be550@@QAEXXZ
+0x00560640 ?GetMember@MemberGetter_006d0c40@@QBEHXZ
+0x004d85d0 ?Find@Table_006be550@@QAEHH@Z
+0x02c5941c ?g_pState_02c5941c@@3PAUState_006be550@@A

@@ -1,0 +1,6 @@
+0x0087fef0 ?Start@SoundEmitter_0087fef0@@QAE_NXZ
+0x00875420 ?Create@SoundEmitter_0087fef0@@QAE_NXZ
+0x0087fbc0 ?SetPosition@SoundEmitter_0087fef0@@QAE_NPBX@Z
+0x0087f900 ?SetDistances@SoundEmitter_0087fef0@@QAE_NMM@Z
+0x0087f9b0 ?SetCone@SoundEmitter_0087fef0@@QAE_NHHM@Z
+0x0087fc60 ?SetOrientation@SoundEmitter_0087fef0@@QAE_NABUVector3_0087fef0@@0@Z

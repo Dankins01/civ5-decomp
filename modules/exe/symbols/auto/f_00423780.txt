@@ -1,0 +1,5 @@
+0x00423780 ??__Fg_kTable_06027584@@YAXXZ
+0x06027584 ?g_kTable_06027584@@3UHashTable_00423780@@A
+0x00423a60 ?Clear@EntryList_00423780@@SGXPAU1@@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

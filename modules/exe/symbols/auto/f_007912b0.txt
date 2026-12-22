@@ -1,0 +1,8 @@
+0x007912b0 ?LuaSetSpeakerFalloffFactor_007912b0@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x00889552 _lua_tonumber
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0086c000 ?SetSpeakerFalloffFactor@SoundManager_007912b0@@QAEXM@Z
+0x05efc9b0 ?g_pSounds_007912b0@@3PAVSoundManager_007912b0@@A
+0x009a584c ??_C@_0BI@IPFMBNBK@SetSpeakerFalloffFactor?$AA@
+0x009a5b88 ??_C@_0DN@PBLCDPL@?$CFs?5could?5not?5be?5called?3?5requires@

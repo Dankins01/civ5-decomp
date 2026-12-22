@@ -1,0 +1,2 @@
+0x004d9c00 ?push_back@?$vector@UElem_004d9c00@@V?$FSTL_Tagged_Allocator@UElem_004d9c00@@$0A@$0BF@$03@@@std@@QAEXABUElem_004d9c00@@@Z
+0x004d9730 ?_Insert_n@?$vector@UElem_004d9c00@@V?$FSTL_Tagged_Allocator@UElem_004d9c00@@$0A@$0BF@$03@@@std@@IAEXV?$_Vector_const_iterator@UElem_004d9c00@@V?$FSTL_Tagged_Allocator@UElem_004d9c00@@$0A@$0BF@$03@@@2@IABUElem_004d9c00@@@Z

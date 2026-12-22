@@ -1,0 +1,7 @@
+0x0086e630 ?RemoveAt@Owner_0086ca90@@QAEHI@Z
+0x00422eb0 ?ReportError_00422eb0@@YA_NHPBD@Z
+0x009ceb38 ?g_szMessage_009ceb38@@3QBDB
+0x00884360 ?GetTotal@SlotSet_0091e7e0@@QBEHXZ
+0x00884470 ?Start@Child_00874620@@QAEXH@Z
+0x007bad50 ?erase@F7BAD50@@QAE?AUIter7BAD50@@U2@@Z
+0x0086ca90 ?FindInFirst@Owner_0086ca90@@QBEHH@Z

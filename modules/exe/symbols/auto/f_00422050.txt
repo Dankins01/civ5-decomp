@@ -1,0 +1,5 @@
+0x00422050 ??_GObject_00422050@@UAEPAXI@Z
+0x00a17480 ??_7Object_00422050@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939764 __imp___aligned_free
+0x00939678 __imp__free

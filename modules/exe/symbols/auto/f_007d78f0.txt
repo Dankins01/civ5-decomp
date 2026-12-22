@@ -1,0 +1,8 @@
+0x007d78f0 ?Close@Session_007d78f0@@QAEXXZ
+0x007d7090 ?Disconnect@Session_007d78f0@@QAEXH@Z
+0x0043a5a0 ?RemoveServer@Manager_007d78f0@@QAEXH@Z
+0x0043a4c0 ?RemoveClient@Manager_007d78f0@@QAEXH@Z
+0x00439ba0 ??1Manager_007d78f0@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x060273e8 ?g_pManager_060273e8@@3PAVManager_007d78f0@@A
+0x00939e10 __imp__SteamAPI_Shutdown

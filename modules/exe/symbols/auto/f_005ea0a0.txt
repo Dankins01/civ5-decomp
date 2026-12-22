@@ -1,0 +1,14 @@
+0x005ea0a0 ?QueueOverlay_005ea0a0@@YGXPAVQueue_005ea0a0@@H@Z
+0x00832e00 ?PushEntry@Queue_005ea0a0@@QAEXHHF@Z
+0x007e1310 ?Map@ConstantBuffer_005ea0a0@@QAEPAUOverlayConstants_005ea0a0@@H@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_005ea0a0@@QAEXH@Z
+0x00835ea0 ?Create@ConstantType_005ea0a0@@QAEPAVConstantBuffer_005ea0a0@@PAVQueue_005ea0a0@@@Z
+0x00823170 ?ReleaseBuffer@Renderer_005ea0a0@@QAEXH@Z
+0x02c71358 ?g_pConstants_005ea0a0@@3PAVConstantType_005ea0a0@@A
+0x02ea1430 ?g_pRenderer_005ea0a0@@3PAVRenderer_005ea0a0@@A
+0x00c26c40 ?g_akProjections_005ea0a0@@3PAUMatrix_005ea0a0@@A
+0x01891d04 ?g_bShowA_01891d04@@3_NA
+0x01891d05 ?g_bShowB_01891d05@@3_NA
+0x01891d20 ?g_fValue_01891d20@@3MA
+0x01891d24 ?g_pTechnique_01891d24@@3PAUTechnique_005ea0a0@@A
+0x01891d40 ?g_aiTextures_01891d40@@3PAHA

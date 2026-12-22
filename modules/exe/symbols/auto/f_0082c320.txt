@@ -1,0 +1,4 @@
+0x0082c320 ?CreateIndexBuffer_0082c320@@YGHHHHH@Z
+0x0082bbf0 ?Allocate@HandlePool_0082bbf0@@QAEHXZ
+0x02ef9700 ?g_kIndexBufferHandles_02ef9700@@3VHandlePool_0082bbf0@@A
+0x02f05cc0 ?g_akIndexBuffers_02f05cc0@@3PAUIndexBuffer_0082c440@@A

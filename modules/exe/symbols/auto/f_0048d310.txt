@@ -1,0 +1,9 @@
+0x0048d310 ??_GObject_0048d310@@UAEPAXI@Z
+0x00a1baf0 ??_7Object_0048d310@@6BInterfaceA_0048d310@@@
+0x00a1bb18 ??_7Object_0048d310@@6BInterfaceB_0048d310@@@
+0x00a1bb24 ??_7Object_0048d310@@6BInterfaceC_0048d310@@@
+0x00a1b5e0 ??_7InterfaceA_0048d310@@6B@
+0x00a1b5bc ??_7InterfaceB_0048d310@@6B@
+0x00a1b5ac ??_7InterfaceC_0048d310@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

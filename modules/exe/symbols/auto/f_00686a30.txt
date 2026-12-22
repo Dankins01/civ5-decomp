@@ -1,0 +1,7 @@
+0x00686a30 ?Lookup@Cache_00686a30@@QAE_NPBDHPAPAVItem_00686a30@@PAH@Z
+0x006854a0 ?Find_006854a0@Cache_00686a30@@QAEPAVItem_00686a30@@PBD@Z
+0x0093904c __imp_?Bind@Results@Database@@QAE_NHPBDH_N@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x00939078 __imp_?GetText@Results@Database@@QAEPBDH@Z
+0x00939050 __imp_?GetInt@Results@Database@@QAEHH@Z
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ

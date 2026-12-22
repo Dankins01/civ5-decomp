@@ -1,0 +1,6 @@
+0x00494950 ?OpenDatabase@Object_00494950@@QAEHXZ
+0x004a0ef0 ?Alloc_004a0ef0@@YAPAXI@Z
+0x0093907c __imp_?Open@Connection@Database@@QAE_NPBDH@Z
+0x00939080 __imp_?SetLogger@Connection@Database@@QAEXPAVIDatabaseLogger@2@@Z
+0x004a7980 ?FillDatabase_004a7980@@YA_NPAVConnection@Database@@@Z
+0x0093e3fc ??_7Logger_00494950@@6B@

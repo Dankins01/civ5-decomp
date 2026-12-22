@@ -1,0 +1,9 @@
+0x007bae90 ?Add@Owner_007bae90@@QAE_NPAVItem_007bae90@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00644cc0 ?_Insert_n@?$vector@PAVItem_007bae90@@V?$Allocator_007bae90@PAVItem_007bae90@@@@@std@@IAEXV?$_Vector_const_iterator@PAVItem_007bae90@@V?$Allocator_007bae90@PAVItem_007bae90@@@@@2@IABQAVItem_007bae90@@@Z
+0x004da4f0 ?_Xlen@?$vector@PAVItem_007bae90@@V?$Allocator_007bae90@PAVItem_007bae90@@@@@std@@KAXXZ
+0x007baac0 ??$_Allocate@PAVItem_007bae90@@@std@@YAPAPAVItem_007bae90@@IPAPAV1@@Z
+0x00851b20 ?_Ufill@?$vector@PAVItem_007bae90@@V?$Allocator_007bae90@PAVItem_007bae90@@@@@std@@IAEPAPAVItem_007bae90@@PAPAV3@IABQAV3@@Z
+0x00783030 ??$_Umove@PAPAVItem_007bae90@@@?$vector@PAVItem_007bae90@@V?$Allocator_007bae90@PAVItem_007bae90@@@@@std@@IAEPAPAVItem_007bae90@@PAPAV2@00@Z
+0x005cd0c0 ??$fill@PAPAVItem_007bae90@@PAV1@@std@@YAXPAPAVItem_007bae90@@0ABQAV1@@Z
+0x00782da0 ??$_Unchecked_move_backward@PAPAVItem_007bae90@@PAPAV1@@stdext@@YAPAPAVItem_007bae90@@PAPAV1@00@Z

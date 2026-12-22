@@ -1,0 +1,3 @@
+0x005cca50 ?OnPlotCleared@Object_005cca50@@QAEXABUMessage_005cca50@@@Z
+0x004c0190 ?Apply@Transform_005ce540@@QBE?AUHex_005ce540@@ABU2@@Z
+0x00c166e0 ?g_kMapView_005ce540@@3UMapView_005ce540@@A

@@ -1,0 +1,6 @@
+0x00579670 ?SetScale@Target_00579670@@QAEXM@Z
+0x00821c40 ?SetViewport@Renderer_00579670@@QAEXHPBUViewport_00579670@@@Z
+0x02ea1430 ?g_pRenderer_00579670@@3PAVRenderer_00579670@@A
+0x00889ec0 _floor
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000

@@ -1,0 +1,4 @@
+0x004c9ef0 ?Shutdown@Object_004c9ef0@@QAEXXZ
+0x004c91d0 ?ReleaseAll@Object_004c9ef0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00a2ed60 ?g_kTable_00a2ed60@@3USharedTable_004c9ef0@@A

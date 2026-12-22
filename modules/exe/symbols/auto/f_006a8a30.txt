@@ -1,0 +1,9 @@
+0x006a8a30 ?ReleaseMesh_006a8a30@@YAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x0082a120 ??1TextureRef_00580e70@@QAE@XZ
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x02c5e040 ?g_pTexture_02c5e040@@3PAVTextureRef_00580e70@@A
+0x02c5e044 ?g_iVertexBuffer_02c5e044@@3HA
+0x02c5e048 ?g_iIndexBuffer_02c5e048@@3HA

@@ -1,0 +1,2 @@
+0x006c55c0 ?SetOffset@Control_006c55c0@@QAEXUVector2@@@Z
+0x00889ec0 _floor

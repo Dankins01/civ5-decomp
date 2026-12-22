@@ -1,0 +1,3 @@
+0x0059df00 ?erase@Table_0059df00@@QAEIABH@Z
+0x0085bf20 ?equal_range@Table_0059df00@@QAE?AURange_0059df00@@ABH@Z
+0x0059ddb0 ?erase@Table_0059df00@@QAE?AUIterator_0059df00@@U2@0@Z
