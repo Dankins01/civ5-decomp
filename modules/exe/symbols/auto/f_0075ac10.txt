@@ -1,0 +1,3 @@
+0x00669280 ?Find@Names_0075ac10@@QAEHPBD@Z
+0x00b49338 ?g_pkGlobal_0075ac10@@3PAUGlobal_0075ac10@@A
+0x0075ac10 ?Lua_GetId_0075ac10@@YAHPAUlua_State@@@Z

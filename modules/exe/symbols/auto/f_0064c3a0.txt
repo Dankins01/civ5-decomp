@@ -1,0 +1,3 @@
+0x02bf5880 ?g_akSlots_0064c3a0@@3PAUSlot_0064c3a0@@A
+0x0064c3a0 ?Clear@Owner_0064c3a0@@QAEXXZ
+0x0064c0f0 ?Update@Owner_0064c3a0@@AAEXXZ

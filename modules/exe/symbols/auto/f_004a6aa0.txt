@@ -1,0 +1,2 @@
+0x004a6aa0 ?insert@?$vector@UItem_004a6aa0@@V?$allocator@UItem_004a6aa0@@@std@@@std@@QAE?AV?$_Vector_iterator@UItem_004a6aa0@@V?$allocator@UItem_004a6aa0@@@std@@@2@V?$_Vector_const_iterator@UItem_004a6aa0@@V?$allocator@UItem_004a6aa0@@@std@@@2@ABUItem_004a6aa0@@@Z
+0x004a6800 ?_Insert_n@?$vector@UItem_004a6aa0@@V?$allocator@UItem_004a6aa0@@@std@@@std@@IAEXV?$_Vector_const_iterator@UItem_004a6aa0@@V?$allocator@UItem_004a6aa0@@@std@@@2@IABUItem_004a6aa0@@@Z

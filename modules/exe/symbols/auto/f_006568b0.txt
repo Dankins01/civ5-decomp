@@ -1,0 +1,3 @@
+0x00514390 ?Free@Pool_006568b0@@QAEXH@Z
+0x00b9bb90 ?g_kPool_006568b0@@3VPool_006568b0@@A
+0x006568b0 ?Release@Object_006568b0@@QAEXHH@Z

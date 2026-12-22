@@ -1,0 +1,5 @@
+0x0045e080 ?FreeAligned_00867ae0@@YAXPAX@Z
+0x00a1b5bc ??_7Base_00867ae0@@6B@
+0x009cc9f0 ??_7Owner_00867ae0@@6B@
+0x00867ae0 ??1Owner_00867ae0@@UAE@XZ
+0x00867a50 ?Clear@Owner_00867ae0@@AAEXXZ

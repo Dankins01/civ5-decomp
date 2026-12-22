@@ -1,0 +1,4 @@
+0x00617980 ?Find@Queue_0063df60@@QAEPAURecord_0063df60@@H@Z
+0x02896388 ?g_akQueues_0063df60@@3PAVQueue_0063df60@@A
+0x02895780 ?g_iContext_0063df60@@3HA
+0x0063df60 ?SetHandle@Holder_0063df60@@QAEXH@Z

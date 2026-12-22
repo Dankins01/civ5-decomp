@@ -1,0 +1,4 @@
+0x0084a9f0 ?GetPoint@Points_0055d390@@QBEXAAUVec3_0055d390@@H@Z
+0x00a1bd80 ?g_fScale_0055d390@@3MB
+0x0055d390 ?Move@Camera_0055d390@@QAEXH@Z
+0x0055c7a0 ?Shift@Camera_0055d390@@AAEXM@Z
