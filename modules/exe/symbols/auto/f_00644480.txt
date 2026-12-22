@@ -1,0 +1,2 @@
+0x00644480 ?LookupAny@Owner_00644480@@QAE_NPBUCoord_0063b1b0@@PAUPlotInfo_0063b1b0@@@Z
+0x0063b1b0 ?Lookup@Cache_0063b1b0@@QAE_NPBUCoord_0063b1b0@@PAUPlotInfo_0063b1b0@@@Z

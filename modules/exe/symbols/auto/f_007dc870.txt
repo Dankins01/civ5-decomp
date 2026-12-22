@@ -1,0 +1,7 @@
+0x007dc870 ?InitContext@SecureSocket_007dc870@@QAEXXZ
+0x0088d110 _SSL_library_init
+0x0088d100 _SSL_load_error_strings
+0x0088d0f0 _SSLv23_client_method
+0x0088c250 _SSL_CTX_new
+0x00a1cda8 __TI1H
+0x0088a09e __CxxThrowException@8

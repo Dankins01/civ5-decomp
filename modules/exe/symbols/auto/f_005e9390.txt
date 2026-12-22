@@ -1,0 +1,2 @@
+0x005e9390 ?erase@?$vector@URec_005e9390@@V?$allocator@URec_005e9390@@@std@@@std@@QAE?AV?$_Vector_iterator@URec_005e9390@@V?$allocator@URec_005e9390@@@std@@@2@V?$_Vector_const_iterator@URec_005e9390@@V?$allocator@URec_005e9390@@@std@@@2@0@Z
+0x004c08b0 ??$_Copy_opt@PAURec_005e9390@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURec_005e9390@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

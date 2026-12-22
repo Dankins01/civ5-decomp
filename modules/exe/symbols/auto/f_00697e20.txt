@@ -1,0 +1,4 @@
+0x00697e20 ??0Object_00697e20@@QAE@XZ
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ
+0x00978fd8 ??_7Object_00697e20@@6B@
+0x00a1bc50 __real@3f800000

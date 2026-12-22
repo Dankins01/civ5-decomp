@@ -1,0 +1,4 @@
+0x007bccb0 ?Init@TextDisplay_007bccb0@@QAEHXZ
+0x007bcb90 ?SetFontPointSize@TextDisplay_007bccb0@@QAEXH@Z
+0x00939408 __imp__GetTickCount@0
+0x009391b8 __imp__GetStockObject@4

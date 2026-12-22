@@ -1,0 +1,2 @@
+0x00787dc0 ?_Erase@?$_Tree@V?$_Tmap_traits@HHU?$less@H@std@@V?$Alloc_00787dc0@U?$pair@$$CBHH@std@@@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HHU?$less@H@std@@V?$Alloc_00787dc0@U?$pair@$$CBHH@std@@@@$0A@@std@@@2@@Z
+0x02c62f2c ?g_pFreeNodes_02c62f2c@@3PAXA

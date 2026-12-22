@@ -1,0 +1,2 @@
+0x0042a900 ?MakeLobbyFriendsOnly@LobbyHost_0042a900@@QAE_NXZ
+0x00939e50 __imp__SteamMatchmaking

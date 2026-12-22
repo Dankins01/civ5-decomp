@@ -1,0 +1,3 @@
+0x00763b40 ?NewRecord59@TraceRing_00763b40@@QAEPAVF006e9d00@@XZ
+0x006e9d00 ??0F006e9d00@@QAE@XZ
+0x00939414 __imp__InterlockedExchangeAdd@8

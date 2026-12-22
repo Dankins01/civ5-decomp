@@ -1,0 +1,5 @@
+0x0067c7f0 ??0NetObject_0067c7f0@@QAE@XZ
+0x0067a560 ??0PoolObject_00b21980@@QAE@XZ
+0x00627870 ?_Init@?$_Tree@V?$_Tset_traits@UElem_00627870@@U?$less@UElem_00627870@@@std@@V?$FSTL_Tagged_Allocator@UElem_00627870@@$0A@$0BD@$03@@$0A@@std@@@std@@IAEXXZ
+0x0049ad80 ?RegisterNetHandler_0049ad80@@YAXPAUNetHandler_0067c7f0@@@Z
+0x0067bc10 ?OnNetMessage_0067bc10@@YAXPAX@Z

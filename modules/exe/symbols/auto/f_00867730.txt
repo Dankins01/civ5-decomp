@@ -1,0 +1,3 @@
+0x00867730 ??0Owner_00867730@@QAE@XZ
+0x009cc9f0 ??_7Owner_00867730@@6B@
+0x008675a0 ?reserve@?$vector@UElem_008675a0@@V?$FSTL_Tagged_Allocator@UElem_008675a0@@$0A@$0CE@$03@@@std@@QAEXI@Z

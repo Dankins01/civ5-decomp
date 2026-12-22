@@ -1,0 +1,4 @@
+0x004c3580 ?SyncGameState@Screen_004c3580@@QAEXXZ
+0x006c9360 ?Update@Part_005f3510@@QAEXXZ
+0x006c7f30 ?CreateGameHandle_007c8470@@YA?AUGameHandle_007c8470@@XZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

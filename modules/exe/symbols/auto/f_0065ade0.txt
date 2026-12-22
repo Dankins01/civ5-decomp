@@ -1,0 +1,6 @@
+0x0065ade0 ?ResetScene@Renderer_0065ade0@@QAEXXZ
+0x0065ad40 ?ResetState@Renderer_0065ade0@@QAEXXZ
+0x0065c5e0 ?ResetGrid_0065c5e0@UnkGrid_0065c5e0@@QAEXXZ
+0x00656890 ?Reset@Host_0040cb20@@QAEXXZ
+0x00654a60 ?Reset@Commands_00654a60@@QAEXXZ
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ

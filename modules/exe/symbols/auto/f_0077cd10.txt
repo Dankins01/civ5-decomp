@@ -1,0 +1,4 @@
+0x0077cd10 ?GetType@LuaField_0077cd10@@QAEHXZ
+0x0086aee0 ?GetType@LuaRef_0077cd10@@QAEHXZ
+0x0086b230 ?Release@LuaRef_0077cd10@@QAEXXZ
+0x0086b430 ?Get@LuaTable_0077cd10@@QAE?AVLuaRef_0077cd10@@ABULuaKey_0077cd10@@@Z

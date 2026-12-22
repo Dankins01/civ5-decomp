@@ -1,0 +1,5 @@
+0x00707290 ?l_CallDeferred_00707290@@YAHPAUlua_State@@@Z
+0x01893980 ?g_currentHandler_00668db0@@3HA
+0x01894600 ?g_frameAllocators_01894600@@3PAVFrameAllocator_00707290@@A
+0x006db410 ?ReadFlags3_006db410@@YAXPAUlua_State@@PAUFlags3_006db410@@@Z
+0x006f7b20 ?PushRecord@FrameAllocator_00707290@@QAEPAXABUFlags3_006db410@@@Z

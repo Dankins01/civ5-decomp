@@ -1,0 +1,4 @@
+0x007cc000 ??1BufferHolder_007cc000@@UAE@XZ
+0x009c0910 ??_7BufferHolder_007cc000@@6B@
+0x00a175dc ??_7Base_007cc000@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

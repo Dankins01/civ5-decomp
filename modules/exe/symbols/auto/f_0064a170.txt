@@ -1,0 +1,2 @@
+0x0064a170 ??$_Sort_heap@V?$_Vector_iterator@UHE8_0064a170@@V?$allocator@UHE8_0064a170@@@std@@@std@@P6A_NABUHE8_0064a170@@0@Z@std@@YAXV?$_Vector_iterator@UHE8_0064a170@@V?$allocator@UHE8_0064a170@@@std@@@0@0P6A_NABUHE8_0064a170@@1@Z@Z
+0x00649aa0 ??$_Adjust_heap@V?$_Vector_iterator@UHE8_0064a170@@V?$allocator@UHE8_0064a170@@@std@@@std@@HUHE8_0064a170@@P6A_NABU3@0@Z@std@@YAXV?$_Vector_iterator@UHE8_0064a170@@V?$allocator@UHE8_0064a170@@@std@@@0@HHUHE8_0064a170@@P6A_NABU2@2@Z@Z

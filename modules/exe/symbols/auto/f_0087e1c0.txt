@@ -1,0 +1,2 @@
+0x0087e1c0 ?GetEffectiveAlpha@AlphaNode_0087e1c0@@QBEMXZ
+0x00a1bc50 ?g_float_009f72f4@@3MA

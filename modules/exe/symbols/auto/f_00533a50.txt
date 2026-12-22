@@ -1,0 +1,2 @@
+0x00533a50 ?Append@ObjectPool_006a4750@@QAEXABQAXI@Z
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z

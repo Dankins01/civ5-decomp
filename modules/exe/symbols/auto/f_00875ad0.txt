@@ -1,0 +1,5 @@
+0x00875ad0 ?RollPercent@Host_00875ad0@@QAEXXZ
+0x004603a0 ?NextScaled@Random_008757f0@@QAEII@Z
+0x00885550 ?GetRandom_008757f0@@YAPAURandom_008757f0@@XZ
+0x00a1bc70 __real@4f800000
+0x00a1bd88 __real@3c23d70a

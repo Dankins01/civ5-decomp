@@ -1,0 +1,5 @@
+0x007e1a00 ??0Shader_007e1a00@@QAE@XZ
+0x0082caf0 ?Create@Device_007e1a00@@QAEPAXPBH00HHHHH@Z
+0x02ea1430 ?g_pDevice_007e1a00@@3PAVDevice_007e1a00@@A
+0x02c713bc ?g_pConstants0_007e1a00@@3PBUResource_007e1a00@@B
+0x009c3250 ??_C@_0CF@JOCPIDIK@BuildingShader_CODE_Instanced_Op@

@@ -1,0 +1,3 @@
+0x005fa4d0 ?GetEraStyleIndex_005fa4d0@@YAHPBD@Z
+0x00a2e5ac ?g_aszEraStyleNames_00a2e5ac@@3PAPBDA
+0x0093982c __imp___stricmp

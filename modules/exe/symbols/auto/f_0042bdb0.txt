@@ -1,0 +1,2 @@
+0x0042bdb0 ?SetLobbyMemberLimit@LobbyHost_0042bdb0@@QAEXH@Z
+0x00939e50 __imp__SteamMatchmaking
