@@ -1,0 +1,6 @@
+0x00422ed0 ??0Base_007cea10@@QAE@H@Z
+0x0048ed20 ?GetSize@Source_007cea10@@QBEHXZ
+0x0047e320 ??0Data_007cea10@@QAE@PBDH@Z
+0x007ce7e0 ??0Extra_007cea10@@QAE@H@Z
+0x009c0960 ??_7Event_007cea10@@6B@
+0x007cea10 ??0Event_007cea10@@QAE@HHPAVSource_007cea10@@H@Z

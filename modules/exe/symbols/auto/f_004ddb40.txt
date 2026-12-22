@@ -1,0 +1,2 @@
+0x004ddb40 ?Add@Items_004ddb40@@QAEHABUItem_004ddb40@@@Z
+0x004dcc70 ?Grow@Items_004ddb40@@AAEXH@Z

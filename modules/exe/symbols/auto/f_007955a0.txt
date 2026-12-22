@@ -1,0 +1,6 @@
+0x0086a120 ?LogError_007955a0@@YAXPBDZZ
+0x009a6624 ?g_szOneArgument_007955a0@@3QBDB
+0x004721f0 ?Increment@Tracker_007955a0@@QAEXPBD@Z
+0x004715e0 ?GetTracker_007955a0@@YAPAVTracker_007955a0@@XZ
+0x007955a0 ?Lua_MemTrackerIncrementMarker_007955a0@@YAHPAUlua_State@@@Z
+0x009a63bc ??_C@_0BK@HILKEOAP@MemTrackerIncrementMarker?$AA@

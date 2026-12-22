@@ -1,0 +1,5 @@
+0x00821ba0 ?LockFirst@Queue_0085e710@@QAEPAXHH@Z
+0x00821bc0 ?LockSecond@Queue_0085e710@@QAEPAXHH@Z
+0x00824dc0 ?UnlockFirst@Queue_0085e710@@QAEXHHH@Z
+0x02ea1430 ?g_pkQueue_0085e710@@3PAVQueue_0085e710@@A
+0x0085e710 ?Lock@Buffer_0085e710@@QAE_NXZ

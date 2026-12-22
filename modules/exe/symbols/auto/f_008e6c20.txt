@@ -1,0 +1,5 @@
+0x0082f580 ??0Source_008e6c20@@QAE@PBXIH@Z
+0x0082f4f0 ??1Source_008e6c20@@QAE@XZ
+0x0082c4f0 ?Create@Textures_008e6c20@@QAEHPBVSource_008e6c20@@@Z
+0x02ea1430 ?g_pkTextures_008e6c20@@3PAVTextures_008e6c20@@A
+0x008e6c20 ?CreateTexture_008e6c20@@YAHPBXI@Z
