@@ -1,0 +1,3 @@
+0x0085af30 ??0Base_00650c20@@QAE@XZ
+0x0096bfc0 ??_7Writer_00650c20@@6B@
+0x00650c20 ??0Writer_00650c20@@QAE@XZ

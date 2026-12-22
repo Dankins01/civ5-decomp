@@ -1,0 +1,2 @@
+0x0046bd50 ?SetValue@IniFile_0046bd50@@QAE_NPBDPBH0@Z
+0x0046bd80 ?SetIntValue@IniFile_0046bd50@@AAE_NPBDPBH0@Z

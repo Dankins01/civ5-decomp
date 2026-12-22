@@ -1,0 +1,4 @@
+0x0086ac00 ?CallProtected_00758820@@YAHPAUlua_State@@P6AH0@ZPAX@Z
+0x007587a0 ?Protected_00758820@@YAHPAUlua_State@@@Z
+0x02c62ec8 ?g_pkScripts_00758820@@3PAUScriptSystem_00758820@@A
+0x00758820 ?RunProtected_00758820@@YAHPAX@Z
