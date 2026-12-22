@@ -1,0 +1,11 @@
+0x0086b0e0 ?SetTableMode@LuaRef_009052f0@@QBEXPBD@Z
+0x0086b090 ?PushTable@LuaRef_009052f0@@QBE_NXZ
+0x008895b2 _lua_checkstack
+0x008895a0 _lua_getmetatable
+0x00889534 _lua_createtable
+0x00889570 _lua_pushvalue
+0x008895dc _lua_setmetatable
+0x0088951c _lua_pushstring
+0x00889528 _lua_setfield
+0x00889576 _lua_settop
+0x009cde5c ?g_szMode_0086b0e0@@3QBDB

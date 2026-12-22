@@ -1,0 +1,4 @@
+0x0050d490 ?GetValue@TileLayer_0050d490@@QAEMABUTilePoint_0050d2b0@@@Z
+0x00c1656c ?g_wrapMode_00d90fbc@@3HA
+0x0050d2b0 ?GetTile@TileMap_0050d2b0@@QAEGPBUTilePoint_0050d2b0@@@Z
+0x00a1bc98 __real@3b808081

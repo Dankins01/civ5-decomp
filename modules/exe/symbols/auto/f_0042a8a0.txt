@@ -1,0 +1,2 @@
+0x0042a8a0 ?Leave@Lobby_0042a8a0@@QAEHXZ
+0x00939e50 __imp__SteamMatchmaking

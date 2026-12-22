@@ -1,0 +1,3 @@
+0x004205b0 ?Close@WindowList_004205b0@@QAEXUWindowId_004205b0@@@Z
+0x009398ec __imp__CloseWindow@4
+0x009398e8 __imp__DestroyWindow@4

@@ -1,0 +1,5 @@
+0x00775c90 ?FindValue_00775c90@@YAHPBD@Z
+0x0047e030 ?Update@Crc32_00830890@@QBEIPBEII@Z
+0x00b48858 ?g_kCrc32_00b48858@@3VCrc32_00830890@@A
+0x02c62eb0 ?g_kValues_00775c90@@3V?$map@IUTreeVal_00426bb0@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUTreeVal_00426bb0@@@std@@@3@@std@@B
+0x00669f00 ?find@?$_Tree@V?$_Tmap_traits@IUTreeVal_00426bb0@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUTreeVal_00426bb0@@@std@@@3@$0A@@std@@@std@@QBE?AVconst_iterator@12@ABI@Z

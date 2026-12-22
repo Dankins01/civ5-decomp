@@ -1,0 +1,4 @@
+0x00530f00 ?Refresh@Unk_00530f00@@QAEXXZ
+0x00821ba0 ?GetFirstField@Source_00530f00@@QAEHHH@Z
+0x00821bc0 ?GetSecondField@Source_00530f00@@QAEHHH@Z
+0x02ea1430 ?g_pSource_00530f00@@3PAVSource_00530f00@@A

@@ -1,0 +1,2 @@
+0x008009c0 ?SetAllFloats_008009c0@@YAXPAUOwner_008009c0@@M@Z
+0x007fcca0 ?SetFloat_00896c10@@YAXPAXM@Z

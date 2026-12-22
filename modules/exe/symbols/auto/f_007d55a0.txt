@@ -1,0 +1,2 @@
+0x007d55a0 ?HasAny@Unk_007d55a0@@QAE_NXZ
+0x006c7ec0 ?GetGame_007d55a0@@YA?AUGameHandle_007d55a0@@XZ

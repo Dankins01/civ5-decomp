@@ -1,0 +1,1 @@
+0x00467a30 ?GetCount@Stream_00467a30@@QAEIXZ

@@ -1,0 +1,7 @@
+0x0086ba10 ?Begin@LuaRef_009052f0@@QBE?AUTableIterator_0086ba10@@XZ
+0x0086b090 ?PushTable@LuaRef_009052f0@@QBE_NXZ
+0x0086b2e0 ?Set@LuaRef_00905510@@QAEXPAUlua_State@@H@Z
+0x008895b2 _lua_checkstack
+0x008895b8 _lua_pushnil
+0x0088963c _lua_next
+0x00889576 _lua_settop
