@@ -1,0 +1,2 @@
+0x006c5c20 ?SetSize@Panel_006c5c20@@QAEXHHH@Z
+0x006c5730 ?Layout@Panel_006c5c20@@AAEXXZ

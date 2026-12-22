@@ -1,0 +1,3 @@
+0x00765d50 ?SetText_00765f80@@YAXPBD@Z
+0x00765f80 ?lSetText_00765f80@@YAHPAUlua_State@@@Z
+0x00889564 _lua_tolstring

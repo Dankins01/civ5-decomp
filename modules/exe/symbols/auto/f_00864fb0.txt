@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree_00864fb0@@YAXPAX@Z
+0x00a1b844 ??_7First_00864fb0@@6B@
+0x00a1b5ac ??_7Second_00864fb0@@6B@
+0x00864fb0 ??_GObject_00864fb0@@UAEPAXI@Z
