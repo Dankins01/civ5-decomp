@@ -1,0 +1,2 @@
+0x00465910 ??$_Umove@PAVText_00465910@@@?$vector@VText_00465910@@V?$allocator@VText_00465910@@@std@@@std@@IAEPAVText_00465910@@PAV2@00@Z
+0x00465c20 ??$_Uninit_move@PAVText_00465910@@PAV1@V?$allocator@VText_00465910@@@std@@U_Undefined_move_tag@3@@std@@YAPAVText_00465910@@PAV1@00AAV?$allocator@VText_00465910@@@0@U_Undefined_move_tag@0@U_Range_checked_iterator_tag@0@@Z

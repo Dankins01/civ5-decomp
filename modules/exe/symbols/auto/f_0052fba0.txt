@@ -1,0 +1,2 @@
+0x0052fba0 ?Load@Terrain_0052fba0@@QAEXPBUSource_0052fba0@@@Z
+0x0052f610 ?LoadInner@Terrain_0052fba0@@AAEXPBUSource_0052fba0@@@Z

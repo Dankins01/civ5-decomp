@@ -1,0 +1,3 @@
+0x0086b230 ??1LuaObject_00674f60@@QAE@XZ
+0x0086b260 ?Assign@LuaObject_00674f60@@QAEXABV1@@Z
+0x00674f60 ?SetCallback@Control_00674f60@@QAEXVLuaObject_00674f60@@@Z

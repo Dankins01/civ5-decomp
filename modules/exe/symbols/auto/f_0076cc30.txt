@@ -1,0 +1,5 @@
+0x007c5d30 ??0Event_0076cc30@@QAE@XZ
+0x007c5d80 ??1Event_0076cc30@@QAE@XZ
+0x007d3080 ?Send@Host_0076cc30@@QAEXPAVEvent_0076cc30@@@Z
+0x02c712e4 ?g_pkHost_0076cc30@@3PAVHost_0076cc30@@A
+0x0076cc30 ?SendEvent_0076cc30@@YAHXZ
