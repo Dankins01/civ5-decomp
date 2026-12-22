@@ -1,0 +1,9 @@
+0x0077d740 ?CallIntIntFloat_0077d740@@YAHPAUlua_State@@P6AXHHM@ZPBD@Z
+0x0077f350 ?SetUnitActionCodeDebug@@YAXHHM@Z
+0x007802f0 ?LuaSetUnitActionCodeDebug_007802f0@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0088952e _lua_gettop
+0x0088954c _lua_tointeger
+0x00889552 _lua_tonumber
+0x009a2614 ??_C@_0BH@GDABCGFI@SetUnitActionCodeDebug?$AA@
+0x009a2a04 ?kWrongArgumentCount_009a2a04@@3QBDB

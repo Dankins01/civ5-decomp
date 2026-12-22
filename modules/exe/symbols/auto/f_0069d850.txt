@@ -1,0 +1,3 @@
+0x0069d850 ?PassInput@InputControl_00699110@@UAE_NIHHPBUPoint2_0069b1b0@@@Z
+0x0069ab30 ?DispatchInput@InputControl_00699110@@QAE_NIHHPBUPoint2_0069b1b0@@@Z
+0x00699110 ?FilterMessage@InputControl_00699110@@QAE_NIH@Z

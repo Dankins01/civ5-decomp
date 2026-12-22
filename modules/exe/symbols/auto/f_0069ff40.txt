@@ -1,0 +1,7 @@
+0x0069f860 ??$sort@PAPAVControlBase@@ULuaSortFunction_00699070@@@std@@YAXPAPAVControlBase@@0ULuaSortFunction_00699070@@@Z
+0x0069ff40 ?SortChildren@ControlBase@@QAEXVLuaRef@@@Z
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABU0@@Z
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b260 ??4LuaObject@@QAEAAV0@ABV0@@Z

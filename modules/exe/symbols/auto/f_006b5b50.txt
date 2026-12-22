@@ -1,0 +1,5 @@
+0x006b4b50 ?SetValue@SliderControl@@QAEXM@Z
+0x006b5090 ?Call@LuaRef_009053f0@@QBE?AVLuaRef_00905220@@MHH@Z
+0x006b5b50 ?SetAndCall@SliderControl@@QAEXM@Z
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ

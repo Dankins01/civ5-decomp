@@ -1,0 +1,6 @@
+0x005dc320 ?QueueOwnRecord42@Drawable_005dc280@@QAEXXZ
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A
+0x005dc050 ?f_005dc050@F005dc050Self@@QAEXPAUF005dc050Out@@@Z
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z

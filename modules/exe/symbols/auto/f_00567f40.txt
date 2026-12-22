@@ -1,0 +1,2 @@
+0x00567f40 ?GetSelected@Selector_00651150@@QAEPAVItem_00901af0@@XZ
+0x008678b0 ?FindById_00901af0@@YA?AV?$_Vector_iterator@PAVItem_00901af0@@V?$allocator@PAVItem_00901af0@@@std@@@std@@V12@0UHasId_00901af0@@@Z

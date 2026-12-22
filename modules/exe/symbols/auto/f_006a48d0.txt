@@ -1,0 +1,3 @@
+0x006a48d0 ?GetTextObject@GridButtonControl@@QAEPAXXZ
+0x006a3c70 ?SetText@GridButtonControl@@QAEXPBD@Z
+0x00a13f97 _aDefault_009dea08

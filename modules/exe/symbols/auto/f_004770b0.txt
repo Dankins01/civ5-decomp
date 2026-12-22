@@ -1,0 +1,3 @@
+0x004770b0 ?RequestStop@Thread_004770e0@@QAEXXZ
+0x004770e0 ?Finish@Thread_004770e0@@QAEXXZ
+0x009393f4 __imp__GetCurrentThreadId@0

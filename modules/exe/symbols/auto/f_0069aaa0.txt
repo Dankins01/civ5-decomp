@@ -1,0 +1,3 @@
+0x0069aaa0 ?LockMouseOver@Control_0069b1b0@@QAEX_N@Z
+0x00699d80 ?ApplyMouseOver@Control_0069b1b0@@QAEX_N@Z
+0x00682b40 ?RemoveHovered@GlobalState_0055bbf0@@QAEXPAVControl_0069b1b0@@@Z

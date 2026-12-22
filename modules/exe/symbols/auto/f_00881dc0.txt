@@ -1,0 +1,2 @@
+0x00881dc0 ?EnableAll@HostList_00881f50@@QAEX_N@Z
+0x00874620 ?SetEnabled@Host_00874620@@QAEX_N@Z

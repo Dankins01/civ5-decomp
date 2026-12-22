@@ -1,0 +1,8 @@
+0x004c00b0 ?Water_SetFlowParameters@@YAXHHH@Z
+0x004c1a70 ?CallIntIntInt_004c1a70@@YAHPAUlua_State@@P6AXHHH@ZPBD@Z
+0x004c3950 ?LuaWater_SetFlowParameters_004c3950@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0088952e _lua_gettop
+0x0088954c _lua_tointeger
+0x0094e30c ??_C@_0BI@EJEPGNDF@Water_SetFlowParameters?$AA@
+0x0094e624 ?kWrongArgumentCount_0094e624@@3QBDB

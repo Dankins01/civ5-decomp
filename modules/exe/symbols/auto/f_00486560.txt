@@ -1,0 +1,4 @@
+0x00486560 ?QueryType@Typed_00486560@@QAEPAXABU?$StaticRef_00b897ec@X@@@Z
+0x00486270 ?GetInstance_00486270@@YAPAU?$StaticRef_00b897ec@VRegistered_00486270@@@@XZ
+0x004861d0 ?GetInstance_004861d0@@YAPAU?$StaticRef_00b897ec@VRegistered_004861d0@@@@XZ
+0x00486160 ?GetInstance_00486160@@YAPAU?$StaticRef_00b897ec@VRegistered_00486160@@@@XZ

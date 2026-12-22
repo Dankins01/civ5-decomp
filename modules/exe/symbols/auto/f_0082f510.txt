@@ -1,0 +1,2 @@
+0x0082f510 ?TextureSize_0082f510@@YAIHHHII@Z
+0x0082ee30 ?GetFlag82ee30@@YAHI@Z

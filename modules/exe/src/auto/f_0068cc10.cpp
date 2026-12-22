@@ -1,0 +1,69 @@
+// c5d-cflags: -/GL -/arch:SSE2 +/arch:SSE
+// A UI control's draw pass (slot 0x18): passes it to its embedded part (+0xac) with the point
+// moved into the control's space and the scale multiplied by the control's own, then the base pass
+// (0x0069ac40).
+
+// src: GUESS (confidence: low)
+struct Point2_0069b1b0
+{
+    float x, y;
+
+    Point2_0069b1b0() {}
+    Point2_0069b1b0(float fX, float fY) : x(fX), y(fY) {}
+    Point2_0069b1b0(const Point2_0069b1b0& o) : x(o.x), y(o.y) {}
+
+    // Takes its operand by value and adds into that copy, as the engine's vector type does.
+    Point2_0069b1b0 operator+(Point2_0069b1b0 o) const
+    {
+        o.x += x;
+        o.y += y;
+        return o;
+    }
+};
+
+// src: GUESS (confidence: low)
+class Control_0069b1b0
+{
+public:
+    virtual void v00();
+
+    // src: GUESS (confidence: low) [0x0069ac40]
+    void DrawWithChildren(int iEvent, const Point2_0069b1b0* pPoint, const float* pfScale, int iArg4, int iArg5);
+
+    char m_pad04[0x28 - 0x04];
+    // src: GUESS (confidence: low)
+    Point2_0069b1b0 m_kOffset; // +0x28
+    char m_pad30[0x44 - 0x30];
+    // src: GUESS (confidence: low)
+    float m_fAlpha; // +0x44
+    char m_pad48[0x7c - 0x48];
+};
+
+// Its event slot takes the point and scale by reference here, as the caller passes
+// temporaries.
+// src: GUESS (confidence: low)
+struct ControlPart_0068cd40
+{
+    virtual void v00();
+    virtual void v01();
+    // src: GUESS (confidence: low)
+    virtual void HandleEvent18(int iEvent, const Point2_0069b1b0& kPoint, const float& fScale, int iArg4, int iArg5);
+};
+
+// src: GUESS (confidence: low)
+class Control_0068cd40 : public Control_0069b1b0
+{
+public:
+    // src: GUESS (confidence: low) [0x0068cc10]
+    void DrawWithChildren(int iEvent, const Point2_0069b1b0* pPoint, const float* pfScale, int iArg4, int iArg5);
+
+    char m_pad7c[0xac - 0x7c];
+    // src: GUESS (confidence: low)
+    ControlPart_0068cd40 m_kPartac; // +0xac
+};
+
+void Control_0068cd40::DrawWithChildren(int iEvent, const Point2_0069b1b0* pPoint, const float* pfScale, int iArg4, int iArg5)
+{
+    m_kPartac.HandleEvent18(iEvent, *pPoint + m_kOffset, m_fAlpha * *pfScale, iArg4, iArg5);
+    Control_0069b1b0::DrawWithChildren(iEvent, pPoint, pfScale, iArg4, iArg5);
+}

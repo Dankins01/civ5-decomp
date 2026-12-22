@@ -1,0 +1,2 @@
+0x005914e0 ??$_Adjust_heap@PAIHI@std@@YAXPAIHHI@Z
+0x00585380 ??$_Push_heap@PAIHI@std@@YAXPAIHHI@Z

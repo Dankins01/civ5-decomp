@@ -1,0 +1,2 @@
+0x004b26a0 ?pop_back@?$vector@VHost_006d7950@@V?$allocator@VHost_006d7950@@@std@@@std@@QAEXXZ
+0x00496290 ??1Host_006d7950@@QAE@XZ

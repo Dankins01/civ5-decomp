@@ -1,0 +1,4 @@
+0x00843a30 ?Find@NameTable_00843a30@@QAEPBDPBD@Z
+0x004f1840 ?find@?$_Tree@V?$_Tmap_traits@PBDHUStrLess_004f1840@@V?$allocator@U?$pair@QBDH@std@@@std@@$0A@@std@@@std@@QAE?AViterator@12@ABQBD@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

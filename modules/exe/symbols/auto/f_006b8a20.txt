@@ -1,0 +1,4 @@
+0x006b8a20 ?SetValue@PoolObject_00b23e28@@QAEXH@Z
+0x00693d50 ?Handle@Base_00695800@@QAEXH@Z
+0x006be490 ?SetEntry@Part_006b8a20@@QAEXPBUEntry_006b8a20@@@Z
+0x006be4f0 ?SetNumber@Part_006b8a20@@QAEXH@Z

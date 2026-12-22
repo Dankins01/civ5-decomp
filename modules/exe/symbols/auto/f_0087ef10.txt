@@ -1,0 +1,3 @@
+0x0087ef10 ?EnableHostsAndReset@PathState_0087ed30@@QAEXXZ
+0x00874620 ?SetEnabled@Host_00874620@@QAEX_N@Z
+0x0087ed30 ?Reset@PathState_0087ed30@@QAEXXZ

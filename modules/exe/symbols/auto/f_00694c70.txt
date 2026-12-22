@@ -1,0 +1,7 @@
+0x006944c0 ?GetVal_006944c0@Unk_006944c0@@QAEHXZ
+0x00694880 ?SetState@Base_006950c0@@QAEXH@Z
+0x00694c70 ?SetStateAndPost_00694c70@Base_006950c0@@QAEXUStateMessage_00694c70@@@Z
+0x00694cd0 ?MouseEnter_00694cd0@Base_006950c0@@QAEXXZ
+0x0069aaf0 ?SetMouseOver@Control_0069b1b0@@QAEXXZ
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A

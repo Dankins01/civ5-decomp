@@ -1,0 +1,2 @@
+0x007bbf40 ?SetTarget@Owner_007bbf40@@QAEXPAVTarget_007bbf40@@H@Z
+0x00939408 __imp__GetTickCount@0

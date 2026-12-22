@@ -1,0 +1,5 @@
+0x0046b4f0 ?SetGroupKey@GroupSet_0046b4f0@@QAE_NPBD@Z
+0x00422eb0 ?AssertMsg_008863b0@@YA_NHPBDZZ
+0x0093982c __imp___stricmp
+0x009f8f3c ??_C@_0BI@CIAANMIG@Group?5key?5not?5found?3?5?$CFs?$AA@
+0x009f8f24 ??_C@_0BF@HFJKNMCO@Group?5key?5set?5to?3?5?$CFs?$AA@

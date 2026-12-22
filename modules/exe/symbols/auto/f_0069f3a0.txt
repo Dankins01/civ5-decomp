@@ -1,0 +1,4 @@
+0x0069f3a0 ?Release@PoolObject_00b22b3c@@QAEXXZ
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z
+0x00b22b3c ?g_kPool_00b22b3c@@3UObjectPool_006a4750@@A
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

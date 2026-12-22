@@ -1,0 +1,5 @@
+0x00835ea0 ?AddTo@Owner_00835db0@@QAEPBUResource_007e64b0@@PAVBuilder_008ccf20@@@Z
+0x00823150 ?FindState@Device_007e64b0@@QAEHHH@Z
+0x02ea1430 ?g_pDevice_007e64b0@@3PAVDevice_007e64b0@@A
+0x04daec48 ?g_akStates_007e64b0@@3QBUResource_007e64b0@@B
+0x00832fa0 ?Add@Builder_008ccf20@@QAEXHH@Z

@@ -1,0 +1,9 @@
+0x00618820 ?CallIntIntString_00618820@@YAHPAUlua_State@@P6AXHHPBD@Z1@Z
+0x0061c2c0 ?TunerSetUnitState@@YAXHHPBD@Z
+0x0061d2e0 ?LuaTunerSetUnitState_0061d2e0@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0088952e _lua_gettop
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring
+0x009685d4 ??_C@_0BC@OMPGNEIF@TunerSetUnitState?$AA@
+0x009686d8 ?kWrongArgumentCount_009686d8@@3QBDB

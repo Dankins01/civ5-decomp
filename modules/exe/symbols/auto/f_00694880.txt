@@ -1,0 +1,10 @@
+0x00694880 ?SetState@Base_006950c0@@QAEXH@Z
+0x0086a060 ?Lock_0086a060@@YAXXZ
+0x0086a070 ?Unlock_0086a070@@YAXXZ
+0x0086a2a0 ?CallWithErrorHandling@Details@FLua@@YA_NPAUlua_State@@II@Z
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABU0@@Z
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0086b1e0 ?PushFunction@LuaRef_00905440@@QBE_NXZ
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ
+0x00889540 _lua_pushinteger
+0x00889558 _lua_pushnumber

@@ -1,0 +1,6 @@
+0x00493590 ?IsFallbackLanguageDisabled@Owner_00493590@@QAE_NXZ
+0x0046b580 ?SetSection@IniFile_0046b580@@QAEXPBD@Z
+0x0046b8d0 ?GetBool@IniFile_0046b580@@QAEXPBDPA_NH0@Z
+0x0093c644 ??_C@_0O@IOCBMKGH@User?5Settings?$AA@
+0x0093c624 ??_C@_0BP@OJCMOKGE@DisableFallbackLanguageSupport?$AA@
+0x0093c5d8 ??_C@_0EL@COIIAHAH@Set?5to?51?5to?5disable?5Fall?9back?5La@

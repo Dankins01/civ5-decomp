@@ -1,0 +1,5 @@
+0x004268a0 ?ReadFrom@IdRecord_004268a0@@QAEXPAUStream_0082bde0@@@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x0043bb20 ??5@YAAAVByteStream_0077bf50@@AAV0@AAY0EA@D@Z
+0x00b41a84 ?g_byteOrder_00cb0ae4@@3HA

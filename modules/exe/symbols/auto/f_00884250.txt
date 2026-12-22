@@ -1,0 +1,4 @@
+0x00884250 ??0PoolSet_00884250@@QAE@XZ
+0x00884000 ??0Slots_00884000@@QAE@XZ
+0x008841b0 ?ReserveAllPools@Owner_008841b0@@QAEXXZ
+0x00882710 ?SetSize@?$FFastVector@UElem_00882710@@$00$0M@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00882710@@$00@@@@QAEXI@Z

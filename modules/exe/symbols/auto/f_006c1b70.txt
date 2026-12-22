@@ -1,0 +1,2 @@
+0x006c1b70 ?UpdateLayout@PoolObject_00b24108@@QAEXXZ
+0x0069a930 ?UpdateLayout@Control_0069b1b0@@QAEXXZ

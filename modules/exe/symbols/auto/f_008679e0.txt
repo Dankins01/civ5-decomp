@@ -1,0 +1,3 @@
+0x008679e0 ?RemoveById@ItemOwner_008679e0@@QAEXH@Z
+0x008678b0 ?FindById_00901af0@@YA?AV?$_Vector_iterator@PAVItem_00901af0@@V?$allocator@PAVItem_00901af0@@@std@@@std@@V12@0UHasId_00901af0@@@Z
+0x00939800 __imp__memmove_s

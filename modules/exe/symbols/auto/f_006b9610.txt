@@ -1,0 +1,4 @@
+0x006b9610 ?Load@PoolObject_00b23e28@@QAEXPAUXmlNode_004e2b70@@H@Z
+0x0069b350 ?LoadStyle@Control_0069b1b0@@QAEXPAUXmlNode_004e2b70@@H@Z
+0x006b8e30 ?LoadAttributes@PoolObject_00b23e28@@QAEXPAUXmlNode_004e2b70@@H@Z
+0x00694010 ?Load@Base_006950c0@@QAEXPAUXmlNode_004e2b70@@H@Z

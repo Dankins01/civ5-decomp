@@ -1,0 +1,77 @@
+// c5d-cflags: -/GL -/arch:SSE2 +/arch:SSE
+// A UI control's draw pass (slot 0x18): passes it to its two embedded controls (+0x3a8, then
+// +0x12c) with the point moved into the control's space and the scale multiplied by the control's
+// own, then the base pass (0x0069ac40).
+
+// src: GUESS (confidence: low)
+struct Point2_0069b1b0
+{
+    float x, y;
+
+    Point2_0069b1b0() {}
+    Point2_0069b1b0(float fX, float fY) : x(fX), y(fY) {}
+    Point2_0069b1b0(const Point2_0069b1b0& o) : x(o.x), y(o.y) {}
+
+    // Takes its operand by value and adds into that copy, as the engine's vector type does.
+    Point2_0069b1b0 operator+(Point2_0069b1b0 o) const
+    {
+        o.x += x;
+        o.y += y;
+        return o;
+    }
+};
+
+// src: GUESS (confidence: low)
+class Control_0069b1b0
+{
+public:
+    virtual void v00();
+
+    // src: GUESS (confidence: low) [0x0069ac40]
+    void DrawWithChildren(int iEvent, const Point2_0069b1b0* pPoint, const float* pfScale, int iArg4, int iArg5);
+
+    char m_pad04[0x28 - 0x04];
+    // src: GUESS (confidence: low)
+    Point2_0069b1b0 m_kOffset; // +0x28
+    char m_pad30[0x44 - 0x30];
+    // src: GUESS (confidence: low)
+    float m_fAlpha; // +0x44
+    char m_pad48[0x7c - 0x48];
+};
+
+// Its event slot takes the point and scale by reference here, as the caller passes
+// temporaries.
+// src: GUESS (confidence: low)
+struct ChildControl_006b55e0
+{
+    virtual void v00();
+    virtual void v01();
+    virtual void v02();
+    virtual void v03();
+    virtual void v04();
+    virtual void v05();
+    // src: GUESS (confidence: low)
+    virtual void HandleEvent18(int iEvent, const Point2_0069b1b0& kPoint, const float& fScale, int iArg4, int iArg5);
+};
+
+// src: GUESS (confidence: low)
+class Control_006b55e0 : public Control_0069b1b0
+{
+public:
+    // src: GUESS (confidence: low) [0x006b53f0]
+    void DrawWithChildren(int iEvent, const Point2_0069b1b0* pPoint, const float* pfScale, int iArg4, int iArg5);
+
+    char m_pad7c[0x12c - 0x7c];
+    // src: GUESS (confidence: low)
+    ChildControl_006b55e0 m_kPart12c; // +0x12c
+    char m_pad130[0x3a8 - 0x130];
+    // src: GUESS (confidence: low)
+    ChildControl_006b55e0 m_kPart3a8; // +0x3a8
+};
+
+void Control_006b55e0::DrawWithChildren(int iEvent, const Point2_0069b1b0* pPoint, const float* pfScale, int iArg4, int iArg5)
+{
+    m_kPart3a8.HandleEvent18(iEvent, m_kOffset + *pPoint, *pfScale * m_fAlpha, iArg4, iArg5);
+    m_kPart12c.HandleEvent18(iEvent, m_kOffset + *pPoint, *pfScale * m_fAlpha, iArg4, iArg5);
+    Control_0069b1b0::DrawWithChildren(iEvent, pPoint, pfScale, iArg4, iArg5);
+}

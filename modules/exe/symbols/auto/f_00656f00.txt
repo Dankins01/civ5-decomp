@@ -1,0 +1,2 @@
+0x00656f00 ?Erase@PooledList_004dcb70@@QAE?AUPooledIter_00656f00@@U2@@Z
+0x004dcb70 ?Erase@PooledList_004dcb70@@QAEXII@Z

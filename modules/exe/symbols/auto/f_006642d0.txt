@@ -1,0 +1,5 @@
+0x006642d0 ?BuildHexMatrix_006642d0@@YAPAUIntMatrix_00562a20@@PAU1@ABUHexPlacement_006642d0@@@Z
+0x00562a20 ?Multiply@IntMatrix_00562a20@@QAEPAU1@PAU1@ABU1@@Z
+0x00664250 ?MakeHexBasis_00664250@@YAPAUHexBasis_00664250@@PAU1@H@Z
+0x00b21110 ?g_akHexTransforms_0060a330@@3PAUHexTransform_0060a330@@A
+0x00889ce2 _memset

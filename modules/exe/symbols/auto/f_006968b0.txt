@@ -1,0 +1,4 @@
+0x00695a00 ?Call@LuaRef_009053f0@@QBE?AVLuaRef_00905220@@_NHHPAVCheckBoxControl@@@Z
+0x006968b0 ?SetAndCall@CheckBoxControl@@QAEX_N@Z
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ

@@ -1,0 +1,5 @@
+0x006a50e0 ?BuildRecord3a@Builder_006a50e0@@QAEIPAPAUUnkRecord80_0313de88@@@Z
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A
+0x02c5e044 ?g_iValue_02c5e044@@3HA
+0x02c5e048 ?g_iValue_02c5e048@@3HA

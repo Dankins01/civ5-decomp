@@ -1,0 +1,9 @@
+0x00490d30 ??0FDebugHelper@@AAE@XZ
+0x009f6354 ??_C@_0BJ@HDBHHAJI@RtlCaptureStackBackTrace?$AA@
+0x009f6370 ??_C@_0N@MDJJJHMB@kernel32?4dll?$AA@
+0x00939238 __imp__LoadLibraryA@4
+0x0093937c __imp__GetProcAddress@8
+0x009393ec __imp__GetCurrentProcess@0
+0x00939b48 __imp__SymGetOptions@0
+0x00939b4c __imp__SymSetOptions@4
+0x00939b44 __imp__SymInitialize@12

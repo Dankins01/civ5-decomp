@@ -1,0 +1,7 @@
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z
+0x00478bb0 ??6FDataStream@@QAEXABD@Z
+0x00478e80 ?Read@Stream_0082bde0@@QAEXPAX@Z
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x004a4d30 ?ReadIntOp_006d7db0@@YAAAUStream_0082bde0@@AAU1@AAH@Z
+0x007d0e50 ?ReadStringPairs_007d0e50@@YAXAAUStream_0082bde0@@AAV?$vector@U?$pair@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@@std@@V?$allocator@U?$pair@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V12@@std@@@2@@std@@@Z
+0x007d10d0 ?ReadFrom@PairsRecord_007d10d0@@QAEXPAUStream_0082bde0@@@Z

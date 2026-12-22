@@ -1,0 +1,7 @@
+0x00795be0 ?_Buy@?$vector@UElem_007970d0@@V?$allocator@UElem_007970d0@@@std@@@std@@IAE_NI@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_007970d0@@V?$allocator@UElem_007970d0@@@std@@@std@@KAXXZ
+0x007970d0 ??$_Allocate@UElem_007970d0@@@std@@YAPAUElem_007970d0@@IPAU1@@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x00a14224 ??_7bad_alloc@stdext@@6B@

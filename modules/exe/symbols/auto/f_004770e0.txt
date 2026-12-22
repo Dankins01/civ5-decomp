@@ -1,0 +1,5 @@
+0x004770e0 ?Finish@Thread_004770e0@@QAEXXZ
+0x00b4884c ?g_kCurrentThread_00b4884c@@3UThreadLocal_00b4884c@@A
+0x0093925c __imp__TlsGetValue@4
+0x00939434 __imp__ReleaseSemaphore@12
+0x00939444 __imp__ExitThread@4

@@ -1,0 +1,8 @@
+0x00758450 ?IsGameCoreBusy_00758450@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x0088953a _lua_pushboolean
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0099713c ?g_szTakesNoArgs_0099713c@@3QBDB
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x009393f4 __imp__GetCurrentThreadId@0
+0x0099707c ??_C@_0P@MGKODIAE@IsGameCoreBusy?$AA@

@@ -1,0 +1,7 @@
+0x006b3600 ?Call@LuaRef_009053f0@@QBE?AVLuaRef_00905220@@PAVScrollPanelControl@@@Z
+0x006b39a0 ?SetScrollValue@ScrollPanelControl@@QAEXM@Z
+0x006b4b50 ?SetValue@SliderControl@@QAEXM@Z
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ
+0x00889ec0 _floor
+0x00a1bc50 ?g_float_009f72f4@@3MA

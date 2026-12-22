@@ -1,0 +1,4 @@
+0x007c8b00 ?Read@EventMessage_007c8b00@@QAEXPAUStream_0082bde0@@@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAUStream_0082bde0@@@Z
+0x004a4d30 ?ReadIntOp_006d7db0@@YAAAUStream_0082bde0@@AAU1@AAH@Z
+0x006c7f30 ?CreateHandle_007c86a0@@YA?AUHandle_007c86a0@@XZ

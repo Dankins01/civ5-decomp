@@ -1,0 +1,3 @@
+0x00887500 ?ReleaseSamplesB@SoundSystem_00886210@@UAE_NXZ
+0x00888c70 ?MSS_AIL_release_sample_handle@@YAHPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

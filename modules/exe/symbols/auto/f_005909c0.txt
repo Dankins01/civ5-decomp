@@ -1,0 +1,2 @@
+0x005909c0 ?AddEntry@Owner_005909c0@@QAEXHPAUSource_005909c0@@HHH@Z
+0x00590960 ?push_back@?$FFastVector@UElem_00571d20@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00571d20@@$00@@@@QAEIABUElem_00571d20@@@Z

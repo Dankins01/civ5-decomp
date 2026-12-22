@@ -1,0 +1,3 @@
+0x005d1720 ?UnregisterHandler_005d1720@@YAXPAVTarget_005d1720@@@Z
+0x005d0f70 ?UnregisterDelegate_005d0f70@@YAXABUDelegate_005d0f70@@@Z
+0x005cc530 ?OnEvent_005cc530@Target_005d1720@@QAEXH@Z

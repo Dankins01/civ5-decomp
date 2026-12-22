@@ -1,0 +1,2 @@
+0x00823bf0 ?CreateQueries@Occlusion_00823bf0@@QAEXXZ
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A

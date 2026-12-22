@@ -1,0 +1,2 @@
+0x0067b170 ?Add@PtrList_0067b170@@QAEHPAX@Z
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z

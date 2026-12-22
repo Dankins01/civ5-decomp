@@ -1,0 +1,5 @@
+0x007de200 ?GetName@NameList_007de200@@QBEPBDI@Z
+0x007ddf20 ?_Xran@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@KAXXZ
+0x0088a09e __CxxThrowException@8
+0x00a1cda8 __TI1H
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ

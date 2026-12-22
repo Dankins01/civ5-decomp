@@ -1,0 +1,7 @@
+0x006dc0f0 ?ToUnsigned_006dc0f0@LuaObject@@QAEIXZ
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0086aea0 ?Push@LuaRef_009050d0@@QAE_NXZ
+0x0088952e _lua_gettop
+0x00889552 _lua_tonumber
+0x00889576 _lua_settop
+0x0094e798 ?kNegativeNumber_0094e798@@3QBDB

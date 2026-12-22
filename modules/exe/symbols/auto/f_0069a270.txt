@@ -1,0 +1,2 @@
+0x0069a270 ?FindNext@Node_0069a1a0@@QAEPAV1@H_N@Z
+0x0069a1a0 ?FindNearest@Node_0069a1a0@@QAEXPAPAV1@H_N@Z

@@ -1,0 +1,6 @@
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ
+0x0077e5e0 ??0Class_004c2cc0@@QAE@XZ
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0097b1fc ??_7Part_0069b1b0@@6B@
+0x0097b218 ??_7PoolObject_00b22b20@@6B@
+0x00a1bc50 __real@3f800000

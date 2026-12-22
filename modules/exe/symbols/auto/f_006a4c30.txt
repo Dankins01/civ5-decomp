@@ -1,0 +1,2 @@
+0x006a4c30 ?CollectParts@PoolObject_00b22e30@@QAEXAAUObjectPool_006a4750@@@Z
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z

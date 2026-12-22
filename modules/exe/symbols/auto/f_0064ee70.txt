@@ -1,0 +1,5 @@
+0x0064ee70 ?UnregisterHandler@Poster_0064ee70@@QAEXXZ
+0x005cf270 ?UnregisterDelegate_005cf270@@YAXABUDelegate_005cf270@@@Z
+0x0064ec00 ?OnEvent_0064ec00@Poster_0064ee70@@QAEXH@Z
+0x005cf370 ?UnregisterDelegate_005cf370@@YAXABUDelegate_005cf370@@@Z
+0x0064ecf0 ?OnEvent_0064ecf0@Poster_0064ee70@@QAEXH@Z

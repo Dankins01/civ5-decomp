@@ -1,0 +1,2 @@
+0x007badf0 ?RemoveAt@Owner_007badf0@@QAE_NH@Z
+0x007bad50 ?erase@F7BAD50@@QAE?AUIter7BAD50@@U2@@Z

@@ -1,0 +1,2 @@
+0x00502560 ?HasAnyOfKind3@Object_00502560@@QAE_NXZ
+0x0084dac0 ?GetItemId@ItemTable_008e7cc0@@QBEHI@Z

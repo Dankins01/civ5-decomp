@@ -1,0 +1,3 @@
+0x0087e100 ?Apply@CameraState_0087e100@@QAE_NABVObj87ded0@@@Z
+0x0087ded0 ??4Obj87ded0@@QAEAAV0@ABV0@@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0090e9c0@@A

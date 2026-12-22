@@ -1,0 +1,2 @@
+0x0086eb90 ?UninitCopy_0086eb90@@YAPAURecord_00782eb0@@UIter_0086eb90@@0PAU1@@Z
+0x00782eb0 ??0Record_00782eb0@@QAE@ABU0@@Z

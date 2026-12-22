@@ -1,0 +1,10 @@
+0x006dcf10 ?SetString_006dcf10@LuaObject@@QAEXABV1@PBD@Z
+0x00779eb0 ?SetStateName_00779eb0@LuaOwner_00779e00@@QAEXPBD@Z
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086ad10 ??0LuaObject@@QAE@PAUlua_State@@H@Z
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x0088951c _lua_pushstring
+0x00889576 _lua_settop
+0x008895b2 _lua_checkstack
+0x009a0c8c ?kStateName_009a0c8c@@3QBDB

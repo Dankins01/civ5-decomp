@@ -1,0 +1,2 @@
+0x0063b150 ?SetValue70OnFree@Owner_006363c0@@QAEXHHI@Z
+0x0063ae40 ?UpdateItem@Owner_006363c0@@QAEXPAUItem_00648510@@@Z

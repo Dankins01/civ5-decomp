@@ -1,0 +1,5 @@
+0x0045a2e0 ?GrowSize@LocalVector_0045a290@@QAEXI@Z
+0x0045a290 ?Alloc@LocalVector_0045a290@@QAEPAHI@Z
+0x00889ce8 _memcpy
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939764 __imp___aligned_free

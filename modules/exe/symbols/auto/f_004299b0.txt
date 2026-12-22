@@ -1,0 +1,3 @@
+0x004299b0 ?GetName@Named_004299b0@@QBE?AVFStringA@@XZ
+0x004218f0 ??0FStringA@@QAE@PBD@Z
+0x00a13f97 _aDefault_009dea08

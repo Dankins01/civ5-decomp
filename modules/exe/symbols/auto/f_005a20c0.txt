@@ -1,0 +1,2 @@
+0x005a20c0 ?pop_back@?$FCustomList_Core@U?$MultiListNodePolicy@UItem_005a0e70@@@@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005a0e70@@@@$0A@@@V?$FCustomList_Tail_Member@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005a0e70@@@@$0A@@@@@@@QAEXXZ
+0x005a0e70 ?UnLink@?$FCustomList_Core@U?$MultiListNodePolicy@UItem_005a0e70@@@@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005a0e70@@@@$0A@@@V?$FCustomList_Tail_Member@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005a0e70@@@@$0A@@@@@@@IAEXII@Z

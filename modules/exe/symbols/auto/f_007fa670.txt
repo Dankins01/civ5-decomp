@@ -1,0 +1,3 @@
+0x007fa670 ?ReleaseNode_007fa670@@YAXPAPAUListOwner_0080ad70@@PAUItem_007fa670@@@Z
+0x0080ad70 ?ListRemove_0080ad70@@YAXPAUListOwner_0080ad70@@PAUListNode_0080ad70@@@Z
+0x00809e50 ?PoolFree_00809e50@@YAHPAD@Z

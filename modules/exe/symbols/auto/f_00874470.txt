@@ -1,0 +1,3 @@
+0x00874470 ?Restart@Slots_00874470@@QAE_NXZ
+0x00874620 ?SetEnabled@Host_00874620@@QAEX_N@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0090e9c0@@A

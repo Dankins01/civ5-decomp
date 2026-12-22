@@ -1,0 +1,2 @@
+0x00859aa0 ?NotifyAndClear@Owner_00859aa0@@QAEXH@Z
+0x00939800 __imp__memmove_s

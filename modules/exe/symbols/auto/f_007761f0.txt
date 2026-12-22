@@ -1,0 +1,6 @@
+0x007761f0 ?ProtectedBody_007761f0@@YAHPAUlua_State@@@Z
+0x0086a2a0 ?CallWithErrorHandling@Details@FLua@@YA_NPAUlua_State@@II@Z
+0x00889582 _lua_getfield
+0x00889588 _lua_touserdata
+0x008896a8 _lua_tothread
+0x0099f754 ?kCreateThread_0099f754@@3QBDB

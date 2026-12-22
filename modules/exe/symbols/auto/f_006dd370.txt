@@ -1,0 +1,4 @@
+0x006dc0f0 ?ToUnsigned_006dc0f0@LuaObject@@QAEIXZ
+0x006dd370 ?ToUnsigned_006dd370@LuaField@@QBEIXZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b430 ?GetField@LuaObject@@QBE?AV1@ABV1@@Z

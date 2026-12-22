@@ -1,0 +1,2 @@
+0x006950a0 ?UnregisterHandler_006950a0@@YAXPAVTarget_006950a0@@P81@AEXH@Z@Z
+0x00694f10 ?UnregisterDelegate_00694f10@@YAXABUDelegate_00694f10@@@Z

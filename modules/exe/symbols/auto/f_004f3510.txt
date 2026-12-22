@@ -1,0 +1,2 @@
+0x004f3510 ?CountKnownBones@SkinnedModel_004fc780@@QBEHPBUgranny_model@@@Z
+0x004fc780 ?FindBone@SkinnedModel_004fc780@@QBEIPBUgranny_bone@@@Z

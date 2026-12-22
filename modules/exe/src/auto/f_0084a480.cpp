@@ -1,0 +1,32 @@
+// c5d-cflags: -/EHsc -/GL
+#include <vector>
+#include "FStringA.h"
+// std::vector::_Ufill over the entries of f_0084a420.cpp, emitted on its own: fills the count slots
+// through std::_Uninit_fill_n there and returns the end.
+
+// src: GUESS (confidence: low) [0x007975e0]
+class SaveString_007975e0 : public FStringA
+{
+public:
+    SaveString_007975e0(const SaveString_007975e0& kOther)
+    {
+        m_pszData = (char*)GetInitData() + 0x0c;
+        Assign(((const Header*)kOther.m_pszData - 1)->m_iLength, kOther.m_pszData, 0);
+    }
+    // src: EXE [0x0045e5c0]
+    static void* GetInitData();
+    // src: GUESS (confidence: low) [0x0045fda0]
+    void Assign(int iLength, const char* szText, int iStart);
+};
+
+// src: GUESS (confidence: low)
+struct StringPair_0084a420
+{
+    // src: GUESS (confidence: low)
+    SaveString_007975e0 m_strFirst;      // +0x00
+    // src: GUESS (confidence: low)
+    SaveString_007975e0 m_strSecond;     // +0x04
+};
+
+// src: LIB [0x0084a480]
+template StringPair_0084a420* std::vector<StringPair_0084a420>::_Ufill(StringPair_0084a420*, unsigned int, const StringPair_0084a420&);

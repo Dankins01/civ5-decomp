@@ -1,0 +1,3 @@
+0x00704140 ?l_CallImmediate_00704140@@YAHPAUlua_State@@@Z
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x006db210 ?ReadData_0043a4f0@@YAXPAUlua_State@@PAUUnk_0043a4f0@@@Z

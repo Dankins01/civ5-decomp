@@ -1,0 +1,2 @@
+0x0084e670 ?SendTo@EntryList_0084e670@@QAEXHH@Z
+0x007ddf20 ?_Xran@?$vector@PAVEntry_0084e670@@V?$allocator@PAVEntry_0084e670@@@std@@@std@@KAXXZ

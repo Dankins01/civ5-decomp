@@ -1,0 +1,12 @@
+0x006759c0 ?SetNumber_006759c0@LuaObject@@QAEXABV1@M@Z
+0x006dd660 ?PushRecord_006dd660@@YAXPAUlua_State@@PBURecord_006dd660@@@Z
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086ad10 ??0LuaObject@@QAE@PAUlua_State@@H@Z
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x0088951c _lua_pushstring
+0x00889534 _lua_createtable
+0x0088953a _lua_pushboolean
+0x00889540 _lua_pushinteger
+0x00889576 _lua_settop
+0x008895b2 _lua_checkstack

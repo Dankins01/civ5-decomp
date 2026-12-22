@@ -1,0 +1,3 @@
+0x0049d640 ?UnregisterHandler@Poster_0049d640@@QAEXH@Z
+0x0049a710 ?UnregisterDelegate_0049a710@@YAXABUDelegate_0049a710@@@Z
+0x0049d150 ?OnEvent_0049d150@Poster_0049d640@@QAEXH@Z

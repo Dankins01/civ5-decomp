@@ -1,0 +1,4 @@
+0x00569490 ?CopyRange@Owner_00569490@@QAEXPBUHandleRange_00569490@@PAIH@Z
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x0082ca90 ?CopyRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAII@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A

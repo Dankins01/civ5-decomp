@@ -1,0 +1,3 @@
+0x006b9980 ?HasKey@Holder_006b9980@@QBE_NI@Z
+0x00560c90 ?HasKey@Owner_00560c90@@QBE_NI@Z
+0x00885320 ?HasKey@Override_006b9980@@QBE_NI@Z

@@ -1,0 +1,11 @@
+0x0077cae0 ?LoadGlobal_0077cae0@@YAHPAUlua_State@@@Z
+0x00889588 _lua_touserdata
+0x0077c9d0 ?FindThreadKey_0077c9d0@@YAXPAUlua_State@@0@Z
+0x00889582 _lua_getfield
+0x0088957c _lua_type
+0x00889576 _lua_settop
+0x0088956a _lua_pushcclosure
+0x00889648 _lua_call
+0x00889570 _lua_pushvalue
+0x00889528 _lua_setfield
+0x0077ca60 ?WrapReadOnlyTable_0049b410@@YAXPAUlua_State@@@Z

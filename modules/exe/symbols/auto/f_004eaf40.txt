@@ -1,0 +1,3 @@
+0x004eaf40 ??1Owner_004eaf40@@QAE@XZ
+0x00795010 ??1DirWatcher_00795010@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

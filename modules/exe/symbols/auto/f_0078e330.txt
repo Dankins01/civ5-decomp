@@ -1,0 +1,9 @@
+0x0078e330 ?LuaGetCurCivSong_0078e330@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0088951c _lua_pushstring
+0x0088952e _lua_gettop
+0x009a4cca ?kEmpty_009a4cca@@3QBDB
+0x009a4e88 ??_C@_0O@KPHLLJEO@GetCurCivSong?$AA@
+0x009a4ee0 ?kTakesNoArgs_009a4ee0@@3QBDB
+0x02c63468 ?g_szCurCivSong_02c63468@@3PADA
+0x05efc9b0 ?g_pEngine_00885610@@3PAUEngine_00885610@@A
