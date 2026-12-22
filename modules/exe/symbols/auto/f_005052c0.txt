@@ -1,0 +1,4 @@
+0x00504980 ?Create@Renderer_005052c0@@QAEXHHHHHHHPBD@Z
+0x005052c0 ?Create@Units_005052c0@@QAEXH@Z
+0x0095490c ??_C@_0BA@BPFNAFDO@UnitsReflection?$AA@
+0x0095491c ??_C@_0BF@GKPDFFBM@UnitsAlphaReflection?$AA@

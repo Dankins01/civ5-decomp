@@ -1,0 +1,5 @@
+0x006dd280 ?ReadRecord_00705c60@@YAXPAUlua_State@@PAURecord_00705c60@@@Z
+0x006f6f20 ?Push@Ring_00705c60@@QAEPAURecord_00705c60@@ABU2@@Z
+0x01893980 ?g_iContext_00705c60@@3HA
+0x01894600 ?g_akRings_00705c60@@3PAVRing_00705c60@@A
+0x00705c60 ?Lua_PushRecord_00705c60@@YAHPAUlua_State@@@Z

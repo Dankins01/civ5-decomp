@@ -1,0 +1,7 @@
+0x007e51a0 ??0Shader_004fad20@@QAE@XZ
+0x004fad20 ?Init@System_004fad20@@QAEXXZ
+0x004f2e30 ?Prepare@System_004fad20@@AAEXXZ
+0x004faca0 ?Bind@System_004fad20@@AAEXXZ
+0x004f9ba0 ?Post@System_004fad20@@AAEXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x009522ec ??_C@_0CD@GHOOGGLH@?4?2App?2Graphics?2HighlightSystem?4c@
