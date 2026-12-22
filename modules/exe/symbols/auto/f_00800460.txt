@@ -1,0 +1,2 @@
+0x00800460 ?DestroyItems_00800460@@YAXPAUObject_00800460@@@Z
+0x007fc5d0 ?DestroyItem_007fc5d0@@YAXPAUItem_00800460@@@Z

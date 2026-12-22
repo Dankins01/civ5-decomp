@@ -1,0 +1,3 @@
+0x0060edb0 ?Get@Grid_0060edb0@@QBEAAUEntry_0060edb0@@ABUHex_0060edb0@@@Z
+0x004c0190 ?Apply@Grid_0060edb0@@QBE?AUHex_0060edb0@@ABU2@@Z
+0x004c0480 ?WrapCoord@Grid_0060edb0@@QBE?AUCoord_0060edb0@@HH@Z

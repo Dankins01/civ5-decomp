@@ -1,0 +1,4 @@
+0x006a0130 ?ApplyDefinition@Control_006a0130@@QAEXXZ
+0x02c5941c ?g_pTextPool_02c5941c@@3PAVTextPool_006a0130@@A
+0x006861b0 ?Allocate@TextPool_006a0130@@QAEPAVText_006a0130@@H@Z
+0x00939878 __imp__strncpy

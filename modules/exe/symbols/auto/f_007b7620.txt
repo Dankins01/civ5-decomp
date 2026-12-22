@@ -1,0 +1,5 @@
+0x007b7620 ??0String_007b7620@@QAE@PBD@Z
+0x007b7170 ?AtlFindStringResourceInstance@@YAPAUHINSTANCE__@@IG@Z
+0x05efd820 ?g_kStringManager_05efd820@@3VStringManager_007b7620@@A
+0x007b74c0 ?LoadFromResource@String_007b7620@@QAE_NPAUHINSTANCE__@@I@Z
+0x007b7590 ?SetString@String_007b7620@@QAEXPBD@Z
