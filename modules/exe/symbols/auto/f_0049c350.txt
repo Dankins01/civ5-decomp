@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree_0049c350@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_0049c350@@YAPAUStringData_0049c350@@XZ
+0x0045fda0 ?Assign@Text_0049c350@@QAEXHPBDH@Z
+0x0049c350 ?push_back@?$vector@VText_0049c350@@V?$allocator@VText_0049c350@@@std@@@std@@QAEXABVText_0049c350@@@Z
+0x0049afa0 ?_Insert_n@?$vector@VText_0049c350@@V?$allocator@VText_0049c350@@@std@@@std@@IAEXV?$_Vector_const_iterator@VText_0049c350@@V?$allocator@VText_0049c350@@@std@@@2@IABVText_0049c350@@@Z

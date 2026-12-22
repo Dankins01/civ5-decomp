@@ -1,0 +1,3 @@
+0x00646f50 ?push_back@?$vector@UItem_00646f50@@V?$allocator@UItem_00646f50@@@std@@@std@@QAEXABUItem_00646f50@@@Z
+0x00646bc0 ?_Insert_n@?$vector@UItem_00646f50@@V?$allocator@UItem_00646f50@@@std@@@std@@IAEXV?$_Vector_const_iterator@UItem_00646f50@@V?$allocator@UItem_00646f50@@@std@@@2@IABUItem_00646f50@@@Z
+0x006460a0 ??$_Uninit_fill_n@PAUItem_00646f50@@IU1@V?$allocator@UItem_00646f50@@@std@@@std@@YAXPAUItem_00646f50@@IABU1@AAV?$allocator@UItem_00646f50@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

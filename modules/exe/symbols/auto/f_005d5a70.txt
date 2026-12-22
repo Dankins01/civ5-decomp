@@ -1,0 +1,12 @@
+0x004597f0 ?Load@Textures_005d5a70@@QAEXPAPBDH@Z
+0x005d5a70 ?LoadTextures@Layer_005d5a70@@QAEXXZ
+0x00964780 ??_C@_0BL@CPPKPAOB@SV_MovementNodeOneTurn?4dds?$AA@
+0x0096479c ??_C@_0BM@EINKHKIP@SV_MovementNodeTwoTurns?4dds?$AA@
+0x009647b8 ??_C@_0BO@IAFJCKBK@SV_MovementNodeThreeTurns?4dds?$AA@
+0x009647d8 ??_C@_0CA@OANCNHBK@SV_MovementNodeInaccessible?4dds?$AA@
+0x009647f8 ??_C@_0BK@LEPDJMLG@SV_MovementNodeEmbark?4dds?$AA@
+0x00964814 ??_C@_0BK@MBOCOJJH@SV_MovementNodeAttack?4dds?$AA@
+0x00964830 ??_C@_0BE@KINFCJDA@SV_swappingNode?4dds?$AA@
+0x00964844 ??_C@_0BP@MHIDHBMB@SV_MovementNodeAttack_GLOW?4dds?$AA@
+0x00964864 ??_C@_0BP@CIGPGDCP@SV_MovementNodeEmbark_GLOW?4dds?$AA@
+0x00964884 ??_C@_0BE@PHIHDBBO@SV_swappingGLOW?4dds?$AA@
