@@ -1,0 +1,2 @@
+0x007dbf10 ??0Outer_007dbf10@@QAE@XZ
+0x006237d0 ??0Inner_007dbf10@@QAE@XZ

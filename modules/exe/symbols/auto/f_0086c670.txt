@@ -1,0 +1,2 @@
+0x0086c670 ?Update@Owner_0086c670@@QAEXH@Z
+0x00882570 ?Update@Part_0086c670@@QAEXH@Z

@@ -1,0 +1,2 @@
+0x007902b0 ?Refresh@Cache_007902b0@@QAEXXZ
+0x007900d0 ?Compute@Cache_007902b0@@AAEHXZ

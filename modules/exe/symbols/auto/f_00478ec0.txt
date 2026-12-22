@@ -1,0 +1,2 @@
+0x00478ec0 ?Process@Item_00478ec0@@QAEXH@Z
+0x00478d30 ?ProcessItem_00478ec0@@YGXPAVItem_00478ec0@@H@Z

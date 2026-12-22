@@ -1,0 +1,2 @@
+0x004ddfd0 ?ResetPart@Owner_004ddfd0@@QAEXXZ
+0x004dd860 ?Reset@Part_004ddfd0@@QAEXH@Z
