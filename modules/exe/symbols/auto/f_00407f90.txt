@@ -1,0 +1,7 @@
+0x00407f90 ?Open@ModsDatabase_00407f90@@QAE_NPB_W0@Z
+0x00408490 ?OpenDatabase_00408490@@YG_NPAVModsDatabase_00407f90@@PB_W@Z
+0x009394a4 __imp_??4?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@QAEAAV01@PB_W@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x00939104 __imp_?ExecuteMultiple@Connection@Database@@QBE_NPBDH@Z
+0x00a15928 _aSql_00b83e28
+0x00a15880 ??_C@_0GH@FHKFPMEF@SELECT?5ModID?0?5Version?0?5Action?0?5P@
