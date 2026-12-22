@@ -1,0 +1,2 @@
+0x00590ba0 ?DrawAll@Object_00590ba0@@QAEXH@Z
+0x00590530 ?Draw@Object_00590ba0@@AAEXHHHH@Z

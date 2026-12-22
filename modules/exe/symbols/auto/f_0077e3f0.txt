@@ -1,0 +1,4 @@
+0x0086ac70 ??0LuaRef_0077e3f0@@QAE@ABV0@@Z
+0x0086b230 ??1LuaRef_0077e3f0@@QAE@XZ
+0x0077da60 ??0Reader_0077e3f0@@QAE@PAVObject_0077e3f0@@VLuaRef_0077e3f0@@@Z
+0x0077e3f0 ?Get@Object_0077e3f0@@QAE?AUValue_0077e3f0@@VLuaRef_0077e3f0@@@Z

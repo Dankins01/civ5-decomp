@@ -1,0 +1,4 @@
+0x00841a80 ?Find@Device_006db810@@QAEHHPBDHH@Z
+0x05de5df4 ?g_pkDevice_006db810@@3PAVDevice_006db810@@A
+0x006db810 ?ReadSound_006db810@@YAXPAUlua_State@@PAUSound_006db810@@@Z
+0x00985f04 ??_C@_0BG@HPIBHID@Sound?5cannot?5be?5found?$AA@

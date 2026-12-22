@@ -1,0 +1,4 @@
+0x006dd280 ?ReadRecord_00705cb0@@YAXPAUlua_State@@PAURecord_00705cb0@@@Z
+0x01893980 ?g_iContext_00705cb0@@3HA
+0x01893eb0 ?g_akHandlers_00705cb0@@3PAUHandler_00705cb0@@A
+0x00705cb0 ?Lua_PushRecord_00705cb0@@YAHPAUlua_State@@@Z

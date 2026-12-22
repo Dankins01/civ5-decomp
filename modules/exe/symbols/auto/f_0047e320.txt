@@ -1,0 +1,3 @@
+0x00a1b438 ??_7Derived_0047e320@@6B@
+0x0047e320 ??0Derived_0047e320@@QAE@PBDH@Z
+0x0047e6b0 ?Open@Derived_0047e320@@AAEXPBDHH@Z
