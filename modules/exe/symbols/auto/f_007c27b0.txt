@@ -1,0 +1,2 @@
+0x007c27b0 ?GetAverage@SampleStats_007bedb0@@QAEHXZ
+0x007bedb0 ?Update@SampleStats_007bedb0@@QAEXXZ
