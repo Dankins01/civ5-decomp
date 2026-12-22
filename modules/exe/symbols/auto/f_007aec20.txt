@@ -1,0 +1,4 @@
+0x006218c0 ?FindEntry_007aec20@@YAHABUId_007aec20@@_N@Z
+0x006216e0 ?Load@Item_007aec20@@QAEHHH@Z
+0x00621860 ?GetItem_007aec20@@YAPAVItem_007aec20@@I@Z
+0x007aec20 ?LoadItem_007aec20@@YG_NABUId_007aec20@@@Z

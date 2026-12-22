@@ -1,0 +1,2 @@
+0x007fc020 ?Prepare_007fb790@@YAXPAUReader_007fb790@@H@Z
+0x007fb790 ?SetFlags_007fb790@@YAXPAUReader_007fb790@@@Z

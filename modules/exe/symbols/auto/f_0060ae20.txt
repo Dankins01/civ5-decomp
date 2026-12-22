@@ -1,0 +1,2 @@
+0x0060ad60 ?Pack_0060ae20@@YAXPBEHPAUBuffer_0060ae20@@@Z
+0x0060ae20 ?PackRows@Packer_0060ae20@@QAEXPBEPAH@Z

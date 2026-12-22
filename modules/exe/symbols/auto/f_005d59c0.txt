@@ -1,0 +1,2 @@
+0x00454910 ?Get@Table_005d59c0@@QAEXHPAUBounds_005d59c0@@@Z
+0x005d59c0 ?Get@Map_005d59c0@@QAEXHPAUBounds_005d59c0@@@Z
