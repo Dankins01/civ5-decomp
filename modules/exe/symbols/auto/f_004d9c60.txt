@@ -1,0 +1,4 @@
+0x004d9c60 ?Create@CityVis_004d9c60@@QAE_NXZ
+0x004d9b50 ?Destroy@CityVis_004d9c60@@QAEXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00950608 ??_C@_0BN@BAAOICBC@?4?2App?2Graphics?2cvCityVis?4cpp?$AA@

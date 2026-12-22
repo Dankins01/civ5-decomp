@@ -1,0 +1,3 @@
+0x00605f20 ?Merge@ChunkList_00605f20@@QAEXII@Z
+0x0060ead0 ?InsertAt@Chunk_00605f20@@QAE_NABUPair8_00605f20@@I@Z
+0x005fdce0 ?UnLink@ChunkList_00605f20@@QAEXII@Z

@@ -1,0 +1,6 @@
+0x00589640 ?Create@Channels_00589640@@QAEXI@Z
+0x0091fc80 ?CreateInput_0091fc80@@YAPAXH@Z
+0x0091fbb0 ?CreateOutput_0091fbb0@@YAPAXH@Z
+0x0091f9e0 ?CreateState_0091f9e0@@YAPAXXZ
+0x0091fe60 ?CreateWork_0091fe60@@YAPAXPAXH@Z
+0x0091f9a0 ?AttachWork_0091f9a0@@YAXPAX0@Z

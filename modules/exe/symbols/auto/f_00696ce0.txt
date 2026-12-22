@@ -1,0 +1,5 @@
+0x00696ce0 ?OnClick@CheckBox_00696ce0@@QAEXH@Z
+0x006968b0 ?SetAndCall@CheckBox_00696ce0@@QAEX_N@Z
+0x0086b190 ?IsFunction@Handler_00696ce0@@QBE_NXZ
+0x00694970 ?CallHandler@Control_00696ce0@@QAEXH@Z
+0x00694c70 ?OnClick@Control_00696ce0@@QAEXH@Z

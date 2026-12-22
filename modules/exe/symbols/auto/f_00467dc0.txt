@@ -1,0 +1,5 @@
+0x00467dc0 ?MoveTo@LogFile_00467dc0@@QAEXPB_W@Z
+0x00468360 ?GetLogFileMgr_00467dc0@@YAPAVLogFileMgr_00467dc0@@XZ
+0x0046dc00 ?MoveLog_0046dc00@@YAXPB_W0@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4

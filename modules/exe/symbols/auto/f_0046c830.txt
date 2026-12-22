@@ -1,0 +1,3 @@
+0x0046c830 ?CopyStrings_0046c830@@YAPAVString_0046c830@@PBV1@0PAV1@@Z
+0x00460580 ?Reserve@String_0046c830@@QAEXH@Z
+0x00939694 __imp__memmove

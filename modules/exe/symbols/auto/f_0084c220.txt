@@ -1,0 +1,3 @@
+0x0084c220 ?DestroyPool_0084c220@@YGXPAPAUPool_0084c220@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x005a7b20 ?Tidy@List_0084c220@@QAEXXZ

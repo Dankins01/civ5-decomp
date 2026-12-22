@@ -1,0 +1,2 @@
+0x00573fd0 ?AddPositions_00573fd0@@YGXHPBUVertex_00573fd0@@IAAVPointList_00573fd0@@@Z
+0x00573160 ?Append@PointList_00573fd0@@QAEXABUVector3_00573fd0@@I@Z
