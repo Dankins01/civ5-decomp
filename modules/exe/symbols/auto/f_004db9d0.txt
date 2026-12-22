@@ -1,0 +1,2 @@
+0x004dab50 ??0Block_004db9d0@@QAE@PAVBuffer_004db9d0@@HH@Z
+0x004db9d0 ?Write@Buffer_004db9d0@@QAE_NHPBURange_004db9d0@@PBD@Z

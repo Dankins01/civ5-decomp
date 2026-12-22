@@ -1,0 +1,5 @@
+0x005cc5b0 ?GetPath@Path_007761a0@@QBEPB_WXZ
+0x004d6b90 ?GetUtf8Path@Path_007761a0@@QAEPBDXZ
+0x0086a750 ?LoadFile_007761a0@@YA_NPAUlua_State@@PB_W@Z
+0x007761a0 ?Lua_Load_007761a0@@YAHPAUlua_State@@@Z
+0x0099f740 ??_C@_0BC@FLILLDOO@Error?5loading?5?$CFs?4?$AA@

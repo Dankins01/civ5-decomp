@@ -1,0 +1,2 @@
+0x00834b60 ?Sort_00834cb0@@YAXPAUItem_00834cb0@@0HULess_00834cb0@@@Z
+0x00834cb0 ?SortItems@Object_00834cb0@@QAEXXZ

@@ -1,0 +1,4 @@
+0x00c270b0 ?g_iFirst_005ab100@@3HA
+0x00c270e0 ?g_iSecond_005ab100@@3HA
+0x005b0a30 ?Set@Frustum_005ab100@@QAEXPAH0ABUMatrix_005ab100@@@Z
+0x005ab100 ?UpdateFrustum@Camera_005ab100@@QAEXXZ
