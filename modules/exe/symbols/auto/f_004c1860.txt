@@ -1,0 +1,6 @@
+0x0086a120 ?LogError_004c1860@@YAXPBDZZ
+0x005e8640 ?Load@Waves_004c1860@@QAEXXZ
+0x0094e740 ?g_szNoArguments_004c1860@@3QBDB
+0x01891c50 ?g_kWaves_004c1860@@3VWaves_004c1860@@A
+0x004c1860 ?Lua_ReloadWaves_004c1860@@YAHPAUlua_State@@@Z
+0x0094e3d8 ??_C@_0N@MIIEPFBH@Waves_Reload?$AA@

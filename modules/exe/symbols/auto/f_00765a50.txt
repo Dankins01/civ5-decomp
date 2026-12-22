@@ -1,0 +1,3 @@
+0x004721f0 ?Remove@Tracker_00765a50@@QAEXPBD@Z
+0x004715e0 ?GetTracker_00765a50@@YAPAVTracker_00765a50@@XZ
+0x00765a50 ?Lua_Remove_00765a50@@YAHPAUlua_State@@@Z

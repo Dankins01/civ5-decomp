@@ -1,0 +1,5 @@
+0x0045dc20 ?TryFreeSmallObject_0048c830@@YA_NPAX@Z
+0x00a1b844 ??_7First_0048c830@@6B@
+0x00a1b5ac ??_7Second_0048c830@@6B@
+0x00a1b848 ??_7Third_0048c830@@6B@
+0x0048c830 ??_GObject_0048c830@@UAEPAXI@Z

@@ -1,0 +1,3 @@
+0x008334e0 ?EnqueueAll@Item_0051af10@@QAEXXZ
+0x00534a30 ?Fill@Source_0051af10@@QAEXPAVItem_0051af10@@@Z
+0x0051af10 ?Update@Scene_0051af10@@QAEXXZ

@@ -1,0 +1,3 @@
+0x00471a70 ?Report@Tracker_00765a90@@QAEXHPBDH@Z
+0x004715e0 ?GetTracker_00765a90@@YAPAVTracker_00765a90@@XZ
+0x00765a90 ?Lua_Report_00765a90@@YAHPAUlua_State@@@Z

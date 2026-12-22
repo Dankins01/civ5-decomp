@@ -1,0 +1,3 @@
+0x0087e420 ?IsPlaying@Sound_0086c680@@QBE_NXZ
+0x0087ef60 ?Update@Sound_0086c680@@QAEXM@Z
+0x0086c680 ?Update@Engine_0086c680@@QAEXM@Z
