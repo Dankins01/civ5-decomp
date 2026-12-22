@@ -1,0 +1,2 @@
+0x005ca0f0 ?Close@World_005ca0f0@@QAEXXZ
+0x005c9880 ?CloseInner@World_005ca0f0@@AAEXXZ

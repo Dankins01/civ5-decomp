@@ -1,0 +1,2 @@
+0x007b2970 ?Equals@Name_00492b40@@QAE_NPBV1@@Z
+0x00492b40 ?IsSameName@Game_00492b40@@QAEHXZ

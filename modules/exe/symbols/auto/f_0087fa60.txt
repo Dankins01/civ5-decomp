@@ -1,0 +1,3 @@
+0x0087fa60 ?Unregister@Resource_0087fa60@@QAEXXZ
+0x0086c420 ?Remove@Engine_0087fa60@@QAEXPAVResource_0087fa60@@@Z
+0x05efc9b0 ?g_pkEngine_0087fa60@@3PAVEngine_0087fa60@@A
