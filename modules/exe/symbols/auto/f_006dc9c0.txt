@@ -1,0 +1,2 @@
+0x006dc9c0 ?PushLuaRecord_006dc9c0@@YAXPAUlua_State@@PBULuaRecord_006dc9c0@@@Z
+0x00889558 _lua_pushnumber

@@ -1,0 +1,2 @@
+0x006683d0 ?AddItem@Host_006683d0@@QAEXHH@Z
+0x006c7f30 ?CreateHandle_006683d0@@YA?AUHandle_006683d0@@XZ

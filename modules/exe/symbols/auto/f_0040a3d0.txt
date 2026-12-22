@@ -1,0 +1,2 @@
+0x0040a3d0 ?FreeSlots_0040a3d0@@YGXPAVOwner_0040a3d0@@@Z
+0x05f02cf4 ?g_pReserved_05f02cf4@@3PAVItem_0040a3d0@@A

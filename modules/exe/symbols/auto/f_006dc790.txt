@@ -1,0 +1,3 @@
+0x006dc790 ?PushLuaRecord_006dc790@@YAXPAUlua_State@@PBULuaRecord_006dc790@@@Z
+0x00889558 _lua_pushnumber
+0x0088953a _lua_pushboolean

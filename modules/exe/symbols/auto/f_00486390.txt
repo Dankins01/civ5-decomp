@@ -1,0 +1,8 @@
+0x00486390 ??0Base_00486390@@QAE@XZ
+0x00a1b5bc ??_7InterfaceB_00486390@@6B@
+0x00a1b5c8 ??_7InterfaceC_00486390@@6B@
+0x00a1b5e0 ??_7InterfaceD_00486390@@6B@
+0x00a1b5f4 ??_7Base_00486390@@6BInterfaceA_00486390@@@
+0x00a1b614 ??_7Base_00486390@@6BInterfaceB_00486390@@@
+0x00a1b620 ??_7Base_00486390@@6BInterfaceC_00486390@@@
+0x00a1b638 ??_7Base_00486390@@6BInterfaceD_00486390@@@
