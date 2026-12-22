@@ -1,0 +1,2 @@
+0x00873280 ??$_Umove@PAVElem_00873280@@@?$vector@VElem_00873280@@V?$allocator@VElem_00873280@@@std@@@std@@IAEPAVElem_00873280@@PAV2@00@Z
+0x00873120 ??$_Uninit_move@PAVElem_00873280@@PAV1@V?$allocator@VElem_00873280@@@std@@U_Undefined_move_tag@3@@std@@YAPAVElem_00873280@@PAV1@00AAV?$allocator@VElem_00873280@@@0@U_Undefined_move_tag@0@U_Range_checked_iterator_tag@0@@Z

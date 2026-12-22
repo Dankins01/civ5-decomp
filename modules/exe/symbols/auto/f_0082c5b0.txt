@@ -1,0 +1,4 @@
+0x0082bd50 ?New@Pool_0082c5b0@@QAEHXZ
+0x03fcf180 ?g_kPool_0082c5b0@@3VPool_0082c5b0@@A
+0x0082c5b0 ?Create@Textures_0082c5b0@@QAEHHH@Z
+0x008227e0 ?Fill@Textures_0082c5b0@@AAEXHHH@Z

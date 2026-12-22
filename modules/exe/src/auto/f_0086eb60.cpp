@@ -1,0 +1,20 @@
+// c5d-cflags: -/EHsc
+#include <vector>
+
+// The element; only what the library code needs.
+// src: GUESS (confidence: low)
+class Elem_0086eb60 {
+public:
+    Elem_0086eb60(const Elem_0086eb60& kOther);
+    ~Elem_0086eb60();
+    Elem_0086eb60& operator=(const Elem_0086eb60& kOther);
+private:
+    int m_aiData[1];  // src: GUESS (confidence: low)
+};
+
+// Compiled in another file.
+template<> Elem_0086eb60* std::_Copy_opt<Elem_0086eb60*, Elem_0086eb60*, std::random_access_iterator_tag>(Elem_0086eb60*, Elem_0086eb60*, Elem_0086eb60*,
+    std::random_access_iterator_tag, std::_Nonscalar_ptr_iterator_tag, std::_Range_checked_iterator_tag);
+
+// src: LIB 0x0086eb60
+template Elem_0086eb60* stdext::unchecked_copy<Elem_0086eb60*, Elem_0086eb60*>(Elem_0086eb60*, Elem_0086eb60*, Elem_0086eb60*);

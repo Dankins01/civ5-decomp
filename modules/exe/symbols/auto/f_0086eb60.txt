@@ -1,0 +1,2 @@
+0x0086eb60 ??$unchecked_copy@PAVElem_0086eb60@@PAV1@@stdext@@YAPAVElem_0086eb60@@PAV1@00@Z
+0x0086e270 ??$_Copy_opt@PAVElem_0086eb60@@PAV1@Urandom_access_iterator_tag@std@@@std@@YAPAVElem_0086eb60@@PAV1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

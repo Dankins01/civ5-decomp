@@ -1,0 +1,3 @@
+0x00622ca0 ?RemoveList@KeyList_007aea40@@QAE_NABV1@_N@Z
+0x00623970 ?Collect_007aea40@@YAXAAVKeyList_007aea40@@HH@Z
+0x007aea40 ?GetFree@Host_007aea40@@QAEXAAVKeyList_007aea40@@@Z
