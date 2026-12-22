@@ -1,0 +1,6 @@
+0x007d8d80 ?Send@Sender_007d8d80@@QAEXPBVVector_007d8d80@@@Z
+0x00432250 ?IsReady@Lobby_007d8d80@@QAE_NXZ
+0x006c7ec0 ?CreateGame_007d8d80@@YA?AURawGameRef_007d8d80@@XZ
+0x0040e0f0 ?_Insert_n@Vector_007d8d80@@QAEXPAHIABH@Z
+0x007cd9a0 ??0Message_007d8d80@@QAE@PBX@Z
+0x007cc000 ??1Message_007d8d80@@UAE@XZ
