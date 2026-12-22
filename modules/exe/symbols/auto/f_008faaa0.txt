@@ -1,0 +1,3 @@
+0x008faaa0 ?FirstCall_008faaa0@@YAXXZ
+0x008fa9b0 ?SelectRoutines_008faaa0@@YAXXZ
+0x00b4248c ?g_pfnRoutine_008faaa0@@3P6AXXZA

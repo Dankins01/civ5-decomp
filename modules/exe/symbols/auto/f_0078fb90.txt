@@ -1,0 +1,2 @@
+0x0078fb90 ?Set@Switch_0078fb90@@QAEXXZ
+0x0078fac0 ?Apply@Switch_0078fb90@@AAEXXZ
