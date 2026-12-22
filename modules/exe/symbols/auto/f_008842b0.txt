@@ -1,0 +1,7 @@
+0x008842b0 ?Unload@Sound_008842b0@@QAE_NXZ
+0x0086bf80 ?GetFieldc0@Fieldc0Holder_009061b0@@QBEDXZ
+0x0086ee50 ?Remove@Manager_0090e9c0@@QAEXPAVSound_008842b0@@@Z
+0x0086c5d0 ?ReleaseBuffer@Manager_0090e9c0@@QAEXPAX@Z
+0x00881670 ?Cancel@Owner_00881730@@QAEXPAVSound_008842b0@@@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0090e9c0@@A
+0x05efca20 ?g_pBGLoader_05efca20@@3PAVOwner_00881730@@A

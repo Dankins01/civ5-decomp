@@ -1,0 +1,3 @@
+0x005cdc30 ?Add@Array_005cdc30@@QAEHABUItem_005cdc30@@@Z
+0x005cd890 ?Grow@Array_005cdc30@@QAEXH@Z
+0x005cd3e0 ??0Record_005cd3e0@@QAE@ABU0@@Z
