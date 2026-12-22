@@ -1,0 +1,4 @@
+0x008298d0 ?Free@Table_00829fa0@@QAEXH@Z
+0x05c538dc ?g_akSources_00829fa0@@3PAUSource_00829fa0@@A
+0x05c53480 ?g_kTable_00829fa0@@3VTable_00829fa0@@A
+0x00829fa0 ?FreeSource_00829fa0@@YGXH@Z

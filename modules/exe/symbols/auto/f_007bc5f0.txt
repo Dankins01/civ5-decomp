@@ -1,0 +1,4 @@
+0x007ba910 ??0Part_007bc5f0@@QAE@XZ
+0x007bad90 ??0Base_007bc5f0@@QAE@XZ
+0x009b7ce0 ??_7Object_007bc5f0@@6B@
+0x007bc5f0 ??0Object_007bc5f0@@QAE@XZ

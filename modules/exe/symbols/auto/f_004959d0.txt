@@ -1,0 +1,3 @@
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x004959d0 ?Poll@Request_004959d0@@QAE_NXZ
+0x00493cb0 ?Continue@Request_004959d0@@AAE_NXZ

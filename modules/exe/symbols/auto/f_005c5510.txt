@@ -1,0 +1,3 @@
+0x0082a120 ?Release@Entry_005c5510@@QAEXXZ
+0x005c5510 ?Clear@Object_005c5510@@QAEXXZ
+0x005c4c70 ?Flush@Object_005c5510@@AAEXXZ

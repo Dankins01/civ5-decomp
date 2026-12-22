@@ -1,0 +1,4 @@
+0x0045e5c0 ?GetInitData_004b9f80@@YAPAXXZ
+0x0045fda0 ?Assign@String_004b9f80@@AAEXHPBDH@Z
+0x0045e5f0 ?Insert@String_004b9f80@@AAEXHHPBDH@Z
+0x004b9f80 ??HString_004b9f80@@QBE?AV0@ABV0@@Z
