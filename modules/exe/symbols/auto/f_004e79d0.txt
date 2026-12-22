@@ -1,0 +1,2 @@
+0x007f7760 ?Convert_004e79d0@@YAXPBMPAUMatrix_004e79d0@@@Z
+0x004e79d0 ?ConvertAll_004e79d0@@YGXPBUBone_004e79d0@@PAUMatrix_004e79d0@@I@Z

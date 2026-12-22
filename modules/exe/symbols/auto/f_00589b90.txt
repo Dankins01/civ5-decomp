@@ -1,0 +1,6 @@
+0x00c1649a ?g_bEnabled_00589b90@@3_NA
+0x00c164ac ?g_fOffset_00589b90@@3MA
+0x00c164b0 ?g_fAspect_00589b90@@3MA
+0x00583610 ?Enable@Renderer_00589b90@@QAEX_N@Z
+0x00589b90 ?Reset@View_00589b90@@QAEXXZ
+0x005894b0 ?SetShape@View_00589b90@@AAEXMM@Z
