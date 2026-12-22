@@ -1,0 +1,5 @@
+0x005e9d60 ?Reset@First_004fbd10@@QAEXXZ
+0x004fad80 ?Reset@Second_004fbd10@@QAEXXZ
+0x004ea250 ?Reset@Third_004fbd10@@QAEXXZ
+0x004f62d0 ?Reset@Fourth_004fbd10@@QAEXXZ
+0x004fbd10 ?Reset@World_004fbd10@@QAEXXZ

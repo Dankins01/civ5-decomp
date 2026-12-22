@@ -1,0 +1,2 @@
+0x004bb310 ?Toggle@View_004bb310@@QAEXXZ
+0x0057d810 ?Update@View_004bb310@@AAEX_N000H@Z

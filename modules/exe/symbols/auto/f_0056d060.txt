@@ -1,0 +1,3 @@
+0x0056c820 ?Update@Child_0056d060@@QAEXHHH@Z
+0x0056d060 ?Update@Scene_0056d060@@QAEXHHH@Z
+0x0084ecf0 ?UpdateInner@Scene_0056d060@@AAEXHHH@Z

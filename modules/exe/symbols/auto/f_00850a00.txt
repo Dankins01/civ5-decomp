@@ -1,0 +1,2 @@
+0x00850a00 ?Update@Scene_00850a00@@QAEXM@Z
+0x008509c0 ?UpdatePart@Scene_00850a00@@AAEXHM@Z
