@@ -1,0 +1,7 @@
+0x00667cf0 ?SyncTracker@View_00667cf0@@QAEXXZ
+0x006c7f30 ?CreateGameHandle_00667cf0@@YA?AUGameHandle_00667cf0@@XZ
+0x006c7fd0 ?CreatePlayerHandle_00667cf0@@YA?AUPlayerHandle_00667cf0@@H@Z
+0x007c8990 ??0Message_00667cf0@@QAE@PAUPlayerSource_00667cf0@@HH@Z
+0x007c8a20 ?Destroy@Message_00667cf0@@QAEXXZ
+0x007d3080 ?Send@Host_00667cf0@@QAEXPBVMessage_00667cf0@@@Z
+0x02c712e4 ?g_pHost_00667cf0@@3PAVHost_00667cf0@@A

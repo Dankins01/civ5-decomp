@@ -1,0 +1,4 @@
+0x007888b0 ?erase@?$_Tree@V?$_Tmap_traits@HUV7888b0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUV7888b0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x007872f0 ?_Erase@?$_Tree@V?$_Tmap_traits@HUV7888b0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUV7888b0@@@std@@@3@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HUV7888b0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUV7888b0@@@std@@@3@$0A@@std@@@2@@Z
+0x00787740 ?erase@?$_Tree@V?$_Tmap_traits@HUV7888b0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUV7888b0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x007860b0 ?_Inc@const_iterator@?$_Tree@V?$_Tmap_traits@HUV7888b0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUV7888b0@@@std@@@3@$0A@@std@@@std@@QAEXXZ

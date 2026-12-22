@@ -1,0 +1,7 @@
+0x00880400 ?Update@Sound_00880400@@QAEXM@Z
+0x00875ea0 ?UpdateFade@Sound_00880400@@QAEXXZ
+0x0087ff70 ?UpdateVolume@Sound_00880400@@QAEXM@Z
+0x05efc9b0 ?g_pSounds_00880400@@3PAVSoundManager_00880400@@A
+0x0086bf70 ?GetTime@SoundManager_00880400@@QBEMXZ
+0x0086c580 ?IsPaused@SoundManager_00880400@@QBE_NXZ
+0x00a1bc68 __real@00000000

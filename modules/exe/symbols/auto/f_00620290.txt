@@ -1,0 +1,9 @@
+0x00620290 ?OnRemove@Object_00620290@@QAEXPBUMessage_00620290@@@Z
+0x00617980 ?Find@EntryTable_00620290@@QAEPAUEntry_00620290@@H@Z
+0x02896388 ?g_akTables_00620290@@3PAVEntryTable_00620290@@A
+0x02895780 ?g_iTable_00620290@@3HA
+0x006461d0 ?Remove@Registry_00620290@@QAEXPBUMessage_00620290@@@Z
+0x02bf5728 ?g_kRegistry_00620290@@3VRegistry_00620290@@A
+0x0061dd60 ?Add@CallQueue_00620290@@QAEXPBUMessage_00620290@@ABUDelegate_00620290@@H@Z
+0x00939418 __imp__InterlockedIncrement@4
+0x009393dc __imp__InterlockedDecrement@4

@@ -1,0 +1,15 @@
+0x00577a30 ?Draw@Drawer_00577a30@@QAEXH@Z
+0x008514a0 ?FindPart@Drawer_00577a30@@QAEXPBUPart_00577a30@@PAI1@Z
+0x00575130 ?SetPart@Drawer_00577a30@@QAEXPAUPart_00577a30@@@Z
+0x008510e0 ?Send@Drawer_00577a30@@QAE_NPAUPart_00577a30@@@Z
+0x00577370 ?DrawPart@Drawer_00577a30@@QAEIPAUPart_00577a30@@H@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x004e5ef0 ?_Insert_n@?$vector@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@std@@IAEXV?$_Vector_const_iterator@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@2@IABQAUStep_00577a30@@@Z
+0x0086e220 ?erase@?$vector@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@std@@QAE?AV?$_Vector_iterator@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@2@V?$_Vector_const_iterator@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@2@0@Z
+0x004da4f0 ?_Xlen@?$vector@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@std@@KAXXZ
+0x00851b20 ?_Ufill@?$vector@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@std@@IAEPAPAUStep_00577a30@@PAPAU3@IABQAU3@@Z
+0x00783030 ??$_Umove@PAPAUStep_00577a30@@@?$vector@PAUStep_00577a30@@V?$FSTL_Tagged_Allocator@PAUStep_00577a30@@$0A@$0BN@$0BA@@@@std@@IAEPAPAUStep_00577a30@@PAPAU2@00@Z
+0x005cd0c0 ??$fill@PAPAUStep_00577a30@@PAU1@@std@@YAXPAPAUStep_00577a30@@0ABQAU1@@Z
+0x00782da0 ??$_Unchecked_move_backward@PAPAUStep_00577a30@@PAPAU1@@stdext@@YAPAPAUStep_00577a30@@PAPAU1@00@Z

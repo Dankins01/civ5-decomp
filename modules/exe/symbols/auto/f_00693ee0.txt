@@ -1,0 +1,5 @@
+0x00693ee0 ?SetDisabled@Control_00693ee0@@QAEX_N@Z
+0x0069aaa0 ?UpdateDisabled@Control_00693ee0@@QAEX_N@Z
+0x00b49338 ?g_pEngine_00693ee0@@3PAUEngine_00693ee0@@A
+0x02c5941c ?g_pUI_00693ee0@@3PAUUIManager_00693ee0@@A
+0x0093993c __imp__PostMessageA@16

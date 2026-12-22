@@ -1,0 +1,4 @@
+0x00467d60 ?CloseFile@LogFile_00467d60@@QAEXXZ
+0x00468360 ?GetLogFileMgr_00467d60@@YAPAVLogFileMgr_00467d60@@XZ
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4

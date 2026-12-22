@@ -1,0 +1,3 @@
+0x0045ea70 ?Tokenize@String_0045ea70@@QBEXPAV1@PAHPBD@Z
+0x0045e910 ?Mid@String_0045ea70@@QBEXPAV1@HH@Z
+0x00939774 __imp__strpbrk

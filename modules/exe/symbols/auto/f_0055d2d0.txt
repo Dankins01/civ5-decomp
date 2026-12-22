@@ -1,0 +1,5 @@
+0x0055d2d0 ?UpdateSize@Object_0055d2d0@@QAEXH@Z
+0x0084a9f0 ?GetPoint@PointSet_0055d2d0@@QBEXAAUVec3_0055d2d0@@H@Z
+0x0055c820 ?SetSize@Object_0055d2d0@@QAEXM@Z
+0x00a1bd54 __real@41200000
+0x00a1bd80 __real@3e4ccccd

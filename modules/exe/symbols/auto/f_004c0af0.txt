@@ -1,0 +1,4 @@
+0x004c0af0 ?UpdateCamera@Object_004c0af0@@QAEXXZ
+0x00664480 ?GetView@Camera_006353a0@@QBE?AUMatrix_006353a0@@XZ
+0x006644b0 ?GetProjection@Camera_006353a0@@QBE?AUMatrix_006353a0@@XZ
+0x0060e910 ?Continue@Object_004c0af0@@QAEXXZ

@@ -1,0 +1,6 @@
+0x00492c40 ?StartAutomation_00492c40@@YGHH@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0093e1a0 ?g_szFile_0093e1a0@@3QBDB
+0x00794f60 ??0Automation_00794f60@@QAE@XZ
+0x00793ce0 ?Run@Automation_00794f60@@QAEXXZ
+0x02c635b0 ?g_pAutomation_02c635b0@@3PAVAutomation_00794f60@@A

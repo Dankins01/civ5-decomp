@@ -1,0 +1,7 @@
+0x00795e10 ?Write@SaveHeader_00795e10@@QAE_NAAVFDataStream@@@Z
+0x00b27444 ?g_szSaveMagic_00795e10@@3PBDB
+0x00478bb0 ??6FDataStream@@QAEXABD@Z
+0x00478f20 ??6FDataStream@@QAEXABI@Z
+0x00478bd0 ??6FDataStream@@QAEXABVFStringA@@@Z
+0x00797430 ??6@YAAAVFDataStream@@AAV0@ABUSaveDlcEntry_0078bd50@@@Z
+0x007975e0 ??6@YAAAVFDataStream@@AAV0@ABUSaveModEntry_0078bd50@@@Z

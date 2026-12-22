@@ -1,0 +1,7 @@
+0x004fc630 ?SetUpUnitMaterial_004fc630@@YGXPAVMesh_004fc630@@PAUMaterial_004fc630@@@Z
+0x00851660 ?SetUpMaterial_00851660@@YGXPAVMesh_004fc630@@PAUMaterial_004fc630@@@Z
+0x008477c0 ?LoadTexture_008477c0@@YAGPBDHH@Z
+0x00c26864 ?g_usTexture_00c26864@@3GA
+0x00954264 ??_C@_0DB@BCGGBDA@Assets?1Units?1Shared?1Textures?1Uni@
+0x0095422c ??_C@_0DH@DINOAHGP@Assets?1Units?1Shared?1Textures?1Uni@
+0x009541f4 ??_C@_0DI@NAJANJJE@Assets?1Units?1Shared?1Textures?1Uni@

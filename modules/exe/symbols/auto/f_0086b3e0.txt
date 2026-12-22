@@ -1,0 +1,4 @@
+0x0086b3e0 ?GetField@LuaRef_0086b3e0@@QBE?AV1@PBD@Z
+0x0086b090 ?PushTable@LuaRef_0086b3e0@@QBE_NXZ
+0x0086b2e0 ?Set@LuaRef_0086b3e0@@QAEXPAUlua_State@@H@Z
+0x00869d00 ?PushField_00869d00@@YAXPAUlua_State@@HPBD@Z

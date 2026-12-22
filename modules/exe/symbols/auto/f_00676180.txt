@@ -1,0 +1,5 @@
+0x00676180 ?LuaReloadTextures_00676180@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x00970294 ?g_szWrongCount_00970294@@3QBDB
+0x008474c0 ?ReloadTextures_008474c0@@YAXXZ
+0x0096fbb4 ??_C@_0P@MDBPHOLJ@ReloadTextures?$AA@

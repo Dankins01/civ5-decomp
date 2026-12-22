@@ -1,0 +1,7 @@
+0x004d3970 ?LeaveStagingRoom_004d3970@@YAXXZ
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager_004d3970@@A
+0x0067e150 ?FindScreen@UIManager_004d3970@@QAEPAVScreen_004d3970@@PBD@Z
+0x00681fc0 ?DequeuePopup@UIManager_004d3970@@QAEXPAVScreen_004d3970@@@Z
+0x00683860 ?QueuePopup@UIManager_004d3970@@QAEXPAVScreen_004d3970@@I@Z
+0x0094f22c ??_C@_0BO@BIBFEDKA@?1FrontEnd?1MainMenu?1JoinScreen?$AA@
+0x0094f1fc ??_C@_0DA@EMPGOILH@?1FrontEnd?1MainMenu?1JoinScreen?1St@
