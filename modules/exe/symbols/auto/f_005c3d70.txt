@@ -1,0 +1,3 @@
+0x005c3d70 ?DrawAll@Renderer_005c3d70@@QAEXXZ
+0x00562850 ?Draw@Renderer_005c3d70@@AAEXPAUItem_005c3d70@@HHABH@Z
+0x00561dd0 ?Clear@Renderer_005c3d70@@AAEXXZ
