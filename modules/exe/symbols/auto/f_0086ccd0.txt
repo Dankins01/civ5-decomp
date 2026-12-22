@@ -1,0 +1,3 @@
+0x00a13f97 ?g_szDefault_0086ccd0@@3QBDB
+0x0045fda0 ?Assign@Text_0086ccd0@@QAEXHPBDH@Z
+0x0086ccd0 ?Reset@State_0086ccd0@@QAEXXZ

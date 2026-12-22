@@ -1,0 +1,6 @@
+0x00873fa0 ?Fade@Host_00665dd0@@QAEXMM@Z
+0x05efc9ec ?g_pkHost_00665dd0@@3PAVHost_00665dd0@@A
+0x05efc9b0 ?g_pkEngine_00665dd0@@3PAUEngine_00665dd0@@A
+0x00790fb0 ?IsPlaying@Options_00665dd0@@QAE_NH@Z
+0x02c63570 ?g_kOptions_00665dd0@@3VOptions_00665dd0@@A
+0x00665dd0 ?Restore@Movie_00665dd0@@QAEXXZ
