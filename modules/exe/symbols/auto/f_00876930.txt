@@ -1,0 +1,2 @@
+0x00876930 ??$_Adjust_heap@V?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@std@@HUElement_008765d0@@@std@@YAXV?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@0@HHUElement_008765d0@@@Z
+0x008765d0 ??$_Push_heap@V?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@std@@HUElement_008765d0@@@std@@YAXV?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@0@HHUElement_008765d0@@@Z

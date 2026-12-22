@@ -1,0 +1,2 @@
+0x0086c9e0 ?Clear@Blocks_0086c9e0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

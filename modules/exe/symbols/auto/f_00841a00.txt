@@ -1,0 +1,4 @@
+0x00841a00 ?GetEntry@Client_00841a00@@QAEPAUElem_0086cb30@@H@Z
+0x0086cb30 ?GetEntry@Owner_0086cb30@@QAEPAUElem_0086cb30@@H@Z
+0x05de5df4 ?g_unk_05f54f34@@3HA
+0x05efc9b0 ?g_pEngine_00885610@@3PAUEngine_00885610@@A

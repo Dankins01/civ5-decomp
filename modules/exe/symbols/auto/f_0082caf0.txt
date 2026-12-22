@@ -1,0 +1,4 @@
+0x0082caf0 ?AddProgram@HandleUser_0082a0e0@@QAEIPBH00FIIIH@Z
+0x0082beb0 ?Acquire@RefTable_00706290@@QAEIXZ
+0x04aca800 ?g_refTable_04aca800@@3VRefTable_00706290@@A
+0x04adb058 ?g_programRecords_04adb058@@3PAUProgramRecord_0082caf0@@A

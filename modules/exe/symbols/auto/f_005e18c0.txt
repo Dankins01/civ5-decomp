@@ -1,0 +1,6 @@
+0x005e18c0 ?PostMiniMapRect_005e18c0@@YAXXZ
+0x005e1780 ?AllocTrace_005e1780@@YAPAXXZ
+0x00a2e124 ?g_iMiniMapWidth_00a2e124@@3HA
+0x00a2e128 ?g_iMiniMapHeight_00a2e128@@3HA
+0x018915b0 ?g_iValue_018915b0@@3HA
+0x018916bc ?g_iValue_018916bc@@3HA

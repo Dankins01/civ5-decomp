@@ -1,0 +1,3 @@
+0x004bae00 ?ShowChild@Panel_004bae00@@QAEXXZ
+0x0059c960 ?Forward_0059c960@Owner_0059c960@@QAEXH@Z
+0x00c2e918 ?g_kOwner_00c2e918@@3VOwner_0059c960@@A

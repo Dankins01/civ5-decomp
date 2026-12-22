@@ -1,0 +1,1 @@
+0x004d4b70 ?OnPaintFrame@Window_004d49d0@@QAEXPAUHWND__@@@Z

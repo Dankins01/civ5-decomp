@@ -1,0 +1,5 @@
+0x00489a50 ?Check@FFileLoader@@QAEHXZ
+0x00422eb0 ?AssertMsg_008863b0@@YA_NHPBDZZ
+0x009f6dc8 ??_C@_0GA@BKHBCKGP@Warning?5?$CIperformance?$CJ?3?5thread?5in@
+0x009f6e28 ??_C@_0DG@JGDMKGOK@Error?3?5internal?5mutex?5error?5in?5F@
+0x009f6e60 ??_C@_0CL@BNINCCOL@Error?3?5while?5FFileLoader?5loading@

@@ -1,0 +1,2 @@
+0x005a7da0 ?CountKnownBones@SkinnedModel_005a7590@@QBEHPBUgranny_model@@@Z
+0x005a7590 ?FindBone@SkinnedModel_005a7590@@QBEIPBUgranny_bone@@@Z

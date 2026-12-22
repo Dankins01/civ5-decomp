@@ -1,0 +1,6 @@
+0x0079f660 ?AddCommand_0079f660@CommandTable_0079da40@@QAE_NPBDPAX@Z
+0x0079da40 ?GrowSize@?$FFastVector@UElem_0079da40@@$0A@$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0079da40@@$0A@@@@@QAEXI@Z
+0x0079efe0 ?InvokeCommand_0079efe0@@YGXPAXPAUCommandArgs_0079da40@@@Z
+0x00970db0 ??_C@_06GOHBBEO@Unkown?$AA@
+0x009a7ce4 ??_C@_03JBIPMCLC@int?$AA@
+0x009a80c8 ??_C@_06ICGJLFIM@string?$AA@

@@ -1,0 +1,2 @@
+0x00431f90 ?GetSlot@Lobby_00432250@@QAEPAHH@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAHV?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAH@std@@V?$allocator@U?$pair@$$CBHPAH@std@@@2@@std@@ABH@Z

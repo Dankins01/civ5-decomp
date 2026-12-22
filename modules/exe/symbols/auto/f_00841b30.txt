@@ -1,0 +1,3 @@
+0x00841b30 ?FindEngineMap_00841b30@@YAHI@Z
+0x0086ea10 ?FindMap@Owner_0086ea10@@QBEHI@Z
+0x05efc9b0 ?g_pEngine_00885610@@3PAUEngine_00885610@@A

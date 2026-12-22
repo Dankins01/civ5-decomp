@@ -1,0 +1,2 @@
+0x006f7fa0 ?Post48_006f7fa0@TraceRing_00668db0@@QAEPAUTraceRecord_006f7fa0@@ABU2@@Z
+0x00939414 __imp__InterlockedExchangeAdd@8

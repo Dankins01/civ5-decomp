@@ -1,0 +1,2 @@
+0x00846690 ?QueryStateMachine_00846690@@YAPAXPAVQueryable_00846690@@@Z
+0x008464d0 ?GetType_FIFSMStateMachine@@YAAAUTypeHandle_008464d0@@XZ

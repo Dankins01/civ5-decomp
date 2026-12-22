@@ -1,0 +1,13 @@
+0x00848ea0 ?GetVertexComponentName_00848ea0@@YAPBDH@Z
+0x009c9ff4 ??_C@_08GCJNLIKG@Position?$AA@
+0x009ca000 ??_C@_0M@GJHINLCO@BoneWeights?$AA@
+0x009ca00c ??_C@_0M@MLAFEPDE@BoneIndices?$AA@
+0x009ca018 ??_C@_06EFAGIKOH@Normal?$AA@
+0x009ca020 ??_C@_07HKHOACGF@Tangent?$AA@
+0x009ca028 ??_C@_08MOBOOILK@Binormal?$AA@
+0x009ca034 ??_C@_0BE@MAKBLMOM@TextureCoordinates0?$AA@
+0x009ca048 ??_C@_0BE@NJLKINKN@TextureCoordinates1?$AA@
+0x009ca05c ??_C@_0BE@PCJHNOGO@TextureCoordinates2?$AA@
+0x009ca070 ??_C@_0BE@OLIMOPCP@TextureCoordinates3?$AA@
+0x009ca084 ??_C@_0O@PKIJIBFL@DiffuseColor0?$AA@
+0x009ca094 ??_C@_0O@ODJCLABK@DiffuseColor1?$AA@

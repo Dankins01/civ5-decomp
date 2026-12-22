@@ -1,0 +1,5 @@
+0x007b6ad0 ?Write@SqlWriter_007b6ad0@@QAE_NPAURecord_007b6ad0@@HHH@Z
+0x00939114 __imp_?BeginTransaction@Connection@Database@@QAEXXZ
+0x00939104 __imp_?ExecuteMultiple@Connection@Database@@QBE_NPBDH@Z
+0x0093910c __imp_?EndTransaction@Connection@Database@@QAEXXZ
+0x0040fee0 ?FreeSlot@Slots_0040fee0@@QAEXH@Z

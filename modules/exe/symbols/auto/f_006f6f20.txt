@@ -1,0 +1,2 @@
+0x006f6f20 ?Posta5_006f6f20@TraceRing_00668db0@@QAEPAUTraceRecord_006f6f20@@ABU2@@Z
+0x00939414 __imp__InterlockedExchangeAdd@8

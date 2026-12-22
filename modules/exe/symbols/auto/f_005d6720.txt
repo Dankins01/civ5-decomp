@@ -1,0 +1,8 @@
+0x005d6720 ?InStrategicView_005d6720@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x0088953a _lua_pushboolean
+0x0086a120 ?LogError@@YAXPBDZZ
+0x009648ec ?g_szTakesNoArgs_009648ec@@3QBDB
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x004bfe40 ?GetMember@MemberGetter_006da960@@QBEHXZ
+0x00963f5c ??_C@_0BA@ELCJOHKO@InStrategicView?$AA@

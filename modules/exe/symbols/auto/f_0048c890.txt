@@ -1,0 +1,2 @@
+0x0048c890 ?Query@Object_0048c890@@UAEPAXABU?$StaticRef_00b897ec@VRegistered_0048c6e0@@@@@Z
+0x0048c6e0 ?GetInstance_0048c6e0@@YAPAU?$StaticRef_00b897ec@VRegistered_0048c6e0@@@@XZ

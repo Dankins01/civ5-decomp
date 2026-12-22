@@ -1,0 +1,2 @@
+0x00627aa0 ?CountFlagged_00627aa0@@YAHXZ
+0x02bf5378 ?g_aEntries_02bf5378@@3V?$vector@PAUEntry_00627aa0@@V?$allocator@PAUEntry_00627aa0@@@std@@@std@@A

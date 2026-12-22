@@ -1,0 +1,3 @@
+0x0040fee0 ?FreeSlot@Slots_0040fee0@@QAEXH@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free

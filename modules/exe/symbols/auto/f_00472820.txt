@@ -1,0 +1,4 @@
+0x00472820 ??0TlsScope_00472820@@QAE@PAX@Z
+0x004715e0 ?GetMemTracker@@YAPAVFMemTracker@@XZ
+0x0093925c __imp__TlsGetValue@4
+0x00939260 __imp__TlsSetValue@8

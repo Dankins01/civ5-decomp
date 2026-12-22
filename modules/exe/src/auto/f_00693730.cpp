@@ -1,0 +1,87 @@
+// c5d-cflags: -/GL -/arch:SSE2 +/arch:SSE
+// A UI control lists its parts (slot 0x08): its embedded part (+0x5c), the item it keeps at
+// +0x178 when it has one, then each of its children, added in turn to the pointer list.
+
+// The pointer list (as in f_0067a510.cpp).
+// src: GUESS (confidence: low)
+struct ObjectPool_006a4750
+{
+    // src: GUESS (confidence: low) [0x006a4750]
+    void Grow(unsigned int uiCapacity);
+
+    // src: GUESS (confidence: low)
+    void Push(void* const& p)
+    {
+        if (m_uiSize == m_uiCapacity)
+            Grow(m_uiCapacity);
+        void** ppSlot = m_ppFree + m_uiSize;
+        if (ppSlot)
+            *ppSlot = p;
+        ++m_uiSize;
+    }
+
+    // src: GUESS (confidence: low)
+    void** m_ppFree;
+    // src: GUESS (confidence: low)
+    unsigned int m_uiSize;
+    // src: GUESS (confidence: low)
+    unsigned int m_uiCapacity;
+};
+
+class Control_0069b1b0;
+
+// src: GUESS (confidence: low)
+struct ControlList_0069b1b0
+{
+    void* m_pVtbl;
+    // src: GUESS (confidence: low)
+    Control_0069b1b0** m_ppData; // +0x04
+    // src: GUESS (confidence: low)
+    unsigned int m_uiCount; // +0x08
+};
+
+// src: GUESS (confidence: low)
+struct Part_0069b1b0
+{
+    void* m_pVtbl;
+};
+
+// src: GUESS (confidence: low)
+class Control_0069b1b0
+{
+public:
+    virtual void v00();
+
+    char m_pad04[0x5c - 0x04];
+    // src: GUESS (confidence: low)
+    Part_0069b1b0 m_kPart5c; // +0x5c
+    char m_pad60[0x78 - 0x60];
+    // src: GUESS (confidence: low)
+    ControlList_0069b1b0* m_pChildren; // +0x78
+    char m_pad7c[0x84 - 0x7c];
+};
+
+// src: GUESS (confidence: low)
+class PoolObject_00b22550 : public Control_0069b1b0
+{
+public:
+    // src: GUESS (confidence: low) [0x00693730]
+    void CollectParts(ObjectPool_006a4750& kOut);
+
+    char m_pad84[0x178 - 0x84];
+    // src: GUESS (confidence: low)
+    void* m_pItem178; // +0x178
+};
+
+void PoolObject_00b22550::CollectParts(ObjectPool_006a4750& kOut)
+{
+    kOut.Push(&m_kPart5c);
+    void* pItem = m_pItem178;
+    if (pItem != 0)
+        kOut.Push(pItem);
+    if (m_pChildren != 0)
+    {
+        for (unsigned int i = 0; i < m_pChildren->m_uiCount; ++i)
+            kOut.Push(m_pChildren->m_ppData[i]);
+    }
+}

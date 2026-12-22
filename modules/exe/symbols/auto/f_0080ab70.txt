@@ -1,0 +1,5 @@
+0x0080ab70 ?DestroyList_0080ab70@@YAXPAPAUListOwner_0080ad70@@@Z
+0x0080a9a0 ?PushCursor_0080ae40@@YAHPAUEntryList_0080ae40@@@Z
+0x0080a9e0 ?PopCursor_0080ae40@@YAHPAUEntryList_0080ae40@@@Z
+0x0080ad00 ?RemoveNode_0080ad00@@YAXPAUListOwner_0080ad70@@PAUListNode_0080ad70@@@Z
+0x00809e50 ?PoolFree_00809e50@@YAHPAD@Z

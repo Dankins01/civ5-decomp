@@ -1,0 +1,3 @@
+0x004af240 ?Set@?$CCallResult@VTarget_004af240@@UResult_004af240@@@@QAEX_KPAVTarget_004af240@@P82@AEXPAUResult_004af240@@_N@Z@Z
+0x00939e44 __imp__SteamAPI_UnregisterCallResult
+0x00939e40 __imp__SteamAPI_RegisterCallResult

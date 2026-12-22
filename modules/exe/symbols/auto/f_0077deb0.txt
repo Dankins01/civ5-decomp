@@ -1,0 +1,2 @@
+0x0077deb0 ?Refresh@NamedList_0077deb0@@QAEXXZ
+0x0086ae00 ?Reset@Class_00905030@@QAEXXZ

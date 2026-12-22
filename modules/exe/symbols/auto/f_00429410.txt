@@ -1,0 +1,3 @@
+0x00429410 ??YFStringA@@QAEABV0@PBD@Z
+0x00460580 ?SetLength@FStringA@@IAEXI@Z
+0x00939694 __imp__memmove

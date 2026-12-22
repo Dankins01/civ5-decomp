@@ -1,0 +1,3 @@
+0x00694d80 ?ClearMouseOver@Base_006950c0@@QAEXXZ
+0x00694880 ?SetState@Base_006950c0@@QAEXH@Z
+0x0069ab10 ?ClearMouseOver@Control_0069b1b0@@QAEXXZ

@@ -1,0 +1,3 @@
+0x008816b0 ?Reset@Owner_00881730@@QAEXXZ
+0x00842640 ?clear@?$_Hash@V?$_Hmap_traits@HUValue_0087f5f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0087f5f0@@@std@@$0A@$0M@$0A@@@$0A@@stdext@@@stdext@@QAEXXZ
+0x00939800 __imp__memmove_s

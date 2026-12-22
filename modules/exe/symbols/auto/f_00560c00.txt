@@ -1,0 +1,2 @@
+0x00560c00 ?GetRecord@Owner_00560c90@@QBEPAURecord_00560c00@@I@Z
+0x00669f00 ?find@?$_Tree@V?$_Tmap_traits@IUTreeVal_00426bb0@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUTreeVal_00426bb0@@@std@@@3@$0A@@std@@@std@@QBE?AVconst_iterator@12@ABI@Z

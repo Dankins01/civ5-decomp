@@ -1,0 +1,3 @@
+0x0043a480 ?FindSecond@Table_0043a3f0@@QAEPAUItem_0043a480@@H@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a480@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a480@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a480@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a480@@@std@@@2@@std@@ABH@Z
+0x00939648 __imp__ldiv

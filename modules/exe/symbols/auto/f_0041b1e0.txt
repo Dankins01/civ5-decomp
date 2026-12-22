@@ -1,0 +1,8 @@
+0x0041b1e0 _File_Read
+0x0041b260 _File_Seek
+0x0041b2f0 _FileInStream_Read
+0x0041b320 _FileInStream_Seek
+0x0088a060 __allshr
+0x00939250 __imp__ReadFile@20
+0x00939254 __imp__SetFilePointer@16
+0x009393e0 __imp__GetLastError@0

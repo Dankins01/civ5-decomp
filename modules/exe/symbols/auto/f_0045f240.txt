@@ -1,0 +1,3 @@
+0x0045f240 ?TrimRight@FStringA@@QAEXXZ
+0x00460580 ?SetLength@FStringA@@IAEXI@Z
+0x00939770 __imp__isspace

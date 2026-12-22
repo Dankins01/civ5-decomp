@@ -1,0 +1,4 @@
+0x007c8700 ?WriteTo@EventMessage_007c8700@@QBEXAAVFDataStream@@@Z
+0x00423440 ?WriteTo@Record_007dac90@@QBEXAAVFDataStream@@@Z
+0x004a4d90 ??6@YAAAVFDataStream@@AAV0@ABW4SaveHeaderEnum_0078bd50@@@Z
+0x006c7f30 ?CreateHandle_007c86a0@@YA?AUHandle_007c86a0@@XZ

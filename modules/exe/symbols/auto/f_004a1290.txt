@@ -1,0 +1,2 @@
+0x004a1290 ?GetStat@Stats_004a1290@@QAE_NHPAH@Z
+0x00939e3c __imp__SteamUserStats

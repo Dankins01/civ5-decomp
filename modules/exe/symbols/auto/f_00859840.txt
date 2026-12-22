@@ -1,0 +1,2 @@
+0x00859840 ?FindByName@EntryList_00859840@@QAEPAUEntry_00859840@@PBD@Z
+0x0093982c __imp___stricmp

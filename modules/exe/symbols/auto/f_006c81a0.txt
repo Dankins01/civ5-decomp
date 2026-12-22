@@ -1,0 +1,2 @@
+0x006c81a0 ?PlotXYWithRangeCheck_006c81a0@@YA?AUPlotHandle_006c8120@@HHHHH@Z
+0x006c8120 ?PlotXY_006c8120@@YA?AUPlotHandle_006c8120@@HHHH@Z

@@ -1,0 +1,7 @@
+0x005d6da0 ?StrategicViewShowFogOfWar_005d6da0@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x00889546 _lua_toboolean
+0x0086a120 ?LogError@@YAXPBDZZ
+0x009649f8 ?g_szRequires1Arg_009649f8@@3QBDB
+0x018915a8 ?g_kStrategicViewFlags_018915a8@@3UStrategicViewFlags_018915a8@@A
+0x00964500 ??_C@_0BK@BDGBDJPF@StrategicViewShowFogOfWar?$AA@

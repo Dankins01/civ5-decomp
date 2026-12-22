@@ -1,0 +1,2 @@
+0x00885f80 ?StartCapture@Capture_00885f80@@QAE_NPBD@Z
+0x00888980 ?OpenCaptureFilter_00888980@@YAIPAXPBD@Z

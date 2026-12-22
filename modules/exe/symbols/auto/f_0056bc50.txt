@@ -1,0 +1,12 @@
+0x0056bc50 ?ReserveAllPools_0056bc50@@YAXXZ
+0x0056b740 ?ReservePools@Owner_0056b740@@QAEXXZ
+0x00c27300 ?g_kPools_00c27300@@3VOwner_0056bc50@@A
+0x00569e90 ?SetSize@?$FFastVector@UElem_00569e90@@$00$0CO@$00UFDefaultFastVectorAllocator@?$BaseVector@UElem_00569e90@@$00@@@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x00889ce8 _memcpy
+0x00569fd0 ?SetSize@?$FFastVector@UElem_00569fd0@@$00$0CO@$00UFDefaultFastVectorAllocator@?$BaseVector@UElem_00569fd0@@$00@@@@QAEXI@Z
+0x0056a100 ?SetSize@?$FFastVector@UElem_0056a100@@$00$0CO@$00UFDefaultFastVectorAllocator@?$BaseVector@UElem_0056a100@@$00@@@@QAEXI@Z
+0x0056a240 ?SetSize@?$FFastVector@UElem_0056a240@@$00$0CO@$00UFDefaultFastVectorAllocator@?$BaseVector@UElem_0056a240@@$00@@@@QAEXI@Z
+0x0056a380 ?SetSize@?$FFastVector@UElem_0056a380@@$00$0CO@$00UFDefaultFastVectorAllocator@?$BaseVector@UElem_0056a380@@$00@@@@QAEXI@Z

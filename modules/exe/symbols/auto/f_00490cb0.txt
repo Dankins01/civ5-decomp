@@ -1,0 +1,7 @@
+0x00490cb0 ?GetInstance@FDebugHelper@@SAAAV1@XZ
+0x0602753c ?pInstance@FDebugHelper@@0PAV1@A
+0x00490d30 ??0FDebugHelper@@AAE@XZ
+0x0045dac0 _GetSmallObjectAllocator
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x0093967c __imp__malloc

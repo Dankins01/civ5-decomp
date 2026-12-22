@@ -1,0 +1,4 @@
+0x0068e820 ?CallValueCallback@PoolObject_00b22214@@QAEXXZ
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0068dfa0 ?Call@LuaRef_009053f0@@QBE?AVLuaRef_00905220@@PAVPoolObject_00b22214@@M@Z
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ

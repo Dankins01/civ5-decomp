@@ -1,0 +1,4 @@
+0x0067f940 ?CallValueCallback@Control_006845e0@@QAEXXZ
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0067f3d0 ?Call@LuaRef_009053f0@@QBE?AVLuaRef_00905220@@PAVControl_006845e0@@M@Z
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ

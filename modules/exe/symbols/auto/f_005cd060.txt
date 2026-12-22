@@ -1,0 +1,9 @@
+0x005cd060 ?CallBoolIntInt_005cd060@@YAHPAUlua_State@@P6A_NHH@ZPBD@Z
+0x005d3350 ?UnitMoving@@YA_NHH@Z
+0x005d4700 ?LuaUnitMoving_005d4700@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0088952e _lua_gettop
+0x0088953a _lua_pushboolean
+0x0088954c _lua_tointeger
+0x00963b0c ??_C@_0L@OFCLMLJ@UnitMoving?$AA@
+0x00963c80 ?kWrongArgumentCount_00963c80@@3QBDB

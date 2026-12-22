@@ -1,0 +1,3 @@
+0x00797ac0 ?_Ufill@?$vector@UNamedEntry244_00797850@@V?$allocator@UNamedEntry244_00797850@@@std@@@std@@IAEPAUNamedEntry244_00797850@@PAU3@IABU3@@Z
+0x00797850 ??$_Uninit_fill_n@PAUNamedEntry244_00797850@@IU1@V?$allocator@UNamedEntry244_00797850@@@std@@@std@@YAXPAUNamedEntry244_00797850@@IABU1@AAV?$allocator@UNamedEntry244_00797850@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00939600 __imp__strcpy_s

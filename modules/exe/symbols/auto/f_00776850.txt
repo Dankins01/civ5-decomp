@@ -1,0 +1,6 @@
+0x00776850 ?lNextIndex_00776850@@YAHPAUlua_State@@@Z
+0x00889618 _luaL_checktype
+0x00889606 _luaL_checkinteger
+0x00889540 _lua_pushinteger
+0x008895ac _lua_rawgeti
+0x0088957c _lua_type

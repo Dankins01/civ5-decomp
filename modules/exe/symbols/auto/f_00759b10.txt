@@ -1,0 +1,7 @@
+0x00759b10 ?AddHeaders@FHttpRequest@@QAE_NPBDH@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00889ce2 _memset
+0x009393a0 __imp__MultiByteToWideChar@24
+0x00939a00 __imp__WinHttpAddRequestHeaders@16
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x009975b0 ??_C@_0GA@KNFCLFBP@g?3?2buildagent?2work?2a44d3f775c9d8@

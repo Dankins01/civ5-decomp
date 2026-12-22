@@ -1,0 +1,5 @@
+0x004271e0 ?WriteTo@IdRecord_004268a0@@QBEXAAVFDataStream@@@Z
+0x00423440 ?WriteTo@Record_007dac90@@QBEXAAVFDataStream@@@Z
+0x00478f20 ??6FDataStream@@QAEXABI@Z
+0x00478fe0 ??6FDataStream@@QAEXAB_K@Z
+0x0043bb50 ??5@YAAAVByteStream_005359a0@@AAV0@AAY0EA@D@Z

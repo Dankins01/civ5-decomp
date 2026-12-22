@@ -1,0 +1,2 @@
+0x00489320 ?ReadSlots@SlotTable_00489320@@QAEXPAUStream_0082bde0@@@Z
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z

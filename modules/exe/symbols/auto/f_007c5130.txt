@@ -1,0 +1,4 @@
+0x007c5130 ?WriteTo@RecordFile_007c5130@@QBEXAAVFDataStream@@@Z
+0x00423440 ?WriteTo@Record_007dac90@@QBEXAAVFDataStream@@@Z
+0x00478bb0 ??6FDataStream@@QAEXABD@Z
+0x004a4d90 ??6@YAAAVFDataStream@@AAV0@ABW4SaveHeaderEnum_0078bd50@@@Z

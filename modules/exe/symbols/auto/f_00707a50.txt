@@ -1,0 +1,5 @@
+0x00707a50 ?l_Call_00707a50@@YAHPAUlua_State@@@Z
+0x006f7fa0 ?Post48_006f7fa0@TraceRing_00668db0@@QAEPAUTraceRecord_006f7fa0@@ABU2@@Z
+0x006dca10 ?ReadLuaRecord_006dca10@@YAXPAUlua_State@@PAURecord_006dca10@@@Z
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A

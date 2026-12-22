@@ -1,0 +1,8 @@
+0x006762e0 ?LuaIsOnLiveActive_006762e0@@YAHPAUlua_State@@@Z
+0x00676370 ?LuaIsSteamActive_00676370@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0088952e _lua_gettop
+0x0088953a _lua_pushboolean
+0x0096fc20 ??_C@_0P@NNLBDLLB@IsOnLiveActive?$AA@
+0x0096fc50 ??_C@_0O@JKCFKOEI@IsSteamActive?$AA@
+0x009702ec ?g_szTakesNoArgs_009702ec@@3QBDB

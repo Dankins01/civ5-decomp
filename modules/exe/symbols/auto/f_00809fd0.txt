@@ -1,0 +1,4 @@
+0x00809fd0 ?SetCursor_00809fd0@@YAXHHHPAPAF@Z
+0x02c72cc4 ?g_iCursorA_00809fd0@@3HA
+0x02c72cc8 ?g_iCursorB_00809fd0@@3HA
+0x02c72ccc ?g_iCursorC_00809fd0@@3HA

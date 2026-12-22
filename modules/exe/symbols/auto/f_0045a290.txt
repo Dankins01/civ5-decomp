@@ -1,0 +1,3 @@
+0x0045a290 ?Alloc@LocalVector_0045a290@@QAEPAHI@Z
+0x0045dbe0 _FSBAAllocate
+0x0093975c __imp___aligned_malloc

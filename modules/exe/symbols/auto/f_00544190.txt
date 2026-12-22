@@ -1,0 +1,2 @@
+0x00544190 ?Init@EntryTree_00544190@@QAEXH@Z
+0x00543bd0 ?Alloc@EntryPool_00543bd0@@QAEIXZ

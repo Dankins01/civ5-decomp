@@ -1,0 +1,4 @@
+0x00779e30 ??0LuaRun_00779e30@@QAE@XZ
+0x00776970 ?RunProtected@LuaHost_00776970@@QAEHXZ
+0x02c62ec8 ?g_pLuaHost_02dd207c@@3PAUUnkLuaHost_02dd207c@@A
+0x009a0c98 ??_7LuaRun_00779e30@@6B@

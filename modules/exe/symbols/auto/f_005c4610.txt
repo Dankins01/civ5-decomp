@@ -1,0 +1,3 @@
+0x005c4610 ?CheckId@Owner_005c4610@@QAEHPAUUnkBitset256_005c3c90@@@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x005c3c90 ?TestBit_005c3c90@UnkBitset256_005c3c90@@QAE_NI@Z

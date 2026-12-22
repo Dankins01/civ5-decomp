@@ -1,0 +1,10 @@
+0x007769c0 ?LuaDestroyThread_007769c0@@YAHPAUlua_State@@@Z
+0x00889588 _lua_touserdata
+0x00889582 _lua_getfield
+0x0099f764 ??_C@_0P@JCPBNCLH@_DestroyThread?$AA@
+0x0077c9d0 ?FindThreadKey_0077c9d0@@YAXPAUlua_State@@0@Z
+0x00776910 ?LuaThreadCleanup_00776910@@YAHPAUlua_State@@@Z
+0x0088956a _lua_pushcclosure
+0x00889570 _lua_pushvalue
+0x00889648 _lua_call
+0x00889576 _lua_settop

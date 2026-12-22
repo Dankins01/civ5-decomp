@@ -1,0 +1,2 @@
+0x008095a0 ?PoolInit_008095a0@@YAHPADH@Z
+0x02c72cbc ?g_2c72cbc@@3PAHA

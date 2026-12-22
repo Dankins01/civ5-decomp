@@ -1,0 +1,3 @@
+0x0087f730 ?ClearVariationMap_0087f730@@YAXXZ
+0x0087f6e0 ?GetVariationMap_0087f6e0@@YAPAV?$hash_map@HUValue_0087f5f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0087f5f0@@@std@@$0A@$0M@$0A@@@@stdext@@XZ
+0x00842640 ?clear@?$_Hash@V?$_Hmap_traits@HUValue_0087f5f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0087f5f0@@@std@@$0A@$0M@$0A@@@$0A@@stdext@@@stdext@@QAEXXZ

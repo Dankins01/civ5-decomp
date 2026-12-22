@@ -1,0 +1,5 @@
+0x006dc7e0 ?ReadMessage_006dc7e0@@YAXPAUlua_State@@PAUMessage_006dc7e0@@@Z
+0x00889552 _lua_tonumber
+0x00889ed0 __ftol2_sse
+0x00889564 _lua_tolstring
+0x00939878 __imp__strncpy

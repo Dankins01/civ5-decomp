@@ -1,0 +1,92 @@
+// Trace-ring post: takes a 0x80-byte entry from the ring's active bank, writes its header
+// (size, type 0xa5) and copies the 32-byte record after it.
+
+// c5d-cflags: -/arch:SSE2 +/arch:SSE
+
+#include <windows.h>
+
+// src: GUESS (confidence: low)
+struct TraceEntry_00668db0
+{
+    // src: GUESS (confidence: low)
+    int m_size;
+    // src: GUESS (confidence: low)
+    int m_type;
+    // src: GUESS (confidence: low)
+    int m_08;
+    // src: GUESS (confidence: low)
+    int m_0c;
+};
+
+// src: GUESS (confidence: low)
+struct TraceRecord_006f6f20
+{
+    // src: GUESS (confidence: low)
+    int m_00;
+    // src: GUESS (confidence: low)
+    int m_04;
+    // src: GUESS (confidence: low)
+    int m_08;
+    // src: GUESS (confidence: low)
+    int m_0c;
+    // src: GUESS (confidence: low)
+    int m_10;
+    // src: GUESS (confidence: low)
+    int m_14;
+    // src: GUESS (confidence: low)
+    int m_18;
+    // src: GUESS (confidence: low)
+    int m_1c;
+};
+
+// src: GUESS (confidence: low)
+struct TraceRing_00668db0
+{
+    // src: GUESS (confidence: low)
+    struct Bank
+    {
+        // src: GUESS (confidence: low)
+        long m_offset;
+        // src: GUESS (confidence: low)
+        char m_pad[0x7c];
+        // src: GUESS (confidence: low)
+        char m_data[0x400000];
+    };
+
+    // Takes the next 0x80-byte entry from the active bank, writes its header and returns the
+    // space after the header.
+    // src: GUESS (confidence: low)
+    void* AllocEntry(int iType)
+    {
+        Bank* pBank = &m_banks[m_active & 1];
+        long offset = InterlockedExchangeAdd(&pBank->m_offset, 0x80);
+        TraceEntry_00668db0* pEntry =
+            reinterpret_cast<TraceEntry_00668db0*>(pBank->m_data + offset);
+        if (pEntry != 0)
+        {
+            pEntry->m_size = 0x80;
+            pEntry->m_type = iType;
+            pEntry->m_08 = 0;
+            pEntry->m_0c = 0;
+        }
+        return pEntry + 1;
+    }
+
+    // src: GUESS (confidence: low) [0x006f6f20]
+    TraceRecord_006f6f20* Posta5_006f6f20(const TraceRecord_006f6f20& kRecord);
+
+    // src: GUESS (confidence: low)
+    Bank m_banks[2];
+    // src: GUESS (confidence: low)
+    int m_active;
+    // src: GUESS (confidence: low)
+    char m_pad800104[0x7c];
+};
+
+TraceRecord_006f6f20* TraceRing_00668db0::Posta5_006f6f20(
+    const TraceRecord_006f6f20& kRecord)
+{
+    TraceRecord_006f6f20* pData = static_cast<TraceRecord_006f6f20*>(AllocEntry(0xa5));
+    *pData = kRecord;
+    return pData;
+}

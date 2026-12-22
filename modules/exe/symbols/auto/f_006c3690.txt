@@ -1,0 +1,4 @@
+0x006c3690 ?BuildRecord41@Builder_006c3690@@QAEIPAPAUUnkRecord80_0313de88@@@Z
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A
+0x02c5941c ?g_pState_0055bbf0@@3PAUGlobalState_0055bbf0@@A

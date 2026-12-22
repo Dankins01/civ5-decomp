@@ -1,0 +1,2 @@
+0x0084ec90 ?DeleteItems@Owner_0084ec90@@QAEXXZ
+0x00939800 __imp__memmove_s

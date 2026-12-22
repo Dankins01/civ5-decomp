@@ -1,0 +1,3 @@
+0x0069aa30 ?SetText@TextOwner_0069aa30@@QAEXPBD@Z
+0x00684d80 ?Acquire@PoolObject_00b21c74@@SAPAV1@XZ
+0x00939878 __imp__strncpy

@@ -1,0 +1,3 @@
+0x004652b0 ?allocate@Allocator_004652b0@@QAEPAUElem_004652b0@@I@Z
+0x0045dbe0 _FSBAAllocate
+0x0093975c __imp___aligned_malloc

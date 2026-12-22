@@ -1,0 +1,7 @@
+0x004923b0 ?QueryHardware@SystemInfo_004923b0@@QAEXXZ
+0x00467700 ?GetCPUBrandString_00467700@@YAXPAD@Z
+0x00939004 __imp__RegOpenKeyExA@20
+0x0093900c __imp__RegQueryValueExA@24
+0x00939000 __imp__RegCloseKey@4
+0x0093b430 ??_C@_0BM@BLCBGJBI@HARDWARE?2DESCRIPTION?2System?$AA@
+0x0093b44c ??_C@_0BC@IKOGJEBC@SystemBiosVersion?$AA@

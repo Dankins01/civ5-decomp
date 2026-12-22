@@ -1,0 +1,10 @@
+0x0076e3b0 ?InstallLuaEvents_0076e3b0@@YAHPAUlua_State@@@Z
+0x0076e330 ?RegisterLuaEventFactory_0076e330@@YAXPAUlua_State@@@Z
+0x0099d054 ??_C@_09CIAPHAKO@LuaEvents?$AA@
+0x00889588 _lua_touserdata
+0x00889618 _luaL_checktype
+0x0077c9d0 ?FindThreadKey_0077c9d0@@YAXPAUlua_State@@0@Z
+0x00889534 _lua_createtable
+0x00889570 _lua_pushvalue
+0x008895dc _lua_setmetatable
+0x00889528 _lua_setfield

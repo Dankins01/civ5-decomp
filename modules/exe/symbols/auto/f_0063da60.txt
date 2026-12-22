@@ -1,0 +1,2 @@
+0x0063da60 ?SetStateOnFreeRange@Owner_006363c0@@QAEXHHHI@Z
+0x0063d9f0 ?SetStateOnFree@Owner_006363c0@@QAEXHHI@Z

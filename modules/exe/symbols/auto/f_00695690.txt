@@ -1,0 +1,6 @@
+0x00695690 ?UpdateLayout@PoolObject_00b22818@@QAEXXZ
+0x00685de0 ?LoadTexture@GlobalState_0055bbf0@@QAEPAUTexture_00685de0@@PBD@Z
+0x02c5941c ?g_pState_0055bbf0@@3PAUGlobalState_0055bbf0@@A
+0x00977c8c ?g_szCheckBox_00977c8c@@3QBDB
+0x00977df4 ?g_szCheckMark_00977df4@@3QBDB
+0x00693c40 ?UpdateLayout@Base_006950c0@@QAEXXZ

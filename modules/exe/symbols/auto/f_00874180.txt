@@ -1,0 +1,3 @@
+0x00874180 ??1Owner_00874000@@QAE@XZ
+0x00874620 ?SetEnabled@Host_00874620@@QAEX_N@Z
+0x0045e100 ?Delete@FCriticalSection@@QAEXXZ

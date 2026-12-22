@@ -1,0 +1,2 @@
+0x0067c000 ?Select@ControlSwitch_0067c000@@QAEXI@Z
+0x00678d90 ?Get@ElemMap_00678d90@@QAEAAIABI@Z

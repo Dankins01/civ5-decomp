@@ -1,0 +1,4 @@
+0x006db380 ?ReadFromLua_006db380@@YAXPAUlua_State@@PAURecord_006db380@@@Z
+0x00889546 _lua_toboolean
+0x0088954c _lua_tointeger
+0x00889552 _lua_tonumber

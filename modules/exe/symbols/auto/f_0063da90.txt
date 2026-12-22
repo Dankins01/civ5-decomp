@@ -1,0 +1,2 @@
+0x0063da90 ?SetStateWhere9c@Owner_006363c0@@QAEXHHHI@Z
+0x0063d550 ?SetItemState@Owner_006363c0@@QAEXPAUItem_00648510@@HM@Z

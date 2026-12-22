@@ -1,0 +1,2 @@
+0x006ad8b0 ?LockMouseOver@PoolObject_00b23560@@QAEX_N@Z
+0x0069aaa0 ?LockMouseOver@Control_0069b1b0@@QAEX_N@Z

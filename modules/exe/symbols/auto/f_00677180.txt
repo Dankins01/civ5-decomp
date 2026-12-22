@@ -1,0 +1,14 @@
+0x00677180 ?ToBool_00677180@LuaObject@@QAE_NXZ
+0x00677210 ?ToInt@LuaField@@QBEHXZ
+0x00677270 ?ToFloat@LuaField@@QBEMXZ
+0x006de8f0 ?ToString_006de8f0@LuaField@@QBEPBDXZ
+0x006de950 ?ToBool_006de950@LuaField@@QBE_NXZ
+0x0086aea0 ?Push@LuaRef_009050d0@@QAE_NXZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b430 ?GetField@LuaObject@@QBE?AV1@ABV1@@Z
+0x0088952e _lua_gettop
+0x00889546 _lua_toboolean
+0x0088954c _lua_tointeger
+0x00889552 _lua_tonumber
+0x00889564 _lua_tolstring
+0x00889576 _lua_settop

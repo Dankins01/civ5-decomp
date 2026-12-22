@@ -1,0 +1,2 @@
+0x00499b90 ?Flip@DoubleBuffer_00499b90@@QAEXXZ
+0x00939800 __imp__memmove_s

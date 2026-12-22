@@ -1,0 +1,3 @@
+0x006b99a0 ?GetRecord@Holder_006b9980@@QBEPAXI@Z
+0x004d7cd0 ?GetGlyph@GlyphFont_004d7550@@QAEPAUGlyph_004d7cd0@@I@Z
+0x00560c00 ?GetRecord@Owner_00560c90@@QBEPAURecord_00560c00@@I@Z

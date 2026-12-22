@@ -1,0 +1,2 @@
+0x00874830 ?SetValue@Host_00874620@@QAEX_NH@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0090e9c0@@A

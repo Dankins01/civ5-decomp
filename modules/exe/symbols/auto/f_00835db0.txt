@@ -1,0 +1,3 @@
+0x00835db0 ?FindState@Owner_00835db0@@QAEHXZ
+0x00823150 ?FindState@Device_007e64b0@@QAEHHH@Z
+0x02ea1430 ?g_pDevice_007e64b0@@3PAVDevice_007e64b0@@A

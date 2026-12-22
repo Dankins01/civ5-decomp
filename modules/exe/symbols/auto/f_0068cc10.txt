@@ -1,0 +1,2 @@
+0x0068cc10 ?DrawWithChildren@Control_0068cd40@@QAEXHPBUPoint2_0069b1b0@@PBMHH@Z
+0x0069ac40 ?DrawWithChildren@Control_0069b1b0@@QAEXHPBUPoint2_0069b1b0@@PBMHH@Z
