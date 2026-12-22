@@ -1,0 +1,3 @@
+0x008289b0 ?AddRef@Textures_004da420@@QAEXH@Z
+0x02ea1430 ?g_pkTextures_004da420@@3PAVTextures_004da420@@A
+0x004da420 ??4Sprite_004da420@@QAEAAV0@ABV0@@Z

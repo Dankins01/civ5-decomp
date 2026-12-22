@@ -1,0 +1,5 @@
+0x0079cb80 ?Register_0079cbe0@@YAXXZ
+0x00420be0 ??0Base_0079cbe0@@QAE@XZ
+0x009a79d4 ??_7Pool_0079cbe0@@6B@
+0x0079cbe0 ??0Pool_0079cbe0@@QAE@XZ
+0x00420cb0 ?Reset@Pool_0079cbe0@@AAEXXZ

@@ -1,0 +1,2 @@
+0x006be490 ?SetMatrix@Panel_006be490@@QAEXABUMatrix_006be490@@@Z
+0x006be3a0 ?Refresh@Panel_006be490@@AAEXXZ

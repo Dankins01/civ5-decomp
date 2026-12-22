@@ -1,0 +1,3 @@
+0x00623800 ?Add@KeyList_007aea70@@QAEXABH@Z
+0x00622c30 ?Remove@KeyList_007aea70@@QAE_NABH@Z
+0x007aea70 ?SetKey@Host_007aea70@@QAEXABH_N@Z

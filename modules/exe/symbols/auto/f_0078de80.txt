@@ -1,0 +1,3 @@
+0x0078fd90 ?Advance@Playlist_0078de80@@QAE_NXZ
+0x0078fe30 ?Shuffle@Playlist_0078de80@@QAEXXZ
+0x0078de80 ?OnEnd@Player_0078de80@@QAEXH@Z

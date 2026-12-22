@@ -1,0 +1,4 @@
+0x0045a3b0 ?Free@Pool_005e5570@@QAEXH@Z
+0x02ef9700 ?g_kFirst_005e5570@@3VPool_005e5570@@A
+0x02ea5140 ?g_kSecond_005e5570@@3VPool_005e5570@@A
+0x005e5570 ?Close@Effect_005e5570@@QAEXXZ
