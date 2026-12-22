@@ -1,0 +1,3 @@
+0x0085ca40 ?PushBack@List_0085ca40@@QAEHH@Z
+0x0085c640 ?NewNode@List_0085ca40@@AAEHH@Z
+0x0085b530 ?InsertAfter@List_0085ca40@@AAEXHH@Z

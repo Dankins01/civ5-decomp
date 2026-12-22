@@ -1,0 +1,8 @@
+0x00829030 ?SetTexture@Queue_005e8640@@QAEXPBDH@Z
+0x02ea1430 ?g_pkQueue_005e8640@@3PAVQueue_005e8640@@A
+0x005e6810 ?ReadSettings_005e8640@@YAXPBDPAVWaves_005e8640@@@Z
+0x005e8640 ?Load@Waves_005e8640@@QAEXXZ
+0x005e77b0 ?CreateShaders@Waves_005e8640@@AAEXXZ
+0x005e7a00 ?CreateMeshes@Waves_005e8640@@AAEXXZ
+0x00965674 ??_C@_0BB@PNLHNEAE@WaveSettings?4xml?$AA@
+0x00965688 ??_C@_0BH@NNOBCIAE@Wave_Coastline_ALL?4dds?$AA@

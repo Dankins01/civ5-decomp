@@ -1,0 +1,4 @@
+0x00b28178 ?g_akProperties_007ab490@@3PAUProperty_007ab490@@A
+0x007ab490 ?SendProperties@Sender_007ab490@@QAEXXZ
+0x007ab010 ?Send@Sender_007ab490@@AAEXPBDABQBD1ABM2@Z
+0x009aa064 ??_C@_0BF@NENBHNIM@AddFormationProperty?$AA@
