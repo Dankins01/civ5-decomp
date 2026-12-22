@@ -1,0 +1,2 @@
+0x00515e30 ?GrowSize@ByteVector_00517a30@@QAEXI@Z
+0x00517a30 ?Compress_00517a30@@YAXPBEIAAVByteVector_00517a30@@@Z

@@ -1,0 +1,6 @@
+0x008521a0 ?GetText@Name_005c0c10@@QBEPBDXZ
+0x007e1610 ?FindShaderId_005c0c10@@YAHPBD@Z
+0x004e2800 ?RemapCode@Batch_005c0c10@@QAEHH@Z
+0x008512a0 ?Find@Batch_005c0c10@@QBEPAUSprite_005c0c10@@H@Z
+0x00851920 ?Add@Batch_005c0c10@@QAEPAUSprite_005c0c10@@ABU2@@Z
+0x005c0c10 ?OnRequest@Batch_005c0c10@@QAEPAUSprite_005c0c10@@PBURequest_005c0c10@@@Z

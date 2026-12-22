@@ -1,0 +1,3 @@
+0x00468fc0 ?Wait@JobSet_005c8d10@@QAEXXZ
+0x00834cf0 ?Process@Batch_005c8d10@@QAEXXZ
+0x005c8d10 ?Process@Batches_005c8d10@@QAEXH@Z

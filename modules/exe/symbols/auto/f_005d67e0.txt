@@ -1,0 +1,5 @@
+0x0086a120 ?LogError@@YAXPBDZZ
+0x00a2dccc ?g_apfnSetters_005d67e0@@3QBQ6AXXZB
+0x00964970 ?g_szError_005d67e0@@3QBDB
+0x005d67e0 ?Lua_Set_005d67e0@@YAHPAUlua_State@@@Z
+0x009641bc ??_C@_0BI@BCALKLGN@SetStrategicViewOverlay?$AA@

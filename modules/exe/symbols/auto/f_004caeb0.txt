@@ -1,0 +1,4 @@
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x004c46e0 ??0Message_004caeb0@@QAE@XZ
+0x0049a900 ?_Insert_n@?$vector@DV?$Al_004caeb0@D@@@std@@IAEXV?$_Vector_const_iterator@DV?$Al_004caeb0@D@@@2@IABD@Z
+0x004caeb0 ?Add@Queue_004caeb0@@QAEPAUMessage_004caeb0@@XZ
