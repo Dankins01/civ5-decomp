@@ -1,0 +1,2 @@
+0x0075a480 ?Write@Stream_0075a5a0@@QAEHHHH@Z
+0x0075a5a0 ?OnData_0075a5a0@@YGXHPAVStream_0075a5a0@@HHH@Z

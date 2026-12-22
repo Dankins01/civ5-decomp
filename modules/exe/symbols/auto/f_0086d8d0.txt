@@ -1,0 +1,3 @@
+0x0045e5c0 ?GetInitData@Text_0086d8d0@@CAPAXXZ
+0x0086d8d0 ??0Part_0086d8d0@@QAE@XZ
+0x0086ccd0 ?Clear@Part_0086d8d0@@QAEXXZ
