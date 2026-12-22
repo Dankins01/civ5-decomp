@@ -1,0 +1,4 @@
+0x00533ea0 ?Draw@Terrain_0051b050@@QAEX_NHH@Z
+0x00c16508 ?g_bEnabled_0051b050@@3_NA
+0x0051b050 ?Draw@World_0051b050@@QAEXXZ
+0x00513e90 ?Prepare@World_0051b050@@AAEXXZ

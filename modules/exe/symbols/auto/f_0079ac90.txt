@@ -1,0 +1,4 @@
+0x0079ab90 ?Post_0079ac90@@YAXPAUMessage_0079ac90@@@Z
+0x0079ab40 ?Handle_0079ac90@@YAXXZ
+0x00496290 ?Close@Part_0079ac90@@QAEXXZ
+0x0079ac90 ?Close@Panel_0079ac90@@QAEXXZ

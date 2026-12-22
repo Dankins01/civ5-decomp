@@ -1,0 +1,4 @@
+0x004692b0 ?Find@Registry_004d7080@@QAEPAHPAD@Z
+0x00b54ee4 ?g_kRegistry_004d7080@@3VRegistry_004d7080@@A
+0x004d7080 ?Release@User_004d7080@@QAEXXZ
+0x004d6f30 ?Clear@User_004d7080@@AAEXXZ

@@ -1,0 +1,6 @@
+0x004d6e90 ?Assign@Path_004acc10@@QAEAAV1@PB_W@Z
+0x004d6ec0 ?Append@Path_004acc10@@QAEXPB_W@Z
+0x00477420 ?GetPath@Folders_004acc10@@QAEPB_WH@Z
+0x00b49338 ?g_pkGlobal_004acc10@@3PAUGlobal_004acc10@@A
+0x004acc10 ?GetHallOfFamePath_004acc10@@YAXAAVPath_004acc10@@@Z
+0x0094570c ??_C@_1CM@CMPFNAJK@?$AAH?$AAa?$AAl?$AAl?$AAO?$AAf?$AAF?$AAa?$AAm?$AAe?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAb?$AA?$AA@

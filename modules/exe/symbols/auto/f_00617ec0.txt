@@ -1,0 +1,2 @@
+0x004d7440 ?Mark@Cells_00617ec0@@QAEXABUPoint_00617ec0@@H@Z
+0x00617ec0 ?MarkCurrent@Map_00617ec0@@QAEXXZ

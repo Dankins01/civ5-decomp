@@ -1,0 +1,4 @@
+0x0086ac70 ??0LuaObject_0077e2d0@@QAE@ABV0@@Z
+0x0086b230 ??1LuaObject_0077e2d0@@QAE@XZ
+0x0077d990 ?Set@Table_0077e2d0@@QAEXPAXVLuaObject_0077e2d0@@@Z
+0x0077e2d0 ?Assign@Slot_0077e2d0@@QAEAAV1@VLuaObject_0077e2d0@@@Z
