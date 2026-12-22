@@ -1,0 +1,4 @@
+0x00783a10 ?resize@?$vector@UItem_00783a10@@V?$allocator@UItem_00783a10@@@std@@@std@@QAEXIUItem_00783a10@@@Z
+0x007831a0 ?_Insert_n@?$vector@UItem_00783a10@@V?$allocator@UItem_00783a10@@@std@@@std@@IAEXV?$_Vector_const_iterator@UItem_00783a10@@V?$allocator@UItem_00783a10@@@std@@@2@IABUItem_00783a10@@@Z
+0x007830a0 ?erase@?$vector@UItem_00783a10@@V?$allocator@UItem_00783a10@@@std@@@std@@QAE?AV?$_Vector_iterator@UItem_00783a10@@V?$allocator@UItem_00783a10@@@std@@@2@V?$_Vector_const_iterator@UItem_00783a10@@V?$allocator@UItem_00783a10@@@std@@@2@0@Z
+0x0085b020 ??1Item_00783a10@@QAE@XZ

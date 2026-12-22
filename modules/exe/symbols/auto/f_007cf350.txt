@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree_007cf350@@YAXPAX@Z
+0x006cd920 ?Destroy@Extra_007cf350@@AAEXPAH0@Z
+0x0047e450 ??1Data_007cf350@@QAE@XZ
+0x00a175dc ??_7Base_007cf350@@6B@
+0x007cf350 ??_GMessage_007cf350@@UAEPAXI@Z

@@ -1,0 +1,2 @@
+0x004d7440 ?Mark@Cells_0059faf0@@QAEXABUPoint_0059faf0@@H@Z
+0x0059faf0 ?Reset@Layers_0059faf0@@QAEXXZ

@@ -1,0 +1,4 @@
+0x007b90b0 ?Update@Input_007b90b0@@QAEXXZ
+0x007b93f0 ?UpdateId@Input_007b90b0@@AAEXH@Z
+0x007b95e0 ?WasReleased@Input_007b90b0@@AAEHH@Z
+0x007b9a00 ?OnReleased@Input_007b90b0@@AAEXH@Z

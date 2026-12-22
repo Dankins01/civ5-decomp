@@ -1,0 +1,5 @@
+0x00519d30 ??0Area_0051aa30@@QAE@H@Z
+0x00516320 ?Classify_0051aa30@@YAHPBUArea_0051aa30@@@Z
+0x00519f00 ?Grow@Areas_0051aa30@@AAEXI@Z
+0x0051aa30 ?AddArea@World_0051aa30@@QAEXH@Z
+0x00516a00 ?Register@World_0051aa30@@AAEXPAUArea_0051aa30@@@Z
