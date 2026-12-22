@@ -1,0 +1,3 @@
+0x00851dc0 ?Load@Mesh_004fe300@@QAEXHH@Z
+0x004fe300 ?Load@Object_004fe300@@QAE_NHHH@Z
+0x00567120 ?LoadInner@Object_004fe300@@AAEXHH@Z
