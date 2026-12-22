@@ -1,0 +1,2 @@
+0x004e3330 ?Release@Entry_004e3860@@QAEXXZ
+0x004e3860 ?Clear@Object_004e3860@@QAEXXZ

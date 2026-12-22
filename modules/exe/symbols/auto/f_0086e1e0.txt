@@ -1,0 +1,2 @@
+0x008852a0 ?Kill@Sound_0086e1e0@@QAEXXZ
+0x0086e1e0 ?KillUnused@Manager_0086e1e0@@QAEXXZ

@@ -1,0 +1,5 @@
+0x0082be00 ?Allocate@Service_0082ca10@@QAEHXZ
+0x04ac9a40 ?g_kService_0082ca10@@3VService_0082ca10@@A
+0x04aca2c8 ?g_apkObjects_0082ca10@@3PAPAVObject_0082ca10@@A
+0x0082ca10 ?Add@Factory_0082ca10@@QAEHHHHHH@Z
+0x00825350 ?Create@Factory_0082ca10@@AAEPAVObject_0082ca10@@HHHHH@Z

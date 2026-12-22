@@ -1,0 +1,3 @@
+0x005a2370 ?Allocate@Pool_005a3ec0@@QAEIH@Z
+0x005a00f0 ?InsertAfter@List_005a3ec0@@QAEXII@Z
+0x005a3ec0 ?Add@Lists_005a3ec0@@QAEIHH@Z

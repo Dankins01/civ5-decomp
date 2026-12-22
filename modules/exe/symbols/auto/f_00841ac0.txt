@@ -1,0 +1,4 @@
+0x0086c220 ?Play@Engine_00841ac0@@QAEPAVSound_00841ac0@@HMMPBX@Z
+0x05efc9b0 ?g_pkEngine_00841ac0@@3PAVEngine_00841ac0@@A
+0x05de5df4 ?g_pkDevice_00841ac0@@3PAXA
+0x00841ac0 ?Play@Device_00841ac0@@QAEPAVSound_00841ac0@@HMMPBX@Z

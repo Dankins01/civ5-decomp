@@ -1,0 +1,3 @@
+0x00408280 ?DeleteDatabase@Mods_007667f0@@QAE_NPBDH@Z
+0x00b49338 ?g_pkGlobal_007667f0@@3PAUGlobal_007667f0@@A
+0x007667f0 ?Lua_DeleteDatabase_007667f0@@YAHPAUlua_State@@@Z
