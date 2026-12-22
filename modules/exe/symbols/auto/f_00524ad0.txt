@@ -1,0 +1,5 @@
+0x00829030 ?SetTexture@Queue_00524ad0@@QAEXPBDH@Z
+0x02ea1430 ?g_pkQueue_00524ad0@@3PAVQueue_00524ad0@@A
+0x00524ad0 ?Load@Water_00524ad0@@QAEXXZ
+0x00524750 ?LoadInner@Water_00524ad0@@AAEXXZ
+0x009574e0 ??_C@_0BI@IKLGMDJN@waterdepthcolor_new?4dds?$AA@
