@@ -1,0 +1,3 @@
+0x004dad10 ?Free@Pool_004dee60@@QAEXI@Z
+0x004dee60 ?Remove@Owner_004dee60@@QAEXABI@Z
+0x004de960 ?Close@Owner_004dee60@@AAEXPAUNode_004dee60@@@Z

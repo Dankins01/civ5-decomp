@@ -1,0 +1,4 @@
+0x0056dcc0 ?Build@Builder_0056dcc0@@QAEXPAUResult_0056dcc0@@HH@Z
+0x0056cc30 ?BuildFirst@Builder_0056dcc0@@AAEHHHPAUResult_0056dcc0@@PAH@Z
+0x0056da00 ?BuildSecond@Builder_0056dcc0@@AAEHHHPAUResult_0056dcc0@@PAH@Z
+0x0056cca0 ?BuildThird@Builder_0056dcc0@@AAEHHHPAUResult_0056dcc0@@PAH@Z

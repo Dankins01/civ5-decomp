@@ -1,0 +1,3 @@
+0x00627d00 ?HandleAll_0067ce10@@YA_NHHHH@Z
+0x0047a770 ?FirstChild@Reader_0067ce10@@QAE_NHHH@Z
+0x0067ce10 ?Handle@Context_0067ce10@@QAE_NHHH@Z

@@ -1,0 +1,7 @@
+0x004220a0 ??0Writer_007a8d70@@QAE@PAUBuffer_007a8d70@@G@Z
+0x004220e0 ??1Writer_007a8d70@@QAE@XZ
+0x00420b70 ?WriteString@Writer_007a8d70@@QAE_NPBD@Z
+0x006525c0 ?Clear@Pieces_007a8d70@@QAEXXZ
+0x007a8d70 ?Unload@Terrain_007a8d70@@QAEXXZ
+0x007a87b0 ?SetPiece@Terrain_007a8d70@@AAEXH@Z
+0x009a914c ??_C@_0BF@JPJENAAP@TerrainPieceUnloaded?$AA@
