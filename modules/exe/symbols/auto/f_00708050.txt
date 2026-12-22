@@ -1,0 +1,4 @@
+0x006db810 ?ReadSound_00708050@@YAXPAUlua_State@@PAUSound_00708050@@@Z
+0x01893980 ?g_iContext_00708050@@3HA
+0x01893a18 ?g_akHandlers_00708050@@3PAUHandler_00708050@@A
+0x00708050 ?Lua_PlaySound_00708050@@YAHPAUlua_State@@@Z

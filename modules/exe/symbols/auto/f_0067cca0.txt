@@ -1,0 +1,3 @@
+0x02ea20f8 ?g_iHardwareCursor_0067cca0@@3HA
+0x00664730 ?Load@Cursor_0067cca0@@QAEXPBD@Z
+0x0067cca0 ?LoadCursor@Interface_0067cca0@@QAE_NPBDI@Z
