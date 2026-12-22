@@ -1,0 +1,4 @@
+0x006b0c20 ?Post_006b0cd0@@YAXPAUMessage_006b0cd0@@@Z
+0x006b01e0 ?Handle_006b0cd0@@YAXXZ
+0x006b0cd0 ?Close@Panel_006b0cd0@@QAEXXZ
+0x00695690 ?CloseInner@Panel_006b0cd0@@AAEXXZ

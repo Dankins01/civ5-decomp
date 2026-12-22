@@ -1,0 +1,4 @@
+0x00532a60 ?Build@Terrain_0051b020@@QAEXH@Z
+0x00b49338 ?g_pkGlobal_0051b020@@3PAUGlobal_0051b020@@A
+0x00c16550 ?g_iPending_0051b020@@3HA
+0x0051b020 ?Update@World_0051b020@@QAEXXZ

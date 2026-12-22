@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree_004d5a80@@YAXPAX@Z
+0x0094b6a8 ??_7Base_004d5a80@@6B@
+0x0094fa04 ??_7Table_004d5a80@@6B@
+0x004d57b0 ?Clear@Table_004d5a80@@AAEXXZ
+0x004d5a80 ??_GTable_004d5a80@@UAEPAXI@Z

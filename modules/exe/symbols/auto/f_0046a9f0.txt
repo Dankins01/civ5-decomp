@@ -1,0 +1,4 @@
+0x0046c420 ?Erase@List_0046a9f0@@AAE?AUIter_0046a9f0@@U2@0@Z
+0x0046c490 ?Free@List_0046a9f0@@AAEXXZ
+0x00a1a704 ??_7Owner_0046a9f0@@6B@
+0x0046a9f0 ??1Owner_0046a9f0@@UAE@XZ
