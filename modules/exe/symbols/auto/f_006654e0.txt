@@ -1,0 +1,4 @@
+0x004cc810 ?Show@Screen_006654e0@@QAEXHHH@Z
+0x00492c90 ?Find@Registry_006654e0@@QAEPAVScreen_006654e0@@H@Z
+0x00b49338 ?g_pkRegistry_006654e0@@3PAVRegistry_006654e0@@A
+0x006654e0 ?ShowScreen_006654e0@@YGXHHH@Z

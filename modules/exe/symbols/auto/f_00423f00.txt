@@ -1,0 +1,2 @@
+0x00423f00 ?Attach@Text_00423f00@@QAEXPAH@Z
+0x0040a6b0 ?Release@Text_00423f00@@AAEXXZ

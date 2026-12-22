@@ -1,0 +1,3 @@
+0x008857a0 ?Unregister@Resource_008857a0@@QAEXXZ
+0x0086c350 ?Remove@Engine_008857a0@@QAEXPAVResource_008857a0@@@Z
+0x05efc9b0 ?g_pkEngine_008857a0@@3PAVEngine_008857a0@@A

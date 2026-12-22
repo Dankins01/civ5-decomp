@@ -1,0 +1,2 @@
+0x00627180 ?Format@Formatter_00627180@@QAE?AVText_00627180@@M@Z
+0x00626fa0 ?FormatWith@Formatter_00627180@@AAE?AVText_00627180@@MH@Z

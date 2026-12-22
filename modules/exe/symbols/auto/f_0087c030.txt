@@ -1,0 +1,4 @@
+0x0087bf80 ??0Base_0087c030@@QAE@XZ
+0x009d1ce0 ??_7SoundDef_0087c030@@6B@
+0x0087c030 ??0SoundDef_0087c030@@QAE@XZ
+0x0087be50 ?Reset@SoundDef_0087c030@@AAEXXZ

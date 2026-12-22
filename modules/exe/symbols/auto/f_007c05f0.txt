@@ -1,0 +1,6 @@
+0x007c04e0 ?CloseAll_007c05f0@@YAXXZ
+0x02c63dcf ?g_bFirst_007c05f0@@3_NA
+0x02c63dcb ?g_bSecond_007c05f0@@3_NA
+0x02c63dcc ?g_bThird_007c05f0@@3_NA
+0x02c63dcd ?g_bFourth_007c05f0@@3_NA
+0x007c05f0 ?Shutdown_007c05f0@@YA_NXZ

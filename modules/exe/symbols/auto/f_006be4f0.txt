@@ -1,0 +1,2 @@
+0x006be4f0 ?SetOpen@Panel_006be4f0@@QAEX_N@Z
+0x006be3a0 ?Refresh@Panel_006be4f0@@AAEXXZ

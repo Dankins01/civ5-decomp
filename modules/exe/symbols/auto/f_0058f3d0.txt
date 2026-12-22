@@ -1,0 +1,4 @@
+0x0045a540 ?Add@List_0058f3d0@@QAEXH@Z
+0x03fcf180 ?g_kList_0058f3d0@@3VList_0058f3d0@@A
+0x0058f3d0 ?Close@Source_0058f3d0@@QAEXXZ
+0x0058f390 ?CloseInner@Source_0058f3d0@@AAEXXZ
