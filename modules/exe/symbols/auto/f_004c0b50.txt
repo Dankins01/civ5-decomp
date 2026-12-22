@@ -1,0 +1,2 @@
+0x004c0b50 ?OnMessage@Map_004c0b50@@QAEXPBUMessage_004c0b50@@@Z
+0x0060e580 ?Set@Map_004c0b50@@AAEXABUCube_004c0b50@@HH@Z

@@ -1,0 +1,5 @@
+0x004c46e0 ??0Message_007040b0@@QAE@XZ
+0x02895780 ?g_iContext_007040b0@@3HA
+0x02895960 ?g_akHandlers_007040b0@@3PAUHandlers_007040b0@@A
+0x006db120 ?ReadData_007040b0@@YAXPAUlua_State@@PAUData_007040b0@@@Z
+0x007040b0 ?Lua_Send_007040b0@@YAHPAUlua_State@@@Z

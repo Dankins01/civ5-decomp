@@ -1,0 +1,2 @@
+0x0062d8f0 ?Query_0062dc80@@YAXUBounds_0062dc80@@HPAPAUTarget_0062dc80@@@Z
+0x0062dc80 ?Query@Object_0062dc80@@QAEXABUBounds_0062dc80@@H@Z

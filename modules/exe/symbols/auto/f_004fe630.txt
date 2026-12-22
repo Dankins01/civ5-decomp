@@ -1,0 +1,2 @@
+0x00481510 ??0Heap_004fe630@@QAE@H@Z
+0x004fe630 ??0Object_004fe630@@QAE@XZ
