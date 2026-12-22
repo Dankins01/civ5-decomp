@@ -1,0 +1,3 @@
+0x00852be0 ?ForEach@Owner_00852be0@@QAEXH@Z
+0x009cb550 ??_7Visitor_00852be0@@6B@
+0x00849bd0 ?VisitAll_00852be0@@YAXHPAVVisitor_00852be0@@@Z

@@ -1,0 +1,2 @@
+0x0066b3e0 ?OnClose@Panel_0066b3e0@@QAEXH@Z
+0x0066b0f0 ?Apply@Panel_0066b3e0@@AAEXXZ
