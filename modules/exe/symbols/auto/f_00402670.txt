@@ -1,0 +1,2 @@
+0x00402670 ?LockByte_00402670@@YAIAAE@Z
+0x0093939c __imp__SwitchToThread@0
