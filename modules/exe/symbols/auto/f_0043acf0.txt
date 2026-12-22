@@ -1,0 +1,3 @@
+0x0043acf0 ?Append@String_0043acf0@@QAEAAV1@D@Z
+0x00460580 ?Reserve@String_0043acf0@@QAEXH@Z
+0x00939694 __imp__memmove
