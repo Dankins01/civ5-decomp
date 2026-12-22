@@ -1,0 +1,14 @@
+0x00859fb0 ??0Object_00859fb0@@QAE@XZ
+0x00a1b5ac ??_7IBase1_00859fb0@@6B@
+0x009ca87c ??_7IBase2_00859fb0@@6B@
+0x009cb768 ??_7IBase3_00859fb0@@6B@
+0x009cb740 ??_7IBase4_00859fb0@@6B@
+0x009cb750 ??_7IBase5_00859fb0@@6B@
+0x009cb784 ??_7IBase6_00859fb0@@6B@
+0x009cb80c ??_7Object_00859fb0@@6BIBase0_00859fb0@@@
+0x009cb7fc ??_7Object_00859fb0@@6BIBase1_00859fb0@@@
+0x009cb7e8 ??_7Object_00859fb0@@6BIBase2_00859fb0@@@
+0x009cb7cc ??_7Object_00859fb0@@6BIBase3_00859fb0@@@
+0x009cb7bc ??_7Object_00859fb0@@6BIBase4_00859fb0@@@
+0x009cb7a4 ??_7Object_00859fb0@@6BIBase5_00859fb0@@@
+0x009cb794 ??_7Object_00859fb0@@6BIBase6_00859fb0@@@
