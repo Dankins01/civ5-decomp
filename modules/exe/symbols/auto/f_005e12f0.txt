@@ -1,0 +1,3 @@
+0x005e0bd0 ?Free@Pool_005e12f0@@QAEXH@Z
+0x018915b0 ?g_kPool_005e12f0@@3VPool_005e12f0@@A
+0x005e12f0 ?Release@Holder_005e12f0@@QAEXXZ

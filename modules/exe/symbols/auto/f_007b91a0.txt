@@ -1,0 +1,4 @@
+0x007b91a0 ?Update@Unit_007b91a0@@QAEXXZ
+0x007b90b0 ?Move@Unit_007b91a0@@AAEXXZ
+0x007b9120 ?Turn@Unit_007b91a0@@AAEXXZ
+0x007b96a0 ?Sync@Unit_007b91a0@@AAEXXZ

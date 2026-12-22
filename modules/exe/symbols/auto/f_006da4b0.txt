@@ -1,0 +1,4 @@
+0x006da3f0 ?InvokeCallbacks_006da4b0@@YAXPAUlua_State@@@Z
+0x0086bad0 ?CloseState_006da4b0@@YAXPAUlua_State@@@Z
+0x006da440 ?Finish_006da4b0@@YAXPAUlua_State@@H@Z
+0x006da4b0 ?lClose_006da4b0@@YAHPAUlua_State@@@Z
