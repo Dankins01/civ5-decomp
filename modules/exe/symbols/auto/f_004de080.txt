@@ -1,0 +1,3 @@
+0x004dd510 ?Create@Pool_004de080@@QAEXHHHHHHHPBD@Z
+0x004de080 ?CreateReflection@World_004de080@@QAEXH@Z
+0x009508ec ??_C@_0BC@BCEGJOFJ@WondersReflection?$AA@

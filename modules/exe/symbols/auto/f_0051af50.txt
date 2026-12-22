@@ -1,0 +1,3 @@
+0x005246f0 ?Clear@First_0051af50@@QAEXXZ
+0x0085b020 ?Clear@Second_0051af50@@QAEXXZ
+0x0051af50 ?Clear@World_0051af50@@QAEXXZ

@@ -1,0 +1,4 @@
+0x0086c500 ?Reset@Engine_007909b0@@QAEXH@Z
+0x0086c540 ?Update@Engine_007909b0@@QAEXXZ
+0x05efc9b0 ?g_pkEngine_007909b0@@3PAVEngine_007909b0@@A
+0x007909b0 ?Refresh_007909b0@@YGX_N@Z

@@ -1,0 +1,2 @@
+0x00874e70 ?Update@Item_00881e00@@QAEXXZ
+0x00881e00 ?UpdateAll@List_00881e00@@QAEXXZ
