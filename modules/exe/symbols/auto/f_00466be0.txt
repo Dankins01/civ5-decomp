@@ -1,0 +1,2 @@
+0x0040a6b0 ?Release@Text_00466be0@@AAEXXZ
+0x00466be0 ??0FixedBuffer_00466be0@@QAE@AAVText_00466be0@@@Z

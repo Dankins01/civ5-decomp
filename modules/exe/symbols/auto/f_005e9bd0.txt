@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree_005e9bd0@@YAXPAX@Z
+0x01891d50 ?g_iEntries_005e9bd0@@3HA
+0x01891d58 ?g_akEntries_005e9bd0@@3PAUEntry_005e9bd0@@A
+0x005e9bd0 ?ClearEntries_005e9bd0@@YAXXZ

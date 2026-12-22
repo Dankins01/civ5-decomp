@@ -1,0 +1,7 @@
+0x006e3a60 ?CreateLibrary_006e3b20@@YAHPAUlua_State@@@Z
+0x006e3010 ?OnRegistered_006e3b20@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLibrary_006e3b20@@YAHPAUlua_State@@PAXPBDP6AH0@Z@Z
+0x0086ac00 ?CallProtected_006e3b20@@YAHPAUlua_State@@P6AH0@ZPAX@Z
+0x02c62ec8 ?g_pkScripts_006e3b20@@3PAUScripts_006e3b20@@A
+0x006e3b20 ?RegisterContentManager_006e3b20@@YAXPAUlua_State@@PAX@Z
+0x00986afc ??_C@_0P@EFEJFLHJ@ContentManager?$AA@
