@@ -1,0 +1,3 @@
+0x0086e900 ?Draw@Engine_00841aa0@@QAEHHHH@Z
+0x05efc9b0 ?g_pkEngine_00841aa0@@3PAVEngine_00841aa0@@A
+0x00841aa0 ?Draw_00841aa0@@YGHHHH@Z

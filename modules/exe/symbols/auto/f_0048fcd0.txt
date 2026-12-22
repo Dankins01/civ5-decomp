@@ -1,0 +1,3 @@
+0x060274c8 ?g_kEmpty_0048fcd0@@3NA
+0x0048fcd0 ?Resize@TextVector_0048fcd0@@QAEXI@Z
+0x0048fcf0 ?ResizeWith@TextVector_0048fcd0@@AAEXIUText_0048fcd0@@@Z

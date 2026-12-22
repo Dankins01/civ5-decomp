@@ -1,0 +1,2 @@
+0x00671c60 ?Set@Slot_00672ef0@@QAEXH@Z
+0x00672ef0 ?MarkCurrent@Board_00672ef0@@QAEXXZ

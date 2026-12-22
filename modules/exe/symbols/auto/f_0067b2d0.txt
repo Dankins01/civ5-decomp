@@ -1,0 +1,2 @@
+0x0069a090 ?Refresh@Panel_0067b2d0@@QAEXXZ
+0x0067b2d0 ?RefreshIfCurrent@Screen_0067b2d0@@QAEXPAVPanel_0067b2d0@@@Z

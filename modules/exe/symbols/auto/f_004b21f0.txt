@@ -1,0 +1,3 @@
+0x004b21f0 ?GetMergedName@Replay_004b21f0@@QAE?AVText_004b21f0@@XZ
+0x004b2050 ?GetNameFor@Replay_004b21f0@@AAE?AVText_004b21f0@@PBD@Z
+0x00946718 ??_C@_06HFBIHBKM@Merged?$AA@

@@ -1,0 +1,2 @@
+0x00491990 ?Destroy@Node_00491a00@@QAEXXZ
+0x00491a00 ?Clear@Holder_00491a00@@QAEXXZ

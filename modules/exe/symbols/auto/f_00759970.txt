@@ -1,0 +1,3 @@
+0x0086ac00 ?CallProtected_00759970@@YAHPAUlua_State@@P6AH0@ZPAX@Z
+0x00759800 ?Register_00759970@@YAHPAUlua_State@@@Z
+0x00759970 ?RunRegister_00759970@@YAHPAUlua_State@@@Z
