@@ -1,0 +1,2 @@
+0x00779a80 ?Load_0076ba90@@YA_NPAUlua_State@@PBDH@Z
+0x0076ba90 ?LoadFromScript_0076ba90@@YAHPAUlua_State@@@Z

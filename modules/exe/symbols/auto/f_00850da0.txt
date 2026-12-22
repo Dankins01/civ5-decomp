@@ -1,0 +1,3 @@
+0x00838cf0 ?Clear@Buffer_00850da0@@QAEXXZ
+0x00839100 ?Free@Buffer_00850da0@@QAEXXZ
+0x00850da0 ?Close@Mesh_00850da0@@QAEXXZ
