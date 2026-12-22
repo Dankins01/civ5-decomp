@@ -1,0 +1,5 @@
+0x0045e110 ?Enter@Lock_0086ac00@@QAEXXZ
+0x0045e120 ?Leave@Lock_0086ac00@@QAEXXZ
+0x05efc994 ?g_kLock_0086ac00@@3VLock_0086ac00@@A
+0x0086a620 ?LogLuaError_0086ac00@@YAXPAUlua_State@@H@Z
+0x0086ac00 ?Load_0086ac00@@YA_NPAUlua_State@@PBDI@Z

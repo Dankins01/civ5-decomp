@@ -1,0 +1,6 @@
+0x009c16b8 ?g_szLogFile_007d5f60@@3QBDB
+0x00468360 ?GetLogger_007d5f60@@YAPAVLogger_007d5f60@@XZ
+0x007d5690 ?AllocFailed_007d5f60@@YAPAXXZ
+0x007d56f0 ?AllocLost_007d5f60@@YAPAXXZ
+0x007d5f60 ?HandleDisconnect_007d5f60@@YGX_N@Z
+0x009c16d4 ??_C@_0CN@IEELEJOI@ConnectionFailed?3?5NetProxy?3?3Hand@

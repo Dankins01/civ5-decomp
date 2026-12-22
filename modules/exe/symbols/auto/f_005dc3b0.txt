@@ -1,0 +1,4 @@
+0x00635200 ?Add@Table_005dc3b0@@QAEXABUEntry_005dc3b0@@H@Z
+0x00635090 ?Remove@Table_005dc3b0@@QAEXABUEntry_005dc3b0@@H@Z
+0x00a34b88 ?g_kTable_005dc3b0@@3VTable_005dc3b0@@A
+0x005dc3b0 ?Mark_005dc3b0@@YGXABUKey_005dc3b0@@H_NH@Z

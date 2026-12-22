@@ -1,0 +1,5 @@
+0x0086a120 ?LogError_007865b0@@YAXPBDZZ
+0x009a4b8c ?g_szTwoArguments_007865b0@@3QBDB
+0x00786460 ?GetInfo_007865b0@@YAPBDHH@Z
+0x007865b0 ?Lua_GetSoundInstanceInfo_007865b0@@YAHPAUlua_State@@@Z
+0x009a3d28 ??_C@_0BF@MNDLHLCJ@GetSoundInstanceInfo?$AA@

@@ -1,0 +1,4 @@
+0x0077c9d0 ?FindThread_00758260@@YAXPAUlua_State@@0@Z
+0x00758170 ?PushEvents_00758260@@YAXPAUlua_State@@H@Z
+0x0098709c ?g_szEvents_00758260@@3QBDB
+0x00758260 ?Lua_RegisterEvents_00758260@@YAHPAUlua_State@@@Z
