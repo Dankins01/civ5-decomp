@@ -1,0 +1,2 @@
+0x0078fe30 ?Shuffle@Playlist_0078fe30@@QAEXXZ
+0x004603a0 ?GetBelow@Random_0078fe30@@QAEHH@Z
