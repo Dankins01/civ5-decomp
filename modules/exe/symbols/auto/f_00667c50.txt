@@ -1,0 +1,4 @@
+0x00667c50 ?ShowLeaderValue_00667c50@@YGXH@Z
+0x006c7fd0 ?CreatePlayerHandle_00667c50@@YA?AUPlayerHandle_00667c50@@H@Z
+0x0096df0e ?g_szEmpty_0096df0e@@3QBDB
+0x00b49338 ?g_pEngineOwner_00667c50@@3PAUEngineOwner_00667c50@@A

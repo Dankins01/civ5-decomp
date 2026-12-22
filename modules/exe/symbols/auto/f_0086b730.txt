@@ -1,0 +1,8 @@
+0x0086b730 ?CreateTable_0086b730@@YA?AULuaRef_00904f40@@PAUlua_State@@HH@Z
+0x0086ad10 ??0LuaRef_00904f40@@QAE@PAUlua_State@@H@Z
+0x00889534 _lua_createtable
+0x00889576 _lua_settop
+0x008895b2 _lua_checkstack
+0x0093971c __imp___wassert
+0x009cddd8 ?g_szSourceFile_009cddd8@@3QB_WB
+0x009cde08 ??_C@_1BE@MCAFKDGH@?$AAL?$AA?5?$AA?$CB?$AA?$DN?$AA?5?$AAN?$AAU?$AAL?$AAL?$AA?$AA@
