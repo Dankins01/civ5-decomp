@@ -1,0 +1,5 @@
+0x05de5df4 ?g_pkDevice_00863ab0@@3PAUDevice_00863ab0@@A
+0x05de5df0 ?g_iSource_00863ab0@@3HA
+0x00863950 ?UpdateAll_00863ab0@@YAXXZ
+0x00863ab0 ?Run@Sink_00863ab0@@QAEXXZ
+0x00863a90 ?Update@Sink_00863ab0@@AAEXXZ

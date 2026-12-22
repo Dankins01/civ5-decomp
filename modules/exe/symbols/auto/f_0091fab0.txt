@@ -1,0 +1,5 @@
+0x00915270 ?Report_0091fab0@@YAXHHPBDH0ZZ
+0x0091fab0 ?GetSource_0091fab0@@YAPAHPAPAH@Z
+0x00a0cf9c ??_C@_08MOCFFNLD@Instance?$AA@
+0x00a0cfa8 ??_C@_0BN@BGEFMNFC@?$CFs?5is?5not?5allowed?5to?5be?5NULL?$AA@
+0x00a0cfc8 ??_C@_0BM@PPKMHIFM@?4?4?2granny_dag2_instance?4cpp?$AA@

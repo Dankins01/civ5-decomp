@@ -1,0 +1,2 @@
+0x0086b260 ?Assign@LuaObject_0086b790@@QAEXABV1@@Z
+0x0086b790 ?Assign@Iterator_0086b790@@QAEAAV1@ABV1@@Z

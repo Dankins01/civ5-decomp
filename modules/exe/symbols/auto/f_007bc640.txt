@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree_007bc640@@YAXPAX@Z
+0x007ba950 ??1Part_007bc640@@QAE@XZ
+0x007badb0 ??1Base_007bc640@@UAE@XZ
+0x009b7ce0 ??_7Object_007bc640@@6B@
+0x007bc640 ??_GObject_007bc640@@UAEPAXI@Z

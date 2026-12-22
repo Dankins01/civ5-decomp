@@ -1,0 +1,3 @@
+0x005a60e0 ?Has@List_0064ab60@@QAEHH@Z
+0x0059ca40 ?GetList@Owner_0064ab60@@QAEPAVList_0064ab60@@XZ
+0x0064ab60 ?Has@View_0064ab60@@QAE_NH@Z
