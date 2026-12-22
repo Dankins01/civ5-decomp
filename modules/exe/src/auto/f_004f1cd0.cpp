@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc
+// c5d-cflags: -/EHsc -/GL
 // Hands out room for a string from a palette's 16 KB blocks, adding a block when the last is full.
 #include <vector>
 

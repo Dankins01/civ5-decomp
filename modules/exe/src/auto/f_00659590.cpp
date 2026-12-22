@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc
+// c5d-cflags: -/EHsc -/GL
 // Adds a "set constants" command to a render command buffer: a header, a vector and 160 bytes of data.
 #include <vector>
 
