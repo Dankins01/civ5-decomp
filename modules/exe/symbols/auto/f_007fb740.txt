@@ -1,0 +1,3 @@
+0x008053d0 ?SetFast_007fb740@@YAXPAUContext_007fb740@@M@Z
+0x008052f0 ?SetSlow_007fb740@@YAXPAUContext_007fb740@@M@Z
+0x007fb740 ?SetValue_007fb740@@YAXPAUContext_007fb740@@M@Z

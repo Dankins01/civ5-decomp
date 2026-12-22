@@ -1,0 +1,7 @@
+0x0086a120 ?LogError_004c1810@@YAXPBDZZ
+0x0094e740 ?g_szNoArguments_004c1810@@3QBDB
+0x00c16820 ?g_iSource_004c1810@@3HA
+0x0053e920 ?Rebuild@Table_004c1810@@QAEXPBH@Z
+0x00bee54c ?g_kTable_004c1810@@3VTable_004c1810@@A
+0x004c1810 ?Lua_IceReload_004c1810@@YAHPAUlua_State@@@Z
+0x0094e3b4 ??_C@_0L@CCPOHFB@Ice_Reload?$AA@
