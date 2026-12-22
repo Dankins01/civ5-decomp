@@ -1,0 +1,6 @@
+0x00869a70 ??0Object_00869a70@@QAE@XZ
+0x0048d2d0 ??0Base_00869a70@@QAE@XZ
+0x00961e1c __real@3f7ae148
+0x009ccc8c ??_7Object_00869a70@@6BInterfaceA_00869a70@@@
+0x009cc738 ??_7Object_00869a70@@6BInterfaceB_00869a70@@@
+0x009ccc7c ??_7Object_00869a70@@6BInterfaceC_00869a70@@@

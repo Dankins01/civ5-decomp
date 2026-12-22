@@ -1,0 +1,6 @@
+0x0048c7e0 ??0Base_0048c7e0@@QAE@HMH@Z
+0x00a1b5ac ??_7InterfaceB_0048c7e0@@6B@
+0x00a1b848 ??_7InterfaceC_0048c7e0@@6B@
+0x00a1b860 ??_7Base_0048c7e0@@6BInterfaceA_0048c7e0@@@
+0x00a1b864 ??_7Base_0048c7e0@@6BInterfaceB_0048c7e0@@@
+0x00a1b874 ??_7Base_0048c7e0@@6BInterfaceC_0048c7e0@@@
