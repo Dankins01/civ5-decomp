@@ -1,0 +1,3 @@
+0x0045e110 ?Enter@CriticalSection_00589ca0@@QAEXXZ
+0x0045e120 ?Leave@CriticalSection_00589ca0@@QAEXXZ
+0x00589ca0 ?Erase@Owner_00589ca0@@QAEXH@Z

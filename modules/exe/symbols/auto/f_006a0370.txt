@@ -1,0 +1,3 @@
+0x006be5d0 ?SetText@Label_006a0370@@QAEXPBD@Z
+0x00699fd0 ?SetOffset@Image_006a0370@@QAEXMM@Z
+0x006a0370 ?Clear@Edit_006a0370@@QAEXXZ

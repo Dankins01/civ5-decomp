@@ -1,0 +1,2 @@
+0x0057fb60 ?DrawRing@Painter_00580ca0@@AAEXHHHMPBMIH@Z
+0x00580ca0 ?DrawRings@Painter_00580ca0@@QAEXHHHPBUStop_00580ca0@@I@Z

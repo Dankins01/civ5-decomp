@@ -1,0 +1,9 @@
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00823180 ?CreateRenderer@Textures_004ce980@@QAEPAURenderer_004ce980@@HHHH@Z
+0x02ea1430 ?g_pkTextures_004ce980@@3PAVTextures_004ce980@@A
+0x0067b000 ??0Sink_004ce980@@QAE@XZ
+0x00560110 ?Setup@Part_004ce980@@QAEXXZ
+0x004cd0c0 ?Prepare@State_004ce980@@AAEXXZ
+0x004cb800 ?Load@State_004ce980@@AAEXXZ
+0x004ce980 ?Enter@State_004ce980@@QAEXXZ
+0x0094c814 ??_C@_0BI@BAOFBKHP@?4?2App?2GameViewState?4cpp?$AA@

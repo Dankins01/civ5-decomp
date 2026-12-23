@@ -1,0 +1,2 @@
+0x0059bba0 ?Update@Item_005988b0@@QAEXABUVec_005988b0@@@Z
+0x005988b0 ?UpdateAll@Owner_005988b0@@QAEXXZ

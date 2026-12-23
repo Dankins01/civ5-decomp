@@ -1,0 +1,3 @@
+0x0045e0a0 ?FireMalloc_007bb630@@YAPAXI@Z
+0x007bb630 ?push_back@?$deque@UElem_007bb630@@V?$Al_007bb630@UElem_007bb630@@@@@std@@QAEXABUElem_007bb630@@@Z
+0x007bb300 ?_Growmap@?$deque@UElem_007bb630@@V?$Al_007bb630@UElem_007bb630@@@@@std@@IAEXI@Z
