@@ -1,0 +1,4 @@
+0x0082ca50 ?AcquireRecord@Textures_005246f0@@QAEXPAPAURecord_005246f0@@PAIF@Z
+0x02ea1430 ?g_pkTextures_005246f0@@3PAVTextures_005246f0@@A
+0x005246f0 ?Init@Panel_005246f0@@QAEXXZ
+0x00524600 ?InitParts@Panel_005246f0@@AAEXXZ

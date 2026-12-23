@@ -1,0 +1,2 @@
+0x00645c70 ?push_back@?$vector@UItem_00645c70@@V?$allocator@UItem_00645c70@@@std@@@std@@QAEXABUItem_00645c70@@@Z
+0x00645580 ?_Insert_n@?$vector@UItem_00645c70@@V?$allocator@UItem_00645c70@@@std@@@std@@IAEXV?$_Vector_const_iterator@UItem_00645c70@@V?$allocator@UItem_00645c70@@@std@@@2@IABUItem_00645c70@@@Z

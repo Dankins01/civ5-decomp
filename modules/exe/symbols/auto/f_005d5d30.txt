@@ -1,0 +1,7 @@
+0x0086a120 ?LogError_005d5d30@@YAXPBDZZ
+0x00964a6c ?g_szNoArguments_005d5d30@@3QBDB
+0x004bfe40 ?Get@Mode_005d5d30@@QAEHXZ
+0x004cf9f0 ?Set@Mode_005d5d30@@QAEXH@Z
+0x00b49338 ?g_pkGlobal_005d5d30@@3PAUGlobal_005d5d30@@A
+0x005d5d30 ?Lua_ToggleStrategicView_005d5d30@@YAHPAUlua_State@@@Z
+0x00963df4 ??_C@_0BE@PNIHDCAK@ToggleStrategicView?$AA@
