@@ -1,0 +1,8 @@
+0x005ca8f0 ?Draw@Drawer_005ca8f0@@QAEXH@Z
+0x005c7440 ?GetSkeleton@Model_005ca8f0@@QAEPAUSkeleton_005ca8f0@@XZ
+0x00c36950 ?g_pScenes_005ca8f0@@3PAUScenes_005ca8f0@@A
+0x004dd2e0 ?SetSkeleton@Scene_005ca8f0@@QAEXPAUSkeleton_005ca8f0@@@Z
+0x0084d8d0 ?GetItem@Items_005ca8f0@@QAEPAVItem_005ca8f0@@I@Z
+0x004e1430 ?Sample@Sampler_005ca8f0@@QAEXPAVItem_005ca8f0@@@Z
+0x00680350 ?GetValues@Model_005ca8f0@@QBEPAUValues_005ca8f0@@XZ
+0x005c9090 ?DrawAll@Pane_005ca8f0@@QAEXHHPBUParts_005ca8f0@@HH@Z

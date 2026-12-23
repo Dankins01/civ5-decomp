@@ -1,0 +1,13 @@
+0x007c57f0 ?OnStart@Lobby_007c57f0@@QAEXPAVSession_007c57f0@@@Z
+0x02c712e4 ?g_pHost_007c57f0@@3PAVHost_007c57f0@@A
+0x007d3130 ?IsLobbyReady@Host_007c57f0@@QAE_NXZ
+0x007d3240 ?IsClient@Host_007c57f0@@QAE_NXZ
+0x006c7ec0 ?CreateGame_007c57f0@@YA?AUGameRef_007c57f0@@XZ
+0x006c7f30 ?CreateMap_007c57f0@@YA?AUMapRef_007c57f0@@XZ
+0x004ad6c0 ?GetStarter_007c57f0@@YAPAVStarter_007c57f0@@XZ
+0x004aed70 ?Prepare@Starter_007c57f0@@QAEXXZ
+0x004adb80 ?Start@Starter_007c57f0@@QAEXXZ
+0x007d3830 ?SetAutoStart@Host_007c57f0@@QAEX_N@Z
+0x007d3750 ?GetPlayers@Host_007c57f0@@QAEH_N@Z
+0x02c63dc9 ?g_bTurnSlicing_007c57f0@@3_NA
+0x007bdcc0 ?SetTurnSlicing_007c57f0@@YAX_N@Z

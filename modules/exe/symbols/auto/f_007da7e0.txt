@@ -1,0 +1,10 @@
+0x007da7e0 ?WriteExpansions_007da7e0@@YAXPAVSettings_007da7e0@@_N@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_007da7e0@@SAPAXXZ
+0x0045fda0 ?Assign@String_007da7e0@@QAEXHPBDH@Z
+0x0045e5f0 ?Insert@String_007da7e0@@QAEXHHPBDH@Z
+0x0047db30 ?IdToString_007da7e0@@YAXABUId_007da7e0@@AAVString_007da7e0@@H@Z
+0x007aec60 ?GetActiveIds@Packages_007da7e0@@QAEPAV?$list@UId_007da7e0@@V?$allocator@UId_007da7e0@@@std@@@std@@XZ
+0x00b49338 ?g_pkEngine_007da7e0@@3PAUEngine_007da7e0@@A
+0x009c1e7c ??_C@_0L@CBPKGON@dlc_hosted?$AA@
+0x009c1ecc ??_C@_0N@NPIHNNOC@dlc_required?$AA@

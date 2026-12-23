@@ -1,0 +1,8 @@
+0x0082c440 ?CreateDynamicIndexBuffer_0082c440@@YGHHHH@Z
+0x0082bbf0 ?Allocate@HandlePool_0082bbf0@@QAEHXZ
+0x02ef9700 ?g_kIndexBufferHandles_02ef9700@@3VHandlePool_0082bbf0@@A
+0x02f05cc0 ?g_akIndexBuffers_02f05cc0@@3PAUIndexBuffer_0082c440@@A
+0x02effb88 ?g_apIndexBuffers_02effb88@@3PAPAUID3D11Buffer@@A
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x009c80fc ?g_szFile_0082c440@@3QBDB

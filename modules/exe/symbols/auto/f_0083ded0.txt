@@ -1,0 +1,9 @@
+0x0083ded0 ?LoadAnimations_0083ded0@@YG_NPAVAnimations_0083ded0@@ABUName_0083ded0@@HHH@Z
+0x05de5dd8 ?g_pCache_0083ded0@@3PAVCache_0083ded0@@A
+0x009c8e04 ?g_szFile_009c8e04@@3QBDB
+0x0045e0a0 ??2Resource_0083ded0@@SAPAXIHPBDHHH@Z
+0x00849940 ?OpenFile_0083ded0@@YAPAXPBDHH@Z
+0x008496d0 ??0Resource_0083ded0@@QAE@PAX@Z
+0x00852dd0 ?GetId@Animations_0083ded0@@QBEHI@Z
+0x0083ddd0 ?SetValues_0083ded0@@YAXPAVAnimations_0083ded0@@HHHPBD@Z
+0x0083de40 ?Finish_0083ded0@@YAXPAVAnimations_0083ded0@@I@Z

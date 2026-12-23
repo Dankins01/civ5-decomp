@@ -1,0 +1,3 @@
+0x006371d0 ?Turn@Groups_006371d0@@QAEXHMI@Z
+0x0063e6b0 ?Cross_006371d0@@YAMABUVector_006371d0@@0@Z
+0x00a1bcd0 __mask@@NegFloat@

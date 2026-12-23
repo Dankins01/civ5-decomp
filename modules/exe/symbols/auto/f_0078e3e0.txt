@@ -1,0 +1,17 @@
+0x0078e3e0 ?ShowSound@Player_0078e3e0@@QAEXPBD@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0078e3e0@@SAPAXXZ
+0x0045fda0 ?Assign@String_0078e3e0@@QAEXHPBDH@Z
+0x00429410 ??YString_0078e3e0@@QAEABV0@PBD@Z
+0x00461890 ??0Buffer_0078e3e0@@QAE@AAVString_0078e3e0@@@Z
+0x006be5d0 ?SetText@Label_0078e3e0@@QAEXPBD@Z
+0x00679750 ?FindLabel@Menu_0078e3e0@@QAEPAVLabel_0078e3e0@@PBD@Z
+0x00492c90 ?Get@Screens_0078e3e0@@QBEPAUScreen_0078e3e0@@H@Z
+0x00b49338 ?g_pkScreens_0078e3e0@@3PAVScreens_0078e3e0@@A
+0x0086cd20 ?Get@Sounds_0078e3e0@@QAEPAUSound_0078e3e0@@I@Z
+0x0086db70 ?GetFileName@Sounds_0078e3e0@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkSounds_0078e3e0@@3PAVSounds_0078e3e0@@A
+0x02c63468 ?g_szCurCivSong_02c63468@@3PADA
+0x009a4eb8 ??_C@_0BN@PIGACCEE@DebugMenu?1AudioSoundID_Label?$AA@
+0x009a4ed8 ??_C@_02GFKOMOKH@?5?$CI?$AA@
+0x009a4edc ?g_szClose_009a4edc@@3QBDB

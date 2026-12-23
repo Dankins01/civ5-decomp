@@ -1,0 +1,14 @@
+0x004f0fa0 ?Create@HexOverlay_004f0fa0@@QAEXXZ
+0x00951f30 ??_C@_0BO@HGMOHPDC@?4?2App?2Graphics?2HexOverlay?4cpp?$AA@
+0x0045e0a0 ??2Shader_004f0fa0@@SAPAXIHPBDHHH@Z
+0x007e51a0 ??0Shader_004f0fa0@@QAE@XZ
+0x02ea1430 ?g_pRenderer_004f0fa0@@3PAVRenderer_004f0fa0@@A
+0x0082c320 ?CreateIndexBuffer@Renderer_004f0fa0@@QAEHHIHH@Z
+0x0082c280 ?CreateVertexBuffer@Renderer_004f0fa0@@QAEHHIH@Z
+0x00824f20 ?LockIndexBuffer@Renderer_004f0fa0@@QAEPAGHH@Z
+0x00824f60 ?UnlockIndexBuffer@Renderer_004f0fa0@@QAEXHHH@Z
+0x004f0a30 ?Update@HexOverlay_004f0fa0@@QAEXXZ
+0x004ef6b0 ?OnEvent_004ef6b0@HexOverlay_004f0fa0@@QAEXXZ
+0x004ef6c0 ?OnEvent_004ef6c0@HexOverlay_004f0fa0@@QAEXXZ
+0x004f0ee0 ?PostNetSession_004f0ee0@@YAXH@Z
+0x004f0f40 ?PostNetSession_004f0f40@@YAXH@Z

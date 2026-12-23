@@ -1,0 +1,4 @@
+0x005b5020 ?AddEnds_005b5020@@YAXAAV?$FastList_005b5020@M$00$0DD@$0A@UTempHeapAllocator_005b5020@@@@0@Z
+0x005b4690 ?SetSize@?$FastList_005b5020@M$00$0DD@$0A@UTempHeapAllocator_005b5020@@@@QAEXI@Z
+0x0094b9a0 __real@3f000000
+0x005b4cc0 ?GrowSize@?$FastList_005b5020@M$00$0DD@$0A@UTempHeapAllocator_005b5020@@@@QAEXI@Z

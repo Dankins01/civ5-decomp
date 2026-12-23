@@ -1,0 +1,8 @@
+0x0082c740 ?CreateCubeTexture_0082c740@@YGHHIHH@Z
+0x02ea143c ?g_pDevice_0082c740@@3PAVDevice_0082c740@@A
+0x03fcf180 ?g_kPool_0082c740@@3VPool_0082c740@@A
+0x0082bd50 ?New@Pool_0082c740@@QAEHXZ
+0x04001a40 ?g_akTextures_0082c740@@3PAUTexture_0082c740@@A
+0x02d31ea0 ?g_aiSizeClasses_0082c740@@3PAHA
+0x0082f510 ?TextureSize_0082c740@@YAIHHHII@Z
+0x03fdd208 ?g_akViews_0082c740@@3PAUViews_0082c740@@A

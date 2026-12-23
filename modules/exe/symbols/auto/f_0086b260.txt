@@ -1,0 +1,5 @@
+0x0086b260 ??4LuaObject@@QAEAAV0@ABV0@@Z
+0x008896f0 _luaL_unref
+0x008895b2 _lua_checkstack
+0x008895ac _lua_rawgeti
+0x008896ea _luaL_ref

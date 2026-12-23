@@ -1,0 +1,9 @@
+0x005ccc70 ?OnHexBorder@Borders_005ccc70@@QAEXABUMessage_005ccc70@@@Z
+0x004c0190 ?Apply@Transform_005ccc70@@QBE?AUHex_005ccc70@@ABU2@@Z
+0x00c166e0 ?g_kTransform_005ccc70@@3VTransform_005ccc70@@A
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x004f20d0 ?Find@Styles_005ccc70@@QAEPAUStyle_005ccc70@@PBD@Z
+0x00b75ff8 ?g_kStyles_005ccc70@@3VStyles_005ccc70@@A
+0x00963c24 ??_C@_0BG@DIDFFCJC@ValidFireTargetBorder?$AA@
+0x00963c3c ??_C@_09BLKGPDGH@AMRBorder?$AA@

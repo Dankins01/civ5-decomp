@@ -1,0 +1,3 @@
+0x0064de50 ?NewRecord16@TraceRing_0064de50@@QAEPAUPayload_0064de50@@XZ
+0x00939414 __imp__InterlockedExchangeAdd@8
+0x00a1bd28 __real@bf800000

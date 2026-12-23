@@ -1,0 +1,2 @@
+0x0042f5b0 ?ClearList_0042f5b0@@YAXPAUOwner_0042f5b0@@@Z
+0x00b48c8c ?g_pfnFree_00b48c8c@@3P6AXPAX@ZA

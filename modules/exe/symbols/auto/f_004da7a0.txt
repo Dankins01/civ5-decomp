@@ -1,0 +1,7 @@
+0x004da7a0 ?UpdateAttached@Animator_004da7a0@@QAEXPAUObject_004da7a0@@PBU2@PAUPose_004da7a0@@@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0091fe60 ?CreateWork_004da7a0@@YAPAUWork_004da7a0@@PAXH@Z
+0x0091f730 ?BuildWorld_004da7a0@@YAXPBUSkeleton_004da7a0@@HHPBUWork_004da7a0@@PBUMatrix_004da7a0@@PAUWorld_004da7a0@@@Z
+0x0091f9b0 ?FreeWork_004da7a0@@YAXPAX@Z
+0x0091efe0 ?GetBone_004da7a0@@YAPBUMatrix_004da7a0@@PBUWorld_004da7a0@@H@Z
+0x004da690 ?Sample@Sampler_004da7a0@@QAEXPAUEntry_004da7a0@@@Z

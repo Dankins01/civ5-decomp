@@ -1,0 +1,8 @@
+0x007afab0 ?Apply@Setup_007afab0@@QAEXXZ
+0x006c7ec0 ?CreateSettings_007afab0@@YA?AUSettingsRef_007afab0@@XZ
+0x00664ec0 ??2Data_007afab0@@SAPAXI@Z
+0x006c6e80 ??0Data_007afab0@@QAE@ABUSource_007afab0@@@Z
+0x006c6c80 ??1Data_007afab0@@QAE@XZ
+0x006c6900 ??3Data_007afab0@@SAXPAX@Z
+0x009395a0 __imp_?size@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEIXZ
+0x0047dc70 ?IsNullGuid_008304d0@@YA_NPBU_GUID@@@Z

@@ -1,0 +1,14 @@
+0x005c08c0 ?Init@Arrows_005c08c0@@QAEXXZ
+0x005b8730 ?SetCapacity@PointList_005c08c0@@QAEXI@Z
+0x005b87d0 ?SetCapacity@IndexList_005c08c0@@QAEXI@Z
+0x02ea1430 ?g_pRenderer_005c08c0@@3PAVRenderer_005c08c0@@A
+0x00823180 ?CreateBuffers@Renderer_005c08c0@@QAEPAUBuffers_005c08c0@@HHHH@Z
+0x00961f24 ??_C@_0CC@LNCEJJLE@?4?2App?2Graphics?2ArrowVisSystem?4cp@
+0x007e1660 ??0Part_005c08c0@@QAE@XZ
+0x005c0870 ?Clear@Arrows_005c08c0@@QAEXXZ
+0x005bfed0 ?LoadTextures@Arrows_005c08c0@@QAEXXZ
+0x0082c280 ?CreateDynamicVertexBuffer@Renderer_005c08c0@@QAEHHHH@Z
+0x0082c440 ?CreateDynamicIndexBuffer@Renderer_005c08c0@@QAEHHHH@Z
+0x005b8a40 ?Grow@GroupList_005c08c0@@QAEXI@Z
+0x005b86d0 ??0Group_005c08c0@@QAE@ABU0@@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z

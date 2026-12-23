@@ -1,0 +1,9 @@
+0x00641bb0 ?Attack@Combat_00641bb0@@QAE_NUCoord_00641bb0@@@Z
+0x006366d0 ?SetChanged@Combat_00641bb0@@QAEXXZ
+0x00636570 ?IsDone@Combat_00641bb0@@QAE_NPAUSide_00641bb0@@@Z
+0x00636ba0 ?GetOpponent@Combat_00641bb0@@QAEPAUSide_00641bb0@@H@Z
+0x00636540 ?GetCell@Combat_00641bb0@@QAEPAUCell_00641bb0@@PBUCoord_00641bb0@@@Z
+0x00635fe0 ?GetUnits@Combat_00641bb0@@QAEPAVUnits_00641bb0@@H@Z
+0x0061b520 ?IsValid@Units_00641bb0@@QBE_NXZ
+0x0063a060 ?Post@Units_00641bb0@@QAEXPBUEvent_00641bb0@@H@Z
+0x0063e460 ?EndMove@Combat_00641bb0@@QAEXPBUCoord_00641bb0@@@Z

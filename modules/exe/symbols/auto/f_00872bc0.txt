@@ -1,0 +1,11 @@
+0x00872bc0 ?FindSound@Manager_00872bc0@@QAEPAVSound_00872bc0@@HPAHHH@Z
+0x0086ce40 ?FindItem@Manager_00872bc0@@QAEPAUItem_00872bc0@@I@Z
+0x00422eb0 ?Log_00872bc0@@YA_NHPBDZZ
+0x009ce8e8 ??_C@_0EM@LPBMHJLC@ERROR?3?5Expected?5this?5buffer?5to?5b@
+0x00870110 ?Touch@Manager_00872bc0@@QAEXPAVSound_00872bc0@@@Z
+0x00884330 ?Select@Sound_00872bc0@@QAEXXZ
+0x009ce968 ??_C@_0EJ@HAEHOMLH@ERROR?3?5Can?8t?5play?5RESIDENT?5sound@
+0x008715c0 ?Load@Manager_00872bc0@@QAEPAVSound_00872bc0@@HHHHH@Z
+0x009ce888 ??_C@_0GA@PBEMMDFP@ERROR?3?5Tried?5acquiring?5the?5?$CIimpo@
+0x009ce472 ?g_szEmpty_009ce472@@3QBDB
+0x0086e550 ?GetGroup@Manager_00872bc0@@QAEPAVSound_00872bc0@@XZ

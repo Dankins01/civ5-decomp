@@ -1,0 +1,11 @@
+0x0057f550 ?DrawPointLight@Drawer_0057f550@@QAEXPAXPBULights_0057f550@@HABUVec4_0057f550@@M@Z
+0x00833720 ?BeginBatch@Queue_0057f550@@QAEIPAXII0PBDUColor_0057f550@@M_N3I@Z
+0x02c713f4 ?g_pConstants_0057f550@@3PAVConstantType_0057f550@@A
+0x00835ea0 ?Create@ConstantType_0057f550@@QAEPAVConstantBuffer_0057f550@@PAVQueue_0057f550@@@Z
+0x007e1290 ?Map@ConstantBuffer_0057f550@@QAEPAUConstants_0057f550@@H@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_0057f550@@QAEXH@Z
+0x02ea1430 ?g_pRenderer_0057f550@@3PAVRenderer_0057f550@@A
+0x00823170 ?ReleaseBuffer@Renderer_0057f550@@QAEXH@Z
+0x0057f360 ?DrawQuad@Drawer_0057f550@@QAEXPAXHHHHH@Z
+0x00833ba0 ?Commit@Queue_0057f550@@QAEHXZ
+0x0095d6bc ??_C@_0BF@FKIPNIFH@SkinShadowPointLight?$AA@

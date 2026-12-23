@@ -1,0 +1,2 @@
+0x005c0cd0 ?ResetTransform@Object_005c0cd0@@QAEXXZ
+0x00a1bc50 __real@3f800000
