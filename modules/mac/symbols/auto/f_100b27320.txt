@@ -1,0 +1,2 @@
+0x100b27320 _GetTempHeap
+0x1070ae020 _g_TempHeap
