@@ -11,4 +11,6 @@ public:
     virtual void Skip(unsigned int);
     // src: SDK
     void Rewind() override;
+    // src: SDK
+    virtual void FastFwd();
 };
