@@ -1,0 +1,9 @@
+0x007d3340 ?GetState@Host_007c80a0@@QBEHXZ
+0x007d30d0 ?IsPaused@Host_007c80a0@@QAE_NXZ
+0x007d3750 ?GetPlayerCount@Host_007c80a0@@QAEH_N@Z
+0x02c712e4 ?g_pkHost_007c80a0@@3PAVHost_007c80a0@@A
+0x02c63dc4 ?g_iTurnSlice_007c80a0@@3HA
+0x007c80a0 ?Describe@Message_007c80a0@@QBEXPADI@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x009bf250 ??_C@_0CO@PEMMMOJP@NetTurnSlice?$CIm_turnSlice?5?$DN?5?$CFd?0?5c@

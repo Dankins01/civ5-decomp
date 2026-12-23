@@ -1,0 +1,6 @@
+0x006a32b0 ?GetPrimary@Selection_007b9860@@QBEHXZ
+0x00693280 ?GetSecondary@Selection_007b9860@@QBEHXZ
+0x007b9f70 ?HandlePrimary@Target_007b9860@@QAEHHHHHH@Z
+0x007ba2d0 ?HandleSecondary@Target_007b9860@@QAEHHHHHHH@Z
+0x007b96f0 ?GetTarget@Host_007b9860@@ABEPAVTarget_007b9860@@XZ
+0x007b9860 ?Handle@Host_007b9860@@QAEHHHHHHH@Z

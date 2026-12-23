@@ -1,0 +1,11 @@
+0x00779e30 ??0Thread_007586d0@@QAE@XZ
+0x00779e50 ??1Thread_007586d0@@QAE@XZ
+0x00779de0 ?Close@Thread_007586d0@@QAEHH@Z
+0x00779e00 ?Open@Thread_007586d0@@QAEHH@Z
+0x0077c9d0 ?FindThreadKey_007586d0@@YAXPAUlua_State@@0@Z
+0x0086ac00 ?LoadLibrary_007586d0@@YA_NPAUlua_State@@P6AH0@ZI@Z
+0x007583e0 ?RegisterGameData_007586d0@@YAHPAUlua_State@@@Z
+0x0099703c ?g_szGameCore_007586d0@@3QBDB
+0x00997048 ?g_szIndex_007586d0@@3QBDB
+0x007586d0 ?Lua_Open_007586d0@@YAHPAUlua_State@@@Z
+0x00997050 ??_C@_0BO@BIOMPOPM@Failed?5to?5register?5game?5data?4?$AA@

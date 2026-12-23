@@ -1,0 +1,3 @@
+0x00920040 ?ReleaseTexture_0084edd0@@YAXPAUTexture_0084edd0@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0084edd0 ?Clear@Material_0084edd0@@QAEXXZ
