@@ -6,6 +6,8 @@ class FDataStream
 {
 public:
     // src: SDK
+    virtual bool AtEnd() const = 0;
+    // src: SDK
     virtual void Flush();
     // src: SDK
     virtual unsigned int GetEOF() const;
