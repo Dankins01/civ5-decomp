@@ -14,6 +14,8 @@ public:
     virtual ~FAutoArchive() = 0;
     // src: EXE 0x100aef060
     bool hasDeltas() const;
+    // src: EXE 0x100aef070
+    static void EnableCallStacks(bool enabled);
 
 private:
     // src: SDK
