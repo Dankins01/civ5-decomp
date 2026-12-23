@@ -57,6 +57,8 @@ public:
     virtual void SetDone(bool value);
     // src: SDK
     virtual bool GetDone();
+    // src: SDK
+    virtual bool altKey();
 
 private:
     // src: GUESS (confidence: high)
