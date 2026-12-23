@@ -40,7 +40,7 @@ private:
     Bank_0049ca00 m_akBanks[1];  // src: GUESS (confidence: low)
     Queue_0049ca00 m_kQueue;  // src: GUESS (confidence: low)
     int m_aiB4[19];  // src: GUESS (confidence: low)
-    volatile long m_lBusy;  // src: GUESS (confidence: low)
+    long m_lBusy;  // src: GUESS (confidence: low)
 };
 // src: GUESS (confidence: low) [0x0049ca00]
 void Owner_0049ca00::Update()

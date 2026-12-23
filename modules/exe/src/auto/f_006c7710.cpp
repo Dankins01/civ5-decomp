@@ -17,8 +17,8 @@ public:
         }
     }
     long m_i04;  // src: GUESS (confidence: low)
-    volatile long m_lUses;  // src: GUESS (confidence: low)
-    volatile long m_lWeak;  // src: GUESS (confidence: low)
+    long m_lUses;  // src: GUESS (confidence: low)
+    long m_lWeak;  // src: GUESS (confidence: low)
 };
 // src: GUESS (confidence: low)
 struct Node_006c7710 {
