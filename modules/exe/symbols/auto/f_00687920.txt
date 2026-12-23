@@ -1,0 +1,9 @@
+0x00687920 ?OnMessage@Input_00687920@@QAE_NPAXIII@Z
+0x0067d180 ?UpdateMode@Input_00687920@@QAEXXZ
+0x00b49338 ?g_pEngineOwner_00687920@@3PAUEngineOwner_00687920@@A
+0x008210f6 _ImmGetContext@4
+0x008210fc _ImmGetCompositionStringW@16
+0x00686460 ?Add@Characters_00687920@@QAEXAB_W@Z
+0x00971e8c ??_C@_03PELOGHMK@?$CFi?6?$AA@
+0x0067d020 ?Format_00687920@@YAXPADPBDZZ
+0x008210ea _ImmReleaseContext@8

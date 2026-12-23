@@ -1,0 +1,8 @@
+0x007dbb50 ?OnPackages@Handler_007dbb50@@QAEXHPBX@Z
+0x007dbef0 ??0Packages_007dbb50@@QAE@XZ
+0x007dbe20 ?Read@Packages_007dbb50@@QAEXPBX@Z
+0x007cdb70 ??0GuidList_007dbb50@@QAE@ABV0@@Z
+0x00623a50 ?RemoveMissing_007dbb50@@YAHAAVGuidList_007dbb50@@HPAX@Z
+0x006c7ec0 ?GetCore_007dbb50@@YA?AUCoreHandle_007dbb50@@XZ
+0x00495980 ??1GuidList_007dbb50@@QAE@XZ
+0x007cc3c0 ??0Message_007dbb50@@QAE@H@Z

@@ -1,0 +1,12 @@
+0x0056e240 ?AddSpotLight@Loader_0056e240@@QAEHPBUTypeInfo_0056e240@@PBXPAUFileLight_0056e240@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0056e240@@SAPAXXZ
+0x0045e5d0 ?FormatString_0056e240@@YA?AVString_0056e240@@HPBDZZ
+0x00589b30 ?Notify@View_0056e240@@QAEXABVString_0056e240@@@Z
+0x00c27d00 ?g_kView_0056e240@@3VView_0056e240@@A
+0x0091ffd0 _ConvertObject_0056e240
+0x00a2bc98 ?g_kShapeType_0056e240@@3UTypeInfo_0056e240@@B
+0x00a2bf58 ?g_kValuesType_0056e240@@3UTypeInfo_0056e240@@B
+0x0056def0 ?AddLight@Scene_0056e240@@QAEHPAULights_0056e240@@ABULight_0056e240@@@Z
+0x0095c550 ??_C@_0FH@GMKAICE@Spot?5light?5named?3?5?8?$CFs?8?5has?5targe@
+0x0095c5a8 ??_C@_0ED@MODKCBP@Spot?5light?5named?3?5?8?$CFs?8?5has?5shape@

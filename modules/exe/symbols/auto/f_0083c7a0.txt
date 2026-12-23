@@ -1,0 +1,4 @@
+0x0083c7a0 ?ReadHeader@Decoder_0083c7a0@@QAE_NIAAUHeader_0083c7a0@@@Z
+0x0083b610 ?Init@Decoder_0083c7a0@@QAEHXZ
+0x0083ae70 ?Remove@Decoder_0083c7a0@@QAEXII@Z
+0x00b311b0 ?g_auiChannels_0083c7a0@@3QBIB

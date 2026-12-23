@@ -1,0 +1,16 @@
+0x00861400 ?SetAttribute@XmlNode_00861400@@QAE_NPBDIVString_00861400@@@Z
+0x00939588 __imp_??0?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z
+0x009395e0 __imp_?str@?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBE?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ
+0x0047a4c0 ??0XmlAttribute_00861400@@QAE@XZ
+0x0047a6d0 ?FirstAttribute@XmlNode_00861400@@QBE_NPAVXmlAttribute_00861400@@PBDI@Z
+0x0047a980 ?AddAttribute@XmlNode_00861400@@QAE_NPAVXmlAttribute_00861400@@@Z
+0x0047a500 ?Destroy@XmlAttribute_00861400@@QAEXXZ
+0x009395dc __imp_??_D?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEXXZ
+0x0045e5c0 ?GetInitData_00861400@@YAPAXXZ
+0x0047a540 ?SetName@XmlAttribute_00861400@@QAEXPBDI@Z
+0x0047a5f0 ?SetValue@XmlAttribute_00861400@@QAE_NPBDI@Z
+0x0047b9a0 ??$?6U?$char_traits@D@std@@@std@@YAAAV?$basic_ostream@DU?$char_traits@D@std@@@0@AAV10@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x009395a0 __imp_?size@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEIXZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ

@@ -1,0 +1,6 @@
+0x006605b0 ?Play@Player_006605b0@@QAE_NPAXPBDH_N@Z
+0x00920150 ?GetType_006605b0@@YAPAUType_006605b0@@PAX@Z
+0x00889fb0 __alloca_probe_16
+0x0093966c __imp__toupper
+0x0093987c __imp__strstr
+0x00660350 ?PlayIndex@Player_006605b0@@QAE_NPAXIH@Z

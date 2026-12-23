@@ -1,0 +1,1 @@
+0x006365a0 ?GetNext@Steps_006365a0@@QBEHXZ

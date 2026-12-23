@@ -1,0 +1,8 @@
+0x0058ba40 ?InsertText@String_0058ba40@@QAEXPBDH@Z
+0x0045e5c0 ?GetInitData_0058ba40@@YAPAXXZ
+0x0045da80 ??0StringBuffer_0058ba40@@QAE@AAVString_0058ba40@@@Z
+0x0045ef70 ?GetLeft@String_0058ba40@@QBEXAAV1@H@Z
+0x0045f130 ?GetRest@String_0058ba40@@QBEXAAV1@H@Z
+0x0045fda0 ?Assign@String_0058ba40@@QAEXHPBDPAH@Z
+0x0045e5f0 ?Insert@String_0058ba40@@QAEXHHPBDPAH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

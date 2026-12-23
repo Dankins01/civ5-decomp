@@ -1,0 +1,12 @@
+0x00852010 ?Read@Settings_00852010@@QAE_NPBUFile_00852010@@@Z
+0x0091fe40 _FindMember_00852010
+0x00b32330 _g_kVersionType_00852010
+0x0091ffd0 _ConvertObject_00852010
+0x009cb348 ??_C@_08IPCLAMCO@typeName?$AA@
+0x00b32370 _g_kNameType_00852010
+0x00b311f0 _g_kDataAType_00852010
+0x0091feb0 _GetTypeSize_00852010
+0x00b315d0 _g_kDataBType_00852010
+0x00b31a10 _g_kDataCType_00852010
+0x00b31e90 _g_kDataDType_00852010
+0x009cb340 ?g_szVersion_009cb340@@3QBDB

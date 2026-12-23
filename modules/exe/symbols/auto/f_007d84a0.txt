@@ -1,0 +1,7 @@
+0x007d84a0 ??1Session_007d84a0@@QAE@XZ
+0x007d78f0 ?Close@Session_007d84a0@@QAEXXZ
+0x00436390 ??1Players_007d84a0@@QAE@XZ
+0x0045e5c0 ?GetInitData_007d84a0@@YAPAXXZ
+0x004b14f0 ??1Request_007d84a0@@QAE@XZ
+0x004a1b60 ??1Settings_007d84a0@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

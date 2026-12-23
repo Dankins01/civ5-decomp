@@ -1,0 +1,6 @@
+0x008550a0 ?AddTextTrack@Tracks_008550a0@@QAEXPAUAnimation_008550a0@@PBUTextTrack_008550a0@@@Z
+0x009cb424 ??_C@_0BG@FGPFFGOK@Extra?5text?5track?5data?$AA@
+0x00854f70 ?Allocate@Tracks_008550a0@@QAEPAXI@Z
+0x00889ce2 _memset
+0x009cb43c ??_C@_0CJ@OAPBJJDG@FIRAXIS?5GAME?5ENGINE?5APPENDED?5TRA@
+0x00889ce8 _memcpy

@@ -1,0 +1,10 @@
+0x006227a0 ?SetWanted@FileSystem_006227a0@@QAEXABUNames_006227a0@@_N@Z
+0x0046f020 ?Find@PackedFiles_006227a0@@QAEPAUPackedFile_006227a0@@PBD@Z
+0x0045e5c0 ?GetInitData_006227a0@@YAPAXXZ
+0x0045da80 ??0StringBuffer_006227a0@@QAE@AAVString_006227a0@@@Z
+0x0045fda0 ?Assign@String_006227a0@@QAEXHPBDPAH@Z
+0x0045f130 ?GetRest@String_006227a0@@QBEXAAV1@H@Z
+0x00968b80 ??_C@_0BO@BPFOJOJ@Resource?2DX9_LOW?2?$CFsDX9Low?4fpk?$AA@
+0x0045f8c0 ?Format_006227a0@@YAXAAVString_006227a0@@PBDZZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

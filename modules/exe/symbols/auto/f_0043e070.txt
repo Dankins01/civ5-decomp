@@ -1,0 +1,2 @@
+0x0043e070 ?ClearList_0043e070@@YAXPAUNode_0043e070@@@Z
+0x00b48c8c ?g_pfnFree_00b48c8c@@3P6AXPAX@ZA

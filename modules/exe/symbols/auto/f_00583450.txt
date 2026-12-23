@@ -1,0 +1,8 @@
+0x00583450 ?SetSkinMode@Renderer_00583450@@QAEXHH@Z
+0x02ea1430 ?g_pTargets_00583450@@3PAVTargets_00583450@@A
+0x0095d2c8 ??_C@_0BB@HIPPDJK@Leader?5Skin?5Ping?$AA@
+0x0082c6f0 ?Add@Targets_00583450@@QAEHHHHHPBDHH@Z
+0x0095d2dc ??_C@_0BB@CCOEKMEG@Leader?5Skin?5Pong?$AA@
+0x0082ca10 ?AddDepth@Targets_00583450@@QAEHHHHHH@Z
+0x0095d2f0 ??_C@_0BB@NLHGNMP@Leader?5Skin?5Blur?$AA@
+0x005810d0 ?MakeBuffers@Renderer_00583450@@QAEXH@Z

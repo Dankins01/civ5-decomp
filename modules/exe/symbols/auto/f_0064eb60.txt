@@ -1,0 +1,4 @@
+0x0064eb60 ?SetForObject_0064eb60@@YGXHPAX@Z
+0x0064e8f0 ?Set@Table_0064eb60@@QAEXHABUKey_0064eb60@@@Z
+0x00bc32a8 ?g_kTable_00bc32a8@@3VTable_0064eb60@@A
+0x00c16574 ?g_iFrame_00c16574@@3HA

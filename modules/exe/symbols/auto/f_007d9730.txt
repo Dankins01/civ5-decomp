@@ -1,0 +1,6 @@
+0x007d9730 ?SetLimit@Settings_007d9730@@QAEXH@Z
+0x00b49338 ?g_pEngineOwner_007d9730@@3PAUEngineOwner_007d9730@@A
+0x007d8cf0 ?SetOwnLimit@Settings_007d9730@@QAEXH@Z
+0x00432250 ?IsReady@Lobby_007d9730@@QAE_NXZ
+0x007d3180 ?SendToLobby@Settings_007d9730@@QAEXHH@Z
+0x006c7ec0 ?GetCore_007d9730@@YA?AUCoreHandle_007d9730@@XZ

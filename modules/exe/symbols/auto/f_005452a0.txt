@@ -1,0 +1,10 @@
+0x005452a0 ?WeldPoints_005452a0@@YAIPBUPoint_005452a0@@HIPAH@Z
+0x004769c0 _GetTempHeap
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x00a1a2f8 ?g_szFile_005452a0@@3QBDB
+0x0045e0a0 ??2@YAPAXIPBDHHH@Z
+0x00544cd0 ??$_Sort@PAPBUPoint_005452a0@@HUPointLess_005452a0@@@std@@YAXPAPBUPoint_005452a0@@0HUPointLess_005452a0@@@Z
+0x00a1bd88 __real@3c23d70a
+0x00476b80 ?Contains@TempHeap@@QBEHPAX@Z
+0x00476b30 ?Release@TempHeap@@QAEHPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

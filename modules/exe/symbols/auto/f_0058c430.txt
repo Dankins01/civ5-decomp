@@ -1,0 +1,12 @@
+0x0058c430 ?CreateTexture@Environment_0058c430@@QAEHPBDPAUFileTime_0058c430@@@Z
+0x0058bb70 ?GetFileNames@Environment_0058c430@@QAEXPBDPAVString_0058c430@@@Z
+0x0058bd50 ?ReadTextureFile@Environment_0058c430@@QAEPAXPBDPAUFileTime_0058c430@@PAI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e060 ??3TextureData_0058c430@@SAXPAX@Z
+0x0045e0a0 ??2TextureData_0058c430@@SAPAXIHPBDHHH@Z
+0x0082f580 ??0TextureData_0058c430@@QAE@PBXIH@Z
+0x0082f4f0 ??1TextureData_0058c430@@QAE@XZ
+0x0045e5c0 ?GetInitData@String_0058c430@@SAPAXXZ
+0x0082c530 ?CreateTexture@Renderer_0058c430@@QAEHPAPAVTextureData_0058c430@@H@Z
+0x02ea1430 ?g_pkRenderer_0058c430@@3PAVRenderer_0058c430@@A
+0x0095ec5c ?g_szFile_0095ec5c@@3QBDB

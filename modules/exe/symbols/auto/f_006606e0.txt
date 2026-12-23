@@ -1,0 +1,8 @@
+0x006606e0 ?Add@ShapeSet_006606e0@@QAEXABUShape_006606e0@@ABUVec3_006606e0@@MM@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e76c _D3DXMatrixTranslation@16
+0x0080e736 _D3DXMatrixRotationZ@8
+0x0080e778 _D3DXVec3Transform@12
+0x0065f7e0 ?GrowSize@?$FFastVector@UElem_0065f7e0@@$00$0EA@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x0065fa80 ?GrowSize@?$FFastVector@UElem_0065fa80@@$00$0EA@$0A@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z

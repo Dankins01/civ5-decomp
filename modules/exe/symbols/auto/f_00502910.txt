@@ -1,0 +1,2 @@
+0x00502910 ?BuildMatrix_00502910@@YAXPAUMatrix_00502910@@MMMABUVector_00502910@@@Z
+0x00a1bcd0 __mask@@NegFloat@
