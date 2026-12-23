@@ -13,4 +13,6 @@ public:
     void Rewind() override;
     // src: SDK
     virtual void FastFwd();
+    // src: SDK
+    unsigned int GetEOF() const override;
 };
