@@ -19,3 +19,4 @@ address,name,source,linkage
 0x100585cb0,CvDLLUtility::SetDone,sdk:ICvEngineUtility4[124]@0x100e4d478,__ZN12CvDLLUtility7SetDoneEb
 0x100585ce0,CvDLLUtility::GetDone,sdk:ICvEngineUtility4[125]@0x100e4d478,__ZN12CvDLLUtility7GetDoneEv
 0x100585f60,CvDLLUtility::altKey,sdk:ICvEngineUtility4[128]@0x100e4d478,__ZN12CvDLLUtility6altKeyEv
+0x100585f80,CvDLLUtility::shiftKey,sdk:ICvEngineUtility4[129]@0x100e4d478,__ZN12CvDLLUtility8shiftKeyEv
