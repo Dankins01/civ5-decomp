@@ -1,0 +1,6 @@
+0x005c1710 ?Check_005c1710@@YA_NABUHex_005c1710@@0@Z
+0x004c0190 ?Apply@Transform_005c1710@@QBE?AUHex_005c1710@@ABU2@@Z
+0x00c166e0 ?g_kTransform_005c1710@@3VTransform_005c1710@@A
+0x00b49338 ?g_pEngineOwner_005c1710@@3PAUEngineOwner_005c1710@@A
+0x006c7f30 ?CreateGame_005c1710@@YA?AU?$Created_005c1710@VGame_005c1710@@@@XZ
+0x006c7f60 ?CreateMap_005c1710@@YA?AU?$Created_005c1710@VMap_005c1710@@@@XZ

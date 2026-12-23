@@ -1,0 +1,10 @@
+0x00486390 ??0Base_0084d310@@QAE@XZ
+0x0084d310 ??0Object_0084d310@@QAE@XZ
+0x009ca620 ??_7InterfaceE_0084d310@@6B@
+0x009ca734 ??_7InterfaceF_0084d310@@6B@
+0x009ca77c ??_7Object_0084d310@@6BInterfaceA_0084d310@@@
+0x009ca770 ??_7Object_0084d310@@6BInterfaceB_0084d310@@@
+0x009ca758 ??_7Object_0084d310@@6BInterfaceC_0084d310@@@
+0x009ca744 ??_7Object_0084d310@@6BInterfaceD_0084d310@@@
+0x009ca7ac ??_7Object_0084d310@@6BInterfaceE_0084d310@@@
+0x009ca79c ??_7Object_0084d310@@6BInterfaceF_0084d310@@@

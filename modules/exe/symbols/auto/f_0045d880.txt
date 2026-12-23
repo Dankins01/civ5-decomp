@@ -1,0 +1,5 @@
+0x060274c8 ?g_szEmpty_0045d880@@3PADA
+0x00460580 ?SetLength@String_0045d880@@QAEXH@Z
+0x00422d30 ?Assign@String_0045d880@@QAEXABV1@@Z
+0x0045d880 ??HString_0045d880@@QBE?AV0@PBD@Z
+0x00939694 __imp__memmove
