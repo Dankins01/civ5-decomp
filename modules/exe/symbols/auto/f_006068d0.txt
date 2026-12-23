@@ -1,0 +1,2 @@
+0x006068d0 ??$_Sort_heap@PAUSortRecord_00604980@@@std@@YAXPAUSortRecord_00604980@@0@Z
+0x00604510 ??$_Adjust_heap@PAUSortRecord_00604980@@HU1@@std@@YAXPAUSortRecord_00604980@@HHU1@@Z

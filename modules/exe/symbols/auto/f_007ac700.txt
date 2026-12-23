@@ -1,0 +1,9 @@
+0x0079fce0 ?SetSize@?$FFastVector@UElem_0079fce0@@$0A@$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0079fce0@@$0A@@@@@QAEXI@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ
+0x007a0010 ?WriteStringArray_007a0010@@YA_NABUStringArray_007a0010@@PAUPacketWriter_0065c1e0@@@Z
+0x007ac700 ?SendMemberStates@Sender_007ac700@@QAEXABUMemberStates_007ac700@@@Z
+0x00939600 __imp__strcpy_s
+0x009aa0ec ??_C@_0BI@BGCOMPHP@UnitMemberStatesUpdated?$AA@

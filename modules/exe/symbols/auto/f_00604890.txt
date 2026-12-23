@@ -1,0 +1,3 @@
+0x00604890 ?insert_existing@List_00604890@@QAEXUiterator@1@I@Z
+0x00656150 ?InsertAfter@List_00656150@@QAEXII@Z
+0x006044a0 ?InsertBefore@LinkedList_006044a0@@QAEXHH@Z

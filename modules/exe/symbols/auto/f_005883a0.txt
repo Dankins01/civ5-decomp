@@ -1,0 +1,2 @@
+0x005883a0 ??$_Sort_heap@PAURecordEntry_005852a0@@@std@@YAXPAURecordEntry_005852a0@@0@Z
+0x00586ae0 ??$_Pop_heap@PAURecordEntry_005852a0@@HU1@@std@@YAXPAURecordEntry_005852a0@@00U1@PAH@Z

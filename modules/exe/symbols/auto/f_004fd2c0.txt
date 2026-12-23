@@ -1,0 +1,9 @@
+0x0091f7a0 _GrannyConvertIndices
+0x0091f150 ?GetSubPtr_009bbd70@@YAPAXPBUHost_009bbd70@@@Z
+0x0091f120 ?GetFlags_0091f120@@YAHPAUUnkOuter_0091f120@@@Z
+0x0091f100 ?GetChoiceValue_009bbd20@@YAHPAUUnkChoiceOwner@@@Z
+0x004fd2c0 ?FindMaterials@MaterialFinder_004fd2c0@@QAEHPAUgranny_mesh@@H@Z
+0x0082c320 ?CreateIndexBuffer_0082c320@@YGHHHHH@Z
+0x00824f20 ?LockIndexBuffer@Game_00669660@@QAEPAXHH@Z
+0x00824f60 ?UnlockIndexBuffer@Game_00669660@@QAEXHHH@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A

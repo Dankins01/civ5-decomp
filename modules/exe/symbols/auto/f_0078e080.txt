@@ -1,0 +1,5 @@
+0x0078e080 ?Update@Chooser_0078e080@@QAEXXZ
+0x006c7f00 ?CreateHandle_00423c50@@YA?AUHandle_00423c50@@XZ
+0x006c7f90 ?CreateHandle_006c8e00@@YA?AUHandle_006c8e00@@H@Z
+0x0078dfb0 ?CheckPlayer_0078dfb0@@YG_NH@Z
+0x007902b0 ?Refresh@Cache_007902b0@@QAEXXZ

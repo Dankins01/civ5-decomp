@@ -1,0 +1,2 @@
+0x0054db90 ??$_Median@PAHUEdgeAngleLess_0054d630@@@std@@YAXPAH00UEdgeAngleLess_0054d630@@@Z
+0x0054d890 ??$_Med3@PAHUEdgeAngleLess_0054d630@@@std@@YAXPAH00UEdgeAngleLess_0054d630@@@Z

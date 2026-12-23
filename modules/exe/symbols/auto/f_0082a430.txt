@@ -1,0 +1,5 @@
+0x0082a430 ??$_Sort@PAUKeyVal8@@H@std@@YAXPAUKeyVal8@@0H@Z
+0x00828d70 ??$_Insertion_sort1@PAUKeyValue_00828d70@@U1@@std@@YAXPAUKeyValue_00828d70@@00@Z
+0x00828d20 ??$_Make_heap@PAUEntry_00823ca0@@HU1@@std@@YAXPAUEntry_00823ca0@@0PAH0@Z
+0x0082a130 ??$_Sort_heap@PAUEntry_00823ca0@@@std@@YAXPAUEntry_00823ca0@@0@Z
+0x00829a50 ??$_Unguarded_partition@PAUKeyVal8@@@std@@YA?AU?$pair@PAUKeyVal8@@PAU1@@0@PAUKeyVal8@@0@Z

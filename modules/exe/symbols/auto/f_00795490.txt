@@ -1,0 +1,4 @@
+0x00795490 ?Matches@Filter_00795490@@QAE_NPBUItem_00795490@@@Z
+0x004715e0 ?GetMemTracker@@YAPAVFMemTracker@@XZ
+0x00472500 ?FindVal@Class_00825670@@QAEPAHH@Z
+0x0093987c __imp__strstr

@@ -2,5 +2,5 @@
 0x0088952e _lua_gettop
 0x0086a120 ?LogError@@YAXPBDZZ
 0x02c63570 ?g_uAudioFlags_02c63570@@3IA
-0x009a5d18 ??_C@_0DM@EKELHBEA@?$CFs?5could?5not?5be?5called?3?5takes?5no@
+0x009a5d18 ?g_szFormat_009a5d18@@3QBDB
 0x009a58d0 ??_C@_0BA@PMHMCEIP@EndAudioLogging?$AA@

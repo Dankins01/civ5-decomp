@@ -253,7 +253,7 @@ public:
     struct FrameRecord80_004c4620* PushRecord80(const struct FrameRecord80_004c4620& kRecord);
 
     template <class T>
-    T* PushCopy(const T& kValue, int iSize, int iType)
+    __forceinline T* PushCopy(const T& kValue, int iSize, int iType)
     {
         FrameBuffer_004c4620& b = m_aBuffers[m_iFrame & 1];
         LONG off = InterlockedExchangeAdd(&b.m_lUsed, iSize);

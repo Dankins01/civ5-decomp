@@ -1,0 +1,2 @@
+0x00822f30 ?AddRenderStates@Renderer_00822f30@@QAEI_N0HHM@Z
+0x00822c40 ?CreateRenderStates_00822c40@@YGXPAURenderStates_00822c40@@_N1HHM1EEHHHHHHHH@Z

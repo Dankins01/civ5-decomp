@@ -1,0 +1,2 @@
+0x007b9980 ?SetEntry@Host_007b97d0@@QAEJH@Z
+0x006a32b0 ?GetValue@Selection_007b97d0@@QBEHXZ

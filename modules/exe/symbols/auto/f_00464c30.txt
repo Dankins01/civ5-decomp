@@ -1,0 +1,3 @@
+0x00464c30 ?Destroy@Elems_00464c30@@QAEXPAUElem_00464c30@@I@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274bc _s_FStringAInitData

@@ -1,0 +1,4 @@
+0x0084f660 ?Query@Object_0084f660@@UAEPAXABUComparable_00833780@@@Z
+0x0084f570 ?GetType_FGrannyAssetInstanceProvider@@YAAAUTypeHandle_0084f570@@XZ
+0x0048c940 ?GetInstance_0048c940@@YAPAU?$StaticRef_00b897ec@VRegistered_0048c940@@@@XZ
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z

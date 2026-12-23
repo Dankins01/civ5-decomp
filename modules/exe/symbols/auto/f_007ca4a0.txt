@@ -1,0 +1,2 @@
+0x007ca4a0 ?AllocateBlock@DoubleArena_007ca4a0@@QAEPAUBlockBody_007ca4a0@@XZ
+0x00939414 __imp__InterlockedExchangeAdd@8

@@ -1,0 +1,4 @@
+0x00476a60 ?Shutdown@TempHeap@@QAEXXZ
+0x00481490 ??0WriteLock_Infinite@HeapLock@TempHeap@@QAE@ACJ@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939764 __imp___aligned_free

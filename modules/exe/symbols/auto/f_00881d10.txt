@@ -1,0 +1,2 @@
+0x00881d10 ??$_Push_heap@V?$_Vector_iterator@PAVE_00882260@@V?$allocator@PAVE_00882260@@@std@@@std@@HPAVE_00882260@@ULs_00882260@@@std@@YAXV?$_Vector_iterator@PAVE_00882260@@V?$allocator@PAVE_00882260@@@std@@@0@HHPAVE_00882260@@ULs_00882260@@@Z
+0x00874a80 ?IsLess@Host_0090eaa0@@QAE_NH@Z

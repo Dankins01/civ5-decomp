@@ -1,0 +1,2 @@
+0x007bafe0 ?Poll@Client_007bafe0@@QAEXXZ
+0x00889836 ?ServiceThunk_00926390@@YGKK@Z

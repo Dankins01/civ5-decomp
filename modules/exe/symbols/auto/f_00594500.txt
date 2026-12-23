@@ -1,0 +1,5 @@
+0x00594500 ??$_Sort@PAIH@std@@YAXPAI0H@Z
+0x00593fd0 ??$_Sort_heap@PAI@std@@YAXPAI0@Z
+0x00591e60 ??$_Make_heap@PAIHI@std@@YAXPAI0PAH0@Z
+0x00591ea0 ??$_Insertion_sort1@PAII@std@@YAXPAI00@Z
+0x005924b0 ??$_Unguarded_partition@PAI@std@@YA?AU?$pair@PAIPAI@0@PAI0@Z

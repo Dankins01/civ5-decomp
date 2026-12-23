@@ -1,0 +1,5 @@
+0x00834b60 ??$_Sort@PAUSortRecord_00833600@@HU?$less@USortRecord_00833600@@@std@@@std@@YAXPAUSortRecord_00833600@@0HU?$less@USortRecord_00833600@@@0@@Z
+0x00834ac0 ??$_Sort_heap@PAUSortRecord_00833600@@U?$less@USortRecord_00833600@@@std@@@std@@YAXPAUSortRecord_00833600@@0U?$less@USortRecord_00833600@@@0@@Z
+0x008343d0 ??$_Make_heap@PAUSortRecord_00833600@@HU1@U?$less@USortRecord_00833600@@@std@@@std@@YAXPAUSortRecord_00833600@@0U?$less@USortRecord_00833600@@@0@PAH0@Z
+0x00834460 ??$_Insertion_sort1@PAUSortRecord_00833600@@U?$less@USortRecord_00833600@@@std@@U1@@std@@YAXPAUSortRecord_00833600@@0U?$less@USortRecord_00833600@@@0@0@Z
+0x008345c0 ??$_Unguarded_partition@PAUSortRecord_00833600@@U?$less@USortRecord_00833600@@@std@@@std@@YA?AU?$pair@PAUSortRecord_00833600@@PAU1@@0@PAUSortRecord_00833600@@0U?$less@USortRecord_00833600@@@0@@Z
