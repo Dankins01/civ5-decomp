@@ -9,4 +9,6 @@ class CvZLibStream : public FDataStream
 public:
     // src: SDK
     virtual void Skip(unsigned int);
+    // src: SDK
+    void Rewind() override;
 };
