@@ -1,0 +1,5 @@
+0x0082c180 ?CreateTexture@Textures_005de4f0@@QAEHHHHH@Z
+0x00824d80 ?CreateView@Textures_005de4f0@@QAEHHH@Z
+0x02ea1430 ?g_pkTextures_005de4f0@@3PAVTextures_005de4f0@@A
+0x005ddd20 ?GrowSize@Handles_005de4f0@@QAEXI@Z
+0x005de4f0 ?Get@Cache_005de4f0@@QAE?AUSurface_005de4f0@@I@Z

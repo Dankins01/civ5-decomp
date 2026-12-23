@@ -1,0 +1,2 @@
+0x0086fb30 ?_Insert_n@?$vector@IV?$Alloc_008708d0@I@@@std@@IAEXV?$_Vector_const_iterator@IV?$Alloc_008708d0@I@@@2@IABI@Z
+0x008708d0 ?Free@Pool_008708d0@@QAEXPAUObject_008708d0@@@Z

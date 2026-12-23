@@ -1,0 +1,5 @@
+0x004c0190 ?Transform@Map_005d3ca0@@QBE?AUHex_005d3ca0@@ABU2@@Z
+0x00c166e0 ?g_kMap_005d3ca0@@3VMap_005d3ca0@@A
+0x005d32f0 ??AInfoMap_005d3ca0@@QAEAAUInfo_005d3ca0@@ABUPlot_005d3ca0@@@Z
+0x005cda60 ?insert@PlotSet_005d3ca0@@QAE?AUPosition_005d3ca0@@ABUPlot_005d3ca0@@@Z
+0x005d3ca0 ?OnEvent@Layer_005d3ca0@@QAEXPBUEvent_005d3ca0@@@Z
