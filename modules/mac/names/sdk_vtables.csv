@@ -16,3 +16,4 @@ address,name,source,linkage
 0x1005853d0,CvDLLUtility::getTurnsPerMinute,sdk:ICvEngineUtility4[104]@0x100e4d478,__ZN12CvDLLUtility17getTurnsPerMinuteEv
 0x100585c90,CvDLLUtility::InitGlobals,sdk:ICvEngineUtility4[122]@0x100e4d478,__ZN12CvDLLUtility11InitGlobalsEv
 0x100585ca0,CvDLLUtility::UninitGlobals,sdk:ICvEngineUtility4[123]@0x100e4d478,__ZN12CvDLLUtility13UninitGlobalsEv
+0x100585ce0,CvDLLUtility::GetDone,sdk:ICvEngineUtility4[125]@0x100e4d478,__ZN12CvDLLUtility7GetDoneEv

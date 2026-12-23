@@ -53,6 +53,8 @@ public:
     virtual void InitGlobals();
     // src: SDK
     virtual void UninitGlobals();
+    // src: SDK
+    virtual bool GetDone();
 
 private:
     // src: GUESS (confidence: high)
