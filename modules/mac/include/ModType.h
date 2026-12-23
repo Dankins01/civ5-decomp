@@ -1,6 +1,6 @@
 #pragma once
 
-#include "ModDataStringBuffer.h"
+#include "ModEnum.h"
 
 // src: EXE 0x100a23150
 class ModType
@@ -37,6 +37,9 @@ public:
     // src: EXE 0x100a23240
     const char* GetFieldDefaultAsString(unsigned int index) const;
 
+    // src: EXE 0x100a23270
+    const ModEnum* GetFieldEnumType(unsigned int index) const;
+
 private:
     friend class ModDataEntry;
 
@@ -60,4 +63,10 @@ private:
     const Field* fields_;
     // src: GUESS (confidence: high) The getter reads the field count here.
     unsigned int fieldCount_;
+    // src: GUESS (confidence: high)
+    unsigned char fieldStorage_[0x80 - 0x14];
+    // src: GUESS (confidence: high)
+    const ModEnum* enums_;
+    // src: GUESS (confidence: high)
+    unsigned int enumCount_;
 };
