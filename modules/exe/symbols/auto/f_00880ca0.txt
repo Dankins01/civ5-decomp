@@ -1,0 +1,2 @@
+0x00489ef0 ?Find@Table_00880ca0@@QAE_NHEPA_N@Z
+0x00880ca0 ?Prune@Owner_00880ca0@@QAEXXZ

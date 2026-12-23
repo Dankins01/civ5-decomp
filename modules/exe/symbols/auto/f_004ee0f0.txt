@@ -1,0 +1,9 @@
+0x00795000 ?IsSet@Flag_004ee0f0@@QBE_NXZ
+0x00795040 ?Reset@Flag_004ee0f0@@QAEXXZ
+0x004eaa80 ?Prepare@Layer_004ee0f0@@AAEXXZ
+0x004ec370 ?Build@Layer_004ee0f0@@AAEXXZ
+0x004eb3c0 ?BuildEdges@Layer_004ee0f0@@AAEXXZ
+0x004eb8c0 ?BuildCorners@Layer_004ee0f0@@AAEXXZ
+0x004ebc70 ?BuildColors@Layer_004ee0f0@@AAEXXZ
+0x004edd70 ?Upload@Layer_004ee0f0@@AAEXXZ
+0x004ee0f0 ?Update@Layer_004ee0f0@@QAEXM@Z

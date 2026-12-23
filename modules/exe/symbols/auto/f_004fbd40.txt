@@ -1,0 +1,6 @@
+0x004fb4e0 ?UpdateA@PartA_004fbd40@@QAEXM@Z
+0x004f0c10 ?UpdateB@PartB_004fbd40@@QAEXM@Z
+0x004ee0f0 ?UpdateC@PartC_004fbd40@@QAEXM@Z
+0x004f6510 ?UpdateD@PartD_004fbd40@@QAEXM@Z
+0x005ec1a0 ?UpdateE@PartE_004fbd40@@QAEXMH@Z
+0x004fbd40 ?Update@Scene_004fbd40@@QAEXMH@Z

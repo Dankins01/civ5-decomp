@@ -1,0 +1,4 @@
+0x004d0ca0 ?GetOpposite_0062c8a0@@YAXABUEdge_0062c8a0@@AAU1@@Z
+0x00951ab4 ?g_aucSides_0062c8a0@@3QBEB
+0x0062c580 ?Move@Walker_0062c8a0@@QAEHABUEdge_0062c8a0@@0AAU2@@Z
+0x0062c8a0 ?GetNext@Layer_0062c8a0@@QAE_NABUEdge_0062c8a0@@AAU2@@Z

@@ -1,0 +1,3 @@
+0x00856560 ?Draw@Renderer_0083ddd0@@QAEXHPAVItem_0083ddd0@@H_N@Z
+0x008585d0 ?Finish@Renderer_0083ddd0@@QAEXHHH@Z
+0x0083ddd0 ?DrawAll_0083ddd0@@YAXPAVRenderer_0083ddd0@@HPBUList_0083ddd0@@HH@Z

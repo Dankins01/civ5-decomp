@@ -1,0 +1,3 @@
+0x00823180 ?CreateRenderer@Textures_00579700@@QAEPAVRenderer_00579700@@HHHH@Z
+0x02ea1430 ?g_pkTextures_00579700@@3PAVTextures_00579700@@A
+0x00579700 ?Init@Owner_00579700@@QAEX_N@Z

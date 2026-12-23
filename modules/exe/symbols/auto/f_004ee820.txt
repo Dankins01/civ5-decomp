@@ -1,0 +1,2 @@
+0x004ee790 ?Remove@Grid_004ee820@@AAEXI@Z
+0x004ee820 ?Clear@Grid_004ee820@@QAEXXZ

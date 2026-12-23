@@ -1,0 +1,2 @@
+0x00460580 ?SetLength@Text_0045fda0@@AAEXH@Z
+0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z
