@@ -1,0 +1,2 @@
+0x100a23800 __ZNK12ModDataEntry16GetFieldAsStringEj
+0x100c02450 _gEmptyModString

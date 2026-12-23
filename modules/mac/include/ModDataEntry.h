@@ -12,6 +12,8 @@ public:
     int GetFieldAsInt(unsigned int index) const;
     // src: EXE 0x100a237e0
     float GetFieldAsFloat(unsigned int index) const;
+    // src: EXE 0x100a23800
+    const char* GetFieldAsString(unsigned int index) const;
     // src: EXE 0x100a23830
     bool IsFieldDefaultValue(unsigned int index) const;
 
