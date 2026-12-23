@@ -1,0 +1,1 @@
+0x100584250 __ZN12CvDLLUtility27sendMinorCivQuestNoInterestE11PlayerTypesb
