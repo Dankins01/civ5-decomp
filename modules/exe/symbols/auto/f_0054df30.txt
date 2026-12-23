@@ -1,0 +1,2 @@
+0x0054df30 ??$_Make_heap@PAHHHUEdgeAngleLess_0054d630@@@std@@YAXPAH0UEdgeAngleLess_0054d630@@00@Z
+0x0054dca0 ??$_Adjust_heap@PAHHHUEdgeAngleLess_0054d630@@@std@@YAXPAHHHHUEdgeAngleLess_0054d630@@@Z

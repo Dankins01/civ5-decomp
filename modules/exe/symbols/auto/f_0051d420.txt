@@ -1,0 +1,3 @@
+0x0051d420 ?insert_existing@List_0051d420@@QAEXUiterator@1@I@Z
+0x0051c7c0 ?LinkNode_0067c0f0@PoolHost_0067c0f0@@QAEXHH@Z
+0x0051c820 ?LinkNode_0071e550@PoolHost_0071e550@@QAEXII@Z

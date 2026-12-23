@@ -1,0 +1,5 @@
+0x004f6d70 ??0Record_004f6d70@@QAE@ABU0@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x004f32d0 ??4Unk_004f32d0@@QAEAAU0@ABU0@@Z
+0x004f38e0 ??0RecordBuffer_004a1a30@@QAE@ABU0@@Z

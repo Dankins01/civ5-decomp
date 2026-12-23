@@ -1,0 +1,2 @@
+0x007ba740 ??0Unk_00a7f9c0@@QAE@XZ
+0x009afaf0 ?g_vtable_00a7f9c0@@3QBQAXB

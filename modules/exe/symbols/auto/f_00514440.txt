@@ -1,0 +1,5 @@
+0x00514440 ??$_Sort@PAUSortItem_005126b0@@HU?$less@USortItem_005126b0@@@std@@@std@@YAXPAUSortItem_005126b0@@0HU?$less@USortItem_005126b0@@@0@@Z
+0x00513260 ??$_Insertion_sort1@PAUSortEntry_00513260@@U1@@std@@YAXPAUSortEntry_00513260@@00@Z
+0x005131f0 ??$_Make_heap@PAUHeapItem_00512530@@HU1@UHeapItemLess_00512760@@@std@@YAXPAUHeapItem_00512530@@0UHeapItemLess_00512760@@PAH0@Z
+0x00514110 ??$_Sort_heap@PAUHeapItem_00512530@@UHeapItemLess_00512760@@@std@@YAXPAUHeapItem_00512530@@0UHeapItemLess_00512760@@@Z
+0x005135f0 ??$_Unguarded_partition@PAUSortItem_005126b0@@U?$less@USortItem_005126b0@@@std@@@std@@YA?AU?$pair@PAUSortItem_005126b0@@PAU1@@0@PAUSortItem_005126b0@@0U?$less@USortItem_005126b0@@@0@@Z

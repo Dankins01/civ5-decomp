@@ -1,0 +1,4 @@
+0x004bcca0 ?PostCommand2@Owner_004bcc40@@QAEXHH@Z
+0x004bc0d0 ?AllocCommandC@FrameAllocator_004c4620@@QAEPAUFrameCommandC_004c4620@@XZ
+0x01893980 ?g_currentHandler_00668db0@@3HA
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A

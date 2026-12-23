@@ -1,0 +1,7 @@
+0x0057c480 ?DrawStencil@DrawContext_0057c410@@QAEXPAX0PAUCommand_0057c410@@PBUMatrix_0057c410@@@Z
+0x008337a0 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAX0II00UBatchVec4_008337a0@@M_N2I@Z
+0x0057c410 ?PushTransform@DrawContext_0057c410@@QAEXPAUCommand_0057c410@@PBUMatrix_0057c410@@PBUVector4_0057c410@@@Z
+0x00833ba0 ?Commit@UnkEntryWriter_00833ba0@@QAEHXZ
+0x0095d864 ??_C@_0O@FNBNHCGC@lightstencil1?$AA@
+0x0095d884 ??_C@_0O@GPCLBAOA@lightstencil3?$AA@
+0x0095d874 ??_C@_0O@HGDACBKB@lightstencil2?$AA@

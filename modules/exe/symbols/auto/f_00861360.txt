@@ -1,0 +1,5 @@
+0x00861360 ?Query@Object_00861360@@QAEPAXABUComparable_00833780@@@Z
+0x0064cc70 ?GetType_FGrannyTimedTriggerSystem@@YAAAUTypeHandle_0064cc70@@XZ
+0x00486270 ?GetInstance_00486270@@YAPAU?$StaticRef_00b897ec@VRegistered_00486270@@@@XZ
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z
+0x0048bee0 ?Query@Typed_0048bee0@@QAEPAXABU?$StaticRef_00b897ec@VRegistered_0048ba90@@@@@Z

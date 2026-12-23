@@ -1,0 +1,3 @@
+0x00597210 ?insert_existing@List_00597210@@QAEXUiterator@1@I@Z
+0x00596020 ?InsertAfter@NodeList_00596020@@QAEXHH@Z
+0x00595f90 ?InsertBefore@NodeList_00595f90@@QAEXHH@Z

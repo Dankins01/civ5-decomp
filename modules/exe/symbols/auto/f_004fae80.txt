@@ -1,0 +1,7 @@
+0x004fae80 ?Draw@Model_004fae80@@QAEXPAVCmdQueue_008ccd80@@H@Z
+0x00664080 ?MatrixTranslation_00664080@@YAPAXPAXPBUVec3_00664080@@@Z
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x0080e73c _D3DXMatrixMultiply@12
+0x007e1530 ?AllocScratche0_007e1530@@YGHPAUCmdBuf_008cfdc0@@@Z
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z
+0x0085b020 ?Unlock@Resource_0057c410@@QAEXXZ

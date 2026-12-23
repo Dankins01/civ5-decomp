@@ -1,0 +1,2 @@
+0x005485a0 ??$_Median@PAUSweepEvent_005471d0@@USweepEventLess_005471d0@@@std@@YAXPAUSweepEvent_005471d0@@00USweepEventLess_005471d0@@@Z
+0x005482b0 ??$_Med3@PAUSweepEvent_005471d0@@USweepEventLess_005471d0@@@std@@YAXPAUSweepEvent_005471d0@@00USweepEventLess_005471d0@@@Z

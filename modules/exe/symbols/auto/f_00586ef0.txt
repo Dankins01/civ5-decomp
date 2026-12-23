@@ -1,0 +1,2 @@
+0x00586ef0 ??$_Make_heap@PAURecordEntry_005852a0@@HU1@@std@@YAXPAURecordEntry_005852a0@@0PAH0@Z
+0x00586910 ??$_Adjust_heap@PAURecordEntry_005852a0@@HU1@@std@@YAXPAURecordEntry_005852a0@@HHU1@@Z

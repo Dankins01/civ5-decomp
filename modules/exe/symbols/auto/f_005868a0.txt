@@ -1,0 +1,2 @@
+0x00585830 ??4UnkParams_00585830@@QAEAAU0@ABU0@@Z
+0x005868a0 ??$swap@URecordEntry_005852a0@@@std@@YAXAAURecordEntry_005852a0@@0@Z

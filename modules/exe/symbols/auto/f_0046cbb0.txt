@@ -1,0 +1,7 @@
+0x0046cbb0 ?Delete@Allocator@FFileIO@@UAEXPAE@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x06027810 _s_TempHeap
+0x05f03120 ?g_abSharedBuffer_05f03120@@3PAEA
+0x00b41c9c ?g_pFreeSharedBuffer_00b41c9c@@3PAEA

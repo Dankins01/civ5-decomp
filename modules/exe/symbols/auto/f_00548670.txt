@@ -1,0 +1,3 @@
+0x00548670 ??$_Adjust_heap@PAUSweepEvent_005471d0@@HU1@USweepEventLess_005471d0@@@std@@YAXPAUSweepEvent_005471d0@@HHU1@USweepEventLess_005471d0@@@Z
+0x00548390 ??$_Push_heap@PAUSweepEvent_005471d0@@HU1@USweepEventLess_005471d0@@@std@@YAXPAUSweepEvent_005471d0@@HHU1@USweepEventLess_005471d0@@@Z
+0x005471d0 ??RSweepEventLess_005471d0@@QBE_NABUSweepEvent_005471d0@@0@Z
