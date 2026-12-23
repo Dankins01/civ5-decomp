@@ -52,6 +52,7 @@ address,name,source,linkage
 0x1009e0c40,Localization::PluralRule1::GetPluralForm,sdk:IPluralityRule[1]@0x100e56510,__ZNK12Localization11PluralRule113GetPluralFormEi
 0x1009e0c50,Localization::PluralRule2::GetMaxPluralForms,sdk:IPluralityRule[0]@0x100e56558,__ZNK12Localization11PluralRule217GetMaxPluralFormsEv
 0x1009e0c60,Localization::PluralRule2::GetPluralForm,sdk:IPluralityRule[1]@0x100e56558,__ZNK12Localization11PluralRule213GetPluralFormEi
+0x1009e0c80,Localization::PluralRule3::GetMaxPluralForms,sdk:IPluralityRule[0]@0x100e56598,__ZNK12Localization11PluralRule317GetMaxPluralFormsEv
 0x100af3780,FDataStream::Truncate,sdk:FDataStream[11]@0x100e5e508,__ZN11FDataStream8TruncateEv
 0x100af3790,FDataStream::Flush,sdk:FDataStream[12]@0x100e5e508,__ZN11FDataStream5FlushEv
 0x100af37a0,FDataStream::GetEOF,sdk:FDataStream[13]@0x100e5e508,__ZNK11FDataStream6GetEOFEv
