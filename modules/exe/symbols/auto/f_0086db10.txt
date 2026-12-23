@@ -1,0 +1,4 @@
+0x0086cbe0 ?And_0086db10@@YA?AVBitSet_0086db10@@ABV1@0@Z
+0x0086db10 ?IsActive@Table_0086db10@@QAE_NH@Z
+0x0086ce40 ?Find@Table_0086db10@@AAEPAUEntry_0086db10@@H@Z
+0x0086d4a0 ??9BitSet_0086db10@@QBE_NABV0@@Z

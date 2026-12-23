@@ -1,0 +1,6 @@
+0x0045ddf0 ?FireMallocAligned_005c79f0@@YAPAXIHPBDHHH@Z
+0x009633bc ?g_szFile_005c79f0@@3QBDB
+0x00850fb0 ??0First_005c79f0@@QAE@XZ
+0x00850d00 ??0Second_005c79f0@@QAE@XZ
+0x005c79f0 ?Allocate@Object_005c79f0@@QAE_NH@Z
+0x005c78f0 ?Release@Object_005c79f0@@AAEXXZ

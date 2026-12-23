@@ -1,0 +1,6 @@
+0x0091fc80 ?CreateFirst_004da320@@YAPAXH@Z
+0x0091fbb0 ?CreateSecond_004da320@@YAPAXH@Z
+0x0091f9e0 ?CreateThird_004da320@@YAPAXXZ
+0x0091fe60 ?Reserve_004da320@@YAPAXPAXH@Z
+0x0091f9a0 ?Attach_004da320@@YAXPAX0@Z
+0x004da320 ?Create@Buffers_004da320@@QAEXI@Z

@@ -1,0 +1,3 @@
+0x060274cc ?g_kInitData_00464ce0@@3UStringData_00464ce0@@A
+0x0045dc20 ?TryFree_00464ce0@@YA_NPAX@Z
+0x00464ce0 ??0Buffer_00464ce0@@QAE@AAUString_00464ce0@@@Z

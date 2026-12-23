@@ -1,0 +1,2 @@
+0x004e4a70 ?Grow@Items_008518c0@@AAEXH@Z
+0x008518c0 ?Create@Factory_008518c0@@QAEPAUItem_008518c0@@H@Z
