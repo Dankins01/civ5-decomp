@@ -1,0 +1,2 @@
+0x005e9b10 ?Init@Grid_005e9b10@@QAEXABUSize_005e9b10@@ABUFill_005e9b10@@@Z
+0x005e9ab0 ?Resize@Grid_005e9b10@@AAEXHUFill_005e9b10@@@Z

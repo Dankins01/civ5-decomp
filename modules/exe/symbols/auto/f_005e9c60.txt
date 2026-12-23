@@ -1,0 +1,10 @@
+0x00824d80 ?CreateFirst@Queue_005e9c60@@QAEHHH@Z
+0x00824f20 ?CreateSecond@Queue_005e9c60@@QAEHHH@Z
+0x02ea1430 ?g_pkQueue_005e9c60@@3PAVQueue_005e9c60@@A
+0x01891d1c ?g_iFirstKind_005e9c60@@3HA
+0x01891d18 ?g_iSecondKind_005e9c60@@3HA
+0x01891d14 ?g_iFirst_005e9c60@@3HA
+0x01891d10 ?g_iSecond_005e9c60@@3HA
+0x01891d0c ?g_iThird_005e9c60@@3HA
+0x01891d08 ?g_iFourth_005e9c60@@3HA
+0x005e9c60 ?CreateQueues_005e9c60@@YAXXZ

@@ -1,0 +1,7 @@
+0x0086c580 ?IsPaused@Engine_0078dac0@@QBE_NXZ
+0x05efc9b0 ?g_pkEngine_0078dac0@@3PAVEngine_0078dac0@@A
+0x0078dac0 ?Update@View_0078dac0@@QAEX_N@Z
+0x00789580 ?UpdateInput@View_0078dac0@@AAE_NXZ
+0x00785c00 ?UpdateScene@View_0078dac0@@AAE_NXZ
+0x0078ae50 ?Draw@View_0078dac0@@AAEXXZ
+0x0078d360 ?DrawOverlay@View_0078dac0@@AAEXXZ
