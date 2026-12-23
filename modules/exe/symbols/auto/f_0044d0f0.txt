@@ -1,0 +1,4 @@
+0x00939678 __imp__free
+0x008255b0 ?DeleteTask@Textures_0044d0f0@@QAEXPAUTask_0044d0f0@@@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x0044d0f0 ?FreeAll@Movie_0044d0f0@@QAEXXZ

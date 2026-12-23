@@ -1,0 +1,4 @@
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4
+0x007bb630 ?Push@Events_007bb710@@QAEXABUEvent_007bb710@@@Z
+0x007bb710 ?Post_007bb710@@YGHHPAVHost_007bb710@@HHHHH@Z

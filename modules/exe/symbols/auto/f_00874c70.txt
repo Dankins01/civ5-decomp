@@ -1,0 +1,4 @@
+0x0086ce40 ?Find@Engine_00874c70@@QAEPAUEntry_00874c70@@H@Z
+0x0086d1c0 ?Load@Engine_00874c70@@QAEHHH@Z
+0x05efc9b0 ?g_pkEngine_00874c70@@3PAVEngine_00874c70@@A
+0x00874c70 ?Start@Sound_00874c70@@QAEXH@Z

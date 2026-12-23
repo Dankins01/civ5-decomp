@@ -1,0 +1,10 @@
+0x00939618 __imp__fprintf
+0x00939620 __imp__fclose
+0x0045e060 ??3@YAXPAX@Z
+0x00586b70 ??1Layout_004ba590@@QAE@XZ
+0x00589760 ?SetLayout@Leaders_004ba590@@QAEXPAVLayout_004ba590@@@Z
+0x00589350 ?Clear@Leaders_004ba590@@QAEXXZ
+0x00c27d00 ?g_kLeaders_004ba590@@3VLeaders_004ba590@@A
+0x004ba060 ?Save@Screen_004ba590@@AAEXH@Z
+0x004ba590 ?Leave@Screen_004ba590@@QAEXXZ
+0x0094b658 ??_C@_0DN@ICAIFMGH@?$DN?$DN?$DN?0?$DN?$DN?$DN?0?$DN?$DN?$DN?0?$DN?$DN?$DN?0?$DN?$DN?$DN?0?$DN?$DN?$DN?0?$DN?$DN?$DN?0?$DN?$DN?$DN?0@

@@ -1,0 +1,6 @@
+0x007b93f0 ?UpdateId@Input_007b9120@@AAEXH@Z
+0x007b95e0 ?WasReleased@Input_007b9120@@AAEHH@Z
+0x007b97d0 ?GetState@Input_007b9120@@ABEHXZ
+0x007b9790 ?GetCount@Input_007b9120@@ABEHXZ
+0x007b9a00 ?OnReleased@Input_007b9120@@AAEXH@Z
+0x007b9120 ?Poll@Input_007b9120@@QAEXXZ

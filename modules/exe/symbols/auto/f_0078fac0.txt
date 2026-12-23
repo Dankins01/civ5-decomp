@@ -1,0 +1,6 @@
+0x00b49338 ?g_pkGlobal_0078fac0@@3PAUGlobal_0078fac0@@A
+0x0078fa30 ?Stop@PosterA_0078fac0@@QAEXXZ
+0x0078fa70 ?Start@PosterA_0078fac0@@QAEXXZ
+0x0078d9e0 ?Stop@PosterB_0078fac0@@QAEXXZ
+0x0078d6f0 ?Start@PosterB_0078fac0@@QAEXXZ
+0x0078fac0 ?Update@Switch_0078fac0@@QAEXXZ

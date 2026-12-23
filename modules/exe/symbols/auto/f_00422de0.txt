@@ -1,0 +1,3 @@
+0x00939694 __imp__memmove
+0x00460580 ?SetLength@Text_00422de0@@AAEXH@Z
+0x00422de0 ??4Text_00422de0@@QAEAAV0@PBD@Z

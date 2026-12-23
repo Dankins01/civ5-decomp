@@ -1,0 +1,4 @@
+0x00824dc0 ?UnlockFirst@Queue_00530f80@@QAEXHHH@Z
+0x00824f60 ?UnlockSecond@Queue_00530f80@@QAEXHHH@Z
+0x02ea1430 ?g_pkQueue_00530f80@@3PAVQueue_00530f80@@A
+0x00530f80 ?Unlock@Batch_00530f80@@QAEXXZ
