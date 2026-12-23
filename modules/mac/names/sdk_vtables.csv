@@ -9,3 +9,4 @@ address,name,source,linkage
 0x100581db0,CvDLLUtility::GetPitbossSmtpLogin,sdk:ICvEngineUtility4[16]@0x100e4d478,__ZNK12CvDLLUtility19GetPitbossSmtpLoginEv
 0x100581dd0,CvDLLUtility::GetPitbossSmtpPassword,sdk:ICvEngineUtility4[17]@0x100e4d478,__ZNK12CvDLLUtility22GetPitbossSmtpPasswordEv
 0x100581df0,CvDLLUtility::GetPitbossEmail,sdk:ICvEngineUtility4[18]@0x100e4d478,__ZNK12CvDLLUtility15GetPitbossEmailEv
+0x100581f30,CvDLLUtility::sendGameInfo,sdk:ICvEngineUtility4[21]@0x100e4d478,__ZN12CvDLLUtility12sendGameInfoERK8CvStringS2_

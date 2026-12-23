@@ -39,6 +39,8 @@ public:
     virtual CvString GetPitbossSmtpPassword() const;
     // src: SDK
     virtual CvString GetPitbossEmail() const;
+    // src: SDK
+    virtual void sendGameInfo(const CvString&, const CvString&);
 
 private:
     // src: GUESS (confidence: high)
