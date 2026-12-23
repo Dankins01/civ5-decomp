@@ -61,6 +61,8 @@ public:
     virtual bool altKey();
     // src: SDK
     virtual bool shiftKey();
+    // src: SDK
+    virtual bool ctrlKey();
 
 private:
     // src: GUESS (confidence: high)
