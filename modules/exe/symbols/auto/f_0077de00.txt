@@ -1,0 +1,3 @@
+0x006c7ec0 ?CreateHandle_0077de00@@YA?AUHandle_0077de00@@XZ
+0x0077cf80 ?Close@Connection_0077de00@@AAEXXZ
+0x0077de00 ?OnEvent@Connection_0077de00@@QAEXH@Z

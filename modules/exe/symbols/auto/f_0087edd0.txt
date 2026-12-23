@@ -1,0 +1,6 @@
+0x0087edd0 ?reserve@?$vector@UElem_0087edd0@@V?$FSTL_Tagged_Allocator@UElem_0087edd0@@$0A@$0M@$03@@@std@@QAEXI@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_0087edd0@@V?$FSTL_Tagged_Allocator@UElem_0087edd0@@$0A@$0M@$03@@@std@@KAXXZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0087ea80 ??$_Umove@V?$_Vector_iterator@UElem_0087edd0@@V?$FSTL_Tagged_Allocator@UElem_0087edd0@@$0A@$0M@$03@@@std@@@?$vector@UElem_0087edd0@@V?$FSTL_Tagged_Allocator@UElem_0087edd0@@$0A@$0M@$03@@@std@@IAEPAUElem_0087edd0@@V?$_Vector_iterator@UElem_0087edd0@@V?$FSTL_Tagged_Allocator@UElem_0087edd0@@$0A@$0M@$03@@@1@0PAU2@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_0087edd0@@3QBDB

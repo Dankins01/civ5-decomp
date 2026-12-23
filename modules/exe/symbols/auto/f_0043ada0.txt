@@ -1,0 +1,4 @@
+0x0045dc20 ?TryFreeSmallObject@@YA_NPAX@Z
+0x0040a6b0 ??1Text_0043ada0@@QAE@XZ
+0x00a193fc ??_7Items_0043ada0@@6B@
+0x0043ada0 ??1Items_0043ada0@@UAE@XZ

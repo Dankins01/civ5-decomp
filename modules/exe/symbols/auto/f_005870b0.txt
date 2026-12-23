@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0056dbf0 ??0Scene_005870b0@@QAE@XZ
+0x00566eb0 ??0Camera_005870b0@@QAE@XZ
+0x005870b0 ??0Manager_005870b0@@QAE@XZ

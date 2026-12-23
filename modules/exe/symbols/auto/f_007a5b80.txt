@@ -1,0 +1,6 @@
+0x00420450 ?Find@Windows_007a5b80@@QAE?AUWindow_007a5b80@@PAUHWND__@@H@Z
+0x02c63830 ?g_pkWindows_007a5b80@@3PAVWindows_007a5b80@@A
+0x00823180 ?CreateRenderer@Device_007a5b80@@QAEPAVRenderer_007a5b80@@HHHH@Z
+0x02ea1430 ?g_pkDevice_007a5b80@@3PAVDevice_007a5b80@@A
+0x0079c390 ?SetSize@View_007a5b80@@QAEXABUSize_007a5b80@@@Z
+0x007a5b80 ?SetWindow@App_007a5b80@@QAEXPAUHWND__@@@Z
