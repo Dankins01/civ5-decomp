@@ -1,0 +1,7 @@
+0x0057aa70 ?MakeCorners@Square_0057aa70@@QAEXXZ
+0x02ea1430 ?g_pkBuffers_0057aa70@@3PAVBuffers_0057aa70@@A
+0x0082c180 ?Create@Buffers_0057aa70@@QAEHHHHH@Z
+0x00824d80 ?Lock@Buffers_0057aa70@@QAEPAUCorner_0057aa70@@HH@Z
+0x00a1bc50 __real@3f800000
+0x00a1bd28 __real@bf800000
+0x00824dc0 ?Unlock@Buffers_0057aa70@@QAEXHHH@Z

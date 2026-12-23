@@ -1,0 +1,7 @@
+0x0082fdb0 ?Unpack_0082fdb0@@YAXPAUColour_0082fdb0@@HABUBlock_0082fdb0@@@Z
+0x009c8648 __real@3c820821
+0x0095da80 __real@3d042108
+0x009516d0 __real@3eaaaaab
+0x00a1bdfc __real@3f2aaaab
+0x00a1bc50 __real@3f800000
+0x0094b9a0 __real@3f000000

@@ -1,0 +1,13 @@
+0x006e07f0 ?PushOutcome_006e07f0@@YAXPAUlua_State@@PBUOutcome_006e07f0@@@Z
+0x006237d0 ??0Ids_006e07f0@@QAE@XZ
+0x004218f0 ??0String_006e07f0@@QAE@PBD@Z
+0x006238a0 ?ReadIds_006e07f0@@YA_NABVString_006e07f0@@AAVIds_006e07f0@@@Z
+0x0045e5c0 ?GetInitData@String_006e07f0@@SAPAXXZ
+0x0047db30 ?IdToString_006e07f0@@YAXABUId_006e07f0@@AAVString_006e07f0@@H@Z
+0x00986108 ??_C@_0BA@PAIMFLEN@TXT_KEY_?$CFs_NAME?$AA@
+0x0045f8c0 ?Format_006e07f0@@YAXAAVString_006e07f0@@PBDZZ
+0x00889540 _lua_pushinteger
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00889534 _lua_createtable
+0x0088951c _lua_pushstring
+0x00889522 _lua_rawseti

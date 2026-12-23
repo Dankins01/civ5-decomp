@@ -1,0 +1,8 @@
+0x00667f10 ?Preview@Action_00667f10@@QAEXHH@Z
+0x006c7f30 ?CreateGame_00667f10@@YA?AUGameHandle_00667f10@@XZ
+0x006c7fd0 ?CreatePlayer_00667f10@@YA?AUPlayerHandle_00667f10@@H@Z
+0x0096df0f ?g_szEmpty_0096df0f@@3QBDB
+0x0096df17 ?g_szEmpty_0096df17@@3QBDB
+0x00b49338 ?g_pEngine_00667f10@@3PAUEngine_00667f10@@A
+0x0096df23 ?g_szEmpty_0096df23@@3QBDB
+0x0096df29 ?g_szEmpty_0096df29@@3QBDB

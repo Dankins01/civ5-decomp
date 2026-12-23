@@ -1,0 +1,13 @@
+0x00539200 ?Draw@Piece_00539200@@QAEXPAVCommands_00539200@@HH@Z
+0x02cdad9c ?g_iVersion_02cdad9c@@3HA
+0x00536600 ?SetLevel@Piece_00539200@@QAEXI@Z
+0x007e1380 ?Lock@Buffer_00539200@@QAEPAUConstants_00539200@@PAVCommands_00539200@@@Z
+0x0085b020 ?Unlock@Buffer_00539200@@QAEXXZ
+0x00c164cc ?g_iWire_00539200@@3HA
+0x00c16520 ?g_iPending_00539200@@3HA
+0x02ea1430 ?g_pkRenderer_00539200@@3PAURenderer_00539200@@A
+0x00832e00 ?Push@Commands_00539200@@QAEXHHH@Z
+0x00a1bcd0 __mask@@NegFloat@
+0x0080e76c _D3DXMatrixTranslation@16
+0x00889ec0 _floor
+0x00a1bc50 __real@3f800000

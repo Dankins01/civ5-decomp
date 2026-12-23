@@ -1,0 +1,4 @@
+0x004309d0 ?SendUnreliable_004309d0@@YAXPAUHost_004309d0@@PAUPeer_004309d0@@@Z
+0x00b41fc8 ?g_auiCommandSizes_004309d0@@3QBIB
+0x00b48c8c ?g_pfnFree_004309d0@@3P6AXPAX@ZA
+0x0043e3c0 ?Disconnect_004309d0@@YAXPAUPeer_004309d0@@I@Z

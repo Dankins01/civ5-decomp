@@ -1,0 +1,10 @@
+0x00790ee0 ?GetLoadingMusic_00790ee0@@YGHH@Z
+0x006c7ea0 ?CreateGame_00790ee0@@YA?AVGameRef_00790ee0@@XZ
+0x00841a80 ?Find@Sounds_00790ee0@@QAEHHPBDHH@Z
+0x05de5df4 ?g_pSounds_00790ee0@@3PAVSounds_00790ee0@@A
+0x00889ce2 _memset
+0x009a5724 ??_C@_0BO@OJEOBAPC@LOADING_SCREEN_MUSIC_OVERRIDE?$AA@
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x009395a0 __imp_?size@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEIXZ

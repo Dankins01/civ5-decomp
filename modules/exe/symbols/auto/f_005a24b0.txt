@@ -1,0 +1,12 @@
+0x005a24b0 ?Draw@Particles_005a24b0@@QAEXPAUEffect_005a24b0@@HPAVQueue_005a24b0@@PAX2222IIH@Z
+0x05de5d84 ?g_kBlendColor_005a24b0@@3UColor_005a24b0@@A
+0x00960cfc ??_C@_09NCLMNOLJ@Particles?$AA@
+0x00833820 ?BeginBatch@Queue_005a24b0@@QAEIPAX0000IIIPBDUColor_005a24b0@@M_N3I@Z
+0x02c713c0 ?g_pkSlot_005a24b0@@3PBUBuffer_005a24b0@@B
+0x04daec48 ?g_akBuffers_005a24b0@@3PAUBuffer_005a24b0@@A
+0x00832fa0 ?AddState@Queue_005a24b0@@QAEXHH@Z
+0x02ea1430 ?g_pkRenderer_005a24b0@@3PAVRenderer_005a24b0@@A
+0x0082ca50 ?CreateMesh@Renderer_005a24b0@@QAEXPAPAUMesh_005a24b0@@PAHI@Z
+0x00833ba0 ?Commit@Queue_005a24b0@@QAEHXZ
+0x00832e00 ?Push@Queue_005a24b0@@QAEXHHH@Z
+0x0082a0e0 ?ReleaseHandle@Renderer_005a24b0@@QAEXH@Z

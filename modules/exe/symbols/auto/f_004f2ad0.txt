@@ -1,0 +1,13 @@
+0x004f2ad0 ?Draw@Drawer_004f2ad0@@QAEXPAVCommands_004f2ad0@@HABUMarks_004f2ad0@@@Z
+0x00c16574 ?g_pkSource_004f2ad0@@3PAUSource_004f2ad0@@A
+0x00664080 ?SetTranslation_004f2ad0@@YAPAXPAXPBUVec4_004f2ad0@@@Z
+0x007e1530 ?Lock@Buffer_004f2ad0@@QAEPAUConstants_004f2ad0@@PAVCommands_004f2ad0@@@Z
+0x00c165e0 ?g_kViewProjection_004f2ad0@@3UD3DXMATRIX_004f2ad0@@B
+0x0085b020 ?Unlock@Buffer_004f2ad0@@QAEXXZ
+0x00832e00 ?Push@Commands_004f2ad0@@QAEXHHH@Z
+0x00a1bc50 __real@3f800000
+0x009516dc __real@3f5db22d
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e73c _D3DXMatrixMultiply@12
+0x00a1bcd0 __mask@@NegFloat@
+0x0080e76c _D3DXMatrixTranslation@16

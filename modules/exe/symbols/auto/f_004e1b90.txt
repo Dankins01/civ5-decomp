@@ -1,0 +1,11 @@
+0x004e1b90 ?Add@Cities_004e1b90@@QAEXPAIABUOrder_004e1b90@@@Z
+0x004e13b0 ??2City_004e1b90@@SAPAXIPAVPool_004e1b90@@@Z
+0x004d9360 ??0City_004e1b90@@QAE@XZ
+0x02c56678 ?g_kStyles_004e1b90@@3UStyles_004e1b90@@A
+0x00a2b58c ?g_aiDefaultStyles_004e1b90@@3QBHB
+0x004da290 ?FindDefault@Styles_004e1b90@@QAEHH@Z
+0x004d9c60 ?Create@City_004e1b90@@QAE_NXZ
+0x004dd220 ?Attach@Scene_004e1b90@@QAEXPAX@Z
+0x004d8a50 ?SetStage@City_004e1b90@@QAEXDH@Z
+0x004de960 ?Close@Cities_004e1b90@@QAEXPAVCity_004e1b90@@@Z
+0x004dad10 ?Free@Pool_004e1b90@@QAEXI@Z

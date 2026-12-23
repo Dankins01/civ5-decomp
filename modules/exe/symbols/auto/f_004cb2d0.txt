@@ -1,0 +1,9 @@
+0x004cb2d0 ?OnPlayerChanged@Game_004cb2d0@@QAEXPBUChange_004cb2d0@@@Z
+0x00b54e90 ?g_kPlaces_004cb2d0@@3VPlaceList_004cb2d0@@A
+0x004c9fc0 ?Add@PlaceList_004cb2d0@@QAEXABUPlayerPlace_004cb2d0@@@Z
+0x0055bbd0 ?GetPlace@View_004cb2d0@@QBEXPAUPlace_004cb2d0@@@Z
+0x0055bbf0 ?Reset@View_004cb2d0@@QAEXPBUChange_004cb2d0@@@Z
+0x006c7fd0 ?CreatePlayer_004cb2d0@@YA?AU?$Handle_004cb2d0@VPlayer_004cb2d0@@@@H@Z
+0x00b49338 ?g_pEngineOwner_004cb2d0@@3PAUEngineOwner_004cb2d0@@A
+0x0055d9f0 ?SetPlace@View_004cb2d0@@QAEXPBUPlace_004cb2d0@@@Z
+0x0055bc60 ?Apply@View_004cb2d0@@QAEXPBUChange_004cb2d0@@@Z

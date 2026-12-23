@@ -1,0 +1,6 @@
+0x0067ddf0 ?GetNamedColor_0067ddf0@@YG_NIPAUColor_0067ddf0@@@Z
+0x006c7ea0 ?GetDatabase_0067ddf0@@YA?AV?$Lent_0067ddf0@VDatabase_0067ddf0@@@@XZ
+0x006c7f30 ?GetSession_0067ddf0@@YA?AV?$Lent_0067ddf0@VSession_0067ddf0@@@@XZ
+0x006c7fd0 ?GetPlayer_0067ddf0@@YA?AV?$Lent_0067ddf0@VPlayer_0067ddf0@@@@H@Z
+0x00a1bc50 __real@3f800000
+0x00627fa0 ?LookUpColor_0067ddf0@@YA_NIPAUColor_0067ddf0@@H@Z

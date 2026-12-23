@@ -1,0 +1,10 @@
+0x006c4a70 ?Draw@Drawable_006c4a70@@QAEXPAVBatch_006c4a70@@ABUVector2_006c4a70@@ABMABUVector3_006c4a70@@2@Z
+0x00688820 ?Allocate@Batch_006c4a70@@QAEPAUData_006c4a70@@H@Z
+0x02ea1430 ?g_pkTextures_006c4a70@@3PAVTextures_006c4a70@@A
+0x00822900 ?GetRecord@Textures_006c4a70@@QAEPBURecord_006c4a70@@H@Z
+0x0082ee30 ?GetBits_006c4a70@@YAHH@Z
+0x02c5941c ?g_pkState_006c4a70@@3PAUState_006c4a70@@A
+0x0085b020 ?Report@Log_006c4a70@@QAEXXZ
+0x00689260 ?Submit@Batch_006c4a70@@QAEXPAUImage_006c4a70@@0HHH@Z
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000

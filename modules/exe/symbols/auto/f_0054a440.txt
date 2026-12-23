@@ -1,0 +1,5 @@
+0x0054a440 ?GetCornerDirection_0054a440@@YA?AUVec2_0054a440@@ABU1@0@Z
+0x00a1bc50 __real@3f800000
+0x00a1bcd0 __mask@@NegFloat@
+0x0094ee98 __real@3f7ff972
+0x00a1bd28 __real@bf800000

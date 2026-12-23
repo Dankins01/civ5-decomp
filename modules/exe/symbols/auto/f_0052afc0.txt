@@ -1,0 +1,5 @@
+0x0052afc0 ?MakeStrip_0052afc0@@YGXPAUStrip_0052afc0@@PBUCurves_0052afc0@@@Z
+0x00529790 ?Allocate@Vertices_0052afc0@@QAEXI@Z
+0x00529c40 ?Allocate@Indices_0052afc0@@QAEXI@Z
+0x00529d70 ?Allocate@Batches_0052afc0@@QAEXI@Z
+0x00529ab0 ?Evaluate_0052afc0@@YA?AUVec4_0052afc0@@HPBU1@MH@Z
