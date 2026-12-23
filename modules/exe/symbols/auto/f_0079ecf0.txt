@@ -1,0 +1,8 @@
+0x00420860 ?IsOpen@Windows_0079ecf0@@QAE_NXZ
+0x004206d0 ?Close@Windows_0079ecf0@@QAEXH@Z
+0x004207a0 ?Remove@Windows_0079ecf0@@QAEXH@Z
+0x0082bb10 ?Flush@Textures_0079ecf0@@QAEXXZ
+0x02c63830 ?g_pkWindows_0079ecf0@@3PAVWindows_0079ecf0@@A
+0x02ea1430 ?g_pkTextures_0079ecf0@@3PAVTextures_0079ecf0@@A
+0x00b48818 ?g_iNone_0079ecf0@@3HA
+0x0079ecf0 ?Close@Window_0079ecf0@@QAEXXZ

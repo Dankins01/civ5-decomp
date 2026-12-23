@@ -1,0 +1,2 @@
+0x00579050 ?Reset@Handle_005790c0@@AAEXXZ
+0x005790c0 ?Fade@Handle_005790c0@@QAEXM_N@Z

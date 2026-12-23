@@ -1,0 +1,2 @@
+0x008501b0 ?Apply@Manager_008509c0@@AAEXPAVItem_008509c0@@M@Z
+0x008509c0 ?Update@Manager_008509c0@@QAEXHM@Z

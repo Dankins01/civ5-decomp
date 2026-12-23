@@ -1,0 +1,4 @@
+0x0060ea80 ?RemoveAt@List_0060faf0@@QAEXI@Z
+0x0060f340 ?Merge@Map_0060faf0@@AAEXIH@Z
+0x0060f120 ?Unlink@Map_0060faf0@@AAEXIH@Z
+0x0060faf0 ?Remove@Map_0060faf0@@QAEII@Z

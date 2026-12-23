@@ -1,0 +1,5 @@
+0x00915270 ?Report_0091fae0@@YAXHHPBDH0ZZ
+0x0091fae0 ?Get_0091fae0@@YAHPBUArray_0091fae0@@H@Z
+0x00a10748 ??_C@_05FNNGFGLF@Index?$AA@
+0x00a10750 ??_C@_0BO@HPLPDNDK@?$CFs?5?$CFd?5is?5out?5of?5range?5?$FL0?0?5?$CFd?$CJ?$AA@
+0x00a10770 ??_C@_0BD@LJBNLMMG@?4?4?2granny_dag2?4cpp?$AA@
