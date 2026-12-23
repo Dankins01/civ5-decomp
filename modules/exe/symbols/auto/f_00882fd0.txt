@@ -1,0 +1,2 @@
+0x00882fd0 ?Free@Pools_00882fd0@@QAEXPAUElement_00882fd0@@@Z
+0x0045e080 ?FreeAligned_00882fd0@@YAXPAX@Z

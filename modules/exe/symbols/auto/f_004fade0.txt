@@ -1,0 +1,2 @@
+0x004fade0 ??0Record_004fade0@@QAE@XZ
+0x007950f0 ??0SlotRecord_004fade0@@QAE@XZ
