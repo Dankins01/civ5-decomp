@@ -1,0 +1,10 @@
+0x004072a0 ?InitIttNotify_004072a0@@YAHH@Z
+0x00b42170 ?g_akIttFunctions_004072a0@@3PAUIttFunction_004072a0@@A
+0x05f02cf0 ?g_hIttLibrary_004072a0@@3PAXA
+0x060273dc ?g_iIttReady_004072a0@@3HC
+0x060273e0 ?g_iIttFound_004072a0@@3HA
+0x060273d8 ?g_pfnIttErrorHandler@@3P6AXHPBD@ZA
+0x004070d0 ?GetIttGroups_004072a0@@YAHXZ
+0x00407070 ?GetIttNotifyLibraryName@@YAPBDXZ
+0x00939238 __imp__LoadLibraryA@4
+0x0093937c __imp__GetProcAddress@8
