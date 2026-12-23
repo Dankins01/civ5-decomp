@@ -320,7 +320,9 @@ public:
     virtual void __stdcall v7a();
     virtual void __stdcall v7b();
     virtual void __stdcall v7c();
-    virtual void __stdcall v7d();
+    // The Lua global setEndTurnTimerLength (0x00758520) passes it its number argument.
+    // src: GUESS (confidence: low)
+    virtual void __stdcall SetEndTurnTimerLength(float fLength);
     virtual void __stdcall v7e();
     virtual void __stdcall v7f();
     virtual void __stdcall v80();
