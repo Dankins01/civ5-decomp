@@ -1,0 +1,7 @@
+0x00836cd0 ?GrowSize@?$FFastVector@UElem_00836cd0@@$0A@$0BN@$0A@UTempHeapAllocator_00836cd0@@@@QAEXI@Z
+0x00836680 ?Free@?$FFastVector@UElem_00836cd0@@$0A@$0BN@$0A@UTempHeapAllocator_00836cd0@@@@QAEXPAUElem_00836cd0@@I@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a1a2f8 ?g_szFile_00836cd0@@3QBDB
+0x004769c0 _GetTempHeap
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x004da420 ??4Elem_00836cd0@@QAEAAU0@ABU0@@Z

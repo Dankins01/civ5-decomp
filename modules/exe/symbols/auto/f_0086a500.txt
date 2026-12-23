@@ -1,0 +1,6 @@
+0x0086a000 ?InitRegistry_0086a500@@YAXPAUlua_State@@@Z
+0x0086a440 ?l_ToString_0086a500@@YAHPAUlua_State@@@Z
+0x009cd718 ?g_szKeys_0086a500@@3QBDB
+0x009cd71c ?g_szMode_0086a500@@3QBDB
+0x009cd724 ?g_szToString_0086a500@@3QBDB
+0x0086a500 ?PushTable_0086a500@@YAXPAUlua_State@@@Z

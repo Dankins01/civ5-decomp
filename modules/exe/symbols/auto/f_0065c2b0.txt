@@ -1,0 +1,9 @@
+0x005ca620 ?Grow@Queue_0065c2b0@@AAEXI@Z
+0x00654150 ?SetSize@List_0065c2b0@@AAEXI@Z
+0x005c5610 ?Collect@Types_0065c2b0@@QAEXPAVList_0065c2b0@@H@Z
+0x00c374b0 ?g_kTypes_0065c2b0@@3VTypes_0065c2b0@@A
+0x0065a300 ?Setup@First_0065c2b0@@QAEXE@Z
+0x00655ba0 ?Setup@Second_0065c2b0@@QAEXE@Z
+0x0065f360 ?Setup@Third_0065c2b0@@QAEXE@Z
+0x0065c0d0 ?Clear@Owner_0065c2b0@@AAEXXZ
+0x0065c2b0 ?Init@Owner_0065c2b0@@QAEXE@Z

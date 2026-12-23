@@ -1,0 +1,6 @@
+0x006be5d0 ?SetText@Label_00502bf0@@QAEXPBD@Z
+0x00502bf0 ?UpdateCounts@Overlay_00502bf0@@QAEXXZ
+0x00939824 __imp__sprintf
+0x009547c8 ??_C@_0P@NHKLKJBO@Unit?5Count?3?5?$CFd?$AA@
+0x009547d8 ??_C@_0BG@HLGDJONM@Unit?5Member?5Count?3?5?$CFd?$AA@
+0x009547f0 ??_C@_0BB@CNAKPBCE@Unit?5Scale?3?5?$CF?42f?$AA@
