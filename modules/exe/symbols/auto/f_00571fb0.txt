@@ -1,0 +1,2 @@
+0x00566e30 ??0Base_00571fb0@@QAE@XZ
+0x00571fb0 ??0Renderer_00571fb0@@QAE@XZ

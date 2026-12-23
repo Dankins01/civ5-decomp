@@ -1,0 +1,4 @@
+0x006e06a0 ?ReadMessage_00707740@@YAXPAUlua_State@@PAUMessage_00707740@@@Z
+0x006f7e20 ?Push@TraceRing_00707740@@QAEXABUMessage_00707740@@@Z
+0x01894600 ?g_akTraceRings_00707740@@3PAUTraceRing_00707740@@A
+0x00707740 ?Lua_Send_00707740@@YAHPAUlua_State@@@Z
