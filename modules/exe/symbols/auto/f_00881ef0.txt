@@ -1,0 +1,2 @@
+0x00874d30 ?Stop@Sound_00881ef0@@QAEXXZ
+0x00881ef0 ?Stop@Sounds_00881ef0@@QAE_NABURequest_00881ef0@@@Z

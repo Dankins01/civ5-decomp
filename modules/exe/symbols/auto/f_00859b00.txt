@@ -1,0 +1,2 @@
+0x00859b00 ?AddListener@Source_00859b00@@QAEXPAVListener_00859b00@@@Z
+0x00644cc0 ?_Insert_n@?$vector@PAVListener_00859b00@@V?$allocator@PAVListener_00859b00@@@std@@@std@@IAEXV?$_Vector_const_iterator@PAVListener_00859b00@@V?$allocator@PAVListener_00859b00@@@std@@@2@IABQAVListener_00859b00@@@Z

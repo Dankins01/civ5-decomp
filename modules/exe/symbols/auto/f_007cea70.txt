@@ -1,0 +1,6 @@
+0x0048ed20 ?GetSize@Source_007cea70@@QBEHXZ
+0x00422ed0 ??0Base_007cea70@@QAE@H@Z
+0x0047e320 ??0Data_007cea70@@QAE@PBDH@Z
+0x007ce7e0 ??0Extra_007cea70@@QAE@H@Z
+0x009c0974 ??_7Message_007cea70@@6B@
+0x007cea70 ??0Message_007cea70@@QAE@HFFPBVSource_007cea70@@H@Z
