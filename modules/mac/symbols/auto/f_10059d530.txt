@@ -1,0 +1,2 @@
+0x10059d530 __ZN12CvDLLUtility16GetTutorialLevelEv
+0x102a825a8 __ZN16cvOptionsManager18g_GameOptionsStoreE

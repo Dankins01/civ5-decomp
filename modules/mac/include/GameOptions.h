@@ -6,7 +6,9 @@ namespace cvOptionsManager {
 struct GameOptions
 {
     // src: GUESS (confidence: high)
-    unsigned char beforeInterrupts[0x38];
+    int tutorialLevel;
+    // src: GUESS (confidence: high)
+    unsigned char beforeInterrupts[0x38 - 4];
     // src: GUESS (confidence: high)
     bool advisorBadAttackInterrupt;
     // src: GUESS (confidence: high)

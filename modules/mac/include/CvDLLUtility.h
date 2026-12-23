@@ -87,6 +87,8 @@ public:
     virtual bool GetAdvisorBadAttackInterrupt();
     // src: SDK
     virtual bool GetAdvisorCityAttackInterrupt();
+    // src: SDK
+    virtual int GetTutorialLevel();
 
 private:
     // src: GUESS (confidence: high)
