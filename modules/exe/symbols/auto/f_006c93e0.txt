@@ -1,0 +1,4 @@
+0x00b246b0 ?g_iMainThread_006c93e0@@3HA
+0x00469160 ?GetFirst_006c93e0@@YAHXZ
+0x02c62d98 ?g_pkWorker_006c93e0@@3PAUWorker_006c93e0@@A
+0x006c93e0 ?IsOwner@Host_006c93e0@@QAE_NXZ

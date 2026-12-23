@@ -1,0 +1,7 @@
+0x00484f20 ??0Reader_0079aaf0@@QAE@XZ
+0x00484fa0 ??1Reader_0079aaf0@@QAE@XZ
+0x00484d40 ?Open@Reader_0079aaf0@@QAE_NHHHH@Z
+0x00484dd0 ?Close@Reader_0079aaf0@@QAEXXZ
+0x005cc5b0 ?GetText@Path_0079aaf0@@QAEHXZ
+0x0079a4f0 ?Write@Layers_0079aaf0@@AAEXAAVReader_0079aaf0@@@Z
+0x0079aaf0 ?Save@Layers_0079aaf0@@QAEXXZ

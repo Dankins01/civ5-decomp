@@ -1,0 +1,5 @@
+0x0086b230 ?Release@LuaRef_00792d00@@QAEXXZ
+0x0086ae00 ?Reset@LuaRef_00792d00@@QAEXXZ
+0x02c62ec8 ?g_pkRegistry_00792d00@@3PAURegistry_00792d00@@A
+0x00792ae0 ?PassHandlers@Object_00792d00@@AAEXXZ
+0x00792d00 ?Clear@Object_00792d00@@QAEXXZ

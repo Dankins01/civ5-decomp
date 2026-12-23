@@ -1,0 +1,3 @@
+0x00867b70 ?push_back@?$vector@PAUElem_00867bc0@@V?$allocator@PAUElem_00867bc0@@@std@@@std@@QAEXABQAUElem_00867bc0@@@Z
+0x007bad50 ?erase@?$vector@PAUElem_00867bc0@@V?$allocator@PAUElem_00867bc0@@@std@@@std@@QAE?AV?$_Vector_iterator@PAUElem_00867bc0@@V?$allocator@PAUElem_00867bc0@@@std@@@2@V?$_Vector_const_iterator@PAUElem_00867bc0@@V?$allocator@PAUElem_00867bc0@@@std@@@2@@Z
+0x00867bc0 ?Set@Owner_00867bc0@@QAEXPAUElem_00867bc0@@_N@Z

@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree_004d57b0@@YAXPAX@Z
+0x006c3850 ??1Image_004d57b0@@QAE@XZ
+0x006c4e20 ?Unload@Image_004d57b0@@QAEXXZ
+0x004d57b0 ?Unload@Screen_004d57b0@@QAEXXZ

@@ -1,0 +1,5 @@
+0x02df6cfd ?g_bEnabled_0082c560@@3_NA
+0x0082bd50 ?New@Pool_0082c560@@QAEHXZ
+0x03fcf180 ?g_kPool_0082c560@@3VPool_0082c560@@A
+0x00822610 ?Init@Textures_0082c560@@AAEXHHHH@Z
+0x0082c560 ?Create@Textures_0082c560@@QAEHHHH@Z

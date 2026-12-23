@@ -1,0 +1,3 @@
+0x004f3560 ?IsInside@Layer_005a0dc0@@QAE_NH@Z
+0x004d73d0 ?Exchange@Layer_005a0dc0@@QAEDHD@Z
+0x005a0dc0 ?Set@Map_005a0dc0@@QAEXHD@Z
