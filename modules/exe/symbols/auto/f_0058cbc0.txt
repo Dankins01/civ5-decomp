@@ -1,0 +1,2 @@
+0x0058c600 ?Apply@Owner_0058cbc0@@AAEXHPAH@Z
+0x0058cbc0 ?ApplyAll@Owner_0058cbc0@@QAEXXZ

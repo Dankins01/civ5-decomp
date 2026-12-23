@@ -1,0 +1,5 @@
+0x00b2a740 ?g_akSlots_007de030@@3PAUSlot_007de030@@A
+0x009c2fe0 ?g_szName_007de030@@3QBDB
+0x007ddab0 ?Begin@Task_007de030@@AAEXPAUSlot_007de030@@@Z
+0x007ddd50 ?Run@Task_007de030@@AAEXPAUSlot_007de030@@@Z
+0x007de030 ?Start@Task_007de030@@QAEXXZ

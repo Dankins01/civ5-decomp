@@ -1,0 +1,2 @@
+0x0040e0f0 ?_Insert_n@?$vector@PAUItem_007d85e0@@V?$allocator@PAUItem_007d85e0@@@std@@@std@@IAEXV?$_Vector_const_iterator@PAUItem_007d85e0@@V?$allocator@PAUItem_007d85e0@@@std@@@2@IABQAUItem_007d85e0@@@Z
+0x007d85e0 ?Add@Owner_007d85e0@@QAEXPAUItem_007d85e0@@@Z

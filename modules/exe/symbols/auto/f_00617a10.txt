@@ -1,0 +1,6 @@
+0x009393dc __imp__InterlockedDecrement@4
+0x00939418 __imp__InterlockedIncrement@4
+0x00617980 ?Find@Queue_00617a10@@QAEPAURecord_00617a10@@H@Z
+0x02895780 ?g_iContext_00617a10@@3HA
+0x02896388 ?g_akQueues_00617a10@@3PAVQueue_00617a10@@A
+0x00617a10 ?SetKey@Owner_00617a10@@QAEXH@Z

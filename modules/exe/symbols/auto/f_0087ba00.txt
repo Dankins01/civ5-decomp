@@ -1,0 +1,4 @@
+0x00879020 ?Tidy@Records_0087ba00@@QAEXXZ
+0x0087b760 ?Read_0087ba00@@YA_NPAUInput_0087ba00@@HPAVRecords_0087ba00@@H@Z
+0x0087ad80 ?Build_0087ba00@@YA_NPAUInput_0087ba00@@PBVRecords_0087ba00@@PAUOutput_0087ba00@@@Z
+0x0087ba00 ?Convert_0087ba00@@YA_NPAUInput_0087ba00@@HPAUOutput_0087ba00@@@Z

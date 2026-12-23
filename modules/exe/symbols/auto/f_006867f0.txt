@@ -1,0 +1,4 @@
+0x02ea20f8 ?g_iHardwareCursor_006867f0@@3HA
+0x0067c9e0 ?OnMessage@Cursors_006867f0@@AAEXH@Z
+0x00685190 ?Unregister_006867f0@@YAXABUHandler_006867f0@@@Z
+0x006867f0 ?DestroyCursors@Cursors_006867f0@@QAEXXZ
