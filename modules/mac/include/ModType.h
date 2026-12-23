@@ -7,6 +7,12 @@ public:
     // src: EXE 0x100a23150
     unsigned int GetFieldCount() const;
 
+    // src: EXE 0x100a23200
+    int GetFieldDefaultAsInt(unsigned int index) const;
+
+    // src: EXE 0x100a231d0
+    bool GetFieldDefaultAsBool(unsigned int index) const;
+
 private:
     friend class ModDataEntry;
 
