@@ -46,3 +46,4 @@ address,name,source,linkage
 0x10059d950,CvDLLUtility::TunerEverConnected,sdk:ICvEngineUtility4[224]@0x100e4d478,__ZN12CvDLLUtility18TunerEverConnectedEv
 0x100af3790,FDataStream::Flush,sdk:FDataStream[12]@0x100e5e508,__ZN11FDataStream5FlushEv
 0x100af37a0,FDataStream::GetEOF,sdk:FDataStream[13]@0x100e5e508,__ZNK11FDataStream6GetEOFEv
+0x100b12380,FMemoryStream::GetEOF,sdk:FMemoryStream[13]@0x100e5fe30,__ZNK13FMemoryStream6GetEOFEv

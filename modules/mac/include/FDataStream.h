@@ -9,4 +9,12 @@ public:
     virtual void Flush();
     // src: SDK
     virtual unsigned int GetEOF() const;
+
+protected:
+    // src: GUESS (confidence: high)
+    unsigned char m_beforeCounters[8];
+    // src: SDK
+    unsigned int m_uiBytesRead;
+    // src: SDK
+    unsigned int m_uiPosition;
 };
