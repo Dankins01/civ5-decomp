@@ -1,0 +1,2 @@
+0x005c7d20 ?Reserve@Buffer_0064ac70@@AAEXI@Z
+0x0064ac70 ?Post@Commands_0064ac70@@QAEXUId_0064ac70@@PBUBlock_0064ac70@@1P6AXXZH@Z
