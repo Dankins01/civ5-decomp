@@ -7,6 +7,11 @@ class CvDLLInterfaceIFaceBase;
 // src: SDK
 class CvString;
 
+// src: SDK
+enum AdvancedStartActionTypes : int;
+// src: SDK
+enum PlayerTypes : int;
+
 namespace Database {
 // src: SDK
 class Connection;
@@ -41,6 +46,8 @@ public:
     virtual CvString GetPitbossEmail() const;
     // src: SDK
     virtual void sendGameInfo(const CvString&, const CvString&);
+    // src: SDK
+    virtual void sendAdvancedStartAction(AdvancedStartActionTypes, PlayerTypes, int, int, int, bool);
     // src: SDK
     virtual void hotJoinComplete() const;
     // src: SDK
