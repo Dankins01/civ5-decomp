@@ -91,6 +91,8 @@ public:
     virtual int GetTutorialLevel();
     // src: SDK
     virtual bool TunerConnected();
+    // src: SDK
+    virtual bool TunerEverConnected();
 
 private:
     // src: GUESS (confidence: high)

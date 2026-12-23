@@ -11,4 +11,8 @@ struct cvLuaScriptSystem
     unsigned char beforeTuner[0xd0];
     // src: GUESS (confidence: high)
     unsigned char tunerConnected;
+    // src: GUESS (confidence: high)
+    unsigned char unknownD1;
+    // src: GUESS (confidence: high)
+    unsigned char tunerEverConnected;
 };

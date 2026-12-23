@@ -1,0 +1,2 @@
+0x10059d950 __ZN12CvDLLUtility18TunerEverConnectedEv
+0x102a7bcf0 __ZN17cvLuaScriptSystem22ms_apSingletonInstanceE
