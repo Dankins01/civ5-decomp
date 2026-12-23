@@ -1,6 +1,6 @@
 // src: GUESS (confidence: low) [0x0045e0a0]
 void* FireMalloc_0086a0d0(unsigned int uiSize, int iType, const char* szFile, int iLine, int iPool, int iTag);
-extern "C" __declspec(dllimport) long __stdcall InterlockedCompareExchange(long volatile* plTarget, long lValue, long lComparand);
+extern "C" __declspec(dllimport) long __stdcall InterlockedCompareExchange(long* plTarget, long lValue, long lComparand);
 // src: GUESS (confidence: low) [0x00b32868]
 extern long g_lOwner_0086a0d0;
 // src: GUESS (confidence: low) [0x05dfb990]
