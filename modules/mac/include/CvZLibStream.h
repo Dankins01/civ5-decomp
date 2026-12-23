@@ -1,0 +1,12 @@
+#pragma once
+
+#include "FDataStream.h"
+
+// Partial declaration of the compressed stream.
+// src: EXE 0x1007d8cb0
+class CvZLibStream : public FDataStream
+{
+public:
+    // src: SDK
+    virtual void Skip(unsigned int);
+};
