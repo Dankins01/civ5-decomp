@@ -1,0 +1,2 @@
+0x0056c560 ?Fill@Object_0056cca0@@QAEXPBUItem_0056cca0@@HPAUOutput_0056cca0@@@Z
+0x0056cca0 ?Collect@Object_0056cca0@@QAEH_N0PAUOutput_0056cca0@@PBUList_0056cca0@@@Z

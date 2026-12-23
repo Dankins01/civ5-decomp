@@ -1,0 +1,6 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00796300 ??4?$vector@UEntry_00796300@@V?$Allocator_00796300@UEntry_00796300@@@@@std@@QAEAAV01@ABV01@@Z
+0x00795be0 ?_Buy@?$vector@UEntry_00796300@@V?$Allocator_00796300@UEntry_00796300@@@@@std@@IAE_NI@Z
+0x00795fb0 ??$_Ucopy@PAUEntry_00796300@@@?$vector@UEntry_00796300@@V?$Allocator_00796300@UEntry_00796300@@@@@std@@IAEPAUEntry_00796300@@PAU2@00@Z
+0x00797270 ??$_Copy_opt@PAUEntry_00796300@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUEntry_00796300@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00797750 ??$unchecked_copy@PAUEntry_00796300@@PAU1@@stdext@@YAPAUEntry_00796300@@PAU1@00@Z

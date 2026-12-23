@@ -1,0 +1,89 @@
+// c5d-cflags: -/GL -/EHsc
+#include <stddef.h>
+namespace tbb_0083cc40
+{
+class task;
+// src: GUESS (confidence: low)
+class scheduler
+{
+public:
+    virtual void spawn(task& first, task*& next) = 0;
+    virtual void wait_for_all(task& parent, task* child) = 0;
+    virtual void spawn_root_and_wait(task& first, task*& next) = 0;
+};
+// src: GUESS (confidence: low)
+struct task_prefix
+{
+    scheduler* owner;
+    int rest[4];
+    task* next;
+};
+// src: GUESS (confidence: low)
+class task_group_context
+{
+public:
+    task_group_context() : my_kind(1), my_version_and_traits(1) { init(); }
+    ~task_group_context();
+    void init();
+    int my_kind;
+    int my_links[0x1f];
+    int my_version_and_traits;
+    int my_rest[0x1f];
+};
+// src: GUESS (confidence: low)
+class task
+{
+public:
+    virtual ~task();
+    task_prefix& prefix() { return reinterpret_cast<task_prefix*>(this)[-1]; }
+    static void spawn_root_and_wait(task& root)
+    {
+        root.prefix().owner->spawn_root_and_wait(root, root.prefix().next);
+    }
+};
+// src: GUESS (confidence: low)
+struct allocate_root_with_context_proxy
+{
+    allocate_root_with_context_proxy(task_group_context& context) : my_context(context) {}
+    task& allocate(size_t size) const;
+    task_group_context& my_context;
+};
+// src: GUESS (confidence: low)
+struct blocked_range
+{
+    bool empty() const { return !(my_begin < my_end); }  
+    unsigned int my_end;
+    unsigned int my_begin;
+    int my_grainsize;
+};
+// src: GUESS (confidence: low)
+struct blocked_range2d
+{
+    bool empty() const { return my_rows.empty() || my_cols.empty(); }
+    blocked_range my_rows;
+    blocked_range my_cols;
+};
+}
+inline void* operator new(size_t size, const tbb_0083cc40::allocate_root_with_context_proxy& proxy)
+{
+    return &proxy.allocate(size);
+}
+struct Body_0083cc40;
+struct Partitioner_0083cc40;
+// src: GUESS (confidence: low)
+class start_for_0083cc40 : public tbb_0083cc40::task
+{
+public:
+    start_for_0083cc40(const tbb_0083cc40::blocked_range2d& range, const Body_0083cc40& body, Partitioner_0083cc40& partitioner);
+    static void run(const tbb_0083cc40::blocked_range2d& range, const Body_0083cc40& body, Partitioner_0083cc40& partitioner);
+    char my_data[0x38];
+};
+void start_for_0083cc40::run(const tbb_0083cc40::blocked_range2d& range, const Body_0083cc40& body, Partitioner_0083cc40& partitioner)
+{
+    if (!range.empty())
+    {
+        tbb_0083cc40::task_group_context context;
+        start_for_0083cc40& root = *new (tbb_0083cc40::allocate_root_with_context_proxy(context)) start_for_0083cc40(range, body, partitioner);
+        tbb_0083cc40::task::spawn_root_and_wait(root);
+    }
+}

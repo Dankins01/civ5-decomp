@@ -1,0 +1,7 @@
+0x004a6730 ?reserve@?$vector@UNamedEntry_004a6730@@V?$Allocator_004a6730@UNamedEntry_004a6730@@@@@std@@QAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004da4f0 ?_Xlen@?$vector@UNamedEntry_004a6730@@V?$Allocator_004a6730@UNamedEntry_004a6730@@@@@std@@KAXXZ
+0x004a4ec0 ??$_Allocate@UNamedEntry_004a6730@@@std@@YAPAUNamedEntry_004a6730@@IPAU1@@Z
+0x004a5e00 ??$_Uninit_copy@V?$_Vector_iterator@UNamedEntry_004a6730@@V?$Allocator_004a6730@UNamedEntry_004a6730@@@@@std@@PAUNamedEntry_004a6730@@V?$Allocator_004a6730@UNamedEntry_004a6730@@@@@std@@YAPAUNamedEntry_004a6730@@V?$_Vector_iterator@UNamedEntry_004a6730@@V?$Allocator_004a6730@UNamedEntry_004a6730@@@@@0@0PAU1@AAV?$Allocator_004a6730@UNamedEntry_004a6730@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x004a6640 ?_Destroy@?$vector@UNamedEntry_004a6730@@V?$Allocator_004a6730@UNamedEntry_004a6730@@@@@std@@IAEXPAUNamedEntry_004a6730@@0@Z
+0x004d6980 ??0NamedEntry_004a6730@@QAE@ABU0@@Z
