@@ -1,6 +1,7 @@
 address,name,source,linkage
 0x10057de70,CvDllDlcPackageInfo::QueryInterface,sdk:ICvDlcPackageInfo1[0]@0x100e4d130,__ZN19CvDllDlcPackageInfo14QueryInterfaceE4GUID
 0x10057def0,CvDllDlcPackageInfo::GetPackageID,sdk:ICvDlcPackageInfo1[2]@0x100e4d130,__ZN19CvDllDlcPackageInfo12GetPackageIDEv
+0x10057e140,CvDllDlcPackageInfoList::Reset,sdk:ICvEnumerator[3]@0x100e4d158,__ZN23CvDllDlcPackageInfoList5ResetEv
 0x10057e980,CvDLLScriptSystemArgs::Count,sdk:ICvEngineScriptSystemArgs1[7]@0x100e4d220,__ZN21CvDLLScriptSystemArgs5CountEv
 0x10057ea50,CvDLLScriptSystemArgs::GetBool,sdk:ICvEngineScriptSystemArgs1[9]@0x100e4d220,__ZN21CvDLLScriptSystemArgs7GetBoolEjRb
 0x10057ea90,CvDLLScriptSystemArgs::GetString,sdk:ICvEngineScriptSystemArgs1[12]@0x100e4d220,__ZN21CvDLLScriptSystemArgs9GetStringEjRPc
