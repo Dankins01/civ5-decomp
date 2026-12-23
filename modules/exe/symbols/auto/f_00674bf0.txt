@@ -1,0 +1,7 @@
+0x0086a120 ?LogError_00674bf0@@YAXPBDZZ
+0x00674bf0 ?l_ToString_00674bf0@@YAHPAUlua_State@@@Z
+0x008895a0 _lua_getmetatable
+0x00970c94 ??_C@_05MGAGNCBL@CData?$AA@
+0x00970c8c ??_C@_04GDMHPKAG@?3?5?$CFp?$AA@
+0x00970c54 ??_C@_0DF@IGDLMHKI@Missing?5metatable?5for?5table?5repr@
+0x00970c3c ??_C@_0BH@HIAFPCHM@Malformed?5C?5Reflection?$AA@

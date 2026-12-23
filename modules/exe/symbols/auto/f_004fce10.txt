@@ -1,0 +1,3 @@
+0x004fc960 ??0Settings_004fce10@@QAE@XZ
+0x00850fb0 ??0First_004fce10@@QAE@XZ
+0x004fce10 ??0Tuning_004fce10@@QAE@XZ

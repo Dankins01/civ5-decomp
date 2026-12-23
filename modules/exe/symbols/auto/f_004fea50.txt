@@ -1,0 +1,8 @@
+0x0082a120 ??1Shader_004fea50@@QAE@XZ
+0x007e6100 ??0ShaderA_004fea50@@QAE@XZ
+0x007e6340 ??0ShaderB_004fea50@@QAE@XZ
+0x007e61d0 ??0ShaderC_004fea50@@QAE@XZ
+0x007e62a0 ??0ShaderD_004fea50@@QAE@XZ
+0x007e3e00 ??0ShaderE_004fea50@@QAE@XZ
+0x004e5320 ?SetSize@List_004fea50@@QAEXABUShader_004fea50@@I@Z
+0x004fea50 ?CreateShaders@Owner_004fea50@@QAEXXZ

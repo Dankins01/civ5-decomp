@@ -1,0 +1,5 @@
+0x004d7fa0 ??1Item_004d8800@@QAE@XZ
+0x004d8800 ?Clear@Owner_004d8800@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00627510 ?_Erase@?$_Tree@V?$_Tmap_traits@HPAVItem_004d8800@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAVItem_004d8800@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HPAVItem_004d8800@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAVItem_004d8800@@@std@@$0A@$0A@$0A@@@$0A@@std@@@2@@Z
+0x0045e060 ??3Item_004d8800@@SAXPAX@Z

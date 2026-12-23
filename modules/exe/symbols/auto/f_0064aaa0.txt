@@ -1,0 +1,2 @@
+0x0064aaa0 ?GetMatrix@Placer_0064aaa0@@QBEXPBHPAUMatrix_0064aaa0@@@Z
+0x005105a0 ?Transform@Space_0064aaa0@@QBE?AUVector_0064aaa0@@ABU2@@Z
