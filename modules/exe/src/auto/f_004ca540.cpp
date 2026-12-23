@@ -50,7 +50,7 @@ public:
     Buffer_004ca540 m_akBuffers[2];  // src: GUESS (confidence: low)
     unsigned int m_uiCurrent;  // src: GUESS (confidence: low)
     int m_i24;  // src: GUESS (confidence: low)
-    volatile long m_lNumber;  // src: GUESS (confidence: low)
+    long m_lNumber;  // src: GUESS (confidence: low)
     int m_ai2C[2];  // src: GUESS (confidence: low)
     FCriticalSection m_kSection;  // src: GUESS (confidence: low)
 };
