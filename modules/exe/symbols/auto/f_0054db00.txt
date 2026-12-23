@@ -1,0 +1,2 @@
+0x0054a080 ?GrowSize@Buckets_0054db00@@AAEXI@Z
+0x0054db00 ?Count@Sorter_0054db00@@QAEXAAVBuckets_0054db00@@@Z

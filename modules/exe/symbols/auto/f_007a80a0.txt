@@ -1,0 +1,11 @@
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_007a80a0@@3QBDB
+0x00a2a94c ?g_aszNames_007a80a0@@3QBQBDB
+0x004220a0 ??0PacketWriter_007a80a0@@QAE@PAUBuffer_007a80a0@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007a80a0@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007a80a0@@QAEXXZ
+0x006a4750 ?GrowSize@StringArray_007a80a0@@QAEXI@Z
+0x007a0010 ?WriteStringArray_007a80a0@@YA_NABVStringArray_007a80a0@@PAVPacketWriter_007a80a0@@@Z
+0x007a80a0 ?Send@Sender_007a80a0@@QAEXXZ
+0x009a960c ??_C@_0BN@LOLHHFPF@UpdateTerrainPiecePriorities?$AA@

@@ -1,0 +1,2 @@
+0x0082a380 ?GetIndex@Table_0082ab30@@AAEIH@Z
+0x0082ab30 ?Find@Table_0082ab30@@QAE?AUIterator_0082ab30@@H@Z

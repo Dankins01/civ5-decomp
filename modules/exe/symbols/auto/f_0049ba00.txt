@@ -1,0 +1,8 @@
+0x00478610 ??0Record_0049ba00@@QAE@ABU0@@Z
+0x0049ba00 ?reserve@?$vector@URecord_0049ba00@@V?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@@std@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_0049ba00@@3QBDB
+0x00475740 ?_Xlen@?$vector@URecord_0049ba00@@V?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@@std@@KAXXZ
+0x00499e30 ??$_Uninit_copy@V?$_Vector_iterator@URecord_0049ba00@@V?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@@std@@PAURecord_0049ba00@@V?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@@std@@YAPAURecord_0049ba00@@V?$_Vector_iterator@URecord_0049ba00@@V?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@@0@0PAU1@AAV?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x004781c0 ?_Destroy@?$vector@URecord_0049ba00@@V?$FSTL_Tagged_Allocator@URecord_0049ba00@@$0A@$0CD@$03@@@std@@IAEXPAURecord_0049ba00@@0@Z
