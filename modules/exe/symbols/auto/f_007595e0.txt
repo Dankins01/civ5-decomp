@@ -1,0 +1,4 @@
+0x00759400 ?Run_007595e0@@YAHPAUlua_State@@@Z
+0x00997384 ?g_szName_007595e0@@3QBDB
+0x007595e0 ?Accumulate_007595e0@@YA_NPAUlua_State@@HHPAH@Z
+0x0086ac00 ?CallProtected_007595e0@@YA_NPAUlua_State@@P6AH0@ZPAX@Z

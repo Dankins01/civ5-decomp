@@ -1,0 +1,4 @@
+0x00824dc0 ?UnlockFirst@Queue_0085e770@@QAEXHHH@Z
+0x00824f60 ?UnlockSecond@Queue_0085e770@@QAEXHHH@Z
+0x02ea1430 ?g_pkQueue_0085e770@@3PAVQueue_0085e770@@A
+0x0085e770 ?Unlock@Buffer_0085e770@@QAEXXZ

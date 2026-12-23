@@ -1,0 +1,5 @@
+0x0086a120 ?LogError_00795710@@YAXPBDZZ
+0x009a66bc ?g_szTwoArguments_00795710@@3QBDB
+0x00795430 ?DumpPools_00795710@@YAXPBD0@Z
+0x00795710 ?Lua_MemTrackerDumpPools_00795710@@YAHPAUlua_State@@@Z
+0x009a64c8 ??_C@_0BE@BMFFGNKI@MemTrackerDumpPools?$AA@

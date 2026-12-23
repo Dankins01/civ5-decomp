@@ -1,0 +1,6 @@
+0x0086a120 ?LogError_004cfa90@@YAXPBDZZ
+0x0094e440 ?g_szOneArgument_004cfa90@@3QBDB
+0x004cf9f0 ?Set@Mode_004cfa90@@QAEXH@Z
+0x00b49338 ?g_pkGlobal_004cfa90@@3PAUGlobal_004cfa90@@A
+0x004cfa90 ?Lua_SetGameViewRenderType_004cfa90@@YAHPAUlua_State@@@Z
+0x0094e050 ??_C@_0BG@FNJPMIPF@SetGameViewRenderType?$AA@

@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree_007bbc90@@YAXPAX@Z
+0x009b41f0 ??_7Bitmap_007bbc90@@6B@
+0x007bbc90 ??1Bitmap_007bbc90@@UAE@XZ
+0x00939208 __imp__DeleteDC@4
