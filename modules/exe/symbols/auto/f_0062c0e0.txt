@@ -1,0 +1,3 @@
+0x0052e020 ?Merge_0062c0e0@@YAXPAUPair_0062c0e0@@00@Z
+0x0052de00 ?Combine_0062c0e0@@YAXPAUPair_0062c0e0@@00@Z
+0x0062c0e0 ?Step@Transform_0062c0e0@@QAEXXZ

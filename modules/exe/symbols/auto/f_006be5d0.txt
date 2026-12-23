@@ -1,0 +1,7 @@
+0x00939680 __imp__strnlen
+0x00889ce8 _memcpy
+0x006861b0 ?Alloc@Strings_006be5d0@@QAEPAUString_006be5d0@@I@Z
+0x02c5941c ?g_pkStrings_006be5d0@@3PAVStrings_006be5d0@@A
+0x00982782 ?g_szEmpty_006be5d0@@3QBDB
+0x006be3a0 ?Refresh@Label_006be5d0@@AAEXXZ
+0x006be5d0 ?SetText@Label_006be5d0@@QAEXPBD@Z

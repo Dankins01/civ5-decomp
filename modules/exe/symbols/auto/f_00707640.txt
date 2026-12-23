@@ -1,0 +1,5 @@
+0x006db9c0 ?ReadRecord_00707640@@YAXPAUlua_State@@PAURecord_00707640@@@Z
+0x006f7dc0 ?Push@Allocator_00707640@@QAEPAURecord_00707640@@ABU2@@Z
+0x01893980 ?g_iContext_00707640@@3HA
+0x01894600 ?g_akAllocators_00707640@@3PAVAllocator_00707640@@A
+0x00707640 ?Lua_Push_00707640@@YAHPAUlua_State@@@Z

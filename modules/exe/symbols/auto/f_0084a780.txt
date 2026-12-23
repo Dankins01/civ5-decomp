@@ -1,0 +1,5 @@
+0x0045e5c0 ?GetInitData_0084a780@@YAPAUData_0084a780@@XZ
+0x00493fd0 ??1E_0084a780@@QAE@XZ
+0x0084a780 ?resize@?$vector@UE_0084a780@@V?$allocator@UE_0084a780@@@std@@@std@@QAEXI@Z
+0x0084a560 ?_Insert_n@?$vector@UE_0084a780@@V?$allocator@UE_0084a780@@@std@@@std@@IAEXV?$_Vector_const_iterator@UE_0084a780@@V?$allocator@UE_0084a780@@@std@@@2@IABUE_0084a780@@@Z
+0x0084a4c0 ?erase@?$vector@UE_0084a780@@V?$allocator@UE_0084a780@@@std@@@std@@QAE?AV?$_Vector_iterator@UE_0084a780@@V?$allocator@UE_0084a780@@@std@@@2@V?$_Vector_const_iterator@UE_0084a780@@V?$allocator@UE_0084a780@@@std@@@2@0@Z

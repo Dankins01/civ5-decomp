@@ -1,0 +1,6 @@
+0x008895b2 _lua_checkstack
+0x008895ac _lua_rawgeti
+0x008895a0 _lua_getmetatable
+0x00889576 _lua_settop
+0x0086b2e0 ?Set@LuaRef_0086b7c0@@QAEXPAUlua_State@@H@Z
+0x0086b7c0 ??0LuaRef_0086b7c0@@QAE@PBV0@@Z
