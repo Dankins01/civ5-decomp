@@ -42,6 +42,8 @@ public:
     // src: SDK
     virtual void sendGameInfo(const CvString&, const CvString&);
     // src: SDK
+    virtual void hotJoinComplete() const;
+    // src: SDK
     virtual int getMillisecsPerTurn();
     // src: SDK
     virtual int getTurnsPerSecond();
