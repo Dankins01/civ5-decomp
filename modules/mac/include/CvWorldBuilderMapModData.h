@@ -13,6 +13,8 @@ public:
 
     // src: EXE 0x100a239d0
     ModDataEntry GetMapDataEntry();
+    // src: EXE 0x100a239e0
+    ModDataEntry GetPlotDataEntry(unsigned int plot);
 
 private:
     // src: GUESS (confidence: high)

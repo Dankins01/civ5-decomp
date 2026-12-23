@@ -42,6 +42,7 @@ public:
 
 private:
     friend class ModDataEntry;
+    friend class CvWorldBuilderMapModData;
 
     // src: SDK
     struct Field
