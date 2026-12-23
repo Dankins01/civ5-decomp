@@ -4,8 +4,21 @@
 class ModType
 {
 public:
+    // src: SDK
+    enum FieldType
+    {
+        TYPE_INVALID = -1,
+        TYPE_BOOL,
+        TYPE_FLOAT,
+        TYPE_STRING,
+        TYPE_ENUM
+    };
+
     // src: EXE 0x100a23150
     unsigned int GetFieldCount() const;
+
+    // src: EXE 0x100a231a0
+    FieldType GetFieldType(unsigned int index) const;
 
     // src: EXE 0x100a23200
     int GetFieldDefaultAsInt(unsigned int index) const;
