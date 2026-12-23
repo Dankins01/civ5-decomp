@@ -1,6 +1,10 @@
 // Creates a dynamic index buffer for the Direct3D 11 renderer, with a system-memory copy to write into.
 #include <d3d11.h>
 
+// This source file's own name. The exe has two copies of the text, and this function uses the first.
+// src: EXE [0x009c80fc]
+extern const char g_szFile_0082c440[];
+
 // src: GUESS (confidence: low) [0x0045ddf0]
 void* FireMallocAligned(unsigned int uiSize, unsigned int uiAlign, const char* szFile, int iLine, int iTag, int iFlags);
 
@@ -55,7 +59,7 @@ int __stdcall CreateDynamicIndexBuffer_0082c440(int b32Bit, int iCount, int)
     kBuffer.m_bLocked = false;
     kBuffer.m_1c = 0;
     kBuffer.m_eFormat = b32Bit ? DXGI_FORMAT_R32_UINT : DXGI_FORMAT_R16_UINT;
-    kBuffer.m_pMemory = FireMallocAligned(uiSize, 16, "..\\dx11\\D3D11Renderer.cpp", 0x87c, 9, 0);
+    kBuffer.m_pMemory = FireMallocAligned(uiSize, 16, g_szFile_0082c440, 0x87c, 9, 0);
     g_pDevice_02ea143c->CreateBuffer(&kBuffer.m_kDesc, 0, &g_apIndexBuffers_02effb88[iBuffer]);
     return iBuffer;
 }
