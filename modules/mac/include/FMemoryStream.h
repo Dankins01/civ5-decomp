@@ -8,6 +8,8 @@ class FMemoryStream : public FDataStream
 {
 public:
     // src: SDK
+    void Rewind() override;
+    // src: SDK
     bool AtEnd() const override;
     // src: SDK
     unsigned int GetEOF() const override;

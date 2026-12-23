@@ -47,4 +47,5 @@ address,name,source,linkage
 0x100af3790,FDataStream::Flush,sdk:FDataStream[12]@0x100e5e508,__ZN11FDataStream5FlushEv
 0x100af37a0,FDataStream::GetEOF,sdk:FDataStream[13]@0x100e5e508,__ZNK11FDataStream6GetEOFEv
 0x100b122f0,FMemoryStream::AtEnd,sdk:FMemoryStream[6]@0x100e5fe30,__ZNK13FMemoryStream5AtEndEv
+0x100b12340,FMemoryStream::Rewind,sdk:FMemoryStream[5]@0x100e5fe30,__ZN13FMemoryStream6RewindEv
 0x100b12380,FMemoryStream::GetEOF,sdk:FMemoryStream[13]@0x100e5fe30,__ZNK13FMemoryStream6GetEOFEv
