@@ -1,0 +1,5 @@
+0x006db810 ?ReadSound_00707ff0@@YAXPAUlua_State@@PAUSound_00707ff0@@@Z
+0x01893980 ?g_iContext_00707ff0@@3HA
+0x006f82a0 ?PushRecord@Ring_00707ff0@@QAEPAXABUSound_00707ff0@@@Z
+0x01894600 ?g_akRings_00707ff0@@3PAURing_00707ff0@@A
+0x00707ff0 ?Lua_QueueSound_00707ff0@@YAHPAUlua_State@@@Z

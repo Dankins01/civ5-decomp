@@ -1,0 +1,6 @@
+0x0083d8f0 ?Load@Texture_0083d8f0@@QAE_NHH@Z
+0x0083c7a0 ?Open@Texture_0083d8f0@@AAE_NHPAH@Z
+0x0083aa00 ?SetupLevels@Texture_0083d8f0@@AAEXXZ
+0x0083afd0 ?SetupFormat@Texture_0083d8f0@@AAEXPAH@Z
+0x0083b670 ?SetupMemory@Texture_0083d8f0@@AAEXPAH@Z
+0x0083d5b0 ?Create@Texture_0083d8f0@@AAEXHH@Z

@@ -1,0 +1,4 @@
+0x007ba910 ??0Part_007ba640@@QAE@XZ
+0x007ba640 ?CreatePart@Window_007ba640@@QAEPAVPart_007ba640@@HH@Z
+0x007bae90 ?AddPart@Window_007ba640@@AAEXPAVPart_007ba640@@@Z
+0x0045e0a0 ??2@YAPAXI@Z
