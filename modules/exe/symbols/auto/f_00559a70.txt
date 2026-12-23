@@ -1,0 +1,4 @@
+0x00559a70 ??1Object_00559a70@@QAE@XZ
+0x00559a20 ?Clear@Object_00559a70@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0082a120 ??1TextureRef_00559a70@@QAE@XZ

@@ -1,0 +1,5 @@
+0x00833720 ?BeginBatch@Queue_0057f4d0@@QAEHPAXII0PBDUColor_0057f4d0@@M_N0I@Z
+0x00833ba0 ?Commit@Queue_0057f4d0@@QAEHXZ
+0x0057f360 ?DrawPass@Blur_0057f4d0@@AAEXHHHHHH@Z
+0x0057f4d0 ?Draw@Blur_0057f4d0@@QAEXH@Z
+0x0095d6a4 ??_C@_0BF@NJLAJELG@RenderSkinIrradiance?$AA@

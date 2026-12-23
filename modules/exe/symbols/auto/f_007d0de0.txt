@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x007d0de0 ?push_back@?$vector@UItem_007d0de0@@V?$allocator@UItem_007d0de0@@@std@@@std@@QAEXABUItem_007d0de0@@@Z
+0x007cf910 ?_Insert_n@?$vector@UItem_007d0de0@@V?$allocator@UItem_007d0de0@@@std@@@std@@IAEXV?$_Vector_const_iterator@UItem_007d0de0@@V?$allocator@UItem_007d0de0@@@std@@@2@IABUItem_007d0de0@@@Z

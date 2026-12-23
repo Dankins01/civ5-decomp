@@ -1,0 +1,38 @@
+// c5d-cflags: -/EHsc -/GL
+#include <string.h>
+// src: GUESS (confidence: low)
+class String_00465a70
+{
+public:
+    void Reserve(int iLength);
+    __forceinline int GetLength() const { return ((const int*)m_pszData)[-2]; }
+    __forceinline void Assign(const char* pszText, int iLength)
+    {
+        if (iLength >= 0 && pszText != m_pszData)
+        {
+            if (iLength != 0 && pszText != 0)
+            {
+                Reserve(iLength);
+                memmove(m_pszData, pszText, iLength);
+                m_pszData[GetLength()] = 0;
+            }
+            else if (GetLength() != 0)
+            {
+                m_pszData[0] = 0;
+                ((int*)m_pszData)[-2] = 0;
+            }
+        }
+    }
+    __forceinline String_00465a70& operator=(const String_00465a70& kOther)
+    {
+        Assign(kOther.m_pszData, kOther.GetLength());
+        return *this;
+    }
+    char* m_pszData;  // src: GUESS (confidence: low)
+};
+String_00465a70* CopyBackward_00465a70(const String_00465a70* pFirst, const String_00465a70* pLast, String_00465a70* pTo)
+{
+    while (pFirst != pLast)
+        *--pTo = *--pLast;
+    return pTo;
+}

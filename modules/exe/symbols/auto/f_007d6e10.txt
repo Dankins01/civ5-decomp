@@ -1,0 +1,7 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x00432250 ?IsReady@Lobby_007d6e10@@QAE_NXZ
+0x007d3eb0 ?Prepare@Reader_007d6e10@@AAE_NH@Z
+0x007d5c40 ?Open@Reader_007d6e10@@AAEHVSaveString_007975e0@@HH@Z
+0x007d6e10 ?Read@Reader_007d6e10@@QAEHVSaveString_007975e0@@HH@Z

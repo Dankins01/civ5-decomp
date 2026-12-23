@@ -1,0 +1,4 @@
+0x018918c0 ?g_iQuality_005e2a70@@3HA
+0x005e2a70 ?Callback_005e2a70@@YAXXZ
+0x0064b6d0 ?Add@Queue_005e2a70@@QAEXHABUHandler_005e2a70@@H@Z
+0x005e2a70 ?SetQuality@Object_005e2a70@@QAEXPBURequest_005e2a70@@@Z
