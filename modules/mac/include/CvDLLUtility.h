@@ -83,6 +83,8 @@ public:
     virtual bool ctrlKey();
     // src: SDK
     virtual void sendPbemTurn(PlayerTypes);
+    // src: SDK
+    virtual bool GetAdvisorBadAttackInterrupt();
 
 private:
     // src: GUESS (confidence: high)
