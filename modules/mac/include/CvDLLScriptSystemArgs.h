@@ -13,6 +13,8 @@ public:
     virtual bool GetFloat(unsigned int index, float& value);
     // src: SDK
     virtual bool GetInt(unsigned int index, int& value);
+    // src: SDK
+    virtual bool GetString(unsigned int index, char*& value);
 
 private:
     // src: GUESS (confidence: medium)
@@ -31,6 +33,8 @@ private:
             float floatValue;
             // src: GUESS (confidence: high)
             int intValue;
+            // src: GUESS (confidence: high)
+            char* stringValue;
             // src: GUESS (confidence: high)
             unsigned char storage[16];
         };
