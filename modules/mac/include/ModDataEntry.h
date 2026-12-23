@@ -18,8 +18,11 @@ public:
     bool IsFieldDefaultValue(unsigned int index) const;
 
 private:
+    friend class CvWorldBuilderMapModData;
+
     // src: SDK
-    ModDataEntry(ModType& type, unsigned int* fields);
+    ModDataEntry(ModType& type, unsigned int* fields)
+        : m_kModType(type), m_aFields(fields) {}
 
     // src: SDK
     ModType& m_kModType;

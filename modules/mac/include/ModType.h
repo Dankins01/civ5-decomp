@@ -69,4 +69,6 @@ private:
     const ModEnum* enums_;
     // src: GUESS (confidence: high)
     unsigned int enumCount_;
+    // src: GUESS (confidence: high) Two consecutive ModType objects span 0x530 bytes.
+    unsigned char enumStorage_[0x298 - 0x8c];
 };
