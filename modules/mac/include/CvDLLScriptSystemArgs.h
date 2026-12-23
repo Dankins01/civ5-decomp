@@ -9,6 +9,8 @@ public:
     virtual unsigned int Count();
     // src: SDK
     virtual bool GetBool(unsigned int index, bool& value);
+    // src: SDK
+    virtual bool GetFloat(unsigned int index, float& value);
 
 private:
     // src: GUESS (confidence: medium)
@@ -19,9 +21,15 @@ private:
         // src: GUESS (confidence: high)
         unsigned char beforeValue[6];
         // src: GUESS (confidence: high)
-        short boolValue;
-        // src: GUESS (confidence: high)
-        unsigned char tail[14];
+        union
+        {
+            // src: GUESS (confidence: high)
+            short boolValue;
+            // src: GUESS (confidence: high)
+            float floatValue;
+            // src: GUESS (confidence: high)
+            unsigned char storage[16];
+        };
     };
     static_assert(sizeof(Argument) == 24, "script argument stride");
 
