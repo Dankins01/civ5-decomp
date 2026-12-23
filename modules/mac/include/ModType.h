@@ -34,6 +34,9 @@ public:
     // src: EXE 0x100a23220
     float GetFieldDefaultAsFloat(unsigned int index) const;
 
+    // src: EXE 0x100a23240
+    const char* GetFieldDefaultAsString(unsigned int index) const;
+
 private:
     friend class ModDataEntry;
 
