@@ -1,0 +1,6 @@
+0x00685dc0 ?ReleaseAndUnload@Textures_006c4e20@@QAEXPAUTexture_006c4e20@@@Z
+0x006871e0 ?Release@Textures_006c4e20@@QAEXPAUTexture_006c4e20@@@Z
+0x0067cc70 ?GetDefault@Textures_006c4e20@@QAEPAUTexture_006c4e20@@XZ
+0x02c5941c ?g_pkTextures_006c4e20@@3PAVTextures_006c4e20@@A
+0x006c38e0 ?UpdateScales@Image_006c4e20@@AAEXXZ
+0x006c4e20 ?Unload@Image_006c4e20@@QAEXXZ

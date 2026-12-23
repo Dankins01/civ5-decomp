@@ -1,0 +1,8 @@
+0x008896ea _luaL_ref
+0x0093971c __imp___wassert
+0x00869d00 ?GetTable_0086ad70@@YAXPAUlua_State@@HPBD@Z
+0x009cdc00 ?g_szFileA_0086ad70@@3QB_WB
+0x009cdc30 ?g_szStateA_0086ad70@@3QB_WB
+0x009cdc4c ?g_szFileB_0086ad70@@3QB_WB
+0x009cdc7c ?g_szNameB_0086ad70@@3QB_WB
+0x0086ad70 ??0LuaRef_0086ad70@@QAE@PAUlua_State@@PBD@Z

@@ -1,0 +1,8 @@
+0x0082a0f0 ?ReleaseA@Textures_005e7850@@QAEXH@Z
+0x00823170 ?ReleaseB@Textures_005e7850@@QAEXH@Z
+0x008255b0 ?ReleaseC@Textures_005e7850@@QAEXH@Z
+0x02ea1430 ?g_pkTextures_005e7850@@3PAVTextures_005e7850@@A
+0x0045a540 ?Add@Pool_005e7850@@QAEXH@Z
+0x03fcf180 ?g_kPool_005e7850@@3VPool_005e7850@@A
+0x005e77b0 ?DestroyShaders@Waves_005e7850@@AAEXXZ
+0x005e7850 ?Destroy@Waves_005e7850@@QAEXXZ

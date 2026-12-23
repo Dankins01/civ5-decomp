@@ -1,0 +1,7 @@
+0x006871e0 ?Release@Textures_006c4ea0@@QAEXPAUTexture_006c4ea0@@@Z
+0x02c5941c ?g_pkTextures_006c4ea0@@3PAVTextures_006c4ea0@@A
+0x006a4750 ?GrowSize@Vector_006c4ea0@@QAEXI@Z
+0x00b24278 ?g_kFree_006c4ea0@@3VVector_006c4ea0@@A
+0x00b24288 ?g_iUsed_006c4ea0@@3HA
+0x006c4ea0 ??1Image_006c4ea0@@UAE@XZ
+0x00983f1c ??_7Image_006c4ea0@@6B@

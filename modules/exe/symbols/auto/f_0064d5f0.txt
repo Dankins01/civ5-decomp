@@ -1,0 +1,2 @@
+0x005c7d20 ?Reserve@Buffer_0064d5f0@@QAEXI@Z
+0x0064d5f0 ?Draw@Queue_0064d5f0@@QAEXHABUMatrix_0064d5f0@@ABUVec_0064d5f0@@HH@Z

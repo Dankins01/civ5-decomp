@@ -1,0 +1,4 @@
+0x00869690 ?SetScale_0085bc70@@YAXHM@Z
+0x0085bc70 ?SetBodyScale@Bodies_0085bc70@@QAEXIABM@Z
+0x00a1bc68 __real@00000000
+0x00a1bc94 __real@3a83126f
