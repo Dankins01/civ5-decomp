@@ -1,0 +1,5 @@
+0x0083dc80 ?GrowSize@?$FStaticVector@VElem_0083dc80@@$0CAA@$0A@$0BL@$0A@@@QAEXI@Z
+0x0047a660 ??0Elem_0083dc80@@QAE@ABV0@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_0083dc80@@3QBDB

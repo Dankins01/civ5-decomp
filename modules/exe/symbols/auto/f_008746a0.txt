@@ -1,0 +1,5 @@
+0x0086d2d0 ?AddUse@Engine_008746a0@@QAEXPAVObject_008746a0@@H@Z
+0x05efc9b0 ?g_pkEngine_008746a0@@3PAVEngine_008746a0@@A
+0x00874040 ?SetScale@Host_008746a0@@QAEXMM@Z
+0x05efc9ec ?g_pkHost_008746a0@@3PAVHost_008746a0@@A
+0x008746a0 ?Start@Sound_008746a0@@QAEXXZ

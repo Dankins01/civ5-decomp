@@ -1,0 +1,3 @@
+0x0059ce50 ?LowerBound@HashMap_0059de10@@QAE?AUIterator_0059de10@@ABUKey_0059de10@@@Z
+0x0059d880 ?Insert@HashMap_0059de10@@QAE?AUInsertResult_0059de10@@ABUEntry_0059de10@@UIterator_0059de10@@@Z
+0x0059de10 ?Get@HashMap_0059de10@@QAEAAUValue_0059de10@@ABUKey_0059de10@@@Z

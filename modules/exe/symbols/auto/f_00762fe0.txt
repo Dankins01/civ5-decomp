@@ -1,0 +1,4 @@
+0x00762fe0 ?l_LookupLanguage_00762fe0@@YAHPAUlua_State@@@Z
+0x009996a0 ??_C@_0BH@OKDBFONO@Language?5?$CFs?5not?5found?4?$AA@
+0x00939194 __imp_?LookupLanguage@StringDictionary@Localization@@QBE?AVString@2@PBDI@Z
+0x009996b8 ??_C@_0CP@LOCODICC@Argument?5must?5be?5?$FLboolean?0?5numbe@

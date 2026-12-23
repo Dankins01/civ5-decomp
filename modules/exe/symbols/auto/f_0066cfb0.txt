@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0066cfb0 ?reserve@?$vector@UElem_0066cfb0@@V?$Allocator_0066cfb0@UElem_0066cfb0@@@@@std@@QAEXI@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_0066cfb0@@V?$Allocator_0066cfb0@UElem_0066cfb0@@@@@std@@KAXXZ
+0x0066bc80 ??$_Umove@V?$_Vector_iterator@UElem_0066cfb0@@V?$Allocator_0066cfb0@UElem_0066cfb0@@@@@std@@@?$vector@UElem_0066cfb0@@V?$Allocator_0066cfb0@UElem_0066cfb0@@@@@std@@IAEPAUElem_0066cfb0@@V?$_Vector_iterator@UElem_0066cfb0@@V?$Allocator_0066cfb0@UElem_0066cfb0@@@@@1@0PAU2@@Z
+0x004a11d0 ??$_Allocate@UElem_0066cfb0@@@std@@YAPAUElem_0066cfb0@@IPAU1@@Z

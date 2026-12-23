@@ -1,0 +1,6 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004a1b60 ??1Owner_004a1b60@@QAE@XZ
+0x00939e18 __imp__SteamAPI_UnregisterCallback
+0x00942324 ??_7CallbackA_004a1b60@@6B@
+0x00942330 ??_7CallbackB_004a1b60@@6B@
+0x0094233c ??_7CallbackC_004a1b60@@6B@

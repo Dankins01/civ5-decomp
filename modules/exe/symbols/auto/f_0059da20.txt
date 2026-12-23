@@ -1,0 +1,15 @@
+0x0059da20 ?_Insert@?$_Hash@VT_0059da20@@@stdext@@IAE?AU?$pair@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@_N@std@@ABUE_0059da20@@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@4@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_0059da20@@3QBDB
+0x004da4f0 ?_Xlen@?$vector@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@V?$A_0059da20@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@@@@std@@KAXXZ
+0x00841cf0 ?_Hashval@?$_Hash@VT_0059da20@@@stdext@@IBEIABI@Z
+0x0085cb90 ?_Splice@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@QAEXV?$_Const_iterator@$0A@@12@AAV12@00I_N@Z
+0x004f1510 ?erase@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@QAE?AV?$_Iterator@$0A@@12@V?$_Const_iterator@$0A@@12@@Z
+0x005a90a0 ?_Insert_n@?$vector@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@V?$A_0059da20@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@@@@std@@IAEXV?$_Vector_const_iterator@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@V?$A_0059da20@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@@@@2@IABV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@2@@Z
+0x0059dbe0 ?_Reinsert@?$_Hash@VT_0059da20@@@stdext@@IAEXXZ
+0x0084bf10 ?_Ufill@?$vector@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@V?$A_0059da20@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@@@@std@@IAEPAV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@2@PAV342@IABV342@@Z
+0x0064a140 ??$_Umove@PAV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@@?$vector@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@V?$A_0059da20@V?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@@@@std@@IAEPAV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@1@PAV231@00@Z
+0x005cd0c0 ??$fill@PAV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@V123@@std@@YAXPAV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@0@0ABV120@@Z
+0x0059cd90 ??$_Unchecked_move_backward@PAV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@PAV123@@stdext@@YAPAV?$_Iterator@$0A@@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@PAV123@00@Z
+0x0059ced0 ?_Insert@?$list@UE_0059da20@@V?$A_0059da20@UE_0059da20@@@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABUE_0059da20@@@Z
