@@ -1,5 +1,7 @@
 #pragma once
 
+#include "ModDataStringBuffer.h"
+
 // src: EXE 0x100a23150
 class ModType
 {
@@ -16,6 +18,9 @@ public:
 
     // src: EXE 0x100a23150
     unsigned int GetFieldCount() const;
+
+    // src: EXE 0x100a23160
+    const char* GetFieldName(unsigned int index) const;
 
     // src: EXE 0x100a231a0
     FieldType GetFieldType(unsigned int index) const;
@@ -43,8 +48,11 @@ private:
         unsigned int dwDefault;
     };
 
-    // src: GUESS (confidence: low)
-    unsigned char unknown_[8];
+    // src: SDK
+    ModType(ModDataStringBuffer& buffer);
+
+    // src: SDK
+    ModDataStringBuffer& m_kStringBuffer;
     // src: GUESS (confidence: high)
     const Field* fields_;
     // src: GUESS (confidence: high) The getter reads the field count here.
