@@ -1,5 +1,7 @@
 #pragma once
 
+#include "GUID.h"
+
 #include <vector>
 
 // src: SDK
@@ -19,6 +21,8 @@ struct IDInfo
 class cvDllUnitList
 {
 public:
+    // src: SDK
+    virtual void* QueryInterface(GUID interfaceId);
     // src: SDK
     virtual void Reset();
 
