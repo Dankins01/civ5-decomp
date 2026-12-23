@@ -1,0 +1,8 @@
+0x0045e060 ?FStringFree_005e55a0@@YAXPAX@Z
+0x008255b0 ?DeleteTask@Textures_005e55a0@@QAEXH@Z
+0x0082a0e0 ?Release@Textures_005e55a0@@QAEHH@Z
+0x02ea1430 ?g_pkTextures_005e55a0@@3PAVTextures_005e55a0@@A
+0x0045a540 ?Free@Pool_005e55a0@@QAEXH@Z
+0x03fcf180 ?g_kPool_005e55a0@@3VPool_005e55a0@@A
+0x0082a120 ??1Entry_005e55a0@@QAE@XZ
+0x005e55a0 ?Close@Target_005e55a0@@QAEXXZ

@@ -1,0 +1,5 @@
+0x0045e0a0 ?FireMalloc_008462e0@@YAPAXIHPBDHHH@Z
+0x009c9b20 ??_7Handler_008462e0@@6B@
+0x004e1830 ?Register_008462e0@@YAXPAVHandler_008462e0@@@Z
+0x008462e0 ?Start@Manager_008462e0@@QAE_NXZ
+0x009c9a6c ??_C@_0BI@CHHNEDGL@?4?4?2FTimedTriggerMgr?4cpp?$AA@

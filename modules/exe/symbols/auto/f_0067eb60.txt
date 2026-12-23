@@ -1,0 +1,5 @@
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring
+0x0067e5d0 ?Find@Context_0067eb60@@QAEPAVControl_0067eb60@@PBDH@Z
+0x02c5941c ?g_pkContext_0067eb60@@3PAVContext_0067eb60@@A
+0x0067eb60 ?Lua_Find_0067eb60@@YAHPAUlua_State@@@Z

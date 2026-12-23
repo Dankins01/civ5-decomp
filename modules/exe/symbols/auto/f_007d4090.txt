@@ -1,0 +1,4 @@
+0x0043ad40 ??0Text_007d4090@@QAE@XZ
+0x0043ada0 ??1Text_007d4090@@QAE@XZ
+0x007d3eb0 ?Prepare@Reader_007d4090@@AAE_N_N@Z
+0x007d4090 ?Read@Reader_007d4090@@QAEHXZ

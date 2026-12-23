@@ -1,0 +1,4 @@
+0x008895a6 _lua_typename
+0x0086a120 ?LogError_00674b40@@YAXPBDZZ
+0x00674b40 ?CheckFunction_00674b40@@YAXPBUArgument_00674b40@@PA_N@Z
+0x00970c00 ??_C@_0CL@DOAECJPH@Bad?5argument?3?5Expected?5function?5@

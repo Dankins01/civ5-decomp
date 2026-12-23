@@ -1,0 +1,5 @@
+0x0045e0a0 ?FireMalloc_0084bf80@@YAPAXIHPBDHHH@Z
+0x009ca594 ??_7Handler_0084bf80@@6B@
+0x004e1830 ?Register_0084bf80@@YAXPAVHandler_0084bf80@@@Z
+0x0084bf80 ?Start@Manager_0084bf80@@QAE_NXZ
+0x009ca510 ??_C@_0BO@JCCDLDPN@?4?4?2FTriggerTimelineSetMgr?4cpp?$AA@
