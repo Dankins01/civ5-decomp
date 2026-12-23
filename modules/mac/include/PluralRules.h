@@ -1,0 +1,13 @@
+#pragma once
+
+namespace Localization {
+
+// src: EXE 0x1009e0c30
+class PluralRule1
+{
+public:
+    // src: SDK
+    virtual unsigned int GetMaxPluralForms() const;
+};
+
+}
