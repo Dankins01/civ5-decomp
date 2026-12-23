@@ -22,6 +22,8 @@ public:
         virtual void RulesResponded(const char* rule, const char* value);
         // src: SDK
         virtual void RulesFailedToRespond();
+        // src: SDK
+        virtual void RulesRefreshComplete();
 
     private:
         // src: GUESS (confidence: high)

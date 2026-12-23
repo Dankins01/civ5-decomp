@@ -76,6 +76,7 @@ address,name,source,linkage
 0x1009e10b0,Localization::PluralRule16::GetMaxPluralForms,sdk:IPluralityRule[0]@0x100e568d8,__ZNK12Localization12PluralRule1617GetMaxPluralFormsEv
 0x1009e10c0,Localization::PluralRule16::GetPluralForm,sdk:IPluralityRule[1]@0x100e568d8,__ZNK12Localization12PluralRule1613GetPluralFormEi
 0x100acecd0,FNetLobbySteam::ServerRulesCallbacks::RulesFailedToRespond,sdk:ISteamMatchmakingRulesResponse[1]@0x100e5bf28,__ZN14FNetLobbySteam20ServerRulesCallbacks20RulesFailedToRespondEv
+0x100acecf0,FNetLobbySteam::ServerRulesCallbacks::RulesRefreshComplete,sdk:ISteamMatchmakingRulesResponse[2]@0x100e5bf28,__ZN14FNetLobbySteam20ServerRulesCallbacks20RulesRefreshCompleteEv
 0x100af3780,FDataStream::Truncate,sdk:FDataStream[11]@0x100e5e508,__ZN11FDataStream8TruncateEv
 0x100af3790,FDataStream::Flush,sdk:FDataStream[12]@0x100e5e508,__ZN11FDataStream5FlushEv
 0x100af37a0,FDataStream::GetEOF,sdk:FDataStream[13]@0x100e5e508,__ZNK11FDataStream6GetEOFEv
