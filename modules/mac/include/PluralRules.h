@@ -102,6 +102,8 @@ class PluralRule11
 public:
     // src: SDK
     virtual unsigned int GetMaxPluralForms() const;
+    // src: SDK
+    virtual unsigned int GetPluralForm(int count) const;
 };
 
 // src: EXE 0x1009e0f40
