@@ -12,6 +12,9 @@ enum AdvancedStartActionTypes : int;
 // src: SDK
 enum PlayerTypes : int;
 
+// src: SDK
+enum HurryTypes : int;
+
 namespace Database {
 // src: SDK
 class Connection;
@@ -54,6 +57,8 @@ public:
     virtual void sendMinorCivQuestCompleted(PlayerTypes, bool);
     // src: SDK
     virtual void sendMinorCivIntrusion(PlayerTypes, int);
+    // src: SDK
+    virtual void sendPlayerHurry(HurryTypes);
     // src: SDK
     virtual void hotJoinComplete() const;
     // src: SDK

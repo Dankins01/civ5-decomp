@@ -1,0 +1,1 @@
+0x100584910 __ZN12CvDLLUtility15sendPlayerHurryE10HurryTypes
