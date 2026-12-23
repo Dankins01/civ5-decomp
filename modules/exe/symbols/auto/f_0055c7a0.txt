@@ -1,0 +1,3 @@
+0x0094e8c8 ?g_fScale_0055c7a0@@3MB
+0x0055c100 ?IsValid@Camera_0055c7a0@@AAEHABUVec3_0055c7a0@@@Z
+0x0055c7a0 ?Move@Camera_0055c7a0@@QAEXM@Z

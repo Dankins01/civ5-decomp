@@ -1,0 +1,5 @@
+0x00889588 _lua_touserdata
+0x00889540 _lua_pushinteger
+0x00413b10 ?Find@Friends_00766db0@@QAE_NABUId_00766db0@@PAH1@Z
+0x00b49338 ?g_pkGame_00766db0@@3PAUGame_00766db0@@A
+0x00766db0 ?Lua_Find_00766db0@@YAHPAUlua_State@@@Z

@@ -1,0 +1,2 @@
+0x00852880 ?HasCameraInfo_00566f30@@YA_NPBUFile_00566f30@@@Z
+0x00566f30 ?GetPriority@Model_00566f30@@QAEHPBUFile_00566f30@@@Z

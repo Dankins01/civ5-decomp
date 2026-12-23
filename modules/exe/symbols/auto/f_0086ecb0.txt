@@ -1,0 +1,4 @@
+0x00422eb0 ?AssertMsg_0086ecb0@@YA_NHPBDZZ
+0x009ceaf0 ?g_szError_0086ecb0@@3QBDB
+0x0086e630 ?Remove@Cache_0086ecb0@@AAEHI@Z
+0x0086ecb0 ?Flush@Cache_0086ecb0@@QAE_NXZ

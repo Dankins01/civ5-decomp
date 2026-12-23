@@ -1,0 +1,6 @@
+0x005553e0 ?Contains@Map_007a8f50@@QBE_NABUHex_007a8f50@@@Z
+0x007a64f0 ?GetCell@Map_007a8f50@@QAEPAUCell_007a8f50@@ABUHex_007a8f50@@@Z
+0x009a8bc8 ?g_aiTypes_007a8f50@@3QBHB
+0x007a61a0 ?Rebuild@Terrain_007a8f50@@AAEXH@Z
+0x007a87b0 ?SetPiece@Terrain_007a8f50@@AAEXH@Z
+0x007a8f50 ?Set@Terrain_007a8f50@@QAEXH@Z
