@@ -12,6 +12,8 @@ public:
     // src: SDK
     bool AtEnd() const override;
     // src: SDK
+    void Truncate() override;
+    // src: SDK
     unsigned int GetEOF() const override;
 
 protected:
