@@ -142,4 +142,12 @@ public:
     virtual unsigned int GetMaxPluralForms() const;
 };
 
+// src: EXE 0x1009e10b0
+class PluralRule16
+{
+public:
+    // src: SDK
+    virtual unsigned int GetMaxPluralForms() const;
+};
+
 }
