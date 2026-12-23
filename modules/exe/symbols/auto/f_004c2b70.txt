@@ -1,0 +1,11 @@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_004c2b70@@SAPAXXZ
+0x0067afc0 ?Detach@View_004c2b70@@QAEXXZ
+0x00468f80 ??1Part_004c2b70@@QAE@XZ
+0x0067a250 ??1PartB_004c2b70@@QAE@XZ
+0x0084aa80 ??1PartC_004c2b70@@QAE@XZ
+0x008255b0 ?DeleteTask@Textures_004c2b70@@QAEHPAUTask_004c2b70@@@Z
+0x02ea1430 ?g_pkTextures_004c2b70@@3PAVTextures_004c2b70@@A
+0x004c2b70 ??1Object_004c2b70@@UAE@XZ
+0x0094e850 ??_7Object_004c2b70@@6B@
+0x0094b6a8 ??_7Base_004c2b70@@6B@

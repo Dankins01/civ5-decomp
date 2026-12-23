@@ -1,0 +1,2 @@
+0x00888690 ?ResetExtra@Extra_008756b0@@QAEXXZ
+0x008756b0 ?Reset@Sound_008756b0@@QAEXXZ

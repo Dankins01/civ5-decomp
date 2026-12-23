@@ -1,0 +1,8 @@
+0x0082a0e0 ?ReleaseHandle@Textures_005e9590@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_005e9590@@3PAVTextures_005e9590@@A
+0x0045a540 ?Add@Memory_005e9590@@QAEXI@Z
+0x03fcf180 ?g_kMemory_005e9590@@3VMemory_005e9590@@A
+0x0045a3b0 ?Free@Pool_005e9590@@QAEXH@Z
+0x02ef9700 ?g_kFirst_005e9590@@3VPool_005e9590@@A
+0x02ea5140 ?g_kSecond_005e9590@@3VPool_005e9590@@A
+0x005e9590 ?Release@Owner_005e9590@@QAEXXZ
