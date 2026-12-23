@@ -12,3 +12,4 @@ address,name,source,linkage
 0x100581f30,CvDLLUtility::sendGameInfo,sdk:ICvEngineUtility4[21]@0x100e4d478,__ZN12CvDLLUtility12sendGameInfoERK8CvStringS2_
 0x1005853a0,CvDLLUtility::getMillisecsPerTurn,sdk:ICvEngineUtility4[101]@0x100e4d478,__ZN12CvDLLUtility19getMillisecsPerTurnEv
 0x1005853c0,CvDLLUtility::getTurnsPerSecond,sdk:ICvEngineUtility4[103]@0x100e4d478,__ZN12CvDLLUtility17getTurnsPerSecondEv
+0x1005853d0,CvDLLUtility::getTurnsPerMinute,sdk:ICvEngineUtility4[104]@0x100e4d478,__ZN12CvDLLUtility17getTurnsPerMinuteEv

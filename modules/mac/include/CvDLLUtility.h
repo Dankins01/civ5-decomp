@@ -45,6 +45,8 @@ public:
     virtual int getMillisecsPerTurn();
     // src: SDK
     virtual int getTurnsPerSecond();
+    // src: SDK
+    virtual int getTurnsPerMinute();
 
 private:
     // src: GUESS (confidence: high)
