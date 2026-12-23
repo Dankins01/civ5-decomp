@@ -110,6 +110,8 @@ class PluralRule12
 public:
     // src: SDK
     virtual unsigned int GetMaxPluralForms() const;
+    // src: SDK
+    virtual unsigned int GetPluralForm(int count) const;
 };
 
 }
