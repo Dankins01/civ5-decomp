@@ -1,4 +1,4 @@
-// c5d-cflags: -/EHsc
+// c5d-cflags: -/EHsc -/GL
 // std::_Adjust_heap for SortItem_0083ee40 (f_0083e660.cpp) ordered by a comparison function:
 // moves the hole down to a leaf, then pushes the value back up with _Push_heap (f_0083e660.cpp).
 #include <algorithm>

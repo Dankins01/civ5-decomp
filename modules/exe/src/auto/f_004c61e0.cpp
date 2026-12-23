@@ -49,8 +49,9 @@ class FFastVector : public BaseVector<T, bPODType>
 {
 public:
     // Appends uiNum copies of one element, growing first if they don't fit.
+    // (FFastVector::push_back(element, count); named apart from f_004c6120.cpp's copy so it is always inlined.)
     // src: SDK
-    void push_back_copy(const T& element, unsigned int uiNum)
+    __forceinline void AppendCopies(const T& element, unsigned int uiNum)
     {
         uiNum += this->m_uiCurrSize;
         if (uiNum > this->m_uiCurrMaxSize)
@@ -156,7 +157,7 @@ int StringPool_004c61e0::Find(const char* szString)
     unsigned int uLength = strlen(szString) + 1;
     Elem_004c3c90 kFill;
     kFill.m_ac[0] = '\n';
-    m_kText.push_back_copy(kFill, uLength);
+    m_kText.AppendCopies(kFill, uLength);
     strcpy(m_kText.m_pData->m_ac + iOffset, szString);
     int iId = -1;
     PooledStringSet_004c19a0::iterator it = m_kIds.find(iOffset);
