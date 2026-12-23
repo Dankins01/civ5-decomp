@@ -11,6 +11,8 @@ public:
     virtual bool GetBool(unsigned int index, bool& value);
     // src: SDK
     virtual bool GetFloat(unsigned int index, float& value);
+    // src: SDK
+    virtual bool GetInt(unsigned int index, int& value);
 
 private:
     // src: GUESS (confidence: medium)
@@ -27,6 +29,8 @@ private:
             short boolValue;
             // src: GUESS (confidence: high)
             float floatValue;
+            // src: GUESS (confidence: high)
+            int intValue;
             // src: GUESS (confidence: high)
             unsigned char storage[16];
         };

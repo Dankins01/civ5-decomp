@@ -2,6 +2,7 @@ address,name,source,linkage
 0x10057e980,CvDLLScriptSystemArgs::Count,sdk:ICvEngineScriptSystemArgs1[7]@0x100e4d220,__ZN21CvDLLScriptSystemArgs5CountEv
 0x10057ea50,CvDLLScriptSystemArgs::GetBool,sdk:ICvEngineScriptSystemArgs1[9]@0x100e4d220,__ZN21CvDLLScriptSystemArgs7GetBoolEjRb
 0x10057ead0,CvDLLScriptSystemArgs::GetFloat,sdk:ICvEngineScriptSystemArgs1[10]@0x100e4d220,__ZN21CvDLLScriptSystemArgs8GetFloatEjRf
+0x10057eb00,CvDLLScriptSystemArgs::GetInt,sdk:ICvEngineScriptSystemArgs1[11]@0x100e4d220,__ZN21CvDLLScriptSystemArgs6GetIntEjRi
 0x100581680,CvDLLUtility::QueryInterface,sdk:ICvEngineUtility4[0]@0x100e4d478,__ZN12CvDLLUtility14QueryInterfaceE4GUID
 0x100581750,CvDLLUtility::Destroy,sdk:ICvEngineUtility4[1]@0x100e4d478,__ZN12CvDLLUtility7DestroyEv
 0x100581aa0,CvDLLUtility::DoTurn,sdk:ICvEngineUtility4[6]@0x100e4d478,__ZN12CvDLLUtility6DoTurnEv
