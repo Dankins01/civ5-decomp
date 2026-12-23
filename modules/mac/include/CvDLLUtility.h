@@ -53,6 +53,8 @@ public:
     // src: SDK
     virtual void sendMinorCivQuestCompleted(PlayerTypes, bool);
     // src: SDK
+    virtual void sendMinorCivIntrusion(PlayerTypes, int);
+    // src: SDK
     virtual void hotJoinComplete() const;
     // src: SDK
     virtual int getMillisecsPerTurn();
