@@ -1,0 +1,4 @@
+0x00666c80 ?SetUp@Banner_00666c80@@QAE_NPAVPlot_00666c80@@@Z
+0x006c7f30 ?CreateGame_00666c80@@YA?AV?$Handle_00666c80@VGame_00666c80@@@@XZ
+0x006c7fd0 ?CreatePlayer_00666c80@@YA?AV?$Handle_00666c80@VPlayer_00666c80@@@@H@Z
+0x006c7f90 ?CreateTeam_00666c80@@YA?AV?$Handle_00666c80@VTeam_00666c80@@@@H@Z

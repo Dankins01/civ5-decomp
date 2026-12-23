@@ -1,0 +1,9 @@
+0x0067d270 ?CreateBuffers@Screen_0067d270@@QAEXXZ
+0x02ea1430 ?g_pkRenderer_0067d270@@3PAVRenderer_0067d270@@A
+0x0082c180 ?CreateVertexBuffer@Renderer_0067d270@@QAEHHHHH@Z
+0x0082c320 ?CreateIndexBuffer@Renderer_0067d270@@QAEHHHHH@Z
+0x00824d80 ?LockVertexBuffer@Renderer_0067d270@@QAEPAUVertex_0067d270@@HH@Z
+0x00824dc0 ?UnlockVertexBuffer@Renderer_0067d270@@QAEXHHH@Z
+0x00824f20 ?LockIndexBuffer@Renderer_0067d270@@QAEPAHHH@Z
+0x00824f60 ?UnlockIndexBuffer@Renderer_0067d270@@QAEXHHH@Z
+0x00a1bc50 __real@3f800000

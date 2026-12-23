@@ -1,0 +1,8 @@
+0x0060bc70 ?Init@Layer_0060bc70@@QAEXXZ
+0x0060b9c0 ??4Settings_0060bc70@@QAEAAU0@ABU0@@Z
+0x00b20a58 ?g_akHexCorners_00b20a58@@3QBUD3DXVECTOR4@@B
+0x00952068 __real@3e2aaaab
+0x00939624 __imp__rand
+0x00a1bc50 __real@3f800000
+0x0080e742 _D3DXVec4Transform@12
+0x00a1bcd0 __mask@@NegFloat@

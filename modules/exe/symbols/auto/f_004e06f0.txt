@@ -1,0 +1,4 @@
+0x004e06f0 ?OnClick@WonderMenu_004e06f0@@QAEXABUClick_004e06f0@@@Z
+0x004e7b60 ?GetRect@Placement_004e06f0@@QAEABURect_004e06f0@@XZ
+0x00a1be1c __real@41400000
+0x004df740 ?UpdateTexts@WonderMenu_004e06f0@@QAEXXZ

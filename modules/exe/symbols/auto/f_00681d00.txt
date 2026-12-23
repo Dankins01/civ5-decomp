@@ -1,0 +1,10 @@
+0x00681d00 ?Update@Screen_00681d00@@QAEXM@Z
+0x00b49338 ?g_pkEngine_00681d00@@3PAUEngine_00681d00@@A
+0x02c599bc ?s_fTime@?4??Update@Screen_00681d00@@QAEXM@Z@4MA
+0x00a1bc50 __real@3f800000
+0x0067fbf0 ?Report@Screen_00681d00@@QAEXXZ
+0x00680970 ?Remove@List_00681d00@@QAEXABQAVControl_00681d00@@@Z
+0x0045e080 ?FreeAligned_00681d00@@YAXPAX@Z
+0x00973a28 __real@3fd999999999999a
+0x02c5941c ?g_pkMouse_00681d00@@3PAUMouse_00681d00@@A
+0x0093993c __imp__PostMessageA@16

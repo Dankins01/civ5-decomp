@@ -1,0 +1,6 @@
+0x007d4ad0 ?GetText_007d4ad0@@YG?AVText_007d4ad0@@XZ
+0x0045e5c0 ?GetEmpty@Text_007d4ad0@@SAPAXXZ
+0x0045fda0 ?Assign@Text_007d4ad0@@QAEXHPBDH@Z
+0x00b4f630 ?g_strText_007d4ad0@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x009395a0 __imp_?size@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEIXZ

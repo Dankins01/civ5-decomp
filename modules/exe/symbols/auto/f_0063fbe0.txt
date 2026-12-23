@@ -1,0 +1,14 @@
+0x0063fbe0 ?Turn@Field_0063fbe0@@QAEXPAUUnit_0063fbe0@@PBH@Z
+0x006376e0 ?GetPosition@Field_0063fbe0@@QAEXPBHPAUVec2_0063fbe0@@M@Z
+0x00a1bc94 __real@3a83126f
+0x0096a38c __real@ba83126f
+0x004c0f00 ?Normalize@Vec2_0063fbe0@@QAEXXZ
+0x0094e790 __real@3fc90fdb
+0x00636800 ?WrapAngle_0063fbe0@@YAMM@Z
+0x0095da48 __real@40c90fdb
+0x0096a3d4 __real@c0490fdb
+0x0096a3d8 __real@40490fdb
+0x0096a3e4 __real@4011361e
+0x00a1bcd0 __mask@@NegFloat@
+0x00a1bc50 __real@3f800000
+0x00a1bd28 __real@bf800000

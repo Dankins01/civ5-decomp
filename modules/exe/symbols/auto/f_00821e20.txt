@@ -1,0 +1,5 @@
+0x00821e20 ?CreateTexture_00821e20@@YG_NHPBUTextureDesc_00821e20@@@Z
+0x03fdd208 ?g_akViews_00821e20@@3PAUViews_00821e20@@A
+0x04001a40 ?g_akTextures_00821e20@@3PAUTexture_00821e20@@A
+0x0082f510 ?GetTextureSize_00821e20@@YAHIIIIH@Z
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A

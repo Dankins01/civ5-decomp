@@ -1,0 +1,13 @@
+0x0087e6d0 ?Update@Ambience_0087e6d0@@QAEXM@Z
+0x00874660 ?IsPlaying@Sound_0087e6d0@@QAE_NXZ
+0x00874f30 ?SetPlace@Sound_0087e6d0@@QAEXPBM0H@Z
+0x00874620 ?Release@Sound_0087e6d0@@QAEX_N@Z
+0x00885550 ?GetRandom_0087e6d0@@YAPAVRandom_0087e6d0@@XZ
+0x004603a0 ?GetBelow@Random_0087e6d0@@QAEII@Z
+0x05efc9b0 ?g_pkEngine_0087e6d0@@3PAVEngine_0087e6d0@@A
+0x00871b50 ?Create@Engine_0087e6d0@@QAEPAVSound_0087e6d0@@HHMMHHHHHHHH@Z
+0x00874aa0 ?Play@Sound_0087e6d0@@QAEXMH@Z
+0x00a1bc68 __real@00000000
+0x00a1bd28 __real@bf800000
+0x00a1bc70 __real@4f800000
+0x00a1bc94 __real@3a83126f

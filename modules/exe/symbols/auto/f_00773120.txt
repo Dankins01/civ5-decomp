@@ -1,0 +1,10 @@
+0x00773120 ?Lua_Func_00773120@@YAHPAUlua_State@@@Z
+0x006c7ec0 ?CreateGame_00773120@@YA?AVGameRef_00773120@@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_00773120@@YAPAXXZ
+0x0045fda0 ?Assign@String_00773120@@QAEXHPBDPAH@Z
+0x00460000 ?Convert@String_00773120@@QBEXPAV1@@Z
+0x0088951c _lua_pushstring
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x009395a0 __imp_?size@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEIXZ

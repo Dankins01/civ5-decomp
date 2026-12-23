@@ -1,0 +1,8 @@
+0x0064ec00 ?Mark@Overlay_0064ec00@@QAEXABURequest_0064ec00@@@Z
+0x0064eb60 ?Draw@Overlay_0064ec00@@QAEXABUSquare_0064ec00@@I@Z
+0x0064e820 ?Add@Pending_0064ec00@@QAEXABURequest_0064ec00@@@Z
+0x0064e880 ?Add@Marks_0064ec00@@QAEIABUMark_0064ec00@@@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00a2a618 ?g_auiColors_0064ec00@@3QBIB
+0x00a1bc50 __real@3f800000
+0x00c165e0 ?g_kViewProjection_0064ec00@@3UMatrix_0064ec00@@A

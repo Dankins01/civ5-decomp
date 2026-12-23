@@ -1,0 +1,4 @@
+0x005d7260 ?Update@PlayerColors_005d7260@@QAEXXZ
+0x006c7ea0 ?CreateGame_005d7260@@YA?AUGameHandle_005d7260@@XZ
+0x006c7fd0 ?CreatePlayer_005d7260@@YA?AUPlayerHandle_005d7260@@H@Z
+0x00459870 ?SetColors@ColorTable_005d7260@@QAEXPBUColor_005d7260@@0I@Z
