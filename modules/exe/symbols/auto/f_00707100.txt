@@ -1,0 +1,4 @@
+0x006df9c0 ?ReadRecord_00707100@@YAXPAUlua_State@@PAURecord_00707100@@@Z
+0x01893980 ?g_iContext_00707100@@3HA
+0x01893990 ?g_akHandlers_00707100@@3PAUHandler_00707100@@A
+0x00707100 ?Lua_Send_00707100@@YAHPAUlua_State@@@Z

@@ -1,0 +1,7 @@
+0x007d33c0 ?SetFlag@Names_007cc040@@QAEXH_N@Z
+0x007d9730 ?Refresh@Names_007cc040@@QAEXH@Z
+0x02c712e4 ?g_pkNames_007cc040@@3PAVNames_007cc040@@A
+0x007cb630 ?AllocTraceA_007cc040@@YAPAXXZ
+0x007cb6f0 ?AllocTraceB_007cc040@@YAPAXXZ
+0x00b49338 ?g_pkGame_007cc040@@3PAUGame_007cc040@@A
+0x007cc040 ?OnPlayer@Panel_007cc040@@QAEXPAVPlayer_007cc040@@@Z

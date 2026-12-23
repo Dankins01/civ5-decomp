@@ -1,0 +1,7 @@
+0x0088952e _lua_gettop
+0x00889546 _lua_toboolean
+0x0086a120 ?LogError_005d6cd0@@YAXPBDZZ
+0x01891500 ?g_uiLayers_005d6cd0@@3IA
+0x009649f8 ?g_szError_005d6cd0@@3QBDB
+0x005d6cd0 ?Lua_ShowFeatures_005d6cd0@@YAHPAUlua_State@@@Z
+0x009644ac ??_C@_0BK@CBHCMMKK@StrategicViewShowFeatures?$AA@

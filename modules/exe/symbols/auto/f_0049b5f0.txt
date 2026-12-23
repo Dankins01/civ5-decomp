@@ -1,0 +1,2 @@
+0x0049a900 ?_Insert_n@?$vector@DV?$Al_0049b5f0@D@@@std@@IAEXV?$_Vector_const_iterator@DV?$Al_0049b5f0@D@@@2@IABD@Z
+0x0049b5f0 ?GetEnd@Queue_0049b5f0@@QAE?AURecord_0049b5f0@@XZ
