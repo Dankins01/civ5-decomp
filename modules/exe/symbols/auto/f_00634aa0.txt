@@ -1,0 +1,2 @@
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00634aa0 ?AtHex@Grid_00634aa0@@QAEAAUCell_00634aa0@@ABUHexVector_004c0190@@@Z

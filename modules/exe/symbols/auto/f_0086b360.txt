@@ -1,0 +1,2 @@
+0x0086b360 ?ToString@LuaRef_0086b360@@QBEPBDXZ
+0x009cd8a7 ?g_szEmpty_009cd8a7@@3QBDB

@@ -1,0 +1,3 @@
+0x00596d00 ??$_Insertion_sort1@PAUDepthSortItem_00596360@@UDepthSortGreater_00596360@@U1@@std@@YAXPAUDepthSortItem_00596360@@0UDepthSortGreater_00596360@@0@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A

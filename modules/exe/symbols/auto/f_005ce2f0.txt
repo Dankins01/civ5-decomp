@@ -1,0 +1,4 @@
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x005ce0c0 ?OnCell_005ce0c0@Object_005cdf50@@QAEXABUCoord_004b68e0@@H@Z
+0x005ce2f0 ?OnMessage_005ce2f0@Object_005cdf50@@QAEXPBUMessage_005ce2f0@@@Z
+0x00c166e0 ?g_kHexGrid_00c166e0@@3UMapGrid_004b68e0@@A

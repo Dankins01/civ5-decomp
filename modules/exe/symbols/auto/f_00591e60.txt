@@ -1,0 +1,2 @@
+0x00591e60 ??$_Make_heap@PAIHI@std@@YAXPAI0PAH0@Z
+0x005914e0 ??$_Adjust_heap@PAIHI@std@@YAXPAIHHI@Z

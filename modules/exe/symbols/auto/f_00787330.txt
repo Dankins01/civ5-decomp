@@ -1,0 +1,2 @@
+0x00787330 ?FreeAll@BlockPool_00787330@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

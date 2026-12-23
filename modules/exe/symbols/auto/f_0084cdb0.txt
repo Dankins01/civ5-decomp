@@ -1,0 +1,5 @@
+0x0084cdb0 ?ReadAttributeText_0084cdb0@@YA_NPBUXmlReader_0047a6d0@@PBDPADI@Z
+0x0047a400 ?GetAscii@ByteSource_0047a400@@QAE_NPAPBDPAI@Z
+0x0047a6d0 ?FirstAttribute@XmlReader_0047a6d0@@QBE_NPAUXmlAttributeRef_0047a6d0@@PBDI@Z
+0x0047a4c0 ??0XmlValue_0084ce50@@QAE@XZ
+0x0047a500 ??1XmlValue_0084ce50@@QAE@XZ

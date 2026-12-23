@@ -1,0 +1,3 @@
+0x0049b1e0 ?Tidy@ReferenceVector_0049b1e0@@QAEXXZ
+0x00477a20 ?Release@Reference_0049b1e0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

@@ -1,0 +1,2 @@
+0x005922e0 ??$_Make_heap@PAUHeapEntry_00590b10@@HU1@U?$less@UHeapEntry_00590b10@@@std@@@std@@YAXPAUHeapEntry_00590b10@@0U?$less@UHeapEntry_00590b10@@@0@PAH0@Z
+0x00591640 ??$_Adjust_heap@PAUHeapEntry_00590b10@@HU1@U?$less@UHeapEntry_00590b10@@@std@@@std@@YAXPAUHeapEntry_00590b10@@HHU1@U?$less@UHeapEntry_00590b10@@@0@@Z

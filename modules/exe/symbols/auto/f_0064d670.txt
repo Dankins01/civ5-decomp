@@ -1,0 +1,4 @@
+0x0064d670 ?QueryType@cvParticleEffectTrigger@@QAEPAXABU?$StaticRef_00b897ec@X@@@Z
+0x0084d0b0 ?QueryType@FTimedTriggerEffect@@QAEPAXABU?$StaticRef_00b897ec@X@@@Z
+0x0064d510 ?GetType_cvParticleEffectTrigger@@YAAAUTypeHandle_0064d510@@XZ
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z

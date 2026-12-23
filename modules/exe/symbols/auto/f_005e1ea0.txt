@@ -1,0 +1,3 @@
+0x005e1ea0 ?clear@?$list@UItem_005e1ea0@@V?$allocator@UItem_005e1ea0@@@std@@@std@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

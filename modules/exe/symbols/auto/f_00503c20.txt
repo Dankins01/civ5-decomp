@@ -1,0 +1,5 @@
+0x00503c20 ?Release@Object_00503c20@@QAEXXZ
+0x00468fc0 ?Wait@FJobSetImpl@@QAEXXZ
+0x008255b0 ?ReleaseState@Renderer_004dc6e0@@QAEXH@Z
+0x00823170 ?ReleaseBuffer@Renderer_004dc6e0@@QAEXH@Z
+0x02ea1430 ?g_pRenderer_004dc6e0@@3PAVRenderer_004dc6e0@@A

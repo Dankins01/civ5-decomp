@@ -1,0 +1,4 @@
+0x006b7d30 ?PassToChildren20@Container_006b79d0@@QAEXHPBUVector2@@PBMHHPBURect_00698f10@@@Z
+0x006b6fd0 ?PlaceChild_006b6fd0@Container_006b79d0@@QAE?AUVector2@@PAVControl_006b79d0@@PAU2@@Z
+0x05de5d70 ?g_kPoint_05de5d70@@3UVector2@@A
+0x00698f10 ?Classify@Rect_00698f10@@QBEHABU1@@Z

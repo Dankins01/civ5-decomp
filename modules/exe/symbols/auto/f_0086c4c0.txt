@@ -1,0 +1,2 @@
+0x0086c4c0 ?EnableHosts@HostOwner_0086c4c0@@QAE_N_N@Z
+0x00881dc0 ?EnableAll@HostList_00881f50@@QAEX_N@Z

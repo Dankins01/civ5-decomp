@@ -1,0 +1,8 @@
+0x0057bb10 ?Draw@Blur_0057bb10@@QAEXFPAX0F@Z
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z
+0x00833ba0 ?Commit@UnkEntryWriter_00833ba0@@QAEHXZ
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x008337a0 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAX0II00UBatchVec4_008337a0@@M_N2I@Z
+0x0095d7e8 ??_C@_0BC@KIBMDLMI@DOFBlur_And_Gamma?$AA@

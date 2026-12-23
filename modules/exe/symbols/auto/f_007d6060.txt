@@ -1,0 +1,7 @@
+0x007d6060 ?Update@Host_005e88c0@@QAEXXZ
+0x007d3130 ?IsLobbyReady@Host_005e88c0@@QAE_NXZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x007d57b0 ?AllocTrace_007d57b0@@YAPAXXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

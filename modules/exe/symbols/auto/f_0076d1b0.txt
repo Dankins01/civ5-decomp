@@ -1,0 +1,7 @@
+0x0076d1b0 ?LuaResetAchievements_0076d1b0@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0099cf48 ?g_szTakesNoArgs_0099cf48@@3QBDB
+0x0085b020 ?ResetAchievements@Achievements_0076d1b0@@QAEXXZ
+0x02c712e4 ?g_netHost_02c712e4@@3PAVHost_005e88c0@@A
+0x0088952e _lua_gettop
+0x0099cef4 ??_C@_0BC@MOFNBDIJ@ResetAchievements?$AA@

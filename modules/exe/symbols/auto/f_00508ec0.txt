@@ -1,0 +1,2 @@
+0x00508ec0 ??0Block_00508ec0@@QAE@ABUHexPlacement_006642d0@@@Z
+0x004c18a0 ??0Placed_004c18a0@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z

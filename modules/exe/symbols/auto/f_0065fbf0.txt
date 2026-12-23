@@ -1,0 +1,3 @@
+0x0065fbf0 ?GetCurveLength_0065fbf0@@YAMPBUVector3_0065fbf0@@0@Z
+0x00a1bcd0 __mask@@NegFloat@
+0x0094b9a0 __real@3f000000

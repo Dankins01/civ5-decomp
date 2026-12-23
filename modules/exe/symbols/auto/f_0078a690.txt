@@ -1,0 +1,2 @@
+0x0078a690 ??AMap_0078a690@@QAEAAHABI@Z
+0x0078a140 ?insert@?$_Tree@V?$_Tset_traits@UElem_007874b0@@U?$less@UElem_007874b0@@@std@@V?$FSTL_Tagged_Allocator@UElem_007874b0@@$0A@$0M@$03@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@ABUElem_007874b0@@@Z

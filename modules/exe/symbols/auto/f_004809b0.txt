@@ -1,0 +1,5 @@
+0x004809b0 ?Take@NodePool_004809b0@@QAEPAUNode_004809b0@@XZ
+0x0045dac0 _GetSmallObjectAllocator
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x0093967c __imp__malloc

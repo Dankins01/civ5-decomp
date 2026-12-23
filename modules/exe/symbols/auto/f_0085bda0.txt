@@ -1,0 +1,4 @@
+0x0085bda0 ?ReleaseRecord_0085bda0@@YAXPBUHost_00896bb0@@@Z
+0x007fcc40 ?GetField_00896bb0@@YAXPBUHost_00896bb0@@PAH@Z
+0x00869630 ?Decrement@RefCount_00903870@@QAEXXZ
+0x00869890 ?Reset@Record_00903ad0@@QAEXXZ

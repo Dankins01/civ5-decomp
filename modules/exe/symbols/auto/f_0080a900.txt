@@ -1,0 +1,7 @@
+0x0080a900 ?CreatePools_0080a900@@YAHHH@Z
+0x02c72d08 ?g_stackCount_02de1e78@@3HA
+0x02c72d04 ?g_pItemPool_02c72d04@@3PAUPool_00809df0@@A
+0x00b2fd10 ?g_szNodePool_00b2fd10@@3QBDB
+0x00809d50 ?CreatePool_00809d50@@YAHPAPAUPoolHeader_00809bc0@@HHH@Z
+0x02c72d00 ?g_pListPool_02c72d00@@3PAUPool_00809df0@@A
+0x00b2fd08 ?g_szListPool_00b2fd08@@3QBDB

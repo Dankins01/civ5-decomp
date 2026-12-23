@@ -1,0 +1,3 @@
+0x008293c0 ?RecyclePending@RefPool_008293c0@@QAEXXZ
+0x00827b00 ?GrowSize@?$FStaticVector@UElem_00827b00@@$0BAA@$00$08$0A@@@QAEXI@Z
+0x00889ce8 _memcpy

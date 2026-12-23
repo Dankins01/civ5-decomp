@@ -1,0 +1,2 @@
+0x00607140 ??$_Sort_heap@PAUPoint_00604ce0@@UAngleLess_00604ce0@@@std@@YAXPAUPoint_00604ce0@@0UAngleLess_00604ce0@@@Z
+0x00604de0 ??$_Adjust_heap@PAUPoint_00604ce0@@HU1@UAngleLess_00604ce0@@@std@@YAXPAUPoint_00604ce0@@HHU1@UAngleLess_00604ce0@@@Z

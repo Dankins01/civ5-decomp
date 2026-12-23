@@ -1,0 +1,3 @@
+0x006b1e80 ?UpdateSize@PoolObject_00b239b8@@QAEXXZ
+0x00699b10 ?UpdateSize@Control_0069b1b0@@QAEXXZ
+0x00699ac0 ?ReprocessAnchoring@ControlBase@@QAEXXZ

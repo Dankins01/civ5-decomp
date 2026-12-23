@@ -1,0 +1,4 @@
+0x00598290 ??$_Unguarded_partition@PAUDepthSortItem_00596360@@UDepthSortGreater_00596360@@@std@@YA?AU?$pair@PAUDepthSortItem_00596360@@PAU1@@0@PAUDepthSortItem_00596360@@0UDepthSortGreater_00596360@@@Z
+0x0080e742 _D3DXVec4Transform@12
+0x00c165e0 ?g_viewProj_0050cf50@@3UMatrix44_0050cf50@@A
+0x005975e0 ??$_Median@PAUDepthSortItem_00596360@@UDepthSortGreater_00596360@@@std@@YAXPAUDepthSortItem_00596360@@00UDepthSortGreater_00596360@@@Z

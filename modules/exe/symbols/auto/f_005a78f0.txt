@@ -1,0 +1,4 @@
+0x005a78f0 ?OnAdded@Buffer_005a7e80@@QAEXPAUAdded_005a7e80@@@Z
+0x00889ec0 _floor
+0x00939630 __imp__ceil
+0x00a1bc74 __real@437f0000

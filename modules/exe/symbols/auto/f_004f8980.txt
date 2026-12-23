@@ -1,0 +1,4 @@
+0x004f8980 ??1Object_004f8980@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004f6650 ??1Owner_004f6650@@QAE@XZ
+0x004f6ec0 ?DestroyRange@RecordVector_004f6ec0@@QAEXPAURecord_004f6ec0@@I@Z

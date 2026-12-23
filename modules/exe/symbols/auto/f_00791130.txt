@@ -1,0 +1,6 @@
+0x00791130 ?LuaSetSoundRolloffFactor_00791130@@YAHPAUlua_State@@@Z
+0x009a5b88 ?g_szRequiresOneArgument_009a5b88@@3QBDB
+0x0086bfb0 ?SetVolume@Sound_009061e0@@QAEXM@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x05efc9b0 ?g_pEngine_00885610@@3PAUEngine_00885610@@A
+0x009a57bc ??_C@_0BG@MOFOILBF@SetSoundRolloffFactor?$AA@

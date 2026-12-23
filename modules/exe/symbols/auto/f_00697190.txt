@@ -1,0 +1,5 @@
+0x00697190 ?Load@PoolObject_00b22848@@QAEXPAUXmlNode_004e2b70@@H@Z
+0x0069b350 ?LoadStyle@Control_0069b1b0@@QAEXPAUXmlNode_004e2b70@@H@Z
+0x00699f50 ?SetOffset@ControlBase@@QAEXUVector2@@@Z
+0x05de5d70 ?g_kPoint_05de5d70@@3UVector2@@A
+0x00694010 ?Load@Base_006950c0@@QAEXPAUXmlNode_004e2b70@@H@Z

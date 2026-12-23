@@ -1,0 +1,6 @@
+0x0077e300 ?Write_0077e300@NamedList_0077deb0@@QAEXPAUTextBuffer_0077e300@@@Z
+0x00889ce8 _memcpy
+0x0086a070 ?Unlock_0086a070@@YAXXZ
+0x009a2b38 ?g_szFormat_009a2b38@@3QBDB
+0x0077deb0 ?Refresh@NamedList_0077deb0@@QAEXXZ
+0x0086a060 ?Lock_0086a060@@YAXXZ

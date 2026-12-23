@@ -1,0 +1,2 @@
+0x00828e90 ??$_Make_heap@PAUSortEntry_00827d30@@HU1@@std@@YAXPAUSortEntry_00827d30@@0PAH0@Z
+0x00827dc0 ?AdjustHeap_00827dc0@@YAXPAUHeapElem12@@HHU1@@Z

@@ -1,0 +1,2 @@
+0x00599c60 ??$_Sort_heap@PAUDepthSortItem_00596360@@UDepthSortGreater_00596360@@@std@@YAXPAUDepthSortItem_00596360@@0UDepthSortGreater_00596360@@@Z
+0x00597040 ??$_Adjust_heap@PAUDepthSortItem_00596360@@HU1@UDepthSortGreater_00596360@@@std@@YAXPAUDepthSortItem_00596360@@HHU1@UDepthSortGreater_00596360@@@Z

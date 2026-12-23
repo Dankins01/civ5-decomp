@@ -1,0 +1,8 @@
+0x008872f0 ?Init2DSamples@FAudioSystemMiles@@QAE_NXZ
+0x00888c60 ?MSS_AIL_allocate_sample_handle@@YAHPAX@Z
+0x0045e0a0 ??_U@YAPAXIHPBDHHH@Z
+0x00422eb0 ?AssertMsg_008863b0@@YA_NHPBDZZ
+0x009d3d3c ??_C@_0CO@BMMHLNAO@Could?5not?5allocate?52D?5sample?5han@
+0x009d3d6c ??_C@_0CF@GBMIIMEN@Successfully?5initialized?52D?5samp@
+0x009d3d04 ??_C@_0BL@MFNNEAL@Initializing?52D?5samples?4?4?4?$AA@
+0x009d3d20 ?g_szFile_009d3d20@@3QBDB

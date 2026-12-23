@@ -1,0 +1,3 @@
+0x008706e0 ?erase@?$vector@URecord_00783150@@V?$FSTL_Tagged_Allocator@URecord_00783150@@$0A@$0A@$03@@@std@@QAE?AV?$_Vector_iterator@URecord_00783150@@V?$FSTL_Tagged_Allocator@URecord_00783150@@$0A@$0A@$03@@@2@V?$_Vector_const_iterator@URecord_00783150@@V?$FSTL_Tagged_Allocator@URecord_00783150@@$0A@$0A@$03@@@2@0@Z
+0x0086e270 ?CopyRecords_0086e270@@YAPAURecord_00783150@@PAU1@00@Z
+0x00783150 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@URecord_00783150@@$0A@$0A@$03@@@std@@YAXPAURecord_00783150@@0AAV?$FSTL_Tagged_Allocator@URecord_00783150@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z

@@ -1,0 +1,5 @@
+0x0059eb80 ?SetSize@?$FStaticVector@UElem_005a2290@@$01$0A@$0DE@$0A@@@QAEXI@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0059ea00 ?DestroyRange@RecordVector_0059ea00@@QAEXPAURecord_0059ea00@@I@Z
+0x0059e4c0 ?Alloc@?$FStaticVector@UElem_005a2290@@$01$0A@$0DE@$0A@@@QAEPAUElem_005a2290@@I@Z
+0x0059e560 ??0?$FStaticVector@UElem_0059e560@@$01$00$0DE@$0A@@@QAE@ABV0@@Z

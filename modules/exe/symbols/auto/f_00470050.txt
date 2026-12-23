@@ -1,0 +1,5 @@
+0x00470050 ?GrowPool_00470050@@YAXXZ
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x0045dac0 _GetSmallObjectAllocator
+0x06027a48 ?g_pFreeItems_06027a48@@3PAUPoolItem_00470050@@A

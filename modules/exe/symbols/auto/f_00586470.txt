@@ -1,0 +1,4 @@
+0x00585340 ??$_Copy_backward_opt@PAURecordEntry_005852a0@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURecordEntry_005852a0@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00586470 ??$_Insertion_sort1@PAURecordEntry_005852a0@@U1@@std@@YAXPAURecordEntry_005852a0@@00@Z
+0x00822900 ?GetRecord_00822900@Game_00669660@@QAEPAURecordView_005852a0@@I@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A

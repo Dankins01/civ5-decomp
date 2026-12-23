@@ -1,0 +1,6 @@
+0x00504270 ?CopyItems@Owner_00504270@@QAEXHIPAUItemList_00504270@@@Z
+0x00501ec0 ?GetItemId@ItemTableHolder_00501ec0@@QAEHI@Z
+0x00501f70 ?GetValueA4@ItemTableHolder_00501ec0@@QAEHI@Z
+0x00501f90 ?GetValueB0@ItemTableHolder_00501ec0@@QAEHI@Z
+0x00502000 ?GetValueAt@ItemTableHolder_00501ec0@@QAEMI@Z
+0x00501fe0 ?IsFlag94@ItemTableHolder_00501ec0@@QAE_NI@Z

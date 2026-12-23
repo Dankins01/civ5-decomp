@@ -1,0 +1,4 @@
+0x00427c70 ??_GEvent_00427c70@@UAEPAXI@Z
+0x00a17e3c ??_7Event_00427c70@@6B@
+0x00a175dc ??_7Base_00427c70@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z

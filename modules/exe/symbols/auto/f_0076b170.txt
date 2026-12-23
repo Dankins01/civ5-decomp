@@ -1,0 +1,4 @@
+0x0076b170 ??_GObject_0076b170@@UAEPAXI@Z
+0x0099c224 ??_7Object_0076b170@@6B@
+0x00939110 __imp_??1Connection@Database@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

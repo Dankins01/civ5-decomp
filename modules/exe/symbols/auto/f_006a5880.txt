@@ -1,0 +1,6 @@
+0x006a5880 ??_GObject_006a5880@@UAEPAXI@Z
+0x0097d360 ??_7Object_006a5880@@6B@
+0x0069f5a0 ?Destroy@Base_0069f5a0@@QAEXXZ
+0x006871e0 ?ReleaseTexture_006871e0@UIManager@@QAEXPAUTexture_006871e0@@@Z
+0x02c5941c ?g_pUIManager_006a5880@@3PAVUIManager@@A
+0x0045e060 ?FStringFree@@YAXPAX@Z

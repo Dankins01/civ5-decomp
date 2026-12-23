@@ -1,0 +1,5 @@
+0x00558980 ?FindMaterials@MaterialFinder_00558980@@QAEHPAUgranny_mesh@@H@Z
+0x0091f7a0 _GrannyConvertIndices
+0x0091f150 ?GetSubPtr_009bbd70@@YAPAXPBUHost_009bbd70@@@Z
+0x0091f120 ?GetFlags_0091f120@@YAHPAUUnkOuter_0091f120@@@Z
+0x0091f100 ?GetChoiceValue_009bbd20@@YAHPAUUnkChoiceOwner@@@Z

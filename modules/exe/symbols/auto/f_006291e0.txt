@@ -1,0 +1,5 @@
+0x006291e0 ?RemoveOwners_006291e0@@YA_NH@Z
+0x00629190 ?FlushDevice_00629190@@YA_NH@Z
+0x006211a0 ?SetVal@Pair_006211a0@@QAEXD@Z
+0x02bf5378 ?g_kOwners_02bf5378@@3V?$vector@PAUOwner_006291e0@@V?$allocator@PAUOwner_006291e0@@@std@@@std@@A
+0x00939800 __imp__memmove_s

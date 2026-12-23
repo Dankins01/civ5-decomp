@@ -1,0 +1,2 @@
+0x004e3e30 ?HasOverlays@Overlays_004e3120@@QAE_NPAUgranny_mesh@@@Z
+0x004e3170 ?Load@Overlays_004e3120@@QAE_NPAUgranny_mesh@@PAUSlot_004e3120@@@Z

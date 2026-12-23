@@ -1,0 +1,5 @@
+0x004e2b70 ?GetAttribute@XmlNode_004e53a0@@QBE_NAAVString_004e53a0@@PBDI@Z
+0x0047a4c0 ??0XmlAttributeRef_0047a6d0@@QAE@XZ
+0x0047a500 ??1XmlAttributeRef_0047a6d0@@QAE@XZ
+0x0047a370 ?ReadString@XmlAttributeRef_0047a6d0@@QAE_NAAVString_004e53a0@@@Z
+0x0047a6d0 ?FirstAttribute@XmlReader_0047a6d0@@QBE_NPAUXmlAttributeRef_0047a6d0@@PBDI@Z

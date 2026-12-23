@@ -1,0 +1,8 @@
+0x0077dc30 ??0TextHolder_0077dc30@@QAE@PAUOwner_0077dc30@@VLuaRef_00904ea0@@@Z
+0x0086b230 ??1LuaRef_00904ea0@@QAE@XZ
+0x0086b360 ?ToString@LuaRef_0086b360@@QBEPBDXZ
+0x0086aff0 ?IsString@LuaRef_00905250@@QAE_NXZ
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABV0@@Z
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x009a251b ?g_szEmpty_009a251b@@3QBDB

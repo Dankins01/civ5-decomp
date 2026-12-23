@@ -1,0 +1,6 @@
+0x005d5ae0 ?Update@Targets_005d5ae0@@QAEXXZ
+0x00889ce2 _memset
+0x02ea1430 ?g_pHandles_005d5ae0@@3PAVHandleUser_0082a0e0@@A
+0x018902c0 ?g_kSettings_005d5ae0@@3USettings_005d5ae0@@A
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x0082ca50 ?AcquireRecord@HandleUser_0082a0e0@@QAEXPAPAUUnkRecord80_0313de88@@PAIF@Z

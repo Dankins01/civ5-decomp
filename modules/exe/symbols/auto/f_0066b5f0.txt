@@ -1,0 +1,2 @@
+0x0066b5f0 ??$_Sort_heap@PAUHeapEntry_00665ad0@@@std@@YAXPAUHeapEntry_00665ad0@@0@Z
+0x006663e0 ??$_Adjust_heap@PAUHeapEntry_00665ad0@@HU1@@std@@YAXPAUHeapEntry_00665ad0@@HHU1@@Z

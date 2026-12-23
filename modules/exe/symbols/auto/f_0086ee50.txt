@@ -1,0 +1,3 @@
+0x0086ee50 ?Detach@SlotOwner_0086e6e0@@QAEXPAVSlotSet_0091e7e0@@@Z
+0x0086e6e0 ?RemoveSet@SlotOwner_0086e6e0@@QAEXPAVSlotSet_0091e7e0@@@Z
+0x00881f50 ?EnableById@HostList_00881f50@@QAEXH@Z

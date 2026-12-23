@@ -1,0 +1,2 @@
+0x00552110 ??$_Sort_heap@PAHUPointIndexLess_0054edd0@@@std@@YAXPAH0UPointIndexLess_0054edd0@@@Z
+0x00550090 ??$_Adjust_heap@PAHHHUPointIndexLess_0054edd0@@@std@@YAXPAHHHHUPointIndexLess_0054edd0@@@Z

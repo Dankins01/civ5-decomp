@@ -1,0 +1,3 @@
+0x0079cc70 ?erase@?$list@UElem_0079cc70@@V?$FSTL_Tagged_Allocator@UElem_0079cc70@@$0A@$0A@$03@@@std@@QAE?AV?$_Iterator@$0A@@12@V?$_Const_iterator@$0A@@12@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

@@ -1,0 +1,6 @@
+0x005a9250 ?SetPart@Drawer_005a9e50@@QAEXPAUPart_005a9e50@@@Z
+0x005a7590 ?FindBone@SkinnedModel_005a7590@@QBEIPBUgranny_bone@@@Z
+0x0047e030 ?Update@Crc32_00830890@@QBEIPBEII@Z
+0x00b48858 ?g_kCrc32_00b48858@@3VCrc32_00830890@@A
+0x0091f430 _GrannyBuildCompositeTransform4x4
+0x004e5c20 ?AddChild_004e5c20@@YAXPAVNodeList_004e5cd0@@IABUElem_004e4480@@@Z

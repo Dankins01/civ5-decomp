@@ -1,0 +1,5 @@
+0x004927e0 ?GetNumCores_004927e0@@YAHXZ
+0x0045e0a0 ?FireMalloc@@YAPAXIPBDHHH@Z
+0x00939420 __imp__GetLogicalProcessorInformation@8
+0x0093b94c ?g_szFile_004927e0@@3QBDB
+0x0045e060 ?FStringFree@@YAXPAX@Z

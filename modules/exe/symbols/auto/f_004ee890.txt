@@ -1,0 +1,2 @@
+0x004ee890 ?MakeQuery@Owner_004ee890@@QAE?AUQuery_004ee890@@ABUBounds_004ee890@@@Z
+0x004ee420 ??0AreaQuery_004ee890@@QAE@PAVOwner_004ee890@@UBounds_004ee890@@@Z

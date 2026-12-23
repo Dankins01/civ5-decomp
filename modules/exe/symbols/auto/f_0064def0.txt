@@ -1,0 +1,4 @@
+0x0064def0 ?QueryType@cvSoundStopTrigger@@QAEPAXABUComparable_00833780@@@Z
+0x0084d5d0 ?QueryType@TimedTriggerSound_0084d5d0@@QAEPAXABUComparable_00833780@@@Z
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z
+0x0064dde0 ?GetType_cvSoundStopTrigger@@YAAAUTypeHandle_0064dde0@@XZ

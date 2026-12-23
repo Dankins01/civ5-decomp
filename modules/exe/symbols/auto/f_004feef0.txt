@@ -1,0 +1,2 @@
+0x004feef0 ?StepAll@Renderer_004feef0@@QAEXXZ
+0x004f7230 ?Step@Renderer_0056eb50@@QAE_NPAUGroup_0056eb50@@HHPAH@Z

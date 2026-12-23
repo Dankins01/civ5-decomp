@@ -1,0 +1,4 @@
+0x007cd950 ??_GEvent_007cd950@@UAEPAXI@Z
+0x009c0910 ??_7Event_007cd950@@6B@
+0x00a175dc ??_7Base_007cd950@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

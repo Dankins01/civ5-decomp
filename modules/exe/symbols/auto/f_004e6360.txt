@@ -1,0 +1,3 @@
+0x004e6360 ?reserve@?$vector@UElem_004e6360@@V?$FSTL_Tagged_Allocator@UElem_004e6360@@$0A@$0BN@$0IA@@@@std@@QAEXI@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_004e6360@@V?$FSTL_Tagged_Allocator@UElem_004e6360@@$0A@$0BN@$0IA@@@@std@@KAXXZ
+0x004e48d0 ??$_Uninit_copy@V?$_Vector_iterator@UElem_004e6360@@V?$FSTL_Tagged_Allocator@UElem_004e6360@@$0A@$0BN@$0IA@@@@std@@PAUElem_004e6360@@V?$FSTL_Tagged_Allocator@UElem_004e6360@@$0A@$0BN@$0IA@@@@std@@YAPAUElem_004e6360@@V?$_Vector_iterator@UElem_004e6360@@V?$FSTL_Tagged_Allocator@UElem_004e6360@@$0A@$0BN@$0IA@@@@0@0PAU1@AAV?$FSTL_Tagged_Allocator@UElem_004e6360@@$0A@$0BN@$0IA@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

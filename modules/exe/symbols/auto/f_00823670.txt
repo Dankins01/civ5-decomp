@@ -1,0 +1,8 @@
+0x00823670 ?Collect@Collector_00823670@@QAEXXZ
+0x02e76d00 ?g_apB_00823a50@@3PAPAVObject_00823a50@@A
+0x02e86d00 ?g_apA_00823a50@@3PAPAVObject_00823a50@@A
+0x02ea20d0 ?g_uiNumA_00823a50@@3IA
+0x02ea20d4 ?g_uiNumB_00823a50@@3IA
+0x04b9ca18 ?g_akItems_0082cba0@@3PAVItem_0082cba0@@A
+0x00823630 ?ComparePointers_00823630@@YAHPBX0@Z
+0x00939614 __imp__qsort

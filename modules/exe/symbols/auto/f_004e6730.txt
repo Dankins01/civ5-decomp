@@ -1,0 +1,6 @@
+0x004e6730 ?Prepare@Renderer_004e6890@@QAEXPAUItem_004e6890@@_N@Z
+0x004d9c00 ?push_back@?$vector@UElem_004d9c00@@V?$FSTL_Tagged_Allocator@UElem_004d9c00@@$0A@$0BF@$03@@@std@@QAEXABUElem_004d9c00@@@Z
+0x004e66d0 ?resize@?$vector@UElem_004e6360@@V?$FSTL_Tagged_Allocator@UElem_004e6360@@$0A@$0BN@$0IA@@@@std@@QAEXI@Z
+0x00851890 ?Dispatch@Table_00851380@@QAEHH@Z
+0x004e2f20 ?Bind_004e2f20@Renderer_004e6890@@QAEXPAV1@PAUDraw_004e6890@@PAXPAUPart_004e6890@@PAUMesh_004e6890@@H@Z
+0x004e5120 ?FindNode_004e5120@Renderer_004e6890@@QAEHPBDH_N@Z

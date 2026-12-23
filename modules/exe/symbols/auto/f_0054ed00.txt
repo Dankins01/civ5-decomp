@@ -1,0 +1,2 @@
+0x0054ed00 ??$_Adjust_heap@PAUHeapEntry_0054e380@@HU1@U?$less@UHeapEntry_0054e380@@@std@@@std@@YAXPAUHeapEntry_0054e380@@HHU1@U?$less@UHeapEntry_0054e380@@@0@@Z
+0x0054e380 ??$_Push_heap@PAUHeapEntry_0054e380@@HU1@U?$less@UHeapEntry_0054e380@@@std@@@std@@YAXPAUHeapEntry_0054e380@@HHU1@U?$less@UHeapEntry_0054e380@@@0@@Z

@@ -1,0 +1,7 @@
+0x005d6c20 ?LuaSetStrategicViewIconSetting_005d6c20@@YAHPAUlua_State@@@Z
+0x00a2dd58 ?g_apfnSetStrategicViewIconSetting_00a2dd58@@3PAP6AXXZA
+0x0088952e _lua_gettop
+0x0088954c _lua_tointeger
+0x0086a120 ?LogError@@YAXPBDZZ
+0x00964970 ?g_szNeedsOneArgument_00964970@@3QBDB
+0x00964458 ??_C@_0BM@FHNDEKMJ@SetStrategicViewIconSetting?$AA@

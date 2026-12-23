@@ -1,0 +1,9 @@
+0x0055c100 ?Contains@SelectionView_0055c100@@QBEHPBUVec3_008e4a50@@@Z
+0x0084a9f0 ?GetPoint@PointSet_008e4a50@@QBEXAAUVec3_008e4a50@@H@Z
+0x00c1656c ?g_wrapMode_00d90fbc@@3HA
+0x00c1657c ?g_fDefaultLeft_0055bbf0@@3MA
+0x00c16580 ?g_fDefaultRight_0055bbf0@@3MA
+0x00c16584 ?g_fZeroHeight_0055c100@@3MA
+0x00c16588 ?g_fDefaultTop_0055bbf0@@3MA
+0x00c1658c ?g_fDefaultBottom_0055bbf0@@3MA
+0x00c16594 ?g_fMapWidth_0055c100@@3MA

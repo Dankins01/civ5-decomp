@@ -1,0 +1,6 @@
+0x007bdb90 ??_GObject_007bdb90@@UAEPAXI@Z
+0x009bceb8 ??_7Object_007bdb90@@6B@
+0x007ba790 ?Destroy@Unk_00a7f9c0@@QAEXXZ
+0x00939204 __imp__DeleteObject@4
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

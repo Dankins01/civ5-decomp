@@ -1,0 +1,3 @@
+0x0078dc80 ?clear@?$list@UElem_0078dc80@@V?$FSTL_Tagged_Allocator@UElem_0078dc80@@$0A@$0A@$03@@@std@@QAEXXZ
+0x0078ca70 ??1Owner_0078ca70@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

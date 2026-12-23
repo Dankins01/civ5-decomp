@@ -1,0 +1,2 @@
+0x008343d0 ??$_Make_heap@PAUSortRecord_00833600@@HU1@U?$less@USortRecord_00833600@@@std@@@std@@YAXPAUSortRecord_00833600@@0U?$less@USortRecord_00833600@@@0@PAH0@Z
+0x00834010 ??$_Adjust_heap@PAUSortRecord_00833600@@HU1@U?$less@USortRecord_00833600@@@std@@@std@@YAXPAUSortRecord_00833600@@HHU1@U?$less@USortRecord_00833600@@@0@@Z

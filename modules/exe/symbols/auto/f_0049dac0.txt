@@ -1,0 +1,17 @@
+0x0049dac0 ?UnregisterHandlers@HandlerSet_0049d9f0@@QAEXXZ
+0x00492620 ?OnEvent_00492620@HandlerSet_0049d9f0@@QAEXH@Z
+0x00499f10 ?Unregister_00713da0@@YAXABUDelegate_00713da0@@@Z
+0x0049d620 ?OnEvent_0049d620@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049a010 ?Unregister_0049a010@@YAXABUDelegate_0049a010@@@Z
+0x0049d640 ?UnregisterHandler@Poster_0049d640@@QAEXH@Z
+0x0049a110 ?Unregister_0049a110@@YAXABUDelegate_0049a110@@@Z
+0x004925b0 ?OnEvent_004925b0@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049a210 ?Unregister_0049a210@@YAXABUDelegate_0049a210@@@Z
+0x00494040 ?OnEvent_00494040@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049a310 ?Unregister_0071eb10@@YAXABUDelegate_0071eb10@@@Z
+0x0084d8c0 ?OnEvent_0084d8c0@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049a410 ?Unregister_007177c0@@YAXABUDelegate_007177c0@@@Z
+0x00492480 ?OnEvent_00492480@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049a510 ?Unregister_0071f560@@YAXABUDelegate_0071f560@@@Z
+0x004925a0 ?OnEvent_004925a0@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049a610 ?Unregister_0071f740@@YAXABUDelegate_0071f740@@@Z

@@ -1,0 +1,3 @@
+0x008295d0 ?RecyclePending@RefPool_008295d0@@QAEXXZ
+0x0045a2e0 ?GrowSize@LocalVector_0045a290@@QAEXI@Z
+0x00889ce8 _memcpy

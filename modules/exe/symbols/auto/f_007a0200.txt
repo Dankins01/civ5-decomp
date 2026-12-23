@@ -1,0 +1,2 @@
+0x007a0200 ?WriteColors_007a0200@@YA_NABUColorList_007a0200@@AAUWriter_007a0200@@@Z
+0x0079fac0 ?PackARGB@FColorRGBAf@@QBEIXZ

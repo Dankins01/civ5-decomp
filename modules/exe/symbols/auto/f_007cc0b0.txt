@@ -1,0 +1,5 @@
+0x007cc0b0 ??4?$vector@PAVObject_007cc0b0@@V?$allocator@PAVObject_007cc0b0@@@std@@@std@@QAEAAV01@ABV01@@Z
+0x00448a00 ?clear@?$vector@PAVObject_007cc0b0@@V?$allocator@PAVObject_007cc0b0@@@std@@@std@@QAEXXZ
+0x0043d920 ??$unchecked_copy@PAPAVObject_007cc0b0@@PAPAV1@@stdext@@YAPAPAVObject_007cc0b0@@PAPAV1@00@Z
+0x00783030 ??$_Ucopy@PAPAVObject_007cc0b0@@@?$vector@PAVObject_007cc0b0@@V?$allocator@PAVObject_007cc0b0@@@std@@@std@@IAEPAPAVObject_007cc0b0@@PAPAV2@00@Z
+0x0040d7d0 ?_Buy@?$vector@PAVObject_007cc0b0@@V?$allocator@PAVObject_007cc0b0@@@std@@@std@@IAE_NI@Z

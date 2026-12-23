@@ -1,0 +1,2 @@
+0x00627420 ?FirstChild@XmlDocuments_00627420@@QBE_NPAUXmlNodeRef_0047a770@@PBDIH@Z
+0x0047a770 ?FirstChild@XmlReader_0047a770@@QBE_NPAUXmlNodeRef_0047a770@@PBDI@Z

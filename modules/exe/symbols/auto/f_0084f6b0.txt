@@ -1,0 +1,6 @@
+0x0084f6b0 ?DeletingDestructor_0084f6b0@Object_0084f660@@QAEPAXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a1b844 ??_7Unk_0047ee40@@6B@
+0x00a1b5ac ??_7InterfaceB_0048c7e0@@6B@
+0x009ca87c ??_7Third_0084f6b0@@6B@

@@ -1,0 +1,3 @@
+0x004c0c20 ?Attach@Object_004c0c20@@QAEXPAX@Z
+0x006644b0 ?GetMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ
+0x00664480 ?GetInverseMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ

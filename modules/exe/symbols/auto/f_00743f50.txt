@@ -1,0 +1,5 @@
+0x00743f50 ?l_QueueCall_00743f50@@YAHPAUlua_State@@@Z
+0x006dbf40 ?GetLuaInt_00599900@@YAXPAUlua_State@@PAH@Z
+0x007230b0 ?PushMessage0e@MessageQueue_007d2800@@QAEPAUMessageBody0e_007230b0@@ABU2@@Z
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A

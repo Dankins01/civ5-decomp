@@ -1,0 +1,10 @@
+0x00531e70 ?WriteConstants@Text_00531e70@@QAEXXZ
+0x007e13b0 ?SetAndGet600_007e13b0@Unk_008cfd50@@QAEHH@Z
+0x0084d8c0 ?OnEvent_0084d8c0@Unk_008cfd50@@QAEXH@Z
+0x02c713b4 ?g_pConstants0_007e5870@@3PAUResource_007e5870@@A
+0x00c16588 ?g_fDefaultTop_0055bbf0@@3MA
+0x00c1657c ?g_fDefaultLeft_0055bbf0@@3MA
+0x00a1bd48 __real@3ea8f5c3
+0x00a1bd4c __real@3f28f5c3
+0x00957e64 __real@3fc1f07c
+0x00957e68 __real@4041f07c

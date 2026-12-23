@@ -1,0 +1,4 @@
+0x0077d7a0 ?GetValue_0077d7a0@LuaField@@QBE?AULuaRef_00904ea0@@XZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABU0@@Z
+0x0086b430 ?GetField@LuaObject@@QBE?AV1@ABV1@@Z

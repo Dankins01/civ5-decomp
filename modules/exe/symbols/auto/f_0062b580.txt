@@ -1,0 +1,11 @@
+0x0062b580 ?UnregisterHandlers@HandlerSet_0062b580@@QAEXXZ
+0x0062b3a0 ?OnEvent_0062b3a0@HandlerSet_0062b580@@QAEXH@Z
+0x005cef70 ?Unregister_00715e70@@YAXABUDelegate_00715e70@@@Z
+0x005cf170 ?Unregister_00716050@@YAXABUDelegate_00716050@@@Z
+0x0062b410 ?OnEvent_0062b410@HandlerSet_0062b580@@QAEXH@Z
+0x0062b480 ?Unregister_0062b480@@YAXABUDelegate_0062b480@@@Z
+0x0062b3d0 ?OnEvent_0062b3d0@HandlerSet_0062b580@@QAEXH@Z
+0x004d6480 ?GetMessageIndex_004d6480@@YAHXZ
+0x006579c0 ?UnregisterMessage_006579c0@@YAXIABUDelegate_006579c0@@@Z
+0x0062b360 ?OnEvent_0062b360@HandlerSet_0062b580@@QAEXH@Z
+0x004d6490 ?GetMessageIndex_004d6490@@YAHXZ

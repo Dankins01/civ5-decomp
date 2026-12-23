@@ -1,0 +1,5 @@
+0x00476730 ??0Tokenizer_004766d0@@QAE@PBD@Z
+0x060274c8 ?g_empty_00435a30@@3DA
+0x00422de0 ?Assign@CountedString_0046f5e0@@QAEXPBD@Z
+0x004218f0 ??0FStringA@@QAE@PBD@Z
+0x009f8674 ?g_szBlanks_009f8674@@3QBDB

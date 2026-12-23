@@ -1,0 +1,3 @@
+0x00627d00 ?FindInDocuments_00627d00@@YA_NPAUXmlNodeRef_0047a770@@PBDIH@Z
+0x00627420 ?FirstChild@XmlDocuments_00627420@@QBE_NPAUXmlNodeRef_0047a770@@PBDIH@Z
+0x02bf5378 ?g_kDocuments_02bf5378@@3V?$vector@PAVXmlDocuments_00627420@@V?$allocator@PAVXmlDocuments_00627420@@@std@@@std@@A

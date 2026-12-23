@@ -1,0 +1,5 @@
+0x004a1be0 ?reserve@?$vector@UElem_007baac0@@V?$allocator@UElem_007baac0@@@std@@@std@@QAEXI@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_007baac0@@V?$allocator@UElem_007baac0@@@std@@@std@@KAXXZ
+0x0064a140 ??$_Umove@V?$_Vector_iterator@UElem_007baac0@@V?$allocator@UElem_007baac0@@@std@@@std@@@?$vector@UElem_007baac0@@V?$allocator@UElem_007baac0@@@std@@@std@@IAEPAUElem_007baac0@@V?$_Vector_iterator@UElem_007baac0@@V?$allocator@UElem_007baac0@@@std@@@1@0PAU2@@Z
+0x007baac0 ??$_Allocate@UElem_007baac0@@@std@@YAPAUElem_007baac0@@IPAU1@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

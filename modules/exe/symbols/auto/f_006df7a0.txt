@@ -1,0 +1,5 @@
+0x006df7a0 ?PushPath_006df7a0@@YAXPAUlua_State@@PB_W@Z
+0x00496290 ??1Host_006d7950@@QAE@XZ
+0x0088951c _lua_pushstring
+0x004d6b90 ?GetUtf8Path@Record_004d6980@@QAEPAUObject_00665f00@@XZ
+0x004d6e50 ??0PathResource_004d6c60@@QAE@PB_W@Z

@@ -1,0 +1,4 @@
+0x006c3850 ??1ImageHolder_006c3850@@QAE@XZ
+0x006871e0 ?ReleaseTexture_006871e0@UIManager@@QAEXPAUTexture_006871e0@@@Z
+0x02c5941c ?g_pState_0055bbf0@@3PAUGlobalState_0055bbf0@@A
+0x00983f1c ??_7ImageHolder_006c3850@@6B@

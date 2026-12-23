@@ -1,0 +1,3 @@
+0x00502ca0 ?SetStates@Shader_00502ca0@@QAEXHH@Z
+0x00835db0 ?FindState@Owner_00835db0@@QAEHXZ
+0x04daec48 ?g_akStates_007e1df0@@3QBUResource_007e1df0@@B

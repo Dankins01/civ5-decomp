@@ -1,0 +1,7 @@
+0x00759a70 ?Connect@HttpConnection_00759a70@@QAE_NPBDHG@Z
+0x0048f080 ?GetValue@Obj_0048f080@@QBEIXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e0a0 ??_U@YAPAXIHPBDHHH@Z
+0x009974f0 ?g_szFile_009974f0@@3QBDB
+0x009393a0 __imp__MultiByteToWideChar@24
+0x009399fc __imp__WinHttpConnect@16

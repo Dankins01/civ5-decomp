@@ -1,0 +1,2 @@
+0x0061b6b0 ?Copy@?$BaseVector@UElem_0061b6b0@@$0A@@@QAEXABV1@@Z
+0x00619050 ??0?$FStaticVector@UElem_00619050@@$0EA@$00$0A@$0A@@@QAE@ABV0@@Z

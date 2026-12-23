@@ -1,0 +1,3 @@
+0x007839b0 ?resize@?$vector@UElem_0086f410@@V?$FSTL_Tagged_Allocator@UElem_0086f410@@$0A@$0M@$03@@@std@@QAEXI@Z
+0x0086f410 ?_Insert_n@?$vector@UElem_0086f410@@V?$FSTL_Tagged_Allocator@UElem_0086f410@@$0A@$0M@$03@@@std@@IAEXV?$_Vector_const_iterator@UElem_0086f410@@V?$FSTL_Tagged_Allocator@UElem_0086f410@@$0A@$0M@$03@@@2@IABUElem_0086f410@@@Z
+0x007902c0 ?Erase@Vec8_007902c0@@QAE?AUIter8_007902c0@@U2@0@Z

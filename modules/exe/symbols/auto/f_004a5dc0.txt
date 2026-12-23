@@ -1,0 +1,3 @@
+0x004a5dc0 ?clear@?$list@UElem_004a5dc0@@V?$FSTL_Tagged_Allocator@UElem_004a5dc0@@$0A@$0A@$03@@@std@@QAEXXZ
+0x004798e0 ??1XmlDocument_004797d0@@UAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

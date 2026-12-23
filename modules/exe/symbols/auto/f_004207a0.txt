@@ -1,0 +1,6 @@
+0x004207a0 ?Present@WindowList_004207a0@@QAEXUWindowId_004207a0@@@Z
+0x009398ec __imp__CloseWindow@4
+0x009398e8 __imp__DestroyWindow@4
+0x009398f0 __imp__IsIconic@4
+0x009393f0 __imp__OutputDebugStringA@4
+0x009faab0 ??_C@_0N@IHBGMJIP@Device?5Lost?6?$AA@

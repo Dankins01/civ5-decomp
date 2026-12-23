@@ -1,0 +1,4 @@
+0x007c8990 ??0Event_007c8990@@QAE@HHH@Z
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x006c7f30 ?CreateHandle_007c8990@@YA?AUHandle_007c8990@@XZ
+0x009c08d4 ??_7Event_007c8990@@6B@

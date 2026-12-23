@@ -1,0 +1,3 @@
+0x006a9280 ?UpdateLayout@ImageControl@@QAEXXZ
+0x0069a930 ?UpdateLayout@Control_0069b1b0@@QAEXXZ
+0x006a8f90 ?Resize@ImageControl@@QAEXMM@Z

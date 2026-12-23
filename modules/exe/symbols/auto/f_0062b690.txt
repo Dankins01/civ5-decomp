@@ -1,0 +1,11 @@
+0x0062b690 ?RegisterHandlers@HandlerSet_0062b580@@QAEXXZ
+0x0062b3a0 ?OnEvent_0062b3a0@HandlerSet_0062b580@@QAEXH@Z
+0x005d1a60 ?PostNetSession_005d1a60@@YAXH@Z
+0x005d1b20 ?PostNetSession_005d1b20@@YAXH@Z
+0x0062b410 ?OnEvent_0062b410@HandlerSet_0062b580@@QAEXH@Z
+0x0062b620 ?PostNetSession_0062b620@@YAXH@Z
+0x0062b3d0 ?OnEvent_0062b3d0@HandlerSet_0062b580@@QAEXH@Z
+0x004d6480 ?GetMessageIndex_004d6480@@YAHXZ
+0x005600b0 ?PostNetSession_005600b0@@YAXIH@Z
+0x0062b360 ?OnEvent_0062b360@HandlerSet_0062b580@@QAEXH@Z
+0x004d6490 ?GetMessageIndex_004d6490@@YAHXZ

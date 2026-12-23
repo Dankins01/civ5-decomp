@@ -1,0 +1,41 @@
+// c5d-cflags: -/EHsc -/GL -/GS +/GS-
+// std::vector::_Insert_n (insert a count of copies of one value) for a vector of string pairs, copied instead of swapped.
+// The copy, move and fill helpers are shared with other element types and built in their own files.
+#include <string>
+#include <vector>
+
+// src: GUESS (confidence: medium) [0x0045e060]
+void FStringFree(void* pBlock);
+
+// src: GUESS (confidence: low)
+struct Elem_007e06c0
+{
+    // src: GUESS (confidence: low) [0x007bfd20]
+    Elem_007e06c0(const Elem_007e06c0& kOther);
+
+    std::string m_sFirst;   // src: GUESS (confidence: medium)
+    std::string m_sSecond;  // src: GUESS (confidence: medium)
+};
+
+// The blocks go back through the FireWorks free.
+// src: LIB
+template <> inline void std::allocator<Elem_007e06c0>::deallocate(Elem_007e06c0* pBlock, size_type) { FStringFree(pBlock); }
+
+// Built in other files, so these are only declared here.
+// src: LIB [0x007dcaf0]
+template <> Elem_007e06c0* std::_Allocate<Elem_007e06c0>(size_t, Elem_007e06c0*);
+// src: LIB [0x004da4f0]
+template <> void std::vector<Elem_007e06c0>::_Xlen();
+// src: LIB [0x006cd920]
+template <> void std::vector<Elem_007e06c0>::_Destroy(Elem_007e06c0*, Elem_007e06c0*);
+// src: LIB [0x007dff60]
+template <> Elem_007e06c0* std::vector<Elem_007e06c0>::_Ufill(Elem_007e06c0*, size_type, const Elem_007e06c0&);
+// src: LIB [0x007de180]
+template <> Elem_007e06c0* std::_Uninit_copy<Elem_007e06c0*, Elem_007e06c0*, std::allocator<Elem_007e06c0> >(Elem_007e06c0*, Elem_007e06c0*, Elem_007e06c0*, std::allocator<Elem_007e06c0>&, std::_Nonscalar_ptr_iterator_tag, std::_Range_checked_iterator_tag);
+// src: LIB [0x007c2e20]
+template <> void std::fill<Elem_007e06c0*, Elem_007e06c0>(Elem_007e06c0*, Elem_007e06c0*, const Elem_007e06c0&);
+// src: LIB [0x007de150]
+template <> Elem_007e06c0* stdext::_Unchecked_move_backward<Elem_007e06c0*, Elem_007e06c0*>(Elem_007e06c0*, Elem_007e06c0*, Elem_007e06c0*);
+
+// src: LIB [0x007dffd0]
+template void std::vector<Elem_007e06c0>::_Insert_n(const_iterator, size_type, const Elem_007e06c0&);

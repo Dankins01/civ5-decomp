@@ -1,0 +1,4 @@
+0x007bb6b0 ??0Queue_007bb6b0@@QAE@XZ
+0x0045e0a0 ??2@YAPAXI@Z
+0x009b3610 ??_7Queue_007bb6b0@@6B@
+0x00939308 __imp__InitializeCriticalSection@4

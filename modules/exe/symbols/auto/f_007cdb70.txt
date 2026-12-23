@@ -1,0 +1,6 @@
+0x007cdb70 ??0?$list@UListItem_007b0750@@V?$allocator@UListItem_007b0750@@@std@@@std@@QAE@ABV01@@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a14224 ??_7bad_alloc@stdext@@6B@
+0x0045e0a0 ??2@YAPAXI@Z
+0x007b0750 ??$_Insert@V?$_Const_iterator@$0A@@?$list@UListItem_007b0750@@V?$allocator@UListItem_007b0750@@@std@@@std@@@?$list@UListItem_007b0750@@V?$allocator@UListItem_007b0750@@@std@@@std@@QAEXV?$_Const_iterator@$0A@@01@00Uforward_iterator_tag@1@@Z

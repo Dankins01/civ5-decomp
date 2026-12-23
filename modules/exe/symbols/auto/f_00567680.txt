@@ -1,0 +1,4 @@
+0x00567680 ?DeletingDestructor@Object_00567680@@QAEPAXI@Z
+0x00a1b844 ??_7Base_00567680@@6B@
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

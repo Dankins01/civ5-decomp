@@ -1,0 +1,5 @@
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004d0cf0 ?WrapHex_004d0cf0@@YAXPAUHexVector_004c0190@@@Z
+0x006348e0 ?IsOffMap_006348e0@@YG_NPBUEdge_006348e0@@@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x00c166e0 ?g_kHexGrid_00c166e0@@3UMapGrid_004b68e0@@A

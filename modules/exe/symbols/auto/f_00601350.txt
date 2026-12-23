@@ -1,0 +1,4 @@
+0x00601350 ?GrowSize@?$FFastVector@UElem_00601350@@$0A@$0DH@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00601350@@$0A@@@@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

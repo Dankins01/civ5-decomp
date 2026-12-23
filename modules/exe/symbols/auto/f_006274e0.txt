@@ -1,0 +1,5 @@
+0x006274e0 ?SetPlatform_006274e0@@YAXPBD@Z
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x00422de0 ?Assign@CountedString_0046f5e0@@QAEXPBD@Z
+0x02bf5388 ?g_kPlatform_02bf5388@@3VCountedString_0046f5e0@@A
+0x009693d4 ??_C@_02LHFGBEJL@PC?$AA@

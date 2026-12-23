@@ -1,0 +1,2 @@
+0x007fd370 ?CopyRecord_007fd370@@YAXPAURecord_007fd370@@PBU1@H@Z
+0x00889ce8 _memcpy
