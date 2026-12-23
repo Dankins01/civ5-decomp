@@ -1,0 +1,6 @@
+0x007d5420 ?CanTake@Players_007d5420@@QAE_NH@Z
+0x006c7ec0 ?CreateGameHandle_007d5420@@YA?AVGameHandle_007d5420@@XZ
+0x00b49338 ?g_pEngine_007d5420@@3PAUEngine_007d5420@@A
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939524 __imp_?empty@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBE_NXZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ

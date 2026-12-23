@@ -1,0 +1,9 @@
+0x0058f3f0 ?Get@Textures_0058f3f0@@QAEPAXPBD@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0058f3f0@@SAPAXXZ
+0x0045fda0 ?Assign@String_0058f3f0@@QAEXHPBDH@Z
+0x004218f0 ??0String_0058f3f0@@QAE@PBD@Z
+0x0058cdf0 ?find@Table_0058f3f0@@QAE?AUIterator_0058f3f0@@ABVString_0058f3f0@@@Z
+0x0058f110 ?insert@Table_0058f3f0@@QAE?AUIterator_0058f3f0@@UConstIterator_0058f3f0@@ABU?$pair@$$CBVString_0058f3f0@@PAX@std@@@Z
+0x0058c600 ?Load@Textures_0058f3f0@@QAE_NPBDPAPAX@Z
+0x0058b4b0 ?GetStandIn@Textures_0058f3f0@@QAEPAXXZ
