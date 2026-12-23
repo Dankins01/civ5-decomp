@@ -1,0 +1,6 @@
+0x00422ed0 ??0Base_007c77e0@@QAE@H@Z
+0x007d3130 ?IsLobbyReady@Host_007c77e0@@QAE_NXZ
+0x02c712e4 ?g_pkHost_007c77e0@@3PAVHost_007c77e0@@A
+0x006c7ea0 ?CreateHandle_007c77e0@@YA?AUHandle_007c77e0@@XZ
+0x009c0898 ??_7Event_007c77e0@@6B@
+0x007c77e0 ??0Event_007c77e0@@QAE@HH@Z

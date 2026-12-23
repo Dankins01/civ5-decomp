@@ -1,0 +1,8 @@
+0x00755fd0 ?RegisterFirst_00758170@@YAXPAUlua_State@@@Z
+0x00756320 ?RegisterSecond_00758170@@YAXPAUlua_State@@@Z
+0x00757b60 ?RegisterThird_00758170@@YAXPAUlua_State@@@Z
+0x006e4350 ?RegisterFourth_00758170@@YAXPAUlua_State@@@Z
+0x006e42f0 ?l_Index_00758170@@YAHPAUlua_State@@@Z
+0x009870b4 ?g_szIndex_00758170@@3QBDB
+0x00758170 ?PushEventFactory_00758170@@YAXPAUlua_State@@H@Z
+0x009870a4 ??_C@_0P@LHNGBCAA@EventFactories?$AA@
