@@ -1,11 +1,11 @@
 extern "C" {
-__declspec(dllimport) long __stdcall InterlockedDecrement(volatile long* plValue);
-__declspec(dllimport) long __stdcall InterlockedIncrement(volatile long* plValue);
+__declspec(dllimport) long __stdcall InterlockedDecrement(long* plValue);
+__declspec(dllimport) long __stdcall InterlockedIncrement(long* plValue);
 }
 // src: GUESS (confidence: low)
 struct Record_00617a10 {
     int m_ai00[11];  // src: GUESS (confidence: low)
-    volatile long m_lReferences;  // src: GUESS (confidence: low)
+    long m_lReferences;  // src: GUESS (confidence: low)
 };
 // src: GUESS (confidence: low)
 class Queue_00617a10 {
