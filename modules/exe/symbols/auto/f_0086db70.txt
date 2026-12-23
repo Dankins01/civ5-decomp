@@ -1,0 +1,4 @@
+0x009ce472 ?g_szEmpty_0086db70@@3QBDB
+0x0047e910 ?GetName@Devices_0086db70@@QAEPBDH@Z
+0x0086ce40 ?Find@Engine_0086db70@@AAEPAUEntry_0086db70@@H@Z
+0x0086db70 ?GetDeviceName@Engine_0086db70@@QAEPBDH_N@Z

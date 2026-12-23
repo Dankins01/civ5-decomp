@@ -1,0 +1,3 @@
+0x004c7010 ?Alloc@Pool_004c90b0@@QAEIABUNode_004c90b0@@@Z
+0x005cd0e0 ?InsertAfter@List_004c90b0@@AAEXII@Z
+0x004c90b0 ?AddTail@List_004c90b0@@QAEIABUItem_004c90b0@@@Z

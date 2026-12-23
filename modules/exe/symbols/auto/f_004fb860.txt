@@ -1,0 +1,12 @@
+0x0045e060 ?FStringFree_004fb860@@YAXPAX@Z
+0x0045a3b0 ?Free@Pool_004fb860@@QAEXH@Z
+0x02ef9700 ?g_kFirst_004fb860@@3VPool_004fb860@@A
+0x02ea5140 ?g_kSecond_004fb860@@3VPool_004fb860@@A
+0x0082a0e0 ?Release@Textures_004fb860@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_004fb860@@3PAVTextures_004fb860@@A
+0x0082a120 ??1Entry_004fb860@@QAE@XZ
+0x004fb100 ?OnFirst_004fb860@@YAXXZ
+0x004faff0 ?OnSecond_004fb860@@YAXXZ
+0x004fb700 ?DetachFirst_004fb860@@YAXABUDelegate_004fb860@@@Z
+0x004dfba0 ?DetachSecond_004fb860@@YAXABUDelegate_004fb860@@@Z
+0x004fb860 ??1Overlay_004fb860@@QAE@XZ

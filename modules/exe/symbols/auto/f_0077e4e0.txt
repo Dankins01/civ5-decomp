@@ -1,0 +1,4 @@
+0x0086ac70 ??0Ref_0077e4e0@@QAE@ABV0@@Z
+0x0086b230 ??1Ref_0077e4e0@@QAE@XZ
+0x0077dcf0 ??0Entry_0077e4e0@@QAE@PAVTable_0077e4e0@@UValue_0077e4e0@@@Z
+0x0077e4e0 ?Get@Table_0077e4e0@@QAE?AUValue_0077e4e0@@U2@@Z

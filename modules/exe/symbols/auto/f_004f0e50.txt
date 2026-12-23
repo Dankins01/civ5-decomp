@@ -1,0 +1,10 @@
+0x0045e060 ?FStringFree_004f0e50@@YAXPAX@Z
+0x0045a3b0 ?Free@Pool_004f0e50@@QAEXH@Z
+0x02ef9700 ?g_kFirst_004f0e50@@3VPool_004f0e50@@A
+0x02ea5140 ?g_kSecond_004f0e50@@3VPool_004f0e50@@A
+0x0082a120 ??1Entry_004f0e50@@QAE@XZ
+0x004ef6b0 ?OnFirst_004f0e50@@YAXXZ
+0x004ef6c0 ?OnSecond_004f0e50@@YAXXZ
+0x004f0c50 ?DetachFirst_004f0e50@@YAXABUDelegate_004f0e50@@@Z
+0x004f0d50 ?DetachSecond_004f0e50@@YAXABUDelegate_004f0e50@@@Z
+0x004f0e50 ??1Overlay_004f0e50@@QAE@XZ

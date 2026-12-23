@@ -1,0 +1,2 @@
+0x008491b0 ?Allocate@Loader_00854f70@@QAEPAXH@Z
+0x00854f70 ?Allocate@Stack_00854f70@@QAEPAXH@Z
