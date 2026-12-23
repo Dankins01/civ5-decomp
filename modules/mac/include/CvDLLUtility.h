@@ -49,6 +49,8 @@ public:
     virtual int getTurnsPerSecond();
     // src: SDK
     virtual int getTurnsPerMinute();
+    // src: SDK
+    virtual void InitGlobals();
 
 private:
     // src: GUESS (confidence: high)
