@@ -1,0 +1,3 @@
+0x007ce7e0 ??0?$vector@UPair_007ce7e0@@V?$allocator@UPair_007ce7e0@@@std@@@std@@QAE@ABV01@@Z
+0x007ca540 ??$_Uninit_copy@V?$_Vector_const_iterator@UPair_007ce7e0@@V?$allocator@UPair_007ce7e0@@@std@@@std@@PAUPair_007ce7e0@@V?$allocator@UPair_007ce7e0@@@2@@std@@YAPAUPair_007ce7e0@@V?$_Vector_const_iterator@UPair_007ce7e0@@V?$allocator@UPair_007ce7e0@@@std@@@0@0PAU1@AAV?$allocator@UPair_007ce7e0@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x007ca3a0 ?_Buy@?$vector@UPair_007ce7e0@@V?$allocator@UPair_007ce7e0@@@std@@@std@@IAE_NI@Z

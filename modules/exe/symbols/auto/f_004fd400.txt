@@ -1,0 +1,5 @@
+0x004fcdc0 ?FindEntry@Record_004fd400@@QAEHH@Z
+0x004fcd40 ?Split@Host_004fd400@@AAE_NHPAI0@Z
+0x004fcd80 ?SplitEntry@Host_004fd400@@AAE_NHPAI0@Z
+0x004fcd20 ?GetChunk@Host_004fd400@@AAEPAUEntryChunk_004fd400@@I@Z
+0x004fd400 ?Get@Host_004fd400@@QAEPAUEntry_004fd400@@II@Z

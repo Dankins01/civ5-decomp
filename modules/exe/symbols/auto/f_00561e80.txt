@@ -1,0 +1,6 @@
+0x0095a1a8 ?g_szShaderSet_00561e80@@3QBDB
+0x0095a1b4 ?g_szPlain_00561e80@@3QBDB
+0x0095a1c4 ?g_szShadow_00561e80@@3QBDB
+0x0095a1dc ?g_szStencil_00561e80@@3QBDB
+0x0091fe40 ?FindMember_00561e80@@YA_NPAX0PBDPAUVariant_00561e80@@@Z
+0x00561e80 ?GetShaderSet_00561e80@@YGHPBUObject_00561e80@@@Z
