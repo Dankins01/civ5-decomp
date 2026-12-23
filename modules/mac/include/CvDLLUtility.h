@@ -81,6 +81,8 @@ public:
     virtual bool shiftKey();
     // src: SDK
     virtual bool ctrlKey();
+    // src: SDK
+    virtual void sendPbemTurn(PlayerTypes);
 
 private:
     // src: GUESS (confidence: high)
