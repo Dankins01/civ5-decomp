@@ -1,0 +1,3 @@
+0x00704b50 ?LuaDispatch_00704b50@@YAHPAUlua_State@@@Z
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x006dd400 ?ReadRecord_00704b50@@YAXPAUlua_State@@PAUBody_00704b50@@@Z
