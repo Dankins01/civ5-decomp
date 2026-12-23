@@ -1,0 +1,2 @@
+0x00852b10 ??$_Copy_backward_opt@PAVElem_00853eb0@@PAV1@Urandom_access_iterator_tag@std@@@std@@YAPAVElem_00853eb0@@PAV1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00852a20 ??4Elem_00853eb0@@QAEAAV0@ABV0@@Z

@@ -1,0 +1,2 @@
+0x00648cc0 ?TouchesMember_00648cc0@@YA_NPBUObject_00648cc0@@PBUFormation_00648cc0@@PAH@Z
+0x00a1bcd0 __mask@@NegFloat@

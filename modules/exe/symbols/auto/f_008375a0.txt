@@ -1,0 +1,2 @@
+0x008375a0 ??$_Pop_heap@PAUObject_008363d0@@HU1@UItemLess_00837170@@@std@@YAXPAUObject_008363d0@@00U1@UItemLess_00837170@@PAH@Z
+0x00837350 ??$_Adjust_heap@PAUObject_008363d0@@HU1@UItemLess_00837170@@@std@@YAXPAUObject_008363d0@@HHU1@UItemLess_00837170@@@Z

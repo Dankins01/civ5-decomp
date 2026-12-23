@@ -1,0 +1,7 @@
+0x005ca390 ??1Object_005ca390@@QAE@XZ
+0x00468f80 ??1Base_0050cee0@@QAE@XZ
+0x005c5870 ??1Object_005c5870@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x005c8620 ?clear@?$FFastAllocator@UNode_005c8620@@$0A@@@QAEXXZ
+0x0085b020 ??1Member_0085bfc0@@QAE@XZ
+0x00503bc0 ??1Object_00503bc0@@QAE@XZ

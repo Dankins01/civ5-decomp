@@ -1,0 +1,7 @@
+0x00566a70 ?AddCopy@Buffer_00571080@@QAEPAXPAUMesh_00571080@@HHHH@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x004769c0 _GetTempHeap
+0x00564e00 ?GetRecordSize_00405390@@YAHH@Z
+0x0095ac8c ??_C@_0CO@BKGOKFFA@?4?2App?2Graphics?2CvLeaderHeadBuild@
+0x005669b0 ?Insert@Copies_005669b0@@QAE?AUInserted_005669b0@@ABUElem_00565230@@@Z

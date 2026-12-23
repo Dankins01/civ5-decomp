@@ -1,0 +1,2 @@
+0x00837f20 ??$make_heap@PAUObject_008363d0@@UItemLess_00837170@@@std@@YAXPAUObject_008363d0@@0UItemLess_00837170@@@Z
+0x00837a80 ??$_Make_heap@PAUObject_008363d0@@HU1@UItemLess_00837170@@@std@@YAXPAUObject_008363d0@@0UItemLess_00837170@@PAH0@Z

@@ -1,0 +1,12 @@
+0x006bef90 ?Insert@VectorVector_006bef90@@QAEXUIterator_006bef90@@IABUVector_00646140@@@Z
+0x006be410 ?Fill@VectorVector_006bef90@@AAEPAUVector_00646140@@PAU2@IABU2@@Z
+0x006bc6f0 ??0Copy_006bc6f0@@QAE@ABUVector_00646140@@@Z
+0x006bc8a0 ?Free@Buffer_006bc8a0@@QAEXXZ
+0x006c6a90 ??$_Allocate@UElem_006c6a90@@@std@@YAPAUElem_006c6a90@@IPAU1@@Z
+0x00646140 ?UninitMove_00646140@@YAPAUVector_00646140@@PAU1@00AAV?$allocator@UVector_00646140@@@std@@U_Swap_move_tag@3@U_Range_checked_iterator_tag@3@@Z
+0x00646060 ?DestroyRange_00646060@@YAXPAUVector_00646140@@0AAV?$allocator@UVector_00646140@@@std@@U_Nonscalar_ptr_iterator_tag@3@@Z
+0x006be370 ?MoveBackward_006be370@@YAPAUVector_006bd9e0@@PAU1@00@Z
+0x006bd830 ?Fill_006bd830@@YAXPAVRecord_006bd830@@0ABV1@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00646b30 ?Move@VectorVector_00646b30@@QAEPAUVector_00646140@@PAU2@00@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_006c6a90@@V?$allocator@UElem_006c6a90@@@std@@@std@@KAXXZ

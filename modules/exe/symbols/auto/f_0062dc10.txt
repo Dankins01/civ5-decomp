@@ -1,0 +1,2 @@
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x0062dc10 ?OnMessage@Object_0062dc10@@QAEXPBUMessage_0062dc10@@@Z

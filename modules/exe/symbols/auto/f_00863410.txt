@@ -1,0 +1,5 @@
+0x00863410 ?QueryType@FTimedTriggerTransfer@@QAEPAXABU?$StaticRef_00b897ec@X@@@Z
+0x00486560 ?QueryType@Typed_00486560@@QAEPAXABU?$StaticRef_00b897ec@X@@@Z
+0x0084cf70 ?GetType_FIGrannyTimedTrigger@@YAAAUTypeHandle_0084cf70@@XZ
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z
+0x0064cae0 ?GetType_FTimedTriggerTransfer@@YAAAUTypeHandle_0064cae0@@XZ

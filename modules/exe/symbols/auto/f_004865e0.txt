@@ -1,0 +1,5 @@
+0x004865e0 ?ReadAttribute@XmlNode_004865e0@@QBE_NPAMPBDI@Z
+0x0047aca0 ?first_attribute_0047aca0@@YGPAUxml_attribute_0047aca0@@PBUxml_node_0047aca0@@PBDI@Z
+0x0047a400 ?GetAscii@ByteSource_0047a400@@QAE_NPAPBDPAI@Z
+0x0047b130 ??$ParseValue@M@@YG_NAAMPBDH@Z
+0x00a1b42c ??_7AttributeText_004865e0@@6B@

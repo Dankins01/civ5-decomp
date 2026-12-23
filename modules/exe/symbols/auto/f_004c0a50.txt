@@ -1,0 +1,3 @@
+0x004c0a50 ?ProjectInt@Projector_004c0a50@@QAEPAUVec2_005105a0@@PAU2@PBUIntVec3_004c0a50@@@Z
+0x005105a0 ?Project@Projector_004c0a50@@QAEPAUVec2_005105a0@@PAU2@PBUVec3_005105a0@@@Z
+0x00a1bc50 __real@3f800000

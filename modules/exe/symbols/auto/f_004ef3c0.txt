@@ -1,0 +1,12 @@
+0x004ef3c0 ?UnregisterHandlers@HandlerSet_004ef3c0@@QAEXXZ
+0x004ef0b0 ?OnEvent_004ef0b0@HandlerSet_004ef3c0@@QAEXH@Z
+0x004eecb0 ?Unregister_004eecb0@@YAXABUDelegate_004eecb0@@@Z
+0x004ef320 ?OnEvent_004ef320@HandlerSet_004ef3c0@@QAEXH@Z
+0x004eedb0 ?Unregister_004eedb0@@YAXABUDelegate_004eedb0@@@Z
+0x004ee160 ?OnEvent_004ee160@HandlerSet_004ef3c0@@QAEXH@Z
+0x004eeeb0 ?Unregister_004eeeb0@@YAXABUDelegate_004eeeb0@@@Z
+0x004eeb50 ?OnEvent_004eeb50@HandlerSet_004ef3c0@@QAEXH@Z
+0x004eefb0 ?Unregister_004eefb0@@YAXABUDelegate_004eefb0@@@Z
+0x0045a3b0 ?Release@RefPool_0045a3b0@@QAEHH@Z
+0x02ef9700 ?g_kRefPool_02ef9700@@3VRefPool_0045a3b0@@A
+0x02ea5140 ?g_kRefPool_02ea5140@@3VRefPool_0045a3b0@@A

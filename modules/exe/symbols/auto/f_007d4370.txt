@@ -1,0 +1,5 @@
+0x007d4370 ?CanJoin@SlotCheck_007d4370@@QAE_NIPBVNamedEntry_007d34a0@@@Z
+0x00432250 ?IsReady@Lobby_00432250@@QAE_NXZ
+0x007d34a0 ?NameDiffers@NamedEntry_007d34a0@@QBE_NABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ

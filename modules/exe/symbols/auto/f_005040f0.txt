@@ -1,0 +1,5 @@
+0x005040f0 ?Apply@Owner_005040f0@@QAEXPBUMessage_005040f0@@@Z
+0x00501f40 ?SetValue4@ItemTableHolder_00501ec0@@QAEXIM@Z
+0x00954780 ?g_szUnitAction_00954780@@3QBDB
+0x0095478c ?g_szUnitAction_0095478c@@3QBDB
+0x0093982c __imp___stricmp

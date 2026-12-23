@@ -1,0 +1,11 @@
+0x00571180 ?FindMaterials@MaterialFinder_00571180@@QAEHPAUgranny_mesh@@H@Z
+0x0091f7a0 _GrannyConvertIndices
+0x0091f150 ?GetSubPtr_009bbd70@@YAPAXPBUHost_009bbd70@@@Z
+0x0091f120 ?GetFlags_0091f120@@YAHPAUUnkOuter_0091f120@@@Z
+0x0091f100 ?GetChoiceValue_009bbd20@@YAHPAUUnkChoiceOwner@@@Z
+0x00564b70 ?CreateIndexBuffer@Lists_00564800@@QAEHHHHH@Z
+0x00c27228 ?g_kLists_00c27228@@3VLists_00564800@@A
+0x00824f20 ?LockIndexBuffer@Game_00669660@@QAEPAXHH@Z
+0x00824f60 ?UnlockIndexBuffer@Game_00669660@@QAEXHHH@Z
+0x02ea1430 ?g_game_03010570@@3PAUGame_00669660@@A
+0x00566b90 ?OnAdded@MaterialFinder_00571430@@QAEXPAUAdded_00571430@@@Z

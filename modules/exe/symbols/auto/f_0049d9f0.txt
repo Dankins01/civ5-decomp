@@ -1,0 +1,17 @@
+0x0049d9f0 ?RegisterHandlers@HandlerSet_0049d9f0@@QAEXXZ
+0x00492620 ?OnEvent_00492620@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049ab40 ?PostNetSession_0049ab40@@YAXH@Z
+0x0049d620 ?OnEvent_0049d620@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049aba0 ?PostNetSession_0049aba0@@YAXH@Z
+0x0049d640 ?UnregisterHandler@Poster_0049d640@@QAEXH@Z
+0x0049ac00 ?PostNetSession_0049ac00@@YAXH@Z
+0x004925b0 ?OnEvent_004925b0@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049ac60 ?PostNetSession_0049ac60@@YAXH@Z
+0x00494040 ?OnEvent_00494040@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049acc0 ?PostNetSession_0049acc0@@YAXH@Z
+0x0084d8c0 ?OnEvent_0084d8c0@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049ad20 ?PostNetSession_0049ad20@@YAXH@Z
+0x00492480 ?OnEvent_00492480@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049ad80 ?PostNetSession_0049ad80@@YAXH@Z
+0x004925a0 ?OnEvent_004925a0@HandlerSet_0049d9f0@@QAEXH@Z
+0x0049ade0 ?PostNetSession_0049ade0@@YAXH@Z

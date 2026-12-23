@@ -1,0 +1,3 @@
+0x007679c0 ?Lua_Func_007679c0@@YAHPAUlua_State@@@Z
+0x00413fa0 ?HasPublishedFileId@WorkshopMods_00413fa0@@QAE_NPBDH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

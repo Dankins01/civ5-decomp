@@ -1,0 +1,4 @@
+0x004feb90 ??1Object_004feb90@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004fde50 ?Reset@Object_004fde50@@QAEXXZ
+0x008519c0 ??1Base_008519c0@@QAE@XZ

@@ -1,0 +1,3 @@
+0x0082bd50 ?New@Pool_0082c530@@QAEHXZ
+0x0082ab30 ?Erase@IdList_0082ab30@@QAE?AUIter@1@I@Z
+0x00939424 __imp__InterlockedCompareExchange@12

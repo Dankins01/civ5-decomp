@@ -1,0 +1,6 @@
+0x0086d270 ?RemoveUse@EntryTable_0086ceb0@@QAEXPBUHandleOwner_0086d2d0@@_N@Z
+0x0086ceb0 ?GetEntry@EntryTable_0086ceb0@@QBEPBUEntry_0086ceb0@@I_N@Z
+0x00885550 ?GetRandom_008757f0@@YAPAURandom_008757f0@@XZ
+0x004603a0 ?GetBelow@Random_008757f0@@QAEHH@Z
+0x05efc9b0 ?g_pEngine_00885610@@3PAUEngine_00885610@@A
+0x00a1bc94 __real@3a83126f

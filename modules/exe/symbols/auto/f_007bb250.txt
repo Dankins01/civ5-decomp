@@ -1,0 +1,7 @@
+0x007bb250 ??1Queue_007bb6b0@@UAE@XZ
+0x009b3610 ??_7Queue_007bb6b0@@6B@
+0x007bbf10 ?CloseHandle@HandleUser_007bbf10@@QAEXXZ
+0x0088984f ?ServiceThunk_009263a9@@YGKK@Z
+0x00939304 __imp__DeleteCriticalSection@4
+0x007bb1e0 ?FreeAll@BlockPool_007bb1e0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

@@ -1,0 +1,3 @@
+0x004a12e0 ?IsThisGame@SteamHost_004a12e0@@QAE_NVGameID_004a12e0@@@Z
+0x00492fc0 ?GetAppId@EngineOwner_0076c1c0@@QAEIXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

@@ -1,0 +1,2 @@
+0x004fddb0 ??0Object_004fddb0@@QAE@XZ
+0x00851970 ??0Object_00851970@@QAE@XZ

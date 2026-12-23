@@ -1,0 +1,2 @@
+0x0048f600 ??$_Make_heap@V?$_Vector_iterator@PAVRk_0048f860@@V?$allocator@PAVRk_0048f860@@@std@@@std@@HPAVRk_0048f860@@URkLs_0048f860@@@std@@YAXV?$_Vector_iterator@PAVRk_0048f860@@V?$allocator@PAVRk_0048f860@@@std@@@0@0URkLs_0048f860@@PAHPAPAVRk_0048f860@@@Z
+0x0048f860 ??$_Adjust_heap@V?$_Vector_iterator@PAVRk_0048f860@@V?$allocator@PAVRk_0048f860@@@std@@@std@@HPAVRk_0048f860@@URkLs_0048f860@@@std@@YAXV?$_Vector_iterator@PAVRk_0048f860@@V?$allocator@PAVRk_0048f860@@@std@@@0@HHPAVRk_0048f860@@URkLs_0048f860@@@Z

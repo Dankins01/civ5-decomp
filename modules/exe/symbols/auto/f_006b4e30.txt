@@ -1,0 +1,5 @@
+0x006b4e30 ?ReadAttribute@XmlReader_0047a6d0@@QBE_NPAFPBDI@Z
+0x0047a500 ??1XmlValue_006b4e30@@QAE@XZ
+0x0047a2f0 ?ReadShort@ByteSource_0047a400@@QAE_NPAF@Z
+0x0047a6d0 ?FirstAttribute@XmlReader_0047a6d0@@QBE_NPAUXmlAttributeRef_0047a6d0@@PBDI@Z
+0x0047a4c0 ??0XmlValue_006b4e30@@QAE@XZ

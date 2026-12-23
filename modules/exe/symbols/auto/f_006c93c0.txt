@@ -1,0 +1,2 @@
+0x006c93c0 ?SetFlag@Part_005f3510@@QAEX_N@Z
+0x006c9360 ?Update@Part_005f3510@@QAEXXZ

@@ -1,0 +1,2 @@
+0x00829c20 ??$_Unguarded_partition@PAUSortEntry_00827d30@@@std@@YA?AU?$pair@PAUSortEntry_00827d30@@PAU1@@0@PAUSortEntry_00827d30@@0@Z
+0x00828df0 ??$_Median@PAUSortEntry_00827d30@@@std@@YAXPAUSortEntry_00827d30@@00@Z

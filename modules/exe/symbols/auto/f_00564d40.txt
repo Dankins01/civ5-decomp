@@ -1,0 +1,5 @@
+0x00564d40 ?Clear@Buffers_00564d40@@QAEXXZ
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

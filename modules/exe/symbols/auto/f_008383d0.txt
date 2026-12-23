@@ -1,0 +1,2 @@
+0x008383d0 ??$_Pop_heap_0@PAUSceneItem_00836ae0@@U1@UItemLess_00837260@@@std@@YAXPAUSceneItem_00836ae0@@0UItemLess_00837260@@0@Z
+0x00837e90 ??$_Pop_heap@PAUSceneItem_00836ae0@@HU1@UItemLess_00837260@@@std@@YAXPAUSceneItem_00836ae0@@00U1@UItemLess_00837260@@PAH@Z

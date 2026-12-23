@@ -1,0 +1,6 @@
+0x007a0660 ?SendPlayerLimits@Host_007a0660@@QAEXXZ
+0x004220e0 ?Flush@PacketWriter_0079d6f0@@QAEXXZ
+0x00420b70 ?WriteString@PacketWriter_0079d6f0@@QAE_NPBD@Z
+0x004220a0 ??0PacketWriter_0079d6f0@@QAE@PAUBuffer_0079d6f0@@G@Z
+0x009a85bc ??_C@_0BC@NAHAJGBI@MaxCityStateCount?$AA@
+0x009a85ac ??_C@_0P@MPMFINBJ@MaxPlayerCount?$AA@

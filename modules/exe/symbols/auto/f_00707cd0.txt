@@ -1,0 +1,5 @@
+0x00707cd0 ?lPost4b_00707cd0@@YAHPAUlua_State@@@Z
+0x006dc970 ?ReadFromLua_006dc970@@YAXPAUlua_State@@PAURecord_006dc970@@@Z
+0x006f80c0 ?Post4b_006f80c0@TraceRing_00668db0@@QAEPAUTraceRecord_006f80c0@@ABU2@@Z
+0x01893980 ?g_currentHandler_00668db0@@3HA
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A

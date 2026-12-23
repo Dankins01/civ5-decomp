@@ -1,0 +1,4 @@
+0x0055d910 ?OnEvent_0055d910@HandlerSet_0055f7f0@@QAEXH@Z
+0x0084a9f0 ?GetPoint@PointSet_008e4a50@@QBEXAAUVec3_008e4a50@@H@Z
+0x0094e8c8 __real@40d55555
+0x0055c100 ?Contains@SelectionView_0055c100@@QBEHPBUVec3_008e4a50@@@Z

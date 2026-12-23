@@ -1,0 +1,4 @@
+0x00484f40 ??_GReader_00484f40@@UAEPAXI@Z
+0x00a1b510 ??_7Reader_00484f40@@6B@
+0x00a1a928 ??_7ReaderBase_00484f40@@6B@
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z

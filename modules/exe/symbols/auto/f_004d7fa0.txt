@@ -1,0 +1,9 @@
+0x004d7fa0 ?Release@Surface_004d7fa0@@QAEXXZ
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x008255b0 ?ReleaseState@Renderer_004b8280@@QAEXH@Z
+0x02ea1430 ?g_pRenderer_004b8280@@3PAVRenderer_004b8280@@A
+0x0082a120 ??1TextureRef_004d99f0@@QAE@XZ
+0x00939204 __imp__DeleteObject@4
+0x00939208 __imp__DeleteDC@4
+0x0045e060 ?FStringFree@@YAXPAX@Z

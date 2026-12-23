@@ -1,0 +1,7 @@
+0x0059f8b0 ?Draw@PieceDrawer_0059f8b0@@QAEXPAX@Z
+0x00833720 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAXII00UBatchVec4_008337a0@@M_N2I@Z
+0x00833ba0 ?Commit@UnkEntryWriter_00833ba0@@QAEHXZ
+0x00832fa0 ?Add@Builder_008ccf20@@QAEXHH@Z
+0x00832fe0 ?SetCurrent@Owner_00832fe0@@QAEXHH@Z
+0x008334c0 ?Enqueue@Item_008334c0@@QAEXH@Z
+0x00832e80 ?Add@EntryList_00832e80@@QAEXHHFH@Z

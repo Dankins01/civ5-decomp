@@ -1,0 +1,2 @@
+0x00514590 ??0UnitGroup_00514590@@QAE@ABU0@@Z
+0x00513010 ??0?$FFastVector@UUnitState_00512600@@$0A@$0CL@$0BAE@UFDefaultFastVectorAllocator@?$BaseVector@UUnitState_00512600@@$0A@@@@@QAE@ABV0@@Z

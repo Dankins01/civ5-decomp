@@ -1,0 +1,7 @@
+0x00662130 ?AddMapTriangles_00662130@@YAXPBUPoint_00662130@@IPBGIH_N@Z
+0x0062afd0 ?AddTriangles@Overlay_004de670@@QAEXUTriangleList_004de670@@H_N@Z
+0x00a348ec ?g_kOverlay_004de670@@3VOverlay_004de670@@A
+0x00c16574 ?g_pkRules_00636490@@3PAVRules_00636490@@A
+0x00889fb0 __alloca_probe_16
+0x009516dc __real@3f5db22d
+0x00a1bc50 __real@3f800000

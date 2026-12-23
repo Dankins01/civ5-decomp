@@ -1,0 +1,2 @@
+0x005975e0 ??$_Median@PAUDepthSortItem_00596360@@UDepthSortGreater_00596360@@@std@@YAXPAUDepthSortItem_00596360@@00UDepthSortGreater_00596360@@@Z
+0x00596e50 ?SortByScreenY_00596e50@@YAXPAUVertex_00596e50@@00@Z

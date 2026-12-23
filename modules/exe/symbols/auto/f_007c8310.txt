@@ -1,0 +1,5 @@
+0x007c8310 ?Write@PlayerMessage_007c8310@@QBEXAAVFDataStream@@@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x00478f20 ??6FDataStream@@QAEXABI@Z
+0x004a4d90 ??6@YAAAVFDataStream@@AAV0@ABW4SaveHeaderEnum_0078bd50@@@Z
+0x00423440 ?WriteTo@Record_007dac90@@QBEXAAVFDataStream@@@Z

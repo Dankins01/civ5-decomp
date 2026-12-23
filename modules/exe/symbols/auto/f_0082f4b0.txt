@@ -1,0 +1,2 @@
+0x0082f4b0 ?SwapRedBlue@ImageSet_0082f4b0@@QAEXXZ
+0x0082eb40 ?CopySwapRedBlue_0082eb40@@YAXPAIPBII@Z

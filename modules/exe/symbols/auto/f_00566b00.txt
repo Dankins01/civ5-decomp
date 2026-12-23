@@ -1,0 +1,6 @@
+0x00566b00 ?AddCopy@MaterialFinder_00571430@@QAEPAXPAUgranny_mesh@@HHHH@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x004769c0 _GetTempHeap
+0x0095ac8c ??_C@_0CO@BKGOKFFA@?4?2App?2Graphics?2CvLeaderHeadBuild@
+0x005669b0 ?Insert@Copies_005669b0@@QAE?AUInserted_005669b0@@ABUElem_00565230@@@Z

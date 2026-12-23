@@ -1,0 +1,3 @@
+0x006cd7f0 ?FreeEntries_006cd7f0@@YGXPAUPooledList_007af800@@@Z
+0x007af800 ?Erase@PooledList_007af800@@QAEXII@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

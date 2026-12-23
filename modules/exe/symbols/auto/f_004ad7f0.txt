@@ -1,0 +1,10 @@
+0x004ad7f0 ?PrepareGame_004ad7f0@@YAXXZ
+0x00408110 ?HasActivatedMods@ModsDatabase_00408110@@QAE_NXZ
+0x004a1450 ?Unlock@Achievements_004a1450@@QAE_NH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x02c712e4 ?g_netHost_02c712e4@@3PAVHost_005e88c0@@A
+0x007d12e0 ?ResetNetState_007d12e0@@YAXXZ
+0x00799bc0 ?ResetHost_00799bc0@@YAXXZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ

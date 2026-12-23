@@ -1,0 +1,5 @@
+0x0086c2c0 ?StartPath@Owner_0086c2c0@@QAEXPAVPathState_0087ed30@@M@Z
+0x0087e420 ?GetFlag2@FlagBits_009185d0@@QBE_NXZ
+0x0087e3f0 ?Restart@Timer_0087e3f0@@QAEXM@Z
+0x0087ef10 ?EnableHostsAndReset@PathState_0087ed30@@QAEXXZ
+0x00a1bc68 ?g_minPositive_00a0b4ec@@3MA

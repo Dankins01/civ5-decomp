@@ -1,0 +1,2 @@
+0x005ac930 ?OnMessage@View_005ac930@@QAEXPBUMessage_005ac930@@@Z
+0x005ab790 ?Set@MapInts_005ab790@@QAEXABUHex_004f3560@@ABH@Z

@@ -1,0 +1,4 @@
+0x005fe020 ??0View_005fe020@@QAE@XZ
+0x004c2890 ??0Object_004c2890@@QAE@XZ
+0x004d7290 ??0Placed_004d7290@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B

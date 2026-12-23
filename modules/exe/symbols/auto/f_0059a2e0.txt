@@ -1,0 +1,5 @@
+0x0059a2e0 ?RequestMove@Mover_0059a370@@QAEXHUPoint3_0059a370@@_N@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0059bb20 ??0PathRequest_0059a370@@QAE@ABUPoint3_0059a370@@H@Z
+0x0059a1d0 ?Request@Mover_0059a370@@QAEXABUPathRequest_0059a370@@@Z
+0x00939624 __imp__rand

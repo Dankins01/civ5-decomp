@@ -1,0 +1,2 @@
+0x00605010 ??$_Unguarded_partition@PAUPoint_00604ce0@@UAngleLess_00604ce0@@@std@@YA?AU?$pair@PAUPoint_00604ce0@@PAU1@@0@PAUPoint_00604ce0@@0UAngleLess_00604ce0@@@Z
+0x00604bd0 ??$_Median@PAUPoint_00604ce0@@UAngleLess_00604ce0@@@std@@YAXPAUPoint_00604ce0@@00UAngleLess_00604ce0@@@Z

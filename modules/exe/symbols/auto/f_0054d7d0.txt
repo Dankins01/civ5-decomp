@@ -1,0 +1,2 @@
+0x0054d7d0 ??$_Insertion_sort1@PAHUEdgeAngleLess_0054d630@@H@std@@YAXPAH0UEdgeAngleLess_0054d630@@0@Z
+0x0054d630 ??REdgeAngleLess_0054d630@@QBE_NHH@Z

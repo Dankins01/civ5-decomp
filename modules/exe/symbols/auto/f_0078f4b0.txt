@@ -1,0 +1,8 @@
+0x0078f4b0 ?Stop@Player_0078f4b0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0084ec60 ?Clear@PairList_008e8ef0@@QAEXXZ
+0x00790730 ?Apply@Applier_00790730@@QAEXHPBUPair_00790730@@@Z
+0x02c63570 ?g_uiAudioFlags_02c63570@@3IA
+0x0078f220 ?UnregisterHandlers@HandlerSet_0078f220@@QAEXXZ
+0x00a1bc50 __real@3f800000

@@ -1,0 +1,3 @@
+0x00875020 ?SetHalfTones@Sound_00875020@@QAEXH@Z
+0x05efc9b0 ?g_pEngine_00885610@@3PAUEngine_00885610@@A
+0x009675dc __real@3daaaaab

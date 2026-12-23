@@ -1,0 +1,4 @@
+0x008630e0 ?Query@FGrannyContextTrigger@@UAEPAXABU?$StaticRef_00b897ec@VRegistered_0048c6e0@@@@@Z
+0x0048c890 ?Query@Object_0048c890@@UAEPAXABU?$StaticRef_00b897ec@VRegistered_0048c6e0@@@@@Z
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z
+0x0064d0e0 ?GetType_FGrannyContextTrigger@@YAAAUTypeHandle_0064d0e0@@XZ

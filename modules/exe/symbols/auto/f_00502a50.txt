@@ -1,0 +1,2 @@
+0x00502a50 ?SetValues@Owner_00502a50@@QAEXPAUItemTableHolder_00501ec0@@HHM@Z
+0x00501f10 ?SetValue_00501f10@ItemTableHolder_00501ec0@@QAEXIHM@Z

@@ -1,0 +1,3 @@
+0x007b7300 ?Fork@?$CSimpleStringT@_W$0A@@ATL@@AAEXH@Z
+0x007b7210 ?RaiseOutOfMemory_007b7210@@YAXXZ
+0x009396a4 __imp__memcpy_s

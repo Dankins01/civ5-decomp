@@ -1,0 +1,4 @@
+0x0085c0b0 ?erase@?$_Hash@V?$_Hmap_traits@HVMember_0085bfc0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHVMember_0085bfc0@@@std@@$0A@$0A@$0A@@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHVMember_0085bfc0@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHVMember_0085bfc0@@@std@@$0A@$0A@$0A@@@@std@@V?$_Const_iterator@$0A@@45@@Z
+0x00841cf0 ?_Hashval@?$_Hash@V?$_Hmap_traits@HVMember_0085bfc0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHVMember_0085bfc0@@@std@@$0A@$0A@$0A@@@$0A@@stdext@@@stdext@@IBEIABH@Z
+0x0085b020 ??1Member_0085bfc0@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

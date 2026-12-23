@@ -1,0 +1,8 @@
+0x007894d0 ?lGetSoundScapeQuadrantInfo_007894d0@@YAHPAUlua_State@@@Z
+0x0088952e _lua_gettop
+0x0088954c _lua_tointeger
+0x0088951c _lua_pushstring
+0x0086a120 ?LogError@@YAXPBDZZ
+0x009a4b04 ?g_szFormat_009a4b04@@3QBDB
+0x00789450 ?GetSoundScapeQuadrantInfo_00789450@@YAPBDH@Z
+0x009a3cd4 ??_C@_0BK@GFMMAPJD@GetSoundScapeQuadrantInfo?$AA@

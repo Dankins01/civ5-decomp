@@ -1,0 +1,2 @@
+0x00827dc0 ?AdjustHeap_00827dc0@@YAXPAUHeapElem12@@HHU1@@Z
+0x00823cf0 ?PushHeap12@@YAXPAUHeapElem12@@HHU1@@Z

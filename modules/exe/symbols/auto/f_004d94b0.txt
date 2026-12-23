@@ -1,0 +1,2 @@
+0x004d94b0 ??$_Sort_heap@PAUHeapEntry40_004d8a60@@U?$less@UHeapEntry40_004d8a60@@@std@@@std@@YAXPAUHeapEntry40_004d8a60@@0U?$less@UHeapEntry40_004d8a60@@@0@@Z
+0x004d8bd0 ??$_Adjust_heap@PAUHeapEntry40_004d8a60@@HU1@U?$less@UHeapEntry40_004d8a60@@@std@@@std@@YAXPAUHeapEntry40_004d8a60@@HHU1@U?$less@UHeapEntry40_004d8a60@@@0@@Z

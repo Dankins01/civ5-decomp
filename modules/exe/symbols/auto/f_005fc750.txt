@@ -1,0 +1,3 @@
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004c0480 ?WrapCoord@MapGrid_004b68e0@@QBE?AUCoord_004b68e0@@HH@Z
+0x005fc750 ?AtHex@Grid_005fc750@@QAEAAFABUHexVector_004c0190@@@Z

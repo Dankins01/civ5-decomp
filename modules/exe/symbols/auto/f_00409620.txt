@@ -1,0 +1,5 @@
+0x00409620 ??_GBuffer_00409620@@UAEPAXI@Z
+0x00a15f8c ??_7Buffer_00409620@@6B@
+0x00a15f6c ??_7Base_00407db0@@6B@
+0x00b42424 ?g_freeHook_00cb1484@@3P6AXPAX@ZA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z

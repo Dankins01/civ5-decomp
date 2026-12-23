@@ -1,0 +1,5 @@
+0x004a4f50 ?ReadChild@XmlReader_0047a770@@QBE_NPAMPBDI@Z
+0x0047a500 ??1XmlValue_004a4f50@@QAE@XZ
+0x0047a270 ?ReadFloat@ByteSource_0047a400@@QAE_NPAM@Z
+0x0047a770 ?FirstChild@XmlReader_0047a770@@QBE_NPAUXmlNodeRef_0047a770@@PBDI@Z
+0x0047a4c0 ??0XmlValue_004a4f50@@QAE@XZ

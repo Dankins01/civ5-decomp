@@ -1,0 +1,2 @@
+0x0054d900 ??$_Push_heap@PAHHHUEdgeAngleLess_0054d630@@@std@@YAXPAHHHHUEdgeAngleLess_0054d630@@@Z
+0x0054d630 ??REdgeAngleLess_0054d630@@QBE_NHH@Z

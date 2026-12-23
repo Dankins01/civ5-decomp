@@ -1,0 +1,5 @@
+0x00870ce0 ??$_Sort@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@H@std@@YAXV?$_Vector_iterator@HV?$allocator@H@std@@@0@0H@Z
+0x0086fff0 ??$_Sort_heap@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@@std@@YAXV?$_Vector_iterator@HV?$allocator@H@std@@@0@0@Z
+0x0086ebd0 ??$_Make_heap@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@HH@std@@YAXV?$_Vector_iterator@HV?$allocator@H@std@@@0@0PAH1@Z
+0x0086e460 ??$_Insertion_sort1@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@H@std@@YAXV?$_Vector_iterator@HV?$allocator@H@std@@@0@0PAH@Z
+0x0086e2b0 ??$_Unguarded_partition@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@@std@@YA?AU?$pair@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@V12@@0@V?$_Vector_iterator@HV?$allocator@H@std@@@0@0@Z

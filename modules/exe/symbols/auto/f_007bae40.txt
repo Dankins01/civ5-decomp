@@ -1,0 +1,5 @@
+0x007bae40 ??_GObject_007bae40@@UAEPAXI@Z
+0x007badb0 ??1Object_007bae40@@UAE@XZ
+0x009b12f0 ??_7Object_007bae40@@6B@
+0x007ba790 ??1Base_007bae40@@UAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

@@ -1,0 +1,2 @@
+0x00783110 ??$_Uninit_copy@PAURecord_00782eb0@@PAU1@V?$allocator@URecord_00782eb0@@@std@@@std@@YAPAURecord_00782eb0@@PAU1@00AAV?$allocator@URecord_00782eb0@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00782eb0 ??0Record_00782eb0@@QAE@ABU0@@Z

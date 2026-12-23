@@ -1,0 +1,3 @@
+0x004dd8d0 ?AddPart@Drawer_004dd8d0@@QAEXPBIPAUMesh_004dd8d0@@PAUPart_004dd8d0@@H@Z
+0x004dce90 ?PreparePart@Drawer_004dd8d0@@QAE_NPAUMesh_004dd8d0@@PAUPart_004dd8d0@@H@Z
+0x004da390 ?Add@CommandBuffer_004da390@@QAEXIIGII@Z

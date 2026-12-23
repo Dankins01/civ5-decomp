@@ -1,0 +1,17 @@
+0x004c9110 ?UnregisterHandlers@HandlerSet_004c9110@@QAEXXZ
+0x004c6390 ?OnEvent_004c6390@HandlerSet_004c9110@@QAEXH@Z
+0x004c7650 ?Unregister_004c7650@@YAXABUDelegate_004c7650@@@Z
+0x004c0b50 ?OnEvent_004c0b50@HandlerSet_004c9110@@QAEXH@Z
+0x004c7750 ?Unregister_00715240@@YAXABUDelegate_00715240@@@Z
+0x004c0b90 ?OnEvent_004c0b90@HandlerSet_004c9110@@QAEXH@Z
+0x004c7850 ?Unregister_00715330@@YAXABUDelegate_00715330@@@Z
+0x0060c900 ?OnEvent_0060c900@HandlerSet_004c9110@@QAEXH@Z
+0x004c7950 ?Unregister_004c7950@@YAXABUDelegate_004c7950@@@Z
+0x004c6290 ?OnEvent_004c6290@HandlerSet_004c9110@@QAEXH@Z
+0x004c7a50 ?Unregister_00714700@@YAXABUDelegate_00714700@@@Z
+0x004c6330 ?OnEvent_004c6330@HandlerSet_004c9110@@QAEXH@Z
+0x004c7b50 ?Unregister_004c7b50@@YAXABUDelegate_004c7b50@@@Z
+0x004c0bd0 ?OnEvent_004c0bd0@HandlerSet_004c9110@@QAEXH@Z
+0x004c7c50 ?Unregister_004c7c50@@YAXABUDelegate_004c7c50@@@Z
+0x004bf940 ?CopyData@Host_004a3be0@@QAEXPBUDataBlock_004a3be0@@@Z
+0x004c7550 ?Attach1_0059d620@@YAXABUDelegate_0059d620@@@Z

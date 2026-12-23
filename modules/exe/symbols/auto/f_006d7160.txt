@@ -1,0 +1,6 @@
+0x006d7160 ?QueueMessage_006d7160@@YGXPAVSubject_006d7160@@_N@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x006cf070 ?PushMessage4b_006cf070@MessageQueue_005d9d50@@QAEPAUMessageRecord_006cf070@@ABU2@PBUCopyStruct_00490310@@@Z

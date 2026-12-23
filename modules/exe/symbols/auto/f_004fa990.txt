@@ -1,0 +1,6 @@
+0x004fa990 ?Begin@Drawer_004fa990@@QAE_NPAULists_008eb230@@HH@Z
+0x00850e90 ?HasEntries@Lists_008eb230@@QBE_NXZ
+0x00851f30 ?Gather@Drawer_004fa990@@QAEXPAX@Z
+0x004fa670 ?Fill@Drawer_004fa990@@QAEXPAULists_008eb230@@PAX111H@Z
+0x00851530 ?GetItems@Unk_008eb8d0@@QAEPAPAXXZ
+0x004f5e50 ?Create@Renderer_004f5e50@@QAE_NPAPAUGroup_004f5e50@@I@Z

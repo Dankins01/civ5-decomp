@@ -1,0 +1,4 @@
+0x005c7d90 ?Place@Model_005c7d90@@QAEXHPAUPlacement_005c7d90@@@Z
+0x0080e766 _D3DXMatrixInverse@12
+0x0080e73c _D3DXMatrixMultiply@12
+0x0050d520 ?GetSpeed@Rules_00636490@@QAEMH@Z

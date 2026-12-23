@@ -1,0 +1,8 @@
+0x006e41d0 ?RegisterDatabaseLibs_006e41d0@@YAXPAUlua_State@@H@Z
+0x00986e50 ?g_szGameDefines_00986e50@@3QBDB
+0x006e3e80 ?Lua_RegisterGameDefines_006e3e80@@YAHPAUlua_State@@@Z
+0x00986e44 ?g_szGameInfo_00986e44@@3QBDB
+0x006e3b60 ?Lua_RegisterGameInfo_006e3b60@@YAHPAUlua_State@@@Z
+0x0077cb70 ?RegisterLuaLib_0077cb70@@YAHPAUlua_State@@HPBDP6AH0@Z@Z
+0x006e40e0 ?Lua_RegisterDatabase_006b8d60@@YAHPAUlua_State@@@Z
+0x00986d54 ??_C@_02LFGCCOHG@DB?$AA@

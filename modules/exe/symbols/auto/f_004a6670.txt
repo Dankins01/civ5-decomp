@@ -1,0 +1,3 @@
+0x004a6670 ?Tidy@ReferenceVector_004a6670@@QAEXXZ
+0x00496290 ??1Host_006d7950@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

@@ -1,0 +1,8 @@
+0x00794c80 ??A?$map@HUValue_00794250@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_00794250@@@std@@$0A@$0BF@$0A@@@@std@@QAEAAUValue_00794250@@ABH@Z
+0x00794aa0 ?insert@?$_Tree@V?$_Tmap_traits@HUValue_00794250@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_00794250@@@std@@$0A@$0BF@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@ABU?$pair@$$CBHUValue_00794250@@@2@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0086ac60 ??0LuaRef_00904ea0@@QAE@XZ
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABU0@@Z
+0x0086b230 ??1LuaRef_00904ea0@@QAE@XZ

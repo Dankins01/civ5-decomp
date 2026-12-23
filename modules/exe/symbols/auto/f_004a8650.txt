@@ -1,0 +1,3 @@
+0x004a8650 ??0Settings_004a8650@@QAE@XZ
+0x004a8540 ??0GameOptions_004a8540@@QAE@XZ
+0x00889ce2 _memset

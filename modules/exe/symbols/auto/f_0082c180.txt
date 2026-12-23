@@ -1,0 +1,5 @@
+0x0082c180 ?CreateVertexBuffer@Game_00669660@@QAEHHHHH@Z
+0x0082bbf0 ?Allocate@HandlePool_0082bbf0@@QAEHXZ
+0x02ea5140 ?g_kVertexBufferHandles_02ea5140@@3VHandlePool_0082bbf0@@A
+0x02eb1700 ?g_akVertexBuffers_02eb1700@@3PAUVertexBuffer_0082c280@@A
+0x02cdae28 ?g_aiVertexSizes_02cdae28@@3PAHA

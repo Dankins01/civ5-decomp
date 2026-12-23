@@ -1,0 +1,4 @@
+0x007bbb60 ?CreateBitmap@Canvas_007bbb60@@QAEJG@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00889ce2 _memset
+0x00939200 __imp__CreateDIBSection@24

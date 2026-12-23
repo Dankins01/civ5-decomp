@@ -1,0 +1,7 @@
+0x004b8110 ?Draw@Converter_004b8110@@QAEXHPAX@Z
+0x00833d30 ?Add@UnkEntryList_00833d30@@QAEHHHH@Z
+0x00833720 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAXII00UBatchVec4_008337a0@@M_N2I@Z
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z
+0x00833ba0 ?Commit@UnkEntryWriter_00833ba0@@QAEHXZ
+0x008334e0 ?EnqueueAll@Item_008334e0@@QAEXXZ
+0x0094a654 ??_C@_0BC@EAHKKFPB@BackBufferConvert?$AA@

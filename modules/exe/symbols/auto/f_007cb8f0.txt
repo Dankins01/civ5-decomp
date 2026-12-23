@@ -1,0 +1,5 @@
+0x007cb8f0 ??1Event_007cb8f0@@UAE@XZ
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00a175dc ??_7Base_00427c70@@6B@
+0x009c08e8 ??_7Event_007cb8f0@@6B@

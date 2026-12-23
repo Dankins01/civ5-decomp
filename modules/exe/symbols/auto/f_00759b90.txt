@@ -1,0 +1,4 @@
+0x00759b90 ??_GObject_00759b90@@UAEPAXI@Z
+0x00997674 ??_7Object_00759b90@@6B@
+0x009399f8 __imp__WinHttpCloseHandle@4
+0x0045e060 ?FStringFree@@YAXPAX@Z

@@ -1,0 +1,2 @@
+0x0086c3e0 ?AddItem@Owner_0086c3e0@@QAEXPAUItem_0086c3e0@@@Z
+0x00882400 ?Add@PointerList_00882400@@QAEXPAX@Z

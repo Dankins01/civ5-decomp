@@ -1,0 +1,2 @@
+0x005a1a60 ??$_Insertion_sort1@PAUElement_005a0240@@P6A_NABU1@0@ZU1@@std@@YAXPAUElement_005a0240@@0P6A_NABU1@1@Z0@Z
+0x006b9e20 ??$_Copy_backward_opt@PAUElement_005a0240@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUElement_005a0240@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

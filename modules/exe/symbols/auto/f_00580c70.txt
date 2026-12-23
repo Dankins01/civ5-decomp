@@ -1,0 +1,3 @@
+0x00580c70 ?Clear@Owner_00580c70@@QAEXXZ
+0x005940b0 ?Apply@Part_005793b0@@QAEXPAH@Z
+0x00580bd0 ?Reset@HandleLists_00580bd0@@QAEXXZ

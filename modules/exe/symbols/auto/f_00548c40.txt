@@ -1,0 +1,2 @@
+0x00548c40 ?Take@Pool_00548c40@@QAEPAUElem_00547050@@I@Z
+0x00547e80 ?GrowSize@?$FFastVector@UElem_00547050@@$00$0CM@$0L@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z

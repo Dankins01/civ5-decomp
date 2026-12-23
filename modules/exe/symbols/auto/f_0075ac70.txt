@@ -1,0 +1,5 @@
+0x0075ac70 ?l_GetText_0075ac70@@YAHPAUlua_State@@@Z
+0x0066a880 ?GetValue@Owner_0066a880@@QBEHI@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00997732 ?g_szEmpty_00997732@@3QBDB
+0x00997733 ?g_szEmpty_00997733@@3QBDB

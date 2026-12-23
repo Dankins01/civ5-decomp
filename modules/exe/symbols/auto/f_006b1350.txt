@@ -1,0 +1,3 @@
+0x006b1350 ?DrawWithChildren@Control_006b1350@@QAEXHPBUPoint2_0069b1b0@@PBMHH@Z
+0x0069ac40 ?DrawWithChildren@Control_0069b1b0@@QAEXHPBUPoint2_0069b1b0@@PBMHH@Z
+0x005e9280 ?Rebuild@Shape_006b1350@@QAEXPAX00@Z

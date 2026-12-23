@@ -1,0 +1,3 @@
+0x00837d00 ??$_Adjust_heap@PAUSceneItem_00836ae0@@HU1@UItemLess_00837260@@@std@@YAXPAUSceneItem_00836ae0@@HHU1@UItemLess_00837260@@@Z
+0x00836ae0 ?Less@ItemSorter_00836ae0@@QBE_NPBUSceneItem_00836ae0@@0@Z
+0x00837530 ??$_Push_heap@PAUSceneItem_00836ae0@@HU1@UItemLess_00837260@@@std@@YAXPAUSceneItem_00836ae0@@HHU1@UItemLess_00837260@@@Z

@@ -1,0 +1,4 @@
+0x007c0cc0 ??1Object_007c0cc0@@UAE@XZ
+0x009c0280 ??_7Object_007c0cc0@@6B@
+0x00a175dc ??_7Base_007c0cc0@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

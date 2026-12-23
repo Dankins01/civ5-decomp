@@ -1,0 +1,2 @@
+0x0051c890 ??$_Adjust_heap@PAUUnkRecord1C_0051b670@@HU1@@std@@YAXPAUUnkRecord1C_0051b670@@HHU1@@Z
+0x0051b6e0 ??$_Push_heap@PAUUnkRecord1C_0051b670@@HU1@@std@@YAXPAUUnkRecord1C_0051b670@@HHU1@@Z

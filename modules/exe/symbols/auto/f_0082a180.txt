@@ -1,0 +1,2 @@
+0x0082a180 ??$_Sort_heap@PAUSortEntry_00827d30@@@std@@YAXPAUSortEntry_00827d30@@0@Z
+0x00827dc0 ?AdjustHeap_00827dc0@@YAXPAUHeapElem12@@HHU1@@Z

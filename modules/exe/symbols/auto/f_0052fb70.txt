@@ -1,0 +1,2 @@
+0x0052fb70 ??0RecordTable_0052fb70@@QAE@XZ
+0x0052f3e0 ?SetSize@?$FFastVector@URecord_0052e680@@$0A@$0CL@$0BAL@UFDefaultFastVectorAllocator@?$BaseVector@URecord_0052e680@@$0A@@@@@QAEXI@Z

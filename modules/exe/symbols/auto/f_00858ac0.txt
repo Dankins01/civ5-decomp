@@ -1,0 +1,2 @@
+0x00858ac0 ?push_back@?$vector@UNamedEntry108_008557d0@@V?$allocator@UNamedEntry108_008557d0@@@std@@@std@@QAEXABUNamedEntry108_008557d0@@@Z
+0x00858560 ?insert@?$vector@UNamedEntry108_008557d0@@V?$allocator@UNamedEntry108_008557d0@@@std@@@std@@QAE?AV?$_Vector_iterator@UNamedEntry108_008557d0@@V?$allocator@UNamedEntry108_008557d0@@@std@@@2@V?$_Vector_const_iterator@UNamedEntry108_008557d0@@V?$allocator@UNamedEntry108_008557d0@@@std@@@2@ABUNamedEntry108_008557d0@@@Z

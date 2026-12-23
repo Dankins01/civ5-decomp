@@ -1,0 +1,5 @@
+0x0075ced0 ?LuaQuery_0075ced0@@YAHPAUlua_State@@@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00666970 ?Query@Host_00666970@@QAE_NHH@Z
+0x0088953a _lua_pushboolean

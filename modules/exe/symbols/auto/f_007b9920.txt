@@ -1,0 +1,3 @@
+0x007b9920 ?Create@Host_007b9920@@QAEPAVControl_007b9920@@HH@Z
+0x006a32b0 ?GetValue@Selection_007b97d0@@QBEHXZ
+0x007ba640 ?Create@Factory_007b9920@@QAEPAVControl_007b9920@@HH@Z

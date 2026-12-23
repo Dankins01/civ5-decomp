@@ -1,0 +1,9 @@
+0x0064dd90 ?DeletingDestructor@Object_0064dd90@@QAEPAXI@Z
+0x00863120 ?Destroy@Base_00863120@@QAEXXZ
+0x0096b908 ??_7Base_0064dd90@@6BInterfaceA_0064dd90@@@
+0x0096b8fc ??_7Base_0064dd90@@6BInterfaceB_0064dd90@@@
+0x0096b8e4 ??_7Base_0064dd90@@6BInterfaceC_0064dd90@@@
+0x0096b8d0 ??_7Base_0064dd90@@6BInterfaceD_0064dd90@@@
+0x0096b8ac ??_7Base_0064dd90@@6BInterfaceE_0064dd90@@@
+0x0096b89c ??_7Base_0064dd90@@6BInterfaceF_0064dd90@@@
+0x0045e060 ?FStringFree@@YAXPAX@Z

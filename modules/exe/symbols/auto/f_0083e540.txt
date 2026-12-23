@@ -1,0 +1,5 @@
+0x0083e540 ?CreateObject_0083e540@@YA?AVObjectPtr_0083e540@@MPAUShared_0083e4f0@@HH@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00859ce0 ??0Base_0083e4f0@@QAE@XZ
+0x009c90e0 ??_7Object_0083e4f0@@6B@
+0x009c904c ??_C@_0BM@NJBHLKNM@?4?4?2FGrannyAssetResource?4cpp?$AA@

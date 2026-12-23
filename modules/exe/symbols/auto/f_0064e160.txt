@@ -1,0 +1,4 @@
+0x0064e160 ?QueryType@cvTransferEffectTrigger@@QAEPAXABU?$StaticRef_00b897ec@X@@@Z
+0x00863410 ?QueryType@FTimedTriggerTransfer@@QAEPAXABU?$StaticRef_00b897ec@X@@@Z
+0x0064e0e0 ?GetType_cvTransferEffectTrigger@@YAAAUTypeHandle_0064e0e0@@XZ
+0x00480f40 ?Equal@Comparable_00833780@@QBE_NPBU1@@Z

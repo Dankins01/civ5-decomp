@@ -1,0 +1,2 @@
+0x0086fff0 ??$_Sort_heap@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@@std@@YAXV?$_Vector_iterator@HV?$allocator@H@std@@@0@0@Z
+0x0086e4f0 ??$_Adjust_heap@V?$_Vector_iterator@HV?$allocator@H@std@@@std@@HH@std@@YAXV?$_Vector_iterator@HV?$allocator@H@std@@@0@HHH@Z

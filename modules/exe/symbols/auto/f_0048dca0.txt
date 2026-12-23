@@ -1,0 +1,6 @@
+0x0048dca0 ?Read@Key_0048dca0@@QAEXPBVXmlNode_004865e0@@@Z
+0x004865e0 ?ReadAttribute@XmlNode_004865e0@@QBE_NPAMPBDI@Z
+0x004134d0 ?ReadAttribute@XmlNode_004134d0@@QBE_NPAHPBDI@Z
+0x009f6724 ??_C@_04LNEJFJGI@path?$AA@
+0x009f671c ?g_szValue_009f671c@@3QBDB
+0x009f66a0 ??_C@_05NDNMCCJH@order?$AA@

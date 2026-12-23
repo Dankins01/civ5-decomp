@@ -1,0 +1,2 @@
+0x0051e7b0 ?GetFirst@PoolRef_0051e7b0@@QAE?AUHandle_0051dcf0@@XZ
+0x0051dcf0 ??0Handle_0051dcf0@@QAE@IPAPAUSlotPool_0051dcf0@@@Z

@@ -1,0 +1,10 @@
+0x007c59b0 ??0Object_007c0cc0@@QAE@XZ
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x009c0280 ??_7Object_007c0cc0@@6B@
+0x0045e0a0 ??_U@YAPAXIHPBDHHH@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x009bd9c8 ?g_szFile_009bd9c8@@3QBDB
+0x009bd9e4 ?g_szFile_009bd9e4@@3QBDB
+0x009bda00 ?g_szFile_009bda00@@3QBDB
+0x009bda1c ?g_szFile_009bda1c@@3QBDB
+0x009bda38 ?g_szFile_009bda38@@3QBDB

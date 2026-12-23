@@ -1,0 +1,4 @@
+0x004d7290 ??0Placed_004d7290@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x006644b0 ?GetMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ
+0x00664480 ?GetInverseMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ
+0x004c0510 ??0FlagState_004c0510@@QAE@XZ

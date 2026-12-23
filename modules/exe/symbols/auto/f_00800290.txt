@@ -1,0 +1,3 @@
+0x00800290 ?AddEmitterGroup_00800290@@YAXPAUEmitterGroup_00800290@@PAUEmitterOwner_007fa630@@@Z
+0x0080ac10 ?NewItem_0080ac10@@YAPAUItem_0080ac10@@PAUList_0080afb0@@PBDHH@Z
+0x007fa630 ?AddLocEmitter_007fa630@@YAXPAUEmitterOwner_007fa630@@PAUEmitter_007fa630@@@Z

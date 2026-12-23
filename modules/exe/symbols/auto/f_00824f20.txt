@@ -1,0 +1,4 @@
+0x00824f20 ?LockIndexBuffer@Game_00669660@@QAEPAXHH@Z
+0x00823df0 ?Allocate@BufferMemory_00823df0@@QAEPAXI_N@Z
+0x02ea2108 ?g_kBufferMemory_02ea2108@@3VBufferMemory_00823df0@@A
+0x02f05cc0 ?g_akIndexBuffers_02f05cc0@@3PAUIndexBuffer_0082c440@@A

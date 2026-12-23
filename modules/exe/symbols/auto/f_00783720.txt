@@ -1,0 +1,11 @@
+0x00783720 ?ReloadAudioScripts2D@AudioManager_00783720@@QAE_NPBD@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00621850 ?GetItemCount_00621850@@YAIXZ
+0x00625200 ?QueryItem_00625200@@YAHIHHH@Z
+0x0086cba0 ?fn_0086cba0@Struct_0086cba0@@QAEPAUElem_0086cba0@@I@Z
+0x00872f10 ?Resume@Manager_00872f10@@QAEX_N@Z
+0x0086faa0 ?StartHotload_0086faa0@AudioManager_00783720@@QAEXPBD@Z
+0x00879110 ?LoadScripts_00879110@@YA_NPAVAudioManager_00783720@@PAVStringList_00783720@@H@Z
+0x00506da0 ?erase@?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@QAE?AV?$_Vector_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@2@V?$_Vector_const_iterator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@2@0@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009a35cc ??_C@_0P@IHOLOFLI@AudioScripts2D?$AA@

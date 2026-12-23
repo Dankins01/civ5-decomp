@@ -1,0 +1,3 @@
+0x007c6e70 ?ToString@NetHotDropNotice_007c6e70@@UAEXPADI@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x009be6dc ??_C@_0DI@KGNGCBAG@NetHotDropNotice?5?3?5Hot?5Drop?5Noti@

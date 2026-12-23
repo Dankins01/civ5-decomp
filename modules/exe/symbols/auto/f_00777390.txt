@@ -1,0 +1,8 @@
+0x00777390 ?RemoveThread@LuaHost_00777390@@QAEXPAUlua_State@@@Z
+0x0077d060 ?ReleaseFor@LuaRefList_0077d060@@QAEXPAUlua_State@@@Z
+0x0086a060 ?Lock_0086a060@@YAXXZ
+0x007769c0 ?LuaDestroyThread_007769c0@@YAHPAUlua_State@@@Z
+0x0088962a _lua_cpcall
+0x008895ee _lua_gc
+0x0086a070 ?Unlock_0086a070@@YAXXZ
+0x0077e540 ?OnAdded@Part_00777810@@QAEXXZ

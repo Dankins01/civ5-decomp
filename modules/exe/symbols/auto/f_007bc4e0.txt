@@ -1,0 +1,5 @@
+0x007bc4e0 ?DeletingDestructor@HandleUser_007bc4e0@@QAEPAXI@Z
+0x009b70b8 ??_7HandleUser_007bc4e0@@6B@
+0x007badb0 ??1Object_007bae40@@UAE@XZ
+0x00889881 ?ServiceThunk_009263db@@YGKK@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

@@ -1,0 +1,2 @@
+0x0058b980 ??$_Adjust_heap@PAUElement_0058b760@@HU1@U?$less@UElement_0058b760@@@std@@@std@@YAXPAUElement_0058b760@@HHU1@U?$less@UElement_0058b760@@@0@@Z
+0x0058b760 ??$_Push_heap@PAUElement_0058b760@@HU1@@std@@YAXPAUElement_0058b760@@HHU1@@Z

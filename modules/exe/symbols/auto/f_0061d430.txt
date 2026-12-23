@@ -1,0 +1,6 @@
+0x0061d430 ?GrowSize@?$FFastVector@UElem_0061d430@@$0A@$0DF@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0061d430@@$0A@@@@@QAEXI@Z
+0x0061d190 ??0Record_0061d190@@QAE@ABU0@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0061b880 ?DestroyRange@RecordVector_0061b880@@QAEXPAURecord_0061b880@@I@Z

@@ -1,0 +1,2 @@
+0x004ad910 ?OpenSlots_004ad910@@YAXXZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
