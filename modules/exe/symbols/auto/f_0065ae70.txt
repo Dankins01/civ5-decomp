@@ -1,0 +1,6 @@
+0x0065ae70 ??0State_0065ae70@@QAE@XZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x004c2890 ??0Table_004c2890@@QAE@XZ
+0x004c18a0 ??0ListBase_004c18a0@@QAE@UTag_005b3810@@URange_004c18a0@@ABUDefaults_02c573a8@@@Z
+0x02c573a8 ?g_kDefaults_02c573a8@@3UDefaults_02c573a8@@A

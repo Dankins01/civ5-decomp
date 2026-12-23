@@ -1,0 +1,2 @@
+0x006ae180 ?HandleFirstEvent@Holder_006ae180@@QAEXHPBUPoint2_006ae180@@PBMABM2@Z
+0x0069ac40 ?PassEvent@Control_006ae180@@QAEXHPBUPoint2_006ae180@@PBMPAM2@Z

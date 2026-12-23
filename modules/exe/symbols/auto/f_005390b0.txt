@@ -1,0 +1,8 @@
+0x005390b0 ?StartBuild@TerrainCell_005390b0@@QAEXPAVFJobSetImpl@@@Z
+0x00537280 ?StartMesh_00537280@TerrainCell_005390b0@@QAEXPAVFJobSetImpl@@@Z
+0x004769c0 _GetTempHeap
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x00468fa0 ?AddJob@FJobSetImpl@@QAEXPAX0H@Z
+0x00c16520 ?g_pending_00c16520@@3HA
+0x00958088 ?g_szJob_00958088@@3QBDB

@@ -1,0 +1,9 @@
+0x00889410 ?AppendVolumes_00889410@@YAXPAXAAVSaveString_007975e0@@@Z
+0x00939d80 __imp__AIL_sample_51_volume_levels@28
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045f8c0 ?Format@SaveString_007975e0@@QAAXPBDZZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045e5f0 ?Insert@SaveString_007975e0@@QAEXHHPBDH@Z
+0x009d42f4 ??_C@_0CG@KCLENA@?$CF9?42f?5?$CF6?42f?5?$CF10?42f?5?$CF8?42f?5?$CF9?42f?5?$CF@
+0x009d42a0 ??_C@_0FC@PFIMKNDF@?65?41?5surround?5volume?5Levels?3?6Fro@

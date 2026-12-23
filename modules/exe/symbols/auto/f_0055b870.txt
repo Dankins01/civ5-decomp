@@ -1,0 +1,14 @@
+0x0055b870 ?Connect@ColorKeyPanel_0055b870@@QAEHPAVMenu_0055b870@@@Z
+0x00679750 ?FindButton@Menu_0055b870@@QAEPAVButton_0055b870@@PBD@Z
+0x0055b260 ?OnSystem@ColorKeyPanel_0055b870@@QAEXHH@Z
+0x0055b2b0 ?OnType@ColorKeyPanel_0055b870@@QAEXHH@Z
+0x0055b500 ?OnReload@ColorKeyPanel_0055b870@@QAEXHH@Z
+0x0055b830 ?OnSave@ColorKeyPanel_0055b870@@QAEXHH@Z
+0x0055b360 ?OnReset@ColorKeyPanel_0055b870@@QAEXHH@Z
+0x0095946c ??_C@_0CL@MCPINIA@DebugMenu?1ColorKey_Panel?1System_@
+0x00959498 ??_C@_0CJ@IBDGFCCL@DebugMenu?1ColorKey_Panel?1System_@
+0x009594c4 ??_C@_0CJ@GNAKECJJ@DebugMenu?1ColorKey_Panel?1Type_Bu@
+0x009594f0 ??_C@_0CH@LFHPNIMJ@DebugMenu?1ColorKey_Panel?1Type_Bu@
+0x00959518 ??_C@_0CH@LCBMEOKH@DebugMenu?1ColorKey_Panel?1Reload_@
+0x00959540 ??_C@_0CF@GLFBOIOE@DebugMenu?1ColorKey_Panel?1Save_Bu@
+0x00959568 ??_C@_0CG@DEONLFEM@DebugMenu?1ColorKey_Panel?1Reset_B@

@@ -1,0 +1,2 @@
+0x006ae530 ?HandleSecondEvent@Holder_006ae530@@QAEXHPBUPoint2_006ae530@@PBMABM2@Z
+0x0069ad50 ?PassEvent@Control_006ae530@@QAEXHPBUPoint2_006ae530@@PBMPAM2@Z

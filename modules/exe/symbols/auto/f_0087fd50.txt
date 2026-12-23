@@ -1,0 +1,5 @@
+0x0087fd50 ?Compare@Sound_0087fd50@@QBEHABV1@@Z
+0x00875110 ?CompareBase@Sound_0087fd50@@QBEHABV1@@Z
+0x0087dd80 ?GetPosition@Listener_0087fd50@@QBEXPAUVector3_0087fd50@@@Z
+0x0086c4a0 ?GetListener@Sounds_0087fd50@@QAEPAVListener_0087fd50@@XZ
+0x05efc9b0 ?g_pSounds_0087fd50@@3PAVSounds_0087fd50@@A

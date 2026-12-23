@@ -1,0 +1,13 @@
+0x0086ed30 ?SetGlobalEffects@AudioManager_0086ed30@@QAE_NABVString_0086ed30@@@Z
+0x009ced20 ??_C@_0EA@CGBIOJDP@Audio?5could?5not?5set?5the?5global?5e@
+0x00422eb0 ?AudioLog_0086ed30@@YA_NHPBDZZ
+0x0045e5c0 ?GetInitData@String_0086ed30@@SAPAXXZ
+0x00466be0 ??0?$FixedBuffer_0086ed30@$0CAA@@@QAE@AAVString_0086ed30@@@Z
+0x0045fda0 ?Assign@String_0086ed30@@QAEXHPBDH@Z
+0x00939690 __imp___strupr
+0x00b48858 ?g_kCrc32_0086ed30@@3VCrc32_0086ed30@@A
+0x0047e030 ?Update@Crc32_0086ed30@@QBEIPBEII@Z
+0x00669f00 ?find@AudioTagMap_0086ed30@@QBE?AUiterator@1@ABI@Z
+0x009cf508 ??_C@_0CP@EAMJIHCM@ERROR?3?5GetAudioTagIndex?$CI?$CJ?3?5Could@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0086c030 ?ApplyEntry@AudioManager_0086ed30@@QAE_NH@Z

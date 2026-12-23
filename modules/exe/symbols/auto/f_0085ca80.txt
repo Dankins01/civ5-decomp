@@ -1,0 +1,3 @@
+0x0085ca80 ?SetSize@?$FFastVector@UElem_0085ca80@@$0A@$0BI@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0085ca80@@$0A@@@@@QAEXI@Z
+0x004da420 ??4TextureRef_0085ca80@@QAEAAU0@ABU0@@Z
+0x0082a120 ??1TextureRef_0085ca80@@QAE@XZ

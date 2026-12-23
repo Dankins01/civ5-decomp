@@ -1,0 +1,14 @@
+0x006aa300 ?ListValues@MaskedTexture_006aa300@@QAEXAAVEntries_006aa300@@@Z
+0x0069ed40 ?ListBaseValues@MaskedTexture_006aa300@@QAEXAAVEntries_006aa300@@@Z
+0x0077cbb0 ??0Entry_006aa300@@QAA@PBD0ZZ
+0x00692f90 ?GrowSize@Entries_006aa300@@QAEXI@Z
+0x0097d6e8 ?g_szNone_0097d6e8@@3QBDB
+0x0097d6ec ?g_szText_0097d6ec@@3QBDB
+0x0097d700 ?g_szNone_0097d700@@3QBDB
+0x0097d704 ?g_szText_0097d704@@3QBDB
+0x0097d6f0 ??_C@_0N@IELFKOAK@Texture?5Name?$AA@
+0x0097d708 ??_C@_09KMDHLEPL@Mask?5Name?$AA@
+0x0097d714 ??_C@_0N@CJKIJCEC@?$CF3?40f?0?5?$CF3?40f?$AA@
+0x0097d724 ??_C@_0P@HHBOFFLH@Texture?5Offset?$AA@
+0x0097d734 ??_C@_0BI@FIICCPIK@?$CF1?42f?0?51?42f?0?51?42f?0?51?42f?$AA@
+0x0097d74c ??_C@_05PDOBBJNA@Color?$AA@

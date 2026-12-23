@@ -1,0 +1,15 @@
+0x00583220 ?Release@Water_00583220@@QAEXXZ
+0x02ea1430 ?g_pRenderer_00583220@@3PAVRenderer_00583220@@A
+0x008255b0 ?ReleaseState@Renderer_00583220@@QAEXH@Z
+0x03fcf180 ?g_kCache_00583220@@3VCache_00583220@@A
+0x0045a540 ?Release@Cache_00583220@@QAEXH@Z
+0x0082a0d0 ?ReleaseSampler@Renderer_00583220@@QAEXH@Z
+0x02ea5140 ?g_kVertexBuffers_00583220@@3VHandlePool_00583220@@A
+0x0045a3b0 ?Release@HandlePool_00583220@@QAEHH@Z
+0x02ef9700 ?g_kIndexBuffers_00583220@@3VHandlePool_00583220@@A
+0x0082a0e0 ?ReleaseHandle@Renderer_00583220@@QAEXH@Z
+0x00829fa0 ?ReleaseTarget@Renderer_00583220@@QAEXH@Z
+0x00594280 ?Release@Targets_00583220@@QAEXXZ
+0x00580e70 ?Release@Mesh_00583220@@QAEXXZ
+0x0082a120 ??1Shader_00583220@@QAE@XZ
+0x00580bd0 ?Release@Waves_00583220@@QAEXXZ

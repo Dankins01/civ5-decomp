@@ -1,0 +1,8 @@
+0x004455a0 ?CheckConnectionAttempt@FNetSession_004455a0@@QAE_NPBUName_004455a0@@HH@Z
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x00422de0 ?Assign@FStringRef_0040a6b0@@QAEXPBD@Z
+0x060274c8 ?g_cEmpty_004455a0@FStringRef_0040a6b0@@2DA
+0x00432250 ?IsReady@Lobby_004455a0@@QAE_NXZ
+0x00468360 ?GetLogFileMgr_004455a0@@YAPAVLogFileMgr_004455a0@@XZ
+0x00a17f60 ??_C@_0BJ@DCDNCAOD@net_connection_debug?4log?$AA@
+0x00a19bb8 ??_C@_0DP@BABMJGNO@FNetSession?3?3CheckConnectionAtte@

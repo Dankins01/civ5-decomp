@@ -1,0 +1,11 @@
+0x00788210 ?OnUnitSelected@Panel_00788210@@QAEXPBUEvent_00788210@@@Z
+0x006c7f30 ?CreateGameHandle_00788210@@YA?AU?$Handle_00788210@VGame_00788210@@@@XZ
+0x006c7fd0 ?CreatePlayerHandle_00788210@@YA?AU?$Handle_00788210@VPlayer_00788210@@@@H@Z
+0x009a3c50 ??_C@_0BA@MPPHMGON@AS2D_BUILD_UNIT?$AA@
+0x00939054 __imp_?Bind@Results@Database@@QAE_NHPBD_N@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x009a3c60 ??_C@_0BE@CNIODJCJ@FirstSelectionSound?$AA@
+0x009a3c74 ??_C@_0P@BFJAOMD@SelectionSound?$AA@
+0x00939124 __imp_?GetText@Results@Database@@QAEPBDPBD@Z
+0x00786f10 ?Play@Panel_00788210@@QAEXPBD@Z
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ

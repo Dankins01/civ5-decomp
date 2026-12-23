@@ -1,0 +1,8 @@
+0x007ca9a0 ?Write@Message_007ca9a0@@QBEXAAVFDataStream@@@Z
+0x007c2da0 ??$for_each@V?$_Const_iterator@$0A@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@U?$SerializeFromSequenceContainer@$$CBU_GUID@@$$CBV?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@@@@std@@YA?AU?$SerializeFromSequenceContainer@$$CBU_GUID@@$$CBV?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@@@V?$_Const_iterator@$0A@@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@0@0U1@@Z
+0x0047dca0 ??6@YAAAVFDataStream@@AAV0@ABU_GUID@@@Z
+0x00478bb0 ??6FDataStream@@QAEXABD@Z
+0x00478f20 ??6FDataStream@@QAEXABI@Z
+0x00423440 ?Write@MessageBase_007c5510@@QBEXAAVFDataStream@@@Z
+0x00478c10 ?WriteString_00478c10@FDataStream@@QAEXABUString_007c5510@@@Z
+0x004a4d90 ?WriteInt_004a4d90@@YAAAVFDataStream@@AAV1@ABH@Z

@@ -1,0 +1,10 @@
+0x0060b170 ?AddCityLayouts@Layouts_0060b170@@QAEXXZ
+0x0060a9c0 ?ReadPicture@Layouts_0060b170@@QAEXABVString_0060b170@@PAULayout_0060b170@@@Z
+0x0060a500 ??0Layout_0060b170@@QAE@ABU0@@Z
+0x0060acc0 ?GrowSize@LayoutList_0060b170@@QAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0060b170@@SAPAXXZ
+0x0045fda0 ?Assign@String_0060b170@@QAEXHPBDH@Z
+0x00889db0 __chkstk
+0x00967958 ??_C@_0CG@BHOELLCL@assets?2LayoutSystem?2TF_Small_Cit@
+0x00967980 ??_C@_0CG@COOJCGEL@assets?2LayoutSystem?2TF_Large_Cit@

@@ -1,0 +1,9 @@
+0x006773a0 ?Shut@Screen_006773a0@@QAEXXZ
+0x00674a50 ?Call@LuaFunction_006773a0@@QAE?AVLuaValue_006773a0@@XZ
+0x0086b230 ?Release@LuaValue_006773a0@@QAEXXZ
+0x02c5941c ?g_pInterface_006773a0@@3PAVInterface_006773a0@@A
+0x00681fc0 ?DequeuePopup@Interface_006773a0@@QAEXPAVScreen_006773a0@@@Z
+0x0086b230 ?Release@LuaFunction_006773a0@@QAEXXZ
+0x0045fda0 ?Assign@String_006773a0@@QAEXHPBDH@Z
+0x00627510 ?_Erase@?$_Tree@V?$_Tmap_traits@HPAXU?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAX@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HPAXU?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAX@std@@$0A@$0A@$0A@@@$0A@@std@@@2@@Z
+0x0096f773 ?g_szEmpty_0096f773@@3QBDB

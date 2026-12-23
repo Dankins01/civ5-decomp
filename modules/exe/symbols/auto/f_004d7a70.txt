@@ -1,0 +1,2 @@
+0x004d7a70 ?AddText@Font_004d7a70@@QAEXPB_WI@Z
+0x004d7860 ?AddGlyph@Font_004d7a70@@QAEH_W@Z

@@ -1,0 +1,7 @@
+0x005dd670 ?QueueRect_005dd670@@YGXABUVec2_005dd670@@0PAUQueue_005dd670@@@Z
+0x007e1600 ?Map@ConstantBuffer_005dd670@@QAEPAURectConstants_005dd670@@H@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_005dd670@@QAEXH@Z
+0x00835ea0 ?Create@ConstantType_005dd670@@QAEPAVConstantBuffer_005dd670@@PAUQueue_005dd670@@@Z
+0x00823170 ?ReleaseBuffer@Renderer_005dd670@@QAEXH@Z
+0x02c713b8 ?g_pConstants_005dd670@@3PAVConstantType_005dd670@@A
+0x02ea1430 ?g_pRenderer_005dd670@@3PAVRenderer_005dd670@@A

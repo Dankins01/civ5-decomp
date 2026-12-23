@@ -1,0 +1,3 @@
+0x006accb0 ?Draw@Sweep_006accb0@@QAEXPAXPBUPoint_006accb0@@PBMHHH@Z
+0x0069afb0 ?DrawBase@Sweep_006accb0@@QAEXPAXPBUPoint_006accb0@@PBMHHH@Z
+0x00959820 __real@400921fb54442d18

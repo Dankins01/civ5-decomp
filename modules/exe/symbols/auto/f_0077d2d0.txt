@@ -1,0 +1,4 @@
+0x0077d2d0 ?Run@Answer_0077d2d0@@QAEXPAUlua_State@@PBD@Z
+0x0086a900 ?RunCommand_0086a900@@YA_NPAUlua_State@@PBDPADI@Z
+0x009a2744 ?g_szErr_0077d2d0@@3QBDB
+0x009a274c ??_C@_0BG@PMOGHBAP@ERR?3Invalid?5Lua?5State?$AA@

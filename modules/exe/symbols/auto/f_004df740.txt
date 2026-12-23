@@ -1,0 +1,8 @@
+0x004df740 ?UpdateTexts@WonderMenu_004df740@@QAEXXZ
+0x00950990 ??_C@_0BK@LMGEGPHD@Wonder?5Global?5Scale?3?5?$CF?42f?$AA@
+0x006be5d0 ?SetText@Label_004df740@@QAEXPBD@Z
+0x009509ac ??_C@_0BN@IEHKHCFF@Wonder?5Global?5Rotation?3?5?$CF?42f?$AA@
+0x009509cc ?g_szNoWonderSelected_009509cc@@3QBDB
+0x009509e0 ?g_szNoWonderSelected_009509e0@@3QBDB
+0x009509f4 ??_C@_0BM@HNGODJJN@Wonder?5Selected?5Scale?3?5?$CF?42f?$AA@
+0x00950a10 ??_C@_0BP@CLDCJMPC@Wonder?5Selected?5Rotation?3?5?$CF?42f?$AA@

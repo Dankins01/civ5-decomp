@@ -1,0 +1,4 @@
+0x0085e5d0 ?CreateBlendStates@Object_0085e5d0@@QAEXXZ
+0x02ea1430 ?g_pRenderer_0053ded0@@3PAVRenderer_0053ded0@@A
+0x05de5d84 ?g_kBlendColor_05de5d84@@3UColor_0053ded0@@A
+0x00822ea0 ?CreateSampler@Renderer_0053ded0@@QAEHHHHHHHHHABUColor_0053ded0@@@Z

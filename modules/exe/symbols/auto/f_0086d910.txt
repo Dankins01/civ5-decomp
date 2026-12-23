@@ -1,0 +1,2 @@
+0x0086d910 ??4Settings_0086d910@@QAEAAU0@ABU0@@Z
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

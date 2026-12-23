@@ -1,0 +1,15 @@
+0x0080a7d0 ?SetState_0080a7d0@@YAXPAUState_0080a7d0@@@Z
+0x02c72cdc ?g_pState_02c72cdc@@3PAUState_0080a7d0@@A
+0x02c72cbc ?g_i_02c72cbc@@3HA
+0x02c72cd4 ?g_i_02c72cd4@@3HA
+0x02c72cd8 ?g_i_02c72cd8@@3HA
+0x02c72c90 ?g_i_02c72c90@@3HA
+0x02c72c94 ?g_i_02c72c94@@3HA
+0x02c72c98 ?g_i_02c72c98@@3HA
+0x02c72c9c ?g_i_02c72c9c@@3HA
+0x02c72cac ?g_i_02c72cac@@3HA
+0x02c72ca0 ?g_i_02c72ca0@@3HA
+0x02c72d00 ?g_i_02c72d00@@3HA
+0x02c72d04 ?g_i_02c72d04@@3HA
+0x02c72ca8 ?g_i_02c72ca8@@3HA
+0x02c72ca4 ?g_i_02c72ca4@@3HA

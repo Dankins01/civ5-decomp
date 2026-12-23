@@ -1,0 +1,8 @@
+0x00496300 ?PumpMessages@Application_00496300@@QAEXXZ
+0x009399a0 __imp__PeekMessageW@20
+0x00939978 __imp__IsDialogMessageA@8
+0x0093997c __imp__IsWindow@4
+0x0046a510 ?erase@?$_Tree@V?$_Tset_traits@PAUHWND__@@U?$less@PAUHWND__@@@std@@V?$allocator@PAUHWND__@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x00939980 __imp__TranslateAcceleratorW@12
+0x00939984 __imp__TranslateMessage@4
+0x00939988 __imp__DispatchMessageW@4

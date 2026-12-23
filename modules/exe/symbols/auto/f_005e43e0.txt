@@ -1,0 +1,10 @@
+0x005e43e0 ?Draw@RiverMap_005e43e0@@QAEXPAX@Z
+0x00833510 ?Reset@Queue_005e43e0@@QAEXXZ
+0x007e1470 ?Map@ConstantBuffer_005e43e0@@QAEPAUD3DXMATRIX@@PAVQueue_005e43e0@@@Z
+0x0085b020 ?Unmap@ConstantBuffer_005e43e0@@QAEXXZ
+0x00c16518 ?g_iAntiAliasing_005e43e0@@3HA
+0x00965598 ??_C@_0BE@HCKIBJOJ@River?5Visualization?$AA@
+0x00833720 ?BeginBatch@Queue_005e43e0@@QAEIPAXII0PBDUColor_005e43e0@@M_N3I@Z
+0x00832e00 ?PushEntry@Queue_005e43e0@@QAEXHHF@Z
+0x00833ba0 ?Commit@Queue_005e43e0@@QAEHXZ
+0x008334c0 ?Enqueue@Queue_005e43e0@@QAEXH@Z

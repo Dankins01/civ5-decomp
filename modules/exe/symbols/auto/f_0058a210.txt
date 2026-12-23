@@ -1,0 +1,11 @@
+0x0058a210 ?Finish@Owner_0058a210@@QAEXXZ
+0x0059c980 ?Forward@Scene_004c89e0@@QAEXXZ
+0x00c2e918 ?g_kScene_004c89e0@@3VScene_004c89e0@@A
+0x0057a540 ?Finish@Task_0057a540@@QAEXXZ
+0x00580c70 ?Begin@Task_0057a540@@QAEXXZ
+0x00595820 ?Refresh@Part_005893d0@@QAEXXZ
+0x00586b70 ??1Scene_0058a210@@QAE@XZ
+0x0045e060 ??3Scene_0058a210@@SAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x007af800 ?Erase@PooledList_007af800@@QAEXII@Z
+0x00627510 ?_Erase@?$_Tree@V?$_Tmap_traits@HPAVScene_0058a210@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAVScene_0058a210@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HPAVScene_0058a210@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAVScene_0058a210@@@std@@$0A@$0A@$0A@@@$0A@@std@@@2@@Z

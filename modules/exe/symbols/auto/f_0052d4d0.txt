@@ -1,0 +1,11 @@
+0x0052d4d0 ?BuildMeshes@CoastMap_0052d4d0@@QAEXPAVMeshes_0052d4d0@@@Z
+0x00553fd0 ??1Mesh_0052d4d0@@QAE@XZ
+0x00889fb0 __alloca_probe_16
+0x00468f70 ??0JobSet_0052d4d0@@QAE@XZ
+0x0052c8b0 ?SetCapacity@Meshes_0052d4d0@@QAEXI@Z
+0x009578ac ??_7Job_0052d4d0@@6B@
+0x0052b230 ?GrowSize@Meshes_0052d4d0@@QAEXI@Z
+0x00957844 ?g_szFile_0052d4d0@@3QBDB
+0x00468fa0 ?AddJob@JobSet_0052d4d0@@QAEXPAXPBDH@Z
+0x00468fc0 ?Wait@JobSet_0052d4d0@@QAEXXZ
+0x00468f80 ??1JobSet_0052d4d0@@QAE@XZ

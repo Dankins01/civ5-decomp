@@ -1,0 +1,8 @@
+0x0083e9c0 ?CreateFromPicture_0083e9c0@@YA_NPAVTarget_0083e9c0@@ABVString_0083e9c0@@PBXH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0083e9c0@@SAPAXXZ
+0x0045ecf0 ?GetExtension@String_0083e9c0@@QBEXPAV1@D@Z
+0x0045da80 ??0StringRoom_0083e9c0@@QAE@AAVString_0083e9c0@@@Z
+0x05de5de0 ?g_ppReaders_0083e9c0@@3PAPAVReader_0083e9c0@@A
+0x05de5de4 ?g_ppReadersEnd_0083e9c0@@3PAPAVReader_0083e9c0@@A
+0x05df8108 ?g_bRemember_0083e9c0@@3_NA

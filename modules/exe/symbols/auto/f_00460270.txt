@@ -1,0 +1,7 @@
+0x00460270 ?ToFloat@String_00460270@@QBEMH@Z
+0x00460160 ?ToInt@String_00460270@@QBEHH_N@Z
+0x009396b0 __imp__strchr
+0x009396a0 __imp__isalnum
+0x00939830 __imp__isdigit
+0x0093964c __imp__isalpha
+0x0093966c __imp__toupper

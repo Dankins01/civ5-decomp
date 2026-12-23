@@ -1,0 +1,9 @@
+0x007ab8b0 ?SetFormation@FormationLink_007ab8b0@@QAEXPBUFormation_007ab8b0@@@Z
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007d9a10@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ
+0x00b28178 ?g_akProperties_00b28178@@3PAUProperty_007ab8b0@@A
+0x00939600 __imp__strcpy_s
+0x009aa0b4 ??_C@_0N@HOICCJIJ@AddFormation?$AA@
+0x009aa0c4 ??_C@_0N@JPIKLCLM@SetFormation?$AA@
+0x009aa0d4 ??_C@_0BI@DPEBLDJC@UpdateFormationProperty?$AA@

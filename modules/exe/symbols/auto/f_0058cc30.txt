@@ -1,0 +1,10 @@
+0x0058cc30 ?GetFreeTexture@LeaderTextures_0058cc30@@QAEHPBVIdSet_0058cc30@@HHH_N@Z
+0x02ea1430 ?g_pRenderer_0058cc30@@3PAVRenderer_0058cc30@@A
+0x00822900 ?GetRecord@Renderer_0058cc30@@QAEPAURecordView_0058cc30@@H@Z
+0x005854d0 ?Contains@IdSet_0058cc30@@QBE_NH@Z
+0x0095ec40 ??_C@_0BK@DBIDMBMM@Compressed?5Leader?5Texture?$AA@
+0x0082c6f0 ?CreateCompressed@Renderer_0058cc30@@QAEHHHHHPBDHH@Z
+0x0082f020 ??0TextureData_0058cc30@@QAE@HHHHHHHHH@Z
+0x0082c4f0 ?CreateTexture@Renderer_0058cc30@@QAEHPAVTextureData_0058cc30@@@Z
+0x0082f4f0 ??1TextureData_0058cc30@@QAE@XZ
+0x00565970 ?GrowSize@Entries_0058cc30@@QAEXI@Z

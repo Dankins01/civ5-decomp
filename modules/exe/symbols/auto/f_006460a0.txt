@@ -1,0 +1,5 @@
+0x006460a0 ??$_Uninit_fill_n@PAV?$vector@UElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@std@@IV12@V?$allocator@V?$vector@UElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@std@@@2@@std@@YAXPAV?$vector@UElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@0@IABV10@AAV?$allocator@V?$vector@UElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@std@@@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004da4f0 ?_Xlen@?$vector@UElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@std@@KAXXZ
+0x006c6a90 ??$_Allocate@UElement_006460a0@@@std@@YAPAUElement_006460a0@@IPAU1@@Z
+0x006442a0 ??$_Uninit_copy@V?$_Vector_const_iterator@UElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@std@@PAUElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@std@@YAPAUElement_006460a0@@V?$_Vector_const_iterator@UElement_006460a0@@V?$Allocator_006460a0@UElement_006460a0@@@@@0@0PAU1@AAV?$Allocator_006460a0@UElement_006460a0@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

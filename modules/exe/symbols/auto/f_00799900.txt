@@ -1,0 +1,12 @@
+0x00799900 ?Write@PackedStream_00799900@@QAEIIPBX@Z
+0x009a736c ??_C@_0BG@OIINPCJE@Not?5a?5writable?5stream?$AA@
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00a13e70 ??_C@_07CIFAGBMG@unknown?$AA@
+0x00a14254 ??_7Error_00799900@@6B@
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x00a1d12c __TI2?AVError_00799900@@
+0x0088a09e __CxxThrowException@8
+0x009a7384 ??_C@_05GDHACFMB@1?42?43?$AA@
+0x0080e94a _deflateInit_
+0x0080e944 _deflate
+0x00485850 ?Update@Checksum_00799900@@QAEXPBXI@Z

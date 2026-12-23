@@ -1,0 +1,7 @@
+0x007bd680 ?Measure@TextBox_007bd680@@QAEXH@Z
+0x009391e8 __imp__CreateCompatibleDC@4
+0x009391ec __imp__SetMapMode@8
+0x009391c0 __imp__SetBkMode@8
+0x009391f4 __imp__SelectObject@8
+0x00939208 __imp__DeleteDC@4
+0x00939914 __imp__DrawTextExA@24

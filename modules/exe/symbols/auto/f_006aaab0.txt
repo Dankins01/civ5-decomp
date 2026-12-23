@@ -1,0 +1,8 @@
+0x0082ca50 ?CreateMesh@Renderer_006aaab0@@QAEXPAPAUMesh_006aaab0@@PAII@Z
+0x02ea1430 ?g_pRenderer_006aaab0@@3PAVRenderer_006aaab0@@A
+0x006aaab0 ?Draw@Control_006aaab0@@QAEXHABUVec2_006aaab0@@ABMHHABUColor_006aaab0@@@Z
+0x0082a0e0 ?ReleaseHandle@Renderer_006aaab0@@QAEHI@Z
+0x007e13f0 ?Begin@ConstantBuffer_006aaab0@@QAEPAUConstants_006aaab0@@PAVQueue_006aaab0@@@Z
+0x0085b020 ?End@ConstantBuffer_006aaab0@@QAEXXZ
+0x00832e00 ?PushEntry@Queue_006aaab0@@QAEXHHF@Z
+0x02c5941c ?g_pUI_006aaab0@@3PAUUIManager_006aaab0@@A

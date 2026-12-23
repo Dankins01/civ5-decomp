@@ -1,0 +1,9 @@
+0x004e65b0 ?AddCopies@Maker_004e65b0@@QAEXAAV?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0BN@$0IA@@@@std@@II_NH@Z
+0x0082ca90 ?CopyMesh@Renderer_004e65b0@@QAEXPAPAUMesh_004e65b0@@PAII@Z
+0x02ea1430 ?g_pRenderer_004e65b0@@3PAVRenderer_004e65b0@@A
+0x004e3000 ?AddRef@HandlePool_00580e70@@QAEHH@Z
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x00c16438 ?g_aiFirst_00c16438@@3QBHB
+0x00c16410 ?g_aiSecond_00c16410@@3QBHB
+0x004d9540 ?_Insert_n@?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0BN@$0IA@@@@std@@IAEXV?$_Vector_const_iterator@IV?$FSTL_Tagged_Allocator@I$0A@$0BN@$0IA@@@@2@IABI@Z

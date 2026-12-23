@@ -1,0 +1,11 @@
+0x004a5850 ?IsCacheCurrent_004a5850@@YA_NAAVPath_004a5850@@AAV?$vector@VPath_004a5850@@V?$allocator@VPath_004a5850@@@std@@@std@@_N@Z
+0x00b4f468 ?g_bCacheOff_004a5850@@3_NA
+0x0093908c __imp_??0Connection@Database@@QAE@XZ
+0x004d6b90 ?GetUtf8Path@Path_004a5850@@QAEPBDXZ
+0x00943a64 ??_C@_0CM@EEMGCBFH@Select?5Version?5from?5ApplicationI@
+0x00b49338 ?g_pEngineOwner_004a5850@@3PAUEngineOwner_004a5850@@A
+0x0044bf10 ?CompareNoCase@Version_004a5850@@QBEHPBD@Z
+0x00943a90 ??_C@_0CC@HKFAECJE@Select?5count?$CI?$CK?$CJ?5from?5ScannedFile@
+0x00943ab4 ??_C@_0DJ@GJKHNIHN@Select?5DateTime?5from?5ScannedFile@
+0x004a4e30 ?IsFileCached_004a5850@@YA_NAAVResults@Database@@AAVPath_004a5850@@@Z
+0x00939110 __imp_??1Connection@Database@@QAE@XZ

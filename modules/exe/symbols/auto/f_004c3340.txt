@@ -1,0 +1,10 @@
+0x004c3340 ?SelectNextPlayer@GameViewState_004c3340@@QAEXHPAX@Z
+0x006c7fd0 ?CreatePlayerHandle_004c3340@@YA?AUPlayerHandle_004c3340@@H@Z
+0x0094e0f8 ?g_szLabel_004c3340@@3QBDB
+0x00679750 ?FindLabel@Menu_004c3340@@QAEPAVLabel_004c3340@@PBD@Z
+0x0094e12c ?g_szFormat_004c3340@@3QBDB
+0x0045f8c0 ?Format@String_004c3340@@QAAXPBDZZ
+0x006be5d0 ?SetText@Label_004c3340@@QAEXPBD@Z
+0x0067b1e0 ?Hide@Views_004c3340@@QAEXI@Z
+0x0067ade0 ?SetPlayer@Views_004c3340@@QAEXIH@Z
+0x0067adc0 ?Update@Views_004c3340@@QAEXI@Z

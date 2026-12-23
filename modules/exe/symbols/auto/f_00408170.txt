@@ -1,0 +1,9 @@
+0x00408170 ?OpenUserData@ModsDatabase_00408170@@QAE_NPBDHAAVConnection@Database@@_N@Z
+0x00889ce2 _memset
+0x009393a4 __imp__WideCharToMultiByte@32
+0x0040a120 ?FormatBuffer512_0068a250@@YAXPADPBDZZ
+0x0093907c __imp_?Open@Connection@Database@@QAE_NPBDH@Z
+0x00939058 __imp_?Execute@Connection@Database@@QBE_NPBDH@Z
+0x00408d50 ?CopyValues_00408170@@YG_NPAVModsDatabase_00408170@@PBDH@Z
+0x00a15984 ??_C@_0M@BPDIPNOC@?$CFs?2?$CFs?9?$CFi?4db?$AA@
+0x00a15990 ??_C@_0EA@HGDHFMHG@CREATE?5TABLE?5SimpleValues?$CIName?5T@

@@ -1,0 +1,16 @@
+0x007ae100 ?Show@FormationLink_007ae100@@QAEXPBD0@Z
+0x007ad9b0 ?StopSystems@FormationLink_007ae100@@QAEXXZ
+0x007ad790 ?SetUp@FormationLink_007ae100@@QAEXPBD@Z
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007d9a10@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ
+0x00616110 ?GetEntry@Registry_0075f080@@QBEPAUEntry_0075f080@@PBD@Z
+0x00a33f80 ?g_kFormations_00a33f80@@3VRegistry_0075f080@@A
+0x007ad430 ?PushMessage1c@MessageQueue_007d2800@@QAEPAUMessageBody1c_007ad430@@XZ
+0x02895008 ?g_msgQueues_007ae100@@3PAVMessageQueue_007d2800@@A
+0x01893980 ?g_currentHandler_00668db0@@3HA
+0x02894a00 ?g_handler_02894a00@@3HA
+0x02895780 ?g_Idx_00583620@@3HA
+0x00939600 __imp__strcpy_s
+0x009aa094 ?g_szAddFormation_009aa094@@3QBDB
+0x009aa0a4 ?g_szSetFormation_009aa0a4@@3QBDB

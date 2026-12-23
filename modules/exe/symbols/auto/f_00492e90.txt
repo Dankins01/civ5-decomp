@@ -1,0 +1,8 @@
+0x00492e90 ?FindMode_00492e90@@YGH_N@Z
+0x02cd2d8c ?g_uiModes_00492e90@@3IA
+0x02cd2d90 ?g_akModes_00492e90@@3PAUMode_00492e90@@A
+0x00b493c0 ?g_auiOrder_00492e90@@3PAIA
+0x00492d80 ?CompareShape_00492e90@@YAHPAXPBX1@Z
+0x0093998c __imp__GetDesktopWindow@0
+0x00939990 __imp__GetWindowRect@8
+0x0093980c __imp__qsort_s

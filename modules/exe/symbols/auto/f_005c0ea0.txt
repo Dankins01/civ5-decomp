@@ -1,0 +1,8 @@
+0x005c0ea0 ?Bind@Drawer_005c0ea0@@QAEXHH@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x007e1320 ?Map@ConstantBuffer_005c0ea0@@QAEPAUConstants_005c0ea0@@H@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_005c0ea0@@QAEXH@Z
+0x02c713ac ?g_pSlot_02c713ac@@3PBUConstantBuffer_005c0ea0@@B
+0x02c713c4 ?g_pSlot_02c713c4@@3PBUConstantBuffer_005c0ea0@@B
+0x04daec48 ?g_akBuffers_005c0ea0@@3PAUConstantBuffer_005c0ea0@@A
+0x00832fa0 ?Add@Builder_005c0ea0@@QAEXHH@Z

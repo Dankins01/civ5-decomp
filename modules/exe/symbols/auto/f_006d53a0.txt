@@ -1,0 +1,11 @@
+0x006d53a0 ?Send_006d53a0@@YGXPAVObject_006d53a0@@_N@Z
+0x006c7f30 ?CreateGameHandle_006d53a0@@YA?AUGameHandle_006d53a0@@XZ
+0x006cec60 ?PushMessage49_006cec60@MessageQueue_005d9d50@@QAEPAUMessageRecord_006cec60@@ABU2@PBUCopyStruct_00490310@@@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_Idx_00583620@@3HA
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x004c61e0 ?Find@ActivityTable_006d53a0@@QAEHPBD@Z
+0x00a344cc ?g_kActivities_00a344cc@@3VActivityTable_006d53a0@@A
+0x00939624 __imp__rand
+0x00985194 ??_C@_07LCMLCOED@FORTIFY?$AA@
+0x0098519c ?g_szIdle_0098519c@@3QBDB

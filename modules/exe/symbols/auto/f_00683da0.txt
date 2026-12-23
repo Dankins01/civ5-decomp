@@ -1,0 +1,8 @@
+0x00683da0 ?OnEvent@UIManager_00683da0@@QAEXPBUEvent_00683da0@@@Z
+0x009722e4 ??_C@_0CI@NMDEOLMJ@UIManager?5unloading?5texture?3?5?$FL?$CFs@
+0x00680680 ?erase@?$_Tree@V?$_Tmap_traits@HPAVTexture_00683da0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHPAVTexture_00683da0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x00972318 ??_C@_0EN@EAEOKCEH@UIManager?5unload?5request?5on?5text@
+0x00665eb0 ?_Inc@const_iterator@?$_Tree@V?$_Tmap_traits@HPAVTexture_00683da0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHPAVTexture_00683da0@@@std@@@3@$0A@@std@@@std@@QAEXXZ
+0x00972368 ??_C@_0EP@FJBBBGOB@UIManager?5unload?5request?5on?5icon@
+0x008648e0 ?_Inc@const_iterator@?$_Tree@V?$_Tmap_traits@HUFontEntry_00683da0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUFontEntry_00683da0@@@std@@@3@$0A@@std@@@std@@QAEXXZ
+0x0067d8a0 ?clear@?$list@IV?$allocator@I@std@@@std@@QAEXXZ

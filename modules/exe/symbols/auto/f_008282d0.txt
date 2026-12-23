@@ -1,0 +1,2 @@
+0x008282d0 ?CreateStandardStates@Renderer_008282d0@@QAEXXZ
+0x00822c40 ?CreateStates@Renderer_008282d0@@QAEXPAURenderStates_008282d0@@_N1HHM1EEHHHHHHHH@Z

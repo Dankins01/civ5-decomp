@@ -1,0 +1,8 @@
+0x008665f0 ?ReadCurves@Animated_008665f0@@QAEXPAVAnimation_008665f0@@@Z
+0x00570c80 ?Erase@TrackCurves_008665f0@@QAEXPAUTreeNode_008665f0@@@Z
+0x00852970 ?GetCurves@Animation_008665f0@@QAEPAUCurveList_008665f0@@XZ
+0x008634f0 ?GetText@Name_008665f0@@QBEHXZ
+0x00853f40 ?FindCurve_008665f0@@YA?AUCurveIter_008665f0@@PAUCurve_008665f0@@0H@Z
+0x0091fae0 _GetCurveReader_008665f0
+0x00923df0 _GetCurveInfo_008665f0
+0x00866570 ??ATrackCurves_008665f0@@QAEAAUTrackCurve_008665f0@@ABH@Z

@@ -1,0 +1,6 @@
+0x007cbdc0 ?Execute@SwapMessage_007cbdc0@@QAEXPAVSession_007cbdc0@@@Z
+0x006c7ec0 ?CreateGameHandle_007cbdc0@@YA?AUGameHandle_007cbdc0@@XZ
+0x004324b0 ?SwapSeats@Lobby_007cbdc0@@QAEXHH@Z
+0x00b49338 ?g_pEngineOwner_007cbdc0@@3PAUEngineOwner_007cbdc0@@A
+0x02c63de8 ?g_iPending_007cbdc0@@3HA
+0x009bfe38 ?g_kExtrasId_007cbdc0@@3UInterfaceId_007cbdc0@@B

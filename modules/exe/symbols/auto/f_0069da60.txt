@@ -1,0 +1,9 @@
+0x0069da60 ?ReadStyle@Control_0069da60@@QAEHPBD@Z
+0x0069b510 ?Split@Control_0069da60@@QAEXPBDAAVString_0069da60@@1@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0069da60@@SAPAXXZ
+0x0045fda0 ?Assign@String_0069da60@@QAEXHPBDH@Z
+0x00423ec0 ??0StringRoom_0069da60@@QAE@AAVString_0069da60@@@Z
+0x00979450 ?g_szOut_00979450@@3QBDB
+0x00979454 ?g_szOut_00979454@@3QBDB
+0x00939670 __imp___strnicmp

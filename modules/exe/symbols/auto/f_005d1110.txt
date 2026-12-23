@@ -1,0 +1,4 @@
+0x005d1110 ??1Object_005d1110@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00497550 ?erase@?$_Tree@V?$_Tset_traits@HULess_00497550@@V?$FSTL_Tagged_Allocator@H$0A@$0A@$03@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x005a7b20 ?_Tidy@?$list@U?$pair@$$CBHH@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHH@std@@$0A@$0A@$0A@@@@std@@IAEXXZ
