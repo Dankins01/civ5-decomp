@@ -1,0 +1,6 @@
+0x00c2e70b ?g_bEnabled_004bcc00@@3_NA
+0x005896c0 ?Show@Leaders_004bcc00@@QAEX_N@Z
+0x00c27d00 ?g_kLeaders_004bcc00@@3VLeaders_004bcc00@@A
+0x004bb7c0 ?Prepare@View_004bcc00@@AAEXXZ
+0x004bc9a0 ?Rebuild@View_004bcc00@@AAEXHH@Z
+0x004bcc00 ?Open@View_004bcc00@@QAEXHH@Z

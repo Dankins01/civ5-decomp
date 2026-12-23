@@ -1,0 +1,2 @@
+0x0053b810 ?Reset@Actor_005310a0@@QAEXHHH@Z
+0x005310a0 ?Reset@Scene_005310a0@@QAEXH@Z

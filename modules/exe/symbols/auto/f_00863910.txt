@@ -1,0 +1,5 @@
+0x009cbd90 ?g_fDefaultHeight_00863910@@3MA
+0x00842d90 ?GetSetting_00863910@@YAMPBDM@Z
+0x00863910 ?Load@Listener_00863910@@QAE_NXZ
+0x009cbd44 ??_C@_0CI@DFFAAGHP@Audio?5Listener?5Zoom?5Out?5Starting@
+0x009cbd6c ??_C@_0CE@EMNIKIJF@Audio?5Listener?5Rise?5Rate?5Multipl@

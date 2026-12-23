@@ -1,0 +1,2 @@
+0x005c7d20 ?Reserve@Buffer_0064abf0@@QAEXI@Z
+0x0064abf0 ?Add@Queue_0064abf0@@QAEXUHandle_0064abf0@@ABUArguments_0064abf0@@ABUHandler_0064abf0@@HH@Z

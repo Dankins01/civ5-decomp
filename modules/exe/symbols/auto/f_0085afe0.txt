@@ -1,0 +1,3 @@
+0x0085a1b0 ?Mark@Stack_0085afe0@@QAEXH@Z
+0x0085add0 ?Push@Parser_0085afe0@@AAEXHH@Z
+0x0085afe0 ?Begin@Parser_0085afe0@@QAEXHHH@Z

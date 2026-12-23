@@ -1,0 +1,6 @@
+0x02c62d84 ?g_hModule_006c7e60@@3PAUHINSTANCE__@@A
+0x02c62d88 ?g_pfnFactory_006c7e60@@3P6APAXXZA
+0x006c7da0 ?LogError_006c7e60@@YAXPBD0@Z
+0x006c7e60 ?Unload_006c7e60@@YA_NXZ
+0x00984c1c ??_C@_0M@FACAOGOA@FreeLibrary?$AA@
+0x00984c28 ??_C@_0N@IECAGAHP@GameCore?4log?$AA@
