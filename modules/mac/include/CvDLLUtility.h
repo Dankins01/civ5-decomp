@@ -43,6 +43,8 @@ public:
     virtual void sendGameInfo(const CvString&, const CvString&);
     // src: SDK
     virtual int getMillisecsPerTurn();
+    // src: SDK
+    virtual int getTurnsPerSecond();
 
 private:
     // src: GUESS (confidence: high)
