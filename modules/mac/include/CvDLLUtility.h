@@ -54,6 +54,8 @@ public:
     // src: SDK
     virtual void UninitGlobals();
     // src: SDK
+    virtual void SetDone(bool value);
+    // src: SDK
     virtual bool GetDone();
 
 private:

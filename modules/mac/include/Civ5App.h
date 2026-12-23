@@ -35,6 +35,15 @@ public:
         return m_interface;
     }
 
+    // src: GUESS 0x100585cb0 (confidence: high)
+    void setDone(bool value)
+    {
+        if (value)
+            m_flags |= 1u;
+        else
+            m_flags &= ~1u;
+    }
+
     // src: GUESS 0x100585ce0 (confidence: high)
     bool done() const
     {
