@@ -7,7 +7,7 @@ struct Params_00612be0
     Params_00612be0()
     {
         m_f48 = 1.3f;
-        m_f4C = 14.4f;
+        m_f4C = 14.400001f;
         m_f50 = 13.6f;
         m_f54 = 13.6f;
         m_f58 = 4.0f;
