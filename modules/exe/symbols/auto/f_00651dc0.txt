@@ -1,0 +1,10 @@
+0x00823180 ?CreateRenderer@Textures_00651dc0@@QAEPAVRenderer_00651dc0@@HHHH@Z
+0x0082c6f0 ?CreateTarget@Textures_00651dc0@@QAEHHHHHPBDHH@Z
+0x02ea1430 ?g_pkTextures_00651dc0@@3PAVTextures_00651dc0@@A
+0x00c26854 ?g_iTarget_00651dc0@@3HA
+0x006516a0 ?Init@First_00651dc0@@QAEXH@Z
+0x004f0fa0 ?Init@Second_00651dc0@@QAEXXZ
+0x004fad20 ?Init@Third_00651dc0@@QAEXXZ
+0x004ef5d0 ?Init@Fourth_00651dc0@@QAEXXZ
+0x00651dc0 ?Init@Overlay_00651dc0@@QAEXH@Z
+0x0096c31c ??_C@_0BA@BILLHILJ@Terrain?5Overlay?$AA@

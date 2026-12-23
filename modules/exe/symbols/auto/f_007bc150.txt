@@ -1,0 +1,3 @@
+0x0088989a _SetPresenter@12
+0x007bbfa0 ?SetResult@Window_007bc150@@AAEXH@Z
+0x007bc150 ?Refresh@Window_007bc150@@QAEHXZ

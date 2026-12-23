@@ -1,0 +1,4 @@
+0x0045e060 ?FStringFree_0049cc30@@YAXPAX@Z
+0x004605d0 ?GetInitData_0049cc30@@YAPAUStringData_0049cc30@@XZ
+0x0049ba00 ?Reserve@Array_0049cc30@@QAEXI@Z
+0x0049cc30 ??0Names_0049cc30@@QAE@XZ

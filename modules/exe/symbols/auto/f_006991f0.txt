@@ -1,0 +1,4 @@
+0x0067b2d0 ?Refresh@Screen_006991f0@@QAEXPAX@Z
+0x006861b0 ?Alloc@Strings_006991f0@@QAEPAVString_006991f0@@I@Z
+0x02c5941c ?g_pkStrings_006991f0@@3PAVStrings_006991f0@@A
+0x006991f0 ?SetTip@Control_006991f0@@QAEXPBD@Z

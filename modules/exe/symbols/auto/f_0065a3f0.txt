@@ -1,0 +1,4 @@
+0x0045a540 ?Free@Pool_0065a3f0@@QAEXH@Z
+0x03fcf180 ?g_kPool_0065a3f0@@3VPool_0065a3f0@@A
+0x0065a210 ?Reset@Atlas_0065a3f0@@AAEXXZ
+0x0065a3f0 ?Clear@Atlas_0065a3f0@@QAEXXZ
