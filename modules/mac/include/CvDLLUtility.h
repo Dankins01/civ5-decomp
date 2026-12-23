@@ -85,6 +85,8 @@ public:
     virtual void sendPbemTurn(PlayerTypes);
     // src: SDK
     virtual bool GetAdvisorBadAttackInterrupt();
+    // src: SDK
+    virtual bool GetAdvisorCityAttackInterrupt();
 
 private:
     // src: GUESS (confidence: high)

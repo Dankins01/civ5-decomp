@@ -28,3 +28,4 @@ address,name,source,linkage
 0x100585fa0,CvDLLUtility::ctrlKey,sdk:ICvEngineUtility4[130]@0x100e4d478,__ZN12CvDLLUtility7ctrlKeyEv
 0x100587300,CvDLLUtility::sendPbemTurn,sdk:ICvEngineUtility4[139]@0x100e4d478,__ZN12CvDLLUtility12sendPbemTurnE11PlayerTypes
 0x10059d4f0,CvDLLUtility::GetAdvisorBadAttackInterrupt,sdk:ICvEngineUtility4[214]@0x100e4d478,__ZN12CvDLLUtility28GetAdvisorBadAttackInterruptEv
+0x10059d520,CvDLLUtility::GetAdvisorCityAttackInterrupt,sdk:ICvEngineUtility4[216]@0x100e4d478,__ZN12CvDLLUtility29GetAdvisorCityAttackInterruptEv

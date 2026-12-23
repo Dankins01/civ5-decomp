@@ -9,6 +9,8 @@ struct GameOptions
     unsigned char beforeInterrupts[0x38];
     // src: GUESS (confidence: high)
     bool advisorBadAttackInterrupt;
+    // src: GUESS (confidence: high)
+    bool advisorCityAttackInterrupt;
 };
 
 // src: EXE 0x102a825a8
