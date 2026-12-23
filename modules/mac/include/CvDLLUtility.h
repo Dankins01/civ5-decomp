@@ -89,6 +89,8 @@ public:
     virtual bool GetAdvisorCityAttackInterrupt();
     // src: SDK
     virtual int GetTutorialLevel();
+    // src: SDK
+    virtual bool TunerConnected();
 
 private:
     // src: GUESS (confidence: high)

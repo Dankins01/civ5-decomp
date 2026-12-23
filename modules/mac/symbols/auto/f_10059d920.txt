@@ -1,0 +1,2 @@
+0x10059d920 __ZN12CvDLLUtility14TunerConnectedEv
+0x102a7bcf0 __ZN17cvLuaScriptSystem22ms_apSingletonInstanceE

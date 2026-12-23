@@ -30,3 +30,4 @@ address,name,source,linkage
 0x10059d4f0,CvDLLUtility::GetAdvisorBadAttackInterrupt,sdk:ICvEngineUtility4[214]@0x100e4d478,__ZN12CvDLLUtility28GetAdvisorBadAttackInterruptEv
 0x10059d520,CvDLLUtility::GetAdvisorCityAttackInterrupt,sdk:ICvEngineUtility4[216]@0x100e4d478,__ZN12CvDLLUtility29GetAdvisorCityAttackInterruptEv
 0x10059d530,CvDLLUtility::GetTutorialLevel,sdk:ICvEngineUtility4[217]@0x100e4d478,__ZN12CvDLLUtility16GetTutorialLevelEv
+0x10059d920,CvDLLUtility::TunerConnected,sdk:ICvEngineUtility4[223]@0x100e4d478,__ZN12CvDLLUtility14TunerConnectedEv
