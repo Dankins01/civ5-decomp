@@ -10,6 +10,8 @@ class CvDllDlcPackageInfoList
 {
 public:
     // src: SDK
+    virtual void* QueryInterface(GUID interfaceId);
+    // src: SDK
     virtual bool MoveNext();
     // src: SDK
     virtual void Reset();

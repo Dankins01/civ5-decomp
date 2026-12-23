@@ -1,0 +1,1 @@
+0x10057e020 __ZN23CvDllDlcPackageInfoList14QueryInterfaceE4GUID
