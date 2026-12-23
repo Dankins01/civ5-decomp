@@ -1,0 +1,2 @@
+0x006acb70 ?Handle@TurningControl_006acb70@@QAEXHPBUPoint2_006acb70@@PBMHH@Z
+0x0069ad50 ?PassEvent1C@Control_006acb70@@QAEXHPBUPoint2_006acb70@@PBMHH@Z

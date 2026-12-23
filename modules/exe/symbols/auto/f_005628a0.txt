@@ -1,0 +1,6 @@
+0x005628a0 ?CopyPart_005628a0@@YAPAUPart_005628a0@@ABUMesh_005628a0@@AAU2@II@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x004d9540 ?_Insert_n@?$vector@PAVBone_005628a0@@V?$FSTL_Tagged_Allocator@PAVBone_005628a0@@$0A@$0BN@$0IA@@@@std@@IAEXV?$_Vector_const_iterator@PAVBone_005628a0@@V?$FSTL_Tagged_Allocator@PAVBone_005628a0@@$0A@$0BN@$0IA@@@@2@IABQAVBone_005628a0@@@Z
+0x004d9c00 ?push_back@?$vector@UPart_005628a0@@V?$FSTL_Tagged_Allocator@UPart_005628a0@@$0A@$0BF@$03@@@std@@QAEXABUPart_005628a0@@@Z

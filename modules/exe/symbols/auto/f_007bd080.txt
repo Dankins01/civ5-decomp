@@ -1,0 +1,4 @@
+0x007bd080 ?Draw@Row_007bd080@@QAEHPAX@Z
+0x007bcd10 ?Load@Row_007bd080@@QAEXPBD@Z
+0x007bab70 ?DrawChildren@Row_007bd080@@QAEXPAX@Z
+0x007bcee0 ?Arrange@Row_007bd080@@QAEXXZ

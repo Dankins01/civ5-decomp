@@ -1,0 +1,7 @@
+0x007d4b10 ?SettleSwaps@Host_007d4b10@@QAEXXZ
+0x00432250 ?IsReady@Lobby_007d4b10@@QAE_NXZ
+0x006c7ec0 ?CreateGameHandle_007d4b10@@YA?AUGameHandle_007d4b10@@XZ
+0x007d30f0 ?IsSlotReady@Host_007d4b10@@QAEHH@Z
+0x007bf0f0 ??0SwapMessage_007d4b10@@QAE@HH_N@Z
+0x02c712e4 ?g_pHost_007d4b10@@3PAVHost_007d4b10@@A
+0x007bfbb0 ??1SwapMessage_007d4b10@@QAE@XZ

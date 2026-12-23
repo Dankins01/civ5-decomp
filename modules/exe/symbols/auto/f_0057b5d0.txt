@@ -1,0 +1,10 @@
+0x0057b5d0 ?SetConstants@Mirror_0057b5d0@@QAEXPAVCamera_0057b5d0@@PBUD3DXPLANE@@@Z
+0x0080e7a8 _D3DXPlaneTransform@12
+0x0080e7ae _D3DXMatrixReflect@8
+0x02c713f8 ?g_pFirstConstants_0057b5d0@@3PAVConstantType_0057b5d0@@A
+0x00835ea0 ?Create@ConstantType_0057b5d0@@QAEPAVConstantBuffer_0057b5d0@@PAVQueue_0057b5d0@@@Z
+0x007e12d0 ?Map@ConstantBuffer_0057b5d0@@QAEPAXH@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_0057b5d0@@QAEXH@Z
+0x02ea1430 ?g_pRenderer_0057b5d0@@3PAVRenderer_0057b5d0@@A
+0x00823170 ?ReleaseBuffer@Renderer_0057b5d0@@QAEXH@Z
+0x02c713e4 ?g_pSecondConstants_0057b5d0@@3PAVConstantType_0057b5d0@@A

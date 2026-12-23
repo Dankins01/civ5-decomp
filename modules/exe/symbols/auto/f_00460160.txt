@@ -1,0 +1,5 @@
+0x00460160 ?ToInt@String_00460160@@QBEHH_N@Z
+0x00939770 __imp__isspace
+0x0093964c __imp__isalpha
+0x0093966c __imp__toupper
+0x00939830 __imp__isdigit

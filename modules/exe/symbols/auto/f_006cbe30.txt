@@ -1,0 +1,14 @@
+0x006cbe30 ?TakeOver@Lobby_006cbe30@@QAE_NH@Z
+0x006c7ec0 ?CreateGame_006cbe30@@YA?AUGameHandle_006cbe30@@XZ
+0x02c712e4 ?g_pHost_006cbe30@@3PAVHost_006cbe30@@A
+0x007d30f0 ?GetJoiner@Host_006cbe30@@QAEPAVJoiner_006cbe30@@H@Z
+0x007d33a0 ?IsRejoining@Host_006cbe30@@QAE_NH@Z
+0x007d3420 ?GetOldSlot@Host_006cbe30@@QAEHH@Z
+0x004295d0 ?GetName@Joiner_006cbe30@@QAEPBDXZ
+0x00939514 __imp_??$?9DU?$char_traits@D@std@@V?$allocator@D@1@@std@@YA_NPBDABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x007bf130 ?IsSwapping_006cbe30@@YA_NXZ
+0x007bf120 ?SetSwapping_006cbe30@@YAXXZ
+0x007bf0f0 ??0Message_006cbe30@@QAE@HH_N@Z
+0x007d3080 ?Send@Host_006cbe30@@QAEXPBVMessage_006cbe30@@@Z
+0x007bfbb0 ?Destroy@Message_006cbe30@@QAEXXZ

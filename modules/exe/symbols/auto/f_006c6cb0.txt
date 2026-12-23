@@ -1,0 +1,6 @@
+0x006c6cb0 ??$_Insert@V?$_Iterator@$0A@@?$list@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@@?$vector@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@QAEXV?$_Vector_const_iterator@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@1@V?$_Iterator@$0A@@?$list@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@1@1Uforward_iterator_tag@1@@Z
+0x004da4f0 ?_Xlen@?$vector@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@KAXXZ
+0x006c6a90 ??$_Allocate@UElem_006c6cb0@@@std@@YAPAUElem_006c6cb0@@IPAU1@@Z
+0x006c6c00 ??$_Uninit_copy@PAUElem_006c6cb0@@PAU1@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@YAPAUElem_006c6cb0@@PAU1@00AAV?$Allocator_006c6cb0@UElem_006c6cb0@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x006c6c40 ??$_Uninit_copy@V?$_Iterator@$0A@@?$list@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@PAUElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@YAPAUElem_006c6cb0@@V?$_Iterator@$0A@@?$list@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@0@0PAU1@AAV?$Allocator_006c6cb0@UElem_006c6cb0@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x006c6ba0 ?_Reverse@?$vector@UElem_006c6cb0@@V?$Allocator_006c6cb0@UElem_006c6cb0@@@@@std@@QAEXPAUElem_006c6cb0@@0@Z

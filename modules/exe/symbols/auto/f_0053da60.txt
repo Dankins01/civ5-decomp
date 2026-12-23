@@ -1,0 +1,4 @@
+0x0053da60 ??0Map_0053da60@@QAE@XZ
+0x004d7290 ??0Grid_0053da60@@QAE@USize_0053da60@@PAUDefaults_0053da60@@@Z
+0x02c573a8 ?g_kDefaults_0053da60@@3UDefaults_0053da60@@A
+0x00889ce2 _memset

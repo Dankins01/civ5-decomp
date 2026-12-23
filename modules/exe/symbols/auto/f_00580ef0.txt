@@ -1,0 +1,5 @@
+0x00580ef0 ??0Object_00580ef0@@QAE@XZ
+0x00592cb0 ??0Levels_00592cb0@@QAE@XZ
+0x00468f70 ??0IntValue_0081d740@@QAE@XZ
+0x00a1bc50 ?g_float_009f72f4@@3MA
+0x0095da00 ??_7Table_00580ef0@@6B@

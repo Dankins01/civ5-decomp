@@ -1,0 +1,5 @@
+0x007ab7a0 ?UpdateColors@Screen_007ab7a0@@QAEXXZ
+0x007ab370 ?AddTeamColor@Screen_007ab7a0@@QAEXHH@Z
+0x0079d640 ?Send@Sender_0079d640@@QAEXPBDABM11@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x009a9ef0 ??_C@_0BH@DOPMMJPB@UpdatePrimaryTeamColor?$AA@

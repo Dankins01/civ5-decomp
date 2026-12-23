@@ -1,0 +1,14 @@
+0x0040aa50 ??0ModQueries_0040aa50@@QAE@PAVConnection@Database@@UVersion_0040aa50@@HH@Z
+0x0040a570 ??0String_00408d00@@QAE@ABV0@@Z
+0x0040a5f0 ??1Version_0040aa50@@QAE@XZ
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x00a15fd0 ??_C@_0GK@GOHBFKHM@SELECT?5MinVersion?0?5MaxVersion?5fr@
+0x00a16040 ??_C@_0GN@FBJFLKDC@SELECT?5PackageId?0?5MinVersion?0?5Ma@
+0x00a160b0 ??_C@_0GM@HDEOBJAJ@SELECT?5RelModId?0?5MinVersion?0?5Max@
+0x00a16120 ??_C@_0GJ@KNKCNEAB@SELECT?5MinVersion?0?5MaxVersion?5fr@
+0x00a16190 ??_C@_0GM@PMEEEHKH@SELECT?5PackageId?0?5MinVersion?0?5Ma@
+0x00a16200 ??_C@_0GL@CFPBMFBB@SELECT?5RelModId?0?5MinVersion?0?5Max@
+0x00a16270 ??_C@_0GB@JDOGGIFE@SELECT?5Value?5FROM?5ModProperties?5@
+0x00a162d8 ??_C@_0HB@CCGPJNHA@SELECT?51?5FROM?5ModProperties?5wher@
+0x00a16350 ??_C@_0GL@OMOOMNKO@SELECT?5RelModId?0?5MinVersion?0?5Max@

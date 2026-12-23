@@ -1,0 +1,9 @@
+0x004be540 ??0Session_004be540@@QAE@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0067a560 ??0PoolObject_00b21980@@QAE@XZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x009393fc __imp__QueryPerformanceCounter@4
+0x0094c5b0 ??_7Session_004be540@@6BFirst_004be540@@@
+0x0094c5ac ??_7Session_004be540@@6BSecond_004be540@@@
+0x009ca5a8 ??_7Second_004be540@@6B@

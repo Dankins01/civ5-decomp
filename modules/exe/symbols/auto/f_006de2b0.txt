@@ -1,0 +1,13 @@
+0x006de2b0 ?PushMessage_006de2b0@@YAXPAUlua_State@@ABUMessage_006de2b0@@@Z
+0x00985f98 ??_C@_06BLBFOJIO@IDName?$AA@
+0x006dcf10 ?SetField@LuaTable_006de2b0@@QAEXABVLuaObject@@PBD@Z
+0x00985fa0 ??_C@_07GOECOJOI@Advisor?$AA@
+0x006dd160 ?SetField@LuaTable_006de2b0@@QAEXABVLuaObject@@H@Z
+0x00985fa8 ??_C@_09LAKFEKHG@TitleText?$AA@
+0x00985fb4 ??_C@_08GDFHKNBI@BodyText?$AA@
+0x00985fc0 ??_C@_0BD@DKNFBCHL@ActivateButtonText?$AA@
+0x00985fd4 ??_C@_08NIDLDFH@Concept1?$AA@
+0x00985fe0 ??_C@_08CGKOOAJE@Concept2?$AA@
+0x00985fec ??_C@_08DPLFNBNF@Concept3?$AA@
+0x00985ff8 ??_C@_05NCIAECJK@Modal?$AA@
+0x006dcfd0 ?SetField@LuaTable_006de2b0@@QAEXABVLuaObject@@_N@Z

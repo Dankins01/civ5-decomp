@@ -1,0 +1,4 @@
+0x0058bc40 ?HasNewerFile@Environment_0058bc40@@QAE_NPBDPBU_FILETIME@@@Z
+0x0045e5c0 ?GetInitData@String_0058bc40@@SAPAXXZ
+0x0058bb70 ?GetFileNames@Environment_0058bc40@@QAEXPBDPAVString_0058bc40@@@Z
+0x00462920 ?GetFileTime_0058bc40@@YAXPAU_FILETIME@@PBD@Z

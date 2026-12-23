@@ -1,0 +1,8 @@
+0x005c0fd0 ?Draw@PathDrawer_005c0fd0@@QAEXPAX@Z
+0x009623b4 ??_C@_0O@LGCCGGLF@Movement?5Path?$AA@
+0x00833720 ?BeginBatch@DrawBatchQueue_005c0fd0@@QAEIPAXHHHPBDUColor_005c0fd0@@M_N3I@Z
+0x005c0ea0 ?Bind@PathDrawer_005c0fd0@@QAEXHH@Z
+0x00832f10 ?Add@DrawBatchQueue_005c0fd0@@QAEXHH@Z
+0x00833ba0 ?Commit@DrawBatchQueue_005c0fd0@@QAEHXZ
+0x008334c0 ?Enqueue@DrawBatchQueue_005c0fd0@@QAEXH@Z
+0x009623c4 ??_C@_07EADDBBKH@God?5Ray?$AA@

@@ -1,0 +1,2 @@
+0x006c8390 ?HexDistance_006c8390@@YAHHHHH@Z
+0x02c62d88 ?g_handleFactory_02dd201c@@3P6APAXXZA

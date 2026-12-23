@@ -1,0 +1,6 @@
+0x004b14f0 ??1Request_004b14f0@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x009464fc ??_7RequestMessage_004b14f0@@6B@
+0x00946508 ??_7ReplyMessage_004b14f0@@6B@
+0x004b0550 ??$_Destroy_range@V?$Allocator_004b14f0@URecord_004b14f0@@@@@std@@YAXPAURecord_004b14f0@@0AAV?$Allocator_004b14f0@URecord_004b14f0@@@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x00939e44 __imp__SteamAPI_UnregisterCallResult

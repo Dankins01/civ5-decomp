@@ -1,0 +1,5 @@
+0x00566600 ?erase@?$_Tree@V?$_Tset_traits@UElem_00566600@@U?$less@UElem_00566600@@@std@@V?$allocator@UElem_00566600@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x00565370 ?_Erase@?$_Tree@V?$_Tset_traits@UElem_00566600@@U?$less@UElem_00566600@@@std@@V?$allocator@UElem_00566600@@@3@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tset_traits@UElem_00566600@@U?$less@UElem_00566600@@@std@@V?$allocator@UElem_00566600@@@3@$0A@@std@@@2@@Z
+0x00565130 ?_Inc@const_iterator@?$_Tree@V?$_Tset_traits@UElem_00566600@@U?$less@UElem_00566600@@@std@@V?$allocator@UElem_00566600@@@3@$0A@@std@@@std@@QAEXXZ
+0x00565e50 ?erase@?$_Tree@V?$_Tset_traits@UElem_00566600@@U?$less@UElem_00566600@@@std@@V?$allocator@UElem_00566600@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x0045e080 ??3@YAXPAX@Z

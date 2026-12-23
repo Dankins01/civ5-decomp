@@ -1,0 +1,7 @@
+0x0057b8e0 ?CreateRotationTexture_0057b8e0@@YGPAXI@Z
+0x0082f020 ?Create@TextureData_0057b8e0@@QAEXHHHHHHHHH@Z
+0x00a1be30 __real@3df0000301109066
+0x0080e78a _D3DXFloat32To16Array@12
+0x02ea1430 ?g_pRenderer_0057b8e0@@3PAVRenderer_0057b8e0@@A
+0x0082c4f0 ?CreateTexture@Renderer_0057b8e0@@QAEPAXPAVTextureData_0057b8e0@@@Z
+0x0082f4f0 ?FreeBuffer@TextureData_0057b8e0@@QAEXXZ

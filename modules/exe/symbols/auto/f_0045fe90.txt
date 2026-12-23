@@ -1,0 +1,10 @@
+0x0045fe90 ?SetUTF8@String_0045fe90@@QAE_NPBD@Z
+0x00889fb0 __alloca_probe_16
+0x009393a0 __imp__MultiByteToWideChar@24
+0x009393a4 __imp__WideCharToMultiByte@32
+0x0045e0a0 ?Allocate_0045fe90@@YAPAXIHPBDHHH@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x0045fda0 ?Assign@String_0045fe90@@QAEXHPBDH@Z
+0x009f9f50 ?g_szFile_009f9f50@@3QBDB
+0x009f9f60 ?g_szFile_009f9f60@@3QBDB

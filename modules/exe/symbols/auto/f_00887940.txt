@@ -1,0 +1,9 @@
+0x00887940 ?End@AudioSystemMiles_00887940@@QAEXHH@Z
+0x00422eb0 ?AssertMsg_00887940@@YA_NHPBDZZ
+0x009d35f8 ?g_szIllegalIndex_009d35f8@@3QBDB
+0x00885f00 ?GetFirstValue@Unk_00920300@@QAEHH@Z
+0x00885f20 ?GetSecondValue@Unk_00920300@@QAEHH@Z
+0x00888da0 ?MSS_AIL_register_EOS_callback@@YAHPAX0@Z
+0x00888dc0 ?MSS_AIL_register_stream_callback@@YAHPAX0@Z
+0x00888c90 ?MSS_AIL_end_sample@@YAHPAX@Z
+0x00888d00 ?MSS_AIL_pause_stream@@YAHPAX@Z

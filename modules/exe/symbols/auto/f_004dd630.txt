@@ -1,0 +1,5 @@
+0x004dd630 ?Init@Particles_004dd630@@QAEXHHHHHIHPAVBlock_004dd630@@@Z
+0x02ea1430 ?g_pRenderer_004dd630@@3PAVRenderer_004dd630@@A
+0x00823180 ?CreateBuffers@Renderer_004dd630@@QAEPAUBuffers_004dd630@@HHHH@Z
+0x0082cba0 ?CreatePage@Renderer_004dd630@@QAEPAUPage_004dd630@@HI@Z
+0x004da320 ?Fill@Block_004dd630@@QAEXH@Z

@@ -1,0 +1,3 @@
+0x007a8570 ??0Buffers_007a8570@@QAE@ABUSettings_007a8570@@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB

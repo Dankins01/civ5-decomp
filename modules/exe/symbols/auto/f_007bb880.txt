@@ -1,0 +1,11 @@
+0x007bb880 ?Start@Service_007bb880@@QAEHPAUOptions_007bb880@@H@Z
+0x00939418 __imp__InterlockedIncrement@4
+0x009393dc __imp__InterlockedDecrement@4
+0x00939410 __imp__Sleep@4
+0x02c63adc ?g_lServiceRefs_02c63adc@@3JA
+0x008897e0 ?StartSockets_008897e0@@YAHXZ
+0x007bbdd0 ??0Receiver_007bb880@@QAE@XZ
+0x007bbd00 ??0Sender_007bb880@@QAE@XZ
+0x007bbf00 ?SetField58@FieldOwner_00454710@@QAEXH@Z
+0x007bb710 ?DefaultNotify_007bb710@@YAXXZ
+0x0045e0a0 ??2@YAPAXI@Z

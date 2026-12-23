@@ -1,0 +1,5 @@
+0x00589920 ?SetUpView@Scene_00589920@@QAEXPAUView_00589920@@@Z
+0x0084afe0 ?GetPlanes@Camera_00589920@@QAEXPAX@Z
+0x0080e766 _D3DXMatrixInverse@12
+0x00a1bd94 __real@ff7fffff
+0x00951094 __real@7f7fffff

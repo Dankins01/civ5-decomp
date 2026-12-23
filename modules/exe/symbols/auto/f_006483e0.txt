@@ -1,0 +1,6 @@
+0x006483e0 ??0Lists_006483e0@@QAE@XZ
+0x02bf4b78 ?g_iFirst_02bf4b78@@3HA
+0x02bf538c ?g_iSecond_02bf538c@@3HA
+0x00645250 ?reserve@?$vector@VParams_00643ed0@@V?$Allocator_00645250@VParams_00643ed0@@@@@std@@QAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e0a0 ??2@YAPAXI@Z

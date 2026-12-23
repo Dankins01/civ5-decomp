@@ -1,0 +1,13 @@
+0x004edef0 ?Create@Borders_004edef0@@QAEXXZ
+0x00664480 ?GetView@Camera_004edef0@@QBE?AUMatrix_004edef0@@XZ
+0x006644b0 ?GetProjection@Camera_004edef0@@QBE?AUMatrix_004edef0@@XZ
+0x004eaa80 ?LoadTextures@Borders_004edef0@@QAEXXZ
+0x009518d4 ??_C@_0CC@JCMKJJKB@?4?2App?2Graphics?2CultureBorders?4cp@
+0x007e51a0 ??0Shader_004edef0@@QAE@XZ
+0x02ea1430 ?g_pRenderer_004edef0@@3PAVRenderer_004edef0@@A
+0x0082c320 ?CreateIndexBuffer@Renderer_004edef0@@QAEHHIHH@Z
+0x00824f20 ?LockIndexBuffer@Renderer_004edef0@@QAEPAHHH@Z
+0x00a29b80 ?g_aiStrip_004edef0@@3QBHB
+0x00824f60 ?UnlockIndexBuffer@Renderer_004edef0@@QAEXHHH@Z
+0x004ede30 ?OnEvent_004ede30@Borders_004edef0@@QAEXXZ
+0x004e8e80 ?OnEvent_004e8e80@Borders_004edef0@@QAEXXZ

@@ -1,0 +1,6 @@
+0x004b22c0 ?reserve@?$vector@URecord_004b22c0@@V?$Allocator_004b22c0@URecord_004b22c0@@@@@std@@QAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004da4f0 ?_Xlen@?$vector@URecord_004b22c0@@V?$Allocator_004b22c0@URecord_004b22c0@@@@@std@@KAXXZ
+0x004b1aa0 ??$_Allocate@URecord_004b22c0@@@std@@YAPAURecord_004b22c0@@IPAU1@@Z
+0x004b1f30 ??$_Uninit_copy@V?$_Vector_iterator@URecord_004b22c0@@V?$Allocator_004b22c0@URecord_004b22c0@@@@@std@@PAURecord_004b22c0@@V?$Allocator_004b22c0@URecord_004b22c0@@@@@std@@YAPAURecord_004b22c0@@V?$_Vector_iterator@URecord_004b22c0@@V?$Allocator_004b22c0@URecord_004b22c0@@@@@0@0PAU1@AAV?$Allocator_004b22c0@URecord_004b22c0@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x004b20d0 ??$_Destroy_range@V?$Allocator_004b22c0@URecord_004b22c0@@@@@std@@YAXPAURecord_004b22c0@@0AAV?$Allocator_004b22c0@URecord_004b22c0@@@@U_Nonscalar_ptr_iterator_tag@0@@Z

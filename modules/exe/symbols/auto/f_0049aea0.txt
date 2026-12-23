@@ -1,0 +1,10 @@
+0x0049aea0 ?reserve@?$vector@VSaveString_007975e0@@V?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@@std@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x004da4f0 ?_Xlen@?$vector@VSaveString_007975e0@@V?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@@std@@KAXXZ
+0x00497620 ??$_Uninit_copy@V?$_Vector_iterator@VSaveString_007975e0@@V?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@@std@@PAVSaveString_007975e0@@V?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@@std@@YAPAVSaveString_007975e0@@V?$_Vector_iterator@VSaveString_007975e0@@V?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@@0@0PAV1@AAV?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00499da0 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@@std@@YAXPAVSaveString_007975e0@@0AAV?$FSTL_Tagged_Allocator@VSaveString_007975e0@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z

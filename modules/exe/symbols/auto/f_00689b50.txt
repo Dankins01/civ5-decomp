@@ -1,0 +1,4 @@
+0x00689b50 ?IsShown@Filter_00689b50@@QAE_NUPosition_00689b50@@@Z
+0x006c7f00 ?CreateGame_00689b50@@YA?AU?$Created_00689b50@VGame_00689b50@@@@XZ
+0x006c7f60 ?CreateMap_00689b50@@YA?AU?$Created_00689b50@VMap_00689b50@@@@XZ
+0x00689a70 ?Find@PlotSet_00689b50@@QAE?AUIterator@1@ABUPosition_00689b50@@@Z

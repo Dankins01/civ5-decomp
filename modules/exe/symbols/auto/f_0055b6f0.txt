@@ -1,0 +1,12 @@
+0x0055b6f0 ?Load@ColorKeySystem_0055b6f0@@QAEX_N@Z
+0x0055b170 ?OnFileChanged@ColorKeySystem_0055b6f0@@QAEXXZ
+0x00a2b3d4 ?g_aszRows_0055b6f0@@3PAPBDA
+0x00959420 ??_C@_0CC@NAKPMOHL@?4?2App?2Graphics?2ColorKeySystem?4cp@
+0x0082f020 ??0TextureData_0055b6f0@@QAE@HHHHHHHHH@Z
+0x008328a0 ?SetCallback@TextureData_0055b6f0@@QAEXP6AXPAX@Z0@Z
+0x02ea1430 ?g_pRenderer_0055b6f0@@3PAVRenderer_0055b6f0@@A
+0x0082c4f0 ?CreateTexture@Renderer_0055b6f0@@QAEPAXPAVTextureData_0055b6f0@@@Z
+0x00a2b3e8 ?g_aszColumns_0055b6f0@@3PAPBDA
+0x00959444 ??_C@_0BD@ENCKFMMN@?$CFs_?$CFs_ColorKey?4tga?$AA@
+0x0055b3c0 ?LoadPicture@ColorKeySystem_0055b6f0@@QAEXHHPBD@Z
+0x0082f4f0 ??1TextureData_0055b6f0@@QAE@XZ

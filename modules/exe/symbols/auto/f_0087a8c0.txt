@@ -1,0 +1,14 @@
+0x0087a8c0 ?AddTag_0087a8c0@@YA_NPAVTagNames_0087a8c0@@PBDPAUItem_0087a8c0@@@Z
+0x00423ec0 ??0StringBuffer_0087a8c0@@QAE@AAVString_0087a8c0@@@Z
+0x0045fda0 ?Assign@String_0087a8c0@@QAEXHPBDPAH@Z
+0x00b48858 ?g_kCrc32_0087a8c0@@3VCrc32_0087a8c0@@A
+0x0047e030 ?Update@Crc32_0087a8c0@@QBEIPBDII@Z
+0x00669f00 ?find@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@QAE?AViterator@12@ABI@Z
+0x0040a6b0 ??1String_0087a8c0@@QAE@XZ
+0x00788c50 ?insert@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@QAE?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@_N@2@ABU?$pair@$$CBIH@2@@Z
+0x004650c0 ?push_back@NameList_0087a8c0@@QAEXABVString_0087a8c0@@@Z
+0x00423ec0 ??0StringBuffer_0087a8c0@@QAE@AAV?$StringT_0087a8c0@D@@@Z
+0x0045fda0 ?Assign@?$StringT_0087a8c0@D@@QAEXHPBDPAH@Z
+0x0040a6b0 ??1?$StringT_0087a8c0@D@@QAE@XZ
+0x004650c0 ?push_back@NameList_0087a8c0@@QAEXABV?$StringT_0087a8c0@D@@@Z
+0x0040a6b0 ?Release@String_0087a8c0@@QAEXXZ

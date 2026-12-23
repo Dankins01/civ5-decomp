@@ -1,0 +1,11 @@
+0x004976c0 ?PlayMovie@Application_004976c0@@QAEXXZ
+0x02c712e4 ?g_pHost_004976c0@@3PAUHost_004976c0@@A
+0x0093b460 ??_C@_0BC@CBNBPEJD@?4?2App?2Civ5App?4cpp?$AA@
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x004d4ae0 ??0MoviePlayer_004976c0@@QAE@XZ
+0x00b4f5f5 ?g_bSkippable_004976c0@@3_NA
+0x00939408 __imp__GetTickCount@0
+0x004d4900 ?IsFinished@MoviePlayer_004976c0@@QAE_NXZ
+0x00a1bc70 __real@4f800000
+0x00a1bc94 __real@3a83126f
+0x00496300 ?PumpMessages@Application_004976c0@@QAEXXZ

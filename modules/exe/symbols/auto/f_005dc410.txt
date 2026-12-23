@@ -1,0 +1,14 @@
+0x005dc410 ?SetConstants@Window_005dc410@@QAEXXZ
+0x02c713a4 ?g_pBuffer_005dc410@@3PAVConstantBuffer_005dc410@@A
+0x007e1320 ?Map@ConstantBuffer_005dc410@@QAEPAUConstants_005dc410@@H@Z
+0x0094e7c8 __real@3f4ccccd
+0x0094f36c __real@42c80000
+0x00a1bc50 __real@3f800000
+0x0094e8fc __real@3b03126f
+0x00964f44 __real@43300000
+0x00964f40 __real@43530000
+0x00a1bd88 __real@3c23d70a
+0x0095fc2c __real@42400000
+0x00bfe468 ?g_kSize_005dc410@@3UVec2_005dc410@@A
+0x00bfe470 ?g_kInverse_005dc410@@3UVec2_005dc410@@A
+0x0084d8c0 ?Unmap@ConstantBuffer_005dc410@@QAEXH@Z

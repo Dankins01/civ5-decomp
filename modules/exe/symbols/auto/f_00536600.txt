@@ -1,0 +1,5 @@
+0x00536600 ?SetLevel@Terrain_00536600@@QAEXI@Z
+0x02cdad9c ?g_iShaderModel_00536600@@3HA
+0x02ea1430 ?g_pRenderer_00536600@@3PAVRenderer_00536600@@A
+0x0082a0e0 ?ReleaseHandle@Renderer_00536600@@QAEHI@Z
+0x005363d0 ?MakeMesh@Terrain_00536600@@QAEXPAIHHH_NIHH@Z

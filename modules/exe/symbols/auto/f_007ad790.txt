@@ -1,0 +1,14 @@
+0x007ad790 ?SetUp@FormationLink_007ad790@@QAEXPBD@Z
+0x02894a00 ?g_iSecond_007ad790@@3HA
+0x01893980 ?g_iFirst_007ad790@@3HA
+0x02895780 ?g_iThird_007ad790@@3HA
+0x02895008 ?g_akQueues_007ad790@@3PAVMessageQueue_007ad790@@A
+0x007ad590 ?PushMessage@MessageQueue_007ad790@@QAEPAUCreate_007ad790@@XZ
+0x00939600 __imp__strcpy_s
+0x00a33f80 ?g_kFormations_007ad790@@3VRegistry_007ad790@@A
+0x00616110 ?GetEntry@Registry_007ad790@@QBEPBUProperties_007ad790@@PBD@Z
+0x00b28178 ?g_akProperties_00b28178@@3PAUProperty_007ad790@@A
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x009aa07c ?g_szUpdateFormationProperty_009aa07c@@3QBDB
+0x00420b70 ?WriteString@PacketWriter_007d9a10@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ

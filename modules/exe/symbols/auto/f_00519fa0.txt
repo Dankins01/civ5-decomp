@@ -1,0 +1,7 @@
+0x00519fa0 ?Read@Terrain_00519fa0@@QAEXAAVStream_0082bde0@@@Z
+0x00b9bb88 ?g_bUseTempHeap_00b9bb88@@3HA
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x00516690 ?SetSize@?$FFastVector@I$00$0CL@$0BAJ@UTerrainPieceAllocator_005084e0@@@@QAEXI@Z
+0x00516490 ?SetSize@?$FFastVector@E$00$0CL@$0BAJ@UTerrainPieceAllocator_005084e0@@@@QAEXI@Z
+0x00516530 ?SetSize@?$FFastVector@G$00$0CL@$0BAJ@UTerrainPieceAllocator_005084e0@@@@QAEXI@Z
+0x00519e60 ?SetSize@?$FFastVector@UElem_00519e60@@$00$0CL@$0BAJ@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00519e60@@$00@@@@QAEXI@Z

@@ -1,0 +1,13 @@
+0x0077ed00 ?AddNames@NameCollector_0077ed00@@QAEXVLuaObject_0077ed00@@H@Z
+0x0086b040 ?IsTable@LuaObject_0077ed00@@QBE_NXZ
+0x0086ba10 ?begin@LuaObject_0077ed00@@QBE?AVLuaIterator_0077ed00@@XZ
+0x0086baa0 ?end@LuaObject_0077ed00@@QBE?AVLuaIterator_0077ed00@@XZ
+0x0086b530 ??8LuaIterator_0077ed00@@QBE_NABV0@@Z
+0x0086b230 ??1LuaObject_0077ed00@@QAE@XZ
+0x0086aee0 ?GetType@LuaObject_0077ed00@@QBEHXZ
+0x0086aea0 ?Push@LuaObject_0077ed00@@QBE_NXZ
+0x0088952e _lua_gettop
+0x00889564 _lua_tolstring
+0x00889576 _lua_settop
+0x00889ce8 _memcpy
+0x0086b580 ??ELuaIterator_0077ed00@@QAEAAV0@XZ

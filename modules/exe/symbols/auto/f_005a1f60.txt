@@ -1,0 +1,8 @@
+0x005a1f60 ?Draw@Drawer_005a1f60@@QAEXPAVDrawBatchQueue_005a1f60@@HPAX1IIH1_NHPBD@Z
+0x00468fc0 ?Wait@FJobSetImpl@@QAEXXZ
+0x008337a0 ?BeginBatch@DrawBatchQueue_005a1f60@@QAEIPAX0II0PBDUBatchVec4_005a1f60@@M_N3I@Z
+0x00832fa0 ?AddState@DrawBatchQueue_005a1f60@@QAEXHH@Z
+0x0059f710 ?QueueMatching@Drawer_005a1f60@@QAEXPAURequest_005a1f60@@PAVDrawBatchQueue_005a1f60@@H@Z
+0x00832f10 ?Add@DrawBatchQueue_005a1f60@@QAEXHH@Z
+0x00833ba0 ?Commit@DrawBatchQueue_005a1f60@@QAEHXZ
+0x008334c0 ?Enqueue@DrawBatchQueue_005a1f60@@QAEXH@Z

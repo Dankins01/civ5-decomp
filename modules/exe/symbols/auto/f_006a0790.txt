@@ -1,0 +1,5 @@
+0x006a0790 ?InitializeField@TextField_006a0790@@QAEXXZ
+0x0069a930 ?InitializeBase@TextField_006a0790@@QAEXXZ
+0x02c5941c ?g_pTextPool_006a0790@@3PAVTextPool_006a0790@@A
+0x006861b0 ?Allocate@TextPool_006a0790@@QAEPAVText_006a0790@@H@Z
+0x006b9950 ?SetFlag08000000@Control_006a0790@@QAEX_N@Z

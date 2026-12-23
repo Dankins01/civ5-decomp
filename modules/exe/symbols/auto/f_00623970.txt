@@ -1,0 +1,5 @@
+0x00623970 ?AddMatchingGuids_00623970@@YA_NAAVGuidList_00623970@@IH@Z
+0x02bf5138 ?g_uiItems_00623970@@3IA
+0x02bf5134 ?g_ppItems_00623970@@3PAPAUItem_00623970@@A
+0x00621b10 ?HasGuid@GuidList_00623970@@QBE_NABU_GUID@@@Z
+0x00622fa0 ?_Insert@?$list@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABU_GUID@@@Z

@@ -1,0 +1,6 @@
+0x00858dd0 ??0Object_00858dd0@@QAE@XZ
+0x009cb558 ??_7Object_00858dd0@@6B@
+0x00853a50 ?Init@TreeA_00858dd0@@QAEXXZ
+0x00853d50 ?Init@TreeB_00858dd0@@QAEXXZ
+0x00a1bc50 __real@3f800000
+0x05df8084 ?g_i_05df8084@@3HA

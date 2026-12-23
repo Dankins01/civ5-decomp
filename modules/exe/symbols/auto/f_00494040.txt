@@ -1,0 +1,9 @@
+0x00494040 ?SaveLanguages@App_00494040@@QAEXPBULanguages_00494040@@@Z
+0x0093b698 ?g_szUserSettings_0093b698@@3QBDB
+0x0093b668 ??_C@_0CB@LPDGBMFA@The?5currently?5selected?5language?4@
+0x0093b68c ??_C@_08BENDAOKD@Language?$AA@
+0x0093b6e0 ?g_szUserSettings_0093b6e0@@3QBDB
+0x0093b6a8 ??_C@_0CI@GFNKGIDE@The?5currently?5selected?5spoken?5la@
+0x0093b6d0 ??_C@_0O@HICNBKON@AudioLanguage?$AA@
+0x006c7ea0 ?CreateGame_00494040@@YA?AUGameRef_00494040@@XZ
+0x007aeaa0 ?SetLanguage@Audio_00494040@@QAEXPBD@Z
