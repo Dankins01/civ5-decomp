@@ -1,0 +1,2 @@
+0x100b23b40 _FStringW_GetStringInitData
+0x100efb920 _gFStringWInitData
