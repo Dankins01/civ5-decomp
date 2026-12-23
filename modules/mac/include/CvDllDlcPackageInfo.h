@@ -8,6 +8,8 @@ class CvDllDlcPackageInfo
 {
 public:
     // src: SDK
+    virtual void* QueryInterface(GUID interfaceId);
+    // src: SDK
     virtual GUID GetPackageID();
 
 private:
