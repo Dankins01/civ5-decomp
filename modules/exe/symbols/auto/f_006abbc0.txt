@@ -1,0 +1,8 @@
+0x0045e060 ?FStringFree_006abbc0@@YAXPAX@Z
+0x0045e080 ?FreeAligned_006abbc0@@YAXPAX@Z
+0x0045a3b0 ?Free@Pool_006abbc0@@QAEXH@Z
+0x02ea5140 ?g_kPool_006abbc0@@3VPool_006abbc0@@A
+0x0082a120 ??1Entry_006abbc0@@QAE@XZ
+0x0069f5a0 ??1Base_006abbc0@@UAE@XZ
+0x0097e660 ??_7Image_006abbc0@@6B@
+0x006abbc0 ??1Image_006abbc0@@UAE@XZ

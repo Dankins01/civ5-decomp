@@ -1,0 +1,8 @@
+0x0084abf0 ?GetPosition@Host_008639d0@@QBE?AUVector_008639d0@@XZ
+0x0084ac10 ?GetFront@Host_008639d0@@QBE?AUVector_008639d0@@XZ
+0x0084b100 ?GetUp@Host_008639d0@@QBE?AUVector_008639d0@@XZ
+0x0087de70 ?SetPosition@Listener_008639d0@@QAE_NABUVector_008639d0@@@Z
+0x0087dda0 ?SetOrientation@Listener_008639d0@@QAE_NABUVector_008639d0@@0@Z
+0x0086c4a0 ?GetListener@Engine_008639d0@@QAEPAVListener_008639d0@@XZ
+0x05efc9b0 ?g_pkEngine_008639d0@@3PAVEngine_008639d0@@A
+0x008639d0 ?Update_008639d0@@YGXPBVHost_008639d0@@@Z

@@ -1,0 +1,3 @@
+0x00539cc0 ?GetSize_00539f40@@YGMPBULabel_00539f40@@@Z
+0x00c164e0 ?g_uiMinimum_00539f40@@3IA
+0x00539f40 ?GetBlockSize_00539f40@@YGIPBULabel_00539f40@@@Z

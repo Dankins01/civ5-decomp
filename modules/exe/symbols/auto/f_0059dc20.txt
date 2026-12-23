@@ -1,0 +1,10 @@
+0x0045e0a0 ?FireMalloc_0059dc20@@YAPAXIHPBDHHH@Z
+0x005a5ea0 ??0System_0059dc20@@QAE@XZ
+0x005a6af0 ?Init@System_0059dc20@@QAEXHHHHHH@Z
+0x0059f660 ?SetPoster@System_0059dc20@@QAEXPAVPoster_0059dc20@@@Z
+0x0059f670 ?SetCallback@System_0059dc20@@QAEXP6AXXZ@Z
+0x0059cb00 ?Reserve@Commands_0059dc20@@QAEXI@Z
+0x0059d170 ?OnEvent_0059dc20@@YAXXZ
+0x0059d7e0 ?PostDeferred@Poster_0059dc20@@AAEXXZ
+0x0059dc20 ?Init@Poster_0059dc20@@QAEXH@Z
+0x0096018c ??_C@_0CH@PEKIIJLN@?4?2App?2Graphics?2cvParticleVisSyst@

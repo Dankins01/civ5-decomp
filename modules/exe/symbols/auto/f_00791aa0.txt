@@ -1,0 +1,5 @@
+0x0045e060 ?FStringFree_00791aa0@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_00791aa0@@YAPAUStringData_00791aa0@@XZ
+0x0045fda0 ?Assign@Text_00791aa0@@QAEXHPBDH@Z
+0x00791430 ?Write@Stream_00791aa0@@QAEXPAHVText_00791aa0@@@Z
+0x00791aa0 ?Add@Writer_00791aa0@@QAEAAV1@VText_00791aa0@@@Z
