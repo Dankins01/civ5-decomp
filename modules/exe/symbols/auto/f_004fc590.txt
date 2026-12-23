@@ -1,0 +1,12 @@
+0x004fb860 ?ClearA@PartA_004fc590@@QAEXXZ
+0x004f0e50 ?ClearB@PartB_004fc590@@QAEXXZ
+0x004ee030 ?ClearC@PartC_004fc590@@QAEXXZ
+0x004f9db0 ?ClearD@PartD_004fc590@@QAEXXZ
+0x005eca50 ?ClearE@PartE_004fc590@@QAEXXZ
+0x008255b0 ?DeleteTask@Textures_004fc590@@QAEXH@Z
+0x02ea1430 ?g_pkTextures_004fc590@@3PAVTextures_004fc590@@A
+0x0045a540 ?Add@Pool_004fc590@@QAEXH@Z
+0x03fcf180 ?g_kPool_004fc590@@3VPool_004fc590@@A
+0x00c26854 ?g_iHandleA_004fc590@@3HA
+0x00c26858 ?g_iHandleB_004fc590@@3HA
+0x004fc590 ?Clear@Scene_004fc590@@QAEXXZ

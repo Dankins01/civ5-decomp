@@ -1,0 +1,9 @@
+0x0088952e _lua_gettop
+0x0088953a _lua_pushboolean
+0x0086a120 ?LogError_005d8020@@YAXPBDZZ
+0x009648ec ?g_szError_005d8020@@3QBDB
+0x00b49338 ?g_pkGlobal_005d8020@@3PAUGlobal_005d8020@@A
+0x005d7110 ?IsMouseOverResource@Overlay_005d8020@@QAE_NXZ
+0x01890328 ?g_kOverlay_005d8020@@3VOverlay_005d8020@@A
+0x005d8020 ?Lua_MouseOver_005d8020@@YAHPAUlua_State@@@Z
+0x00963fec ??_C@_0BP@LDILFLGJ@MouseOverStrategicViewResource?$AA@

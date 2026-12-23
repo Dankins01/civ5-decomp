@@ -1,0 +1,3 @@
+0x00468fc0 ?Wait@JobSet_00504ac0@@QAEXXZ
+0x00834cb0 ?SortItems@Object_00504ac0@@QAEXXZ
+0x00504ac0 ?Sort@Queue_00504ac0@@QAEXH@Z
