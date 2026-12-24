@@ -1,0 +1,5 @@
+0x00437510 ?Disconnect@NetSteamServer_00436ac0@@QAEXPAUSession_00437510@@@Z
+0x00436040 ?RemoveFrom_00436040@Session_00437510@@QAEXAAV?$list@PAUClient_00437510@@V?$allocator@PAUClient_00437510@@@std@@@std@@@Z
+0x060274f4 ?g_netLogger@@3PAULogger444930@@A
+0x00939e14 __imp__SteamGameServer
+0x00a19004 ??_C@_0DG@LNKHMKHC@STEAM?3?5Server?5connection?5closed?5@

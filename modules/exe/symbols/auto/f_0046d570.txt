@@ -1,0 +1,14 @@
+0x0046d570 ?FileExists_0046d570@@YA_NPBD@Z
+0x0045ebe0 ?ExtractDriveLetter@FStringA_0046d570@@QBEXAAV1@@Z
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x00422de0 ?Assign@CountedString_0046f5e0@@QAEXPBD@Z
+0x00422d30 ??4String_00422d30@@QAEAAV0@ABV0@@Z
+0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z
+0x060274c8 ?g_empty_00435a30@@3DA
+0x00b4884c ?g_kCurrentThread_00b4884c@@3UThreadLocal_00b4884c@@A
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0093925c __imp__TlsGetValue@4
+0x0093940c __imp__GetFileAttributesA@4
+0x009396b0 __imp__strchr
+0x00939678 __imp__free
+0x060274bc _s_kEmpty_0040a570

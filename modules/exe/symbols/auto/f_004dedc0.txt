@@ -1,0 +1,9 @@
+0x004dedc0 ?DrawOverlay@Drawer_004dedc0@@QAEXPBUModel_004dedc0@@HPAHPBUD3DXMATRIX@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x00514390 ?Free@Pool_0059b890@@QAEXH@Z
+0x00b9bb90 ?g_kPool_0059b890@@3VPool_0059b890@@A
+0x004de670 ?DrawMeshOverlay_004dedc0@@YAXPBUModel_004dedc0@@HPBUD3DXMATRIX@@EAAUPointVector_004dedc0@@@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x004769c0 _GetTempHeap

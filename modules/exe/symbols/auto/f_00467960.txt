@@ -1,0 +1,7 @@
+0x00467960 ?Release_00467960@File_0045d750@@QAEXXZ
+0x00461ba0 ?Close@File_0045d750@@AAEXXZ
+0x00939678 __imp__free
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274bc _s_FStringAInitData
+0x060274cc _s_FStringWInitData
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA

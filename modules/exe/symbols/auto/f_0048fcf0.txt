@@ -1,0 +1,6 @@
+0x0048fcf0 ?ResizeWith@TextVector_0048fcd0@@QAEXIUText_0048fcd0@@@Z
+0x00465320 ?_Insert_n@TextVector_0048fcd0@@AAEXUIter_0048fcf0@@IABUText_0048fcd0@@@Z
+0x0046c420 ?erase@TextVector_0048fcd0@@AAE?AUIter_0048fcf0@@U2@0@Z
+0x00939678 __imp__free
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x060274bc _s_FStringAInitData

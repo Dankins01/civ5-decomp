@@ -35,7 +35,7 @@ public:
 
     // Whether some entry equals the key.
     // src: GUESS (confidence: low)
-    bool Contains(const Key_00622c30& kKey) const
+    __forceinline bool Contains(const Key_00622c30& kKey) const
     {
         for (Node* pNode = m_pHead->m_pNext; pNode != m_pHead; pNode = pNode->m_pNext)
         {
@@ -47,7 +47,7 @@ public:
 
     // Unlinks and frees a node; returns the one after it.
     // src: GUESS (confidence: low)
-    Node* Erase(Node* pNode)
+    __forceinline Node* Erase(Node* pNode)
     {
         Node* pNext = pNode->m_pNext;
         if (pNode != m_pHead)

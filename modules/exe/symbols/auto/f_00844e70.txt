@@ -1,0 +1,2 @@
+0x00844e70 ?Add@Manager_00844e70@@QAEXPAVShared_00844cb0@@@Z
+0x00844500 ?_Insert_n@?$vector@URef_00844cb0@@V?$allocator@URef_00844cb0@@@std@@@std@@IAEXV?$_Vector_const_iterator@URef_00844cb0@@V?$allocator@URef_00844cb0@@@std@@@2@IABURef_00844cb0@@@Z

@@ -1,0 +1,3 @@
+0x007b9a00 ?Activate@Host_007b97d0@@QAEJH@Z
+0x006a32b0 ?GetValue@Selection_007b97d0@@QBEHXZ
+0x007bbf40 ?SetTarget@Owner_007bbf40@@QAEXPAVTarget_007bbf40@@H@Z

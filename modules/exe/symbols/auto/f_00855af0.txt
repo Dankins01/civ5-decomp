@@ -1,0 +1,4 @@
+0x00855af0 ?Remove@Kinds_00855af0@@QAEXPBH@Z
+0x05de5de0 ?g_ppReaders_0083e9c0@@3PAPAVReader_0083e9c0@@A
+0x05de5de4 ?g_ppReadersEnd_0083e9c0@@3PAPAVReader_0083e9c0@@A
+0x008532d0 ??$_Find_if@V?$_Vector_iterator@PAVTyped_008532d0@@V?$allocator@PAVTyped_008532d0@@@std@@@std@@UHasType_008532d0@@@std@@YA?AV?$_Vector_iterator@PAVTyped_008532d0@@V?$allocator@PAVTyped_008532d0@@@std@@@0@V10@0UHasType_008532d0@@@Z

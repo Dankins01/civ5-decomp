@@ -1,0 +1,4 @@
+0x004dd020 ?GetNodeTransform_004dd020@@YA?AUMatrix_004dd020@@PAUHost_0043e7d0@@HH@Z
+0x004dad90 ?NextValid@Host_0043e7d0@@QAE?AUNodeIter_0043e7d0@@H@Z
+0x004dadf0 ?FindNext@NodeIter_0043e7d0@@QAEHXZ
+0x00a1bc50 __real@3f800000

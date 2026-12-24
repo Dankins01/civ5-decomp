@@ -1,0 +1,7 @@
+0x00463410 ?FindFiles_00463410@@YAHPAXPBD@Z
+0x004634f0 ?FindFiles_004634f0@@YAHPAXPBD@Z
+0x0046f3c0 ?FindFiles@Owner_00463410@@QAEHPAXPBD@Z
+0x0046f210 ?FindFiles2@Owner_00463410@@QAEHPAXPBD@Z
+0x00464910 ?_Xran@?$vector@PAUUnk_0046f570@@V?$allocator@PAUUnk_0046f570@@@std@@@std@@KAXXZ
+0x060274dc ?g_pExtraOwners_060274dc@@3PAV?$vector@PAUUnk_0046f570@@V?$allocator@PAUUnk_0046f570@@@std@@@std@@A
+0x060274e0 ?g_pMainOwner_060274e0@@3PAUUnk_0046f570@@A

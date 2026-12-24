@@ -1,0 +1,9 @@
+0x006d8e10 ?SendCity_006d8e10@@YGXPAVCity_006d8e10@@H@Z
+0x006c7f30 ?GetGame_006d8e10@@YA?AUOwnedGame_006d8e10@@XZ
+0x006c7f60 ?GetMap_006d8e10@@YA?AUOwnedMap_006d8e10@@XZ
+0x004c03f0 ?FromPosition@Transform_006d50c0@@QBE?AUHex_006d50c0@@UPosition_006d50c0@@@Z
+0x00c166e0 ?g_kTransform_006d50c0@@3VTransform_006d50c0@@A
+0x006d0660 ?PushMessage2b_006d0660@MessageQueue_005d9d50@@QAEPAUMessageRecord_006d0660@@ABU2@PBUCopyStruct_00490310@@@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A

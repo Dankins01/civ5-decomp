@@ -1,0 +1,6 @@
+0x005a5980 ?AddShaders@Owner_005a5980@@QAEXXZ
+0x0082a120 ??1ShaderRef_005a5980@@QAE@XZ
+0x007e4090 ?MakeDefault@ShaderRef_005a5980@@QAEXXZ
+0x007e43a0 ?MakeOther@ShaderRef_005a5980@@QAEXXZ
+0x005a4300 ?NewNode@List_005a5980@@QAEIABUNode_005a5980@@@Z
+0x0059ffb0 ?InsertAfter@List_005a5980@@QAEXII@Z

@@ -1,4 +1,4 @@
-// Clears a table: erases its first entry until the first one is the end marker's.
+// Puts every entry of a hash table back into its bucket after the table grew, until the first one is the end marker's.
 // src: GUESS (confidence: low)
 struct Node_00842600
 {
@@ -25,7 +25,7 @@ public:
     // src: GUESS (confidence: low) [0x00842600]
     void Clear();
     // src: GUESS (confidence: low) [0x00842480]
-    Position_00842600 Erase(const int& iKey, Node_00842600* pNode);
+    Position_00842600 Insert(const int& iKey, Node_00842600* pNode);
 
     int m_aiPad00[2];  // src: GUESS (confidence: low)
     // src: GUESS (confidence: low)
@@ -38,5 +38,5 @@ public:
 void Table_00842600::Clear()
 {
     for (Node_00842600* pNode = *m_ppFirst; pNode != *m_ppEnd; pNode = *m_ppFirst)
-        Erase(pNode->m_iKey, pNode);
+        Insert(pNode->m_iKey, pNode);
 }
