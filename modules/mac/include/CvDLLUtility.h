@@ -64,6 +64,8 @@ public:
     // src: SDK
     virtual int getMillisecsPerTurn();
     // src: SDK
+    virtual float getSecsPerTurn();
+    // src: SDK
     virtual int getTurnsPerSecond();
     // src: SDK
     virtual int getTurnsPerMinute();

@@ -1,0 +1,2 @@
+0x1005853b0 __ZN12CvDLLUtility14getSecsPerTurnEv
+0x100c2f634 _gSharedOneTenth
