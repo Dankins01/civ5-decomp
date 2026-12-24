@@ -1,0 +1,1 @@
+0x100a239d0 __ZN24CvWorldBuilderMapModData15GetMapDataEntryEv

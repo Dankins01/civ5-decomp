@@ -17,7 +17,13 @@ class Civ5App
     // src: GUESS (confidence: high)
     CvDLLInterfaceIFaceBase* m_interface;
 
-    unsigned char m_beforeModsConnection[0x1400 - 0x150];
+    // src: GUESS (confidence: high)
+    unsigned char m_beforeFlags[0x1168 - 0x150];
+
+    // src: GUESS 0x100585ce0 (confidence: high)
+    unsigned int m_flags;
+
+    unsigned char m_beforeModsConnection[0x1400 - 0x116c];
 
     // Storage for the Database::Connection subobject constructed at 0x1009fc860.
     // src: GUESS (confidence: high)
@@ -27,6 +33,21 @@ public:
     CvDLLInterfaceIFaceBase* interface() const
     {
         return m_interface;
+    }
+
+    // src: GUESS 0x100585cb0 (confidence: high)
+    void setDone(bool value)
+    {
+        if (value)
+            m_flags |= 1u;
+        else
+            m_flags &= ~1u;
+    }
+
+    // src: GUESS 0x100585ce0 (confidence: high)
+    bool done() const
+    {
+        return (m_flags & 1) != 0;
     }
 
     Database::Connection* modsConnection()

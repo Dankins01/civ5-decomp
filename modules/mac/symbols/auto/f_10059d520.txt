@@ -1,0 +1,2 @@
+0x10059d520 __ZN12CvDLLUtility29GetAdvisorCityAttackInterruptEv
+0x102a825a8 __ZN16cvOptionsManager18g_GameOptionsStoreE

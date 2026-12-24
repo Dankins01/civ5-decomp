@@ -1,0 +1,2 @@
+0x1009cc600 __ZNK8Database7Results10GetColumnsEv
+0x100b88aba _gAllColumns

@@ -1,0 +1,2 @@
+0x100b0adc0 __ZN12FIFileSystem11GetInstanceEv
+0x1070ade90 __ZN12FIFileSystem12ms_pInstanceE

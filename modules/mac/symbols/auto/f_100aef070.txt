@@ -1,0 +1,2 @@
+0x100aef070 __ZN12FAutoArchive16EnableCallStacksEb
+0x100eac5e0 _gAutoArchiveCallStacksEnabled

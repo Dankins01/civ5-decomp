@@ -1,0 +1,1 @@
+0x100581f30 __ZN12CvDLLUtility12sendGameInfoERK8CvStringS2_

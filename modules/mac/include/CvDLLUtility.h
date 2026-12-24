@@ -7,6 +7,14 @@ class CvDLLInterfaceIFaceBase;
 // src: SDK
 class CvString;
 
+// src: SDK
+enum AdvancedStartActionTypes : int;
+// src: SDK
+enum PlayerTypes : int;
+
+// src: SDK
+enum HurryTypes : int;
+
 namespace Database {
 // src: SDK
 class Connection;
@@ -39,6 +47,54 @@ public:
     virtual CvString GetPitbossSmtpPassword() const;
     // src: SDK
     virtual CvString GetPitbossEmail() const;
+    // src: SDK
+    virtual void sendGameInfo(const CvString&, const CvString&);
+    // src: SDK
+    virtual void sendAdvancedStartAction(AdvancedStartActionTypes, PlayerTypes, int, int, int, bool);
+    // src: SDK
+    virtual void sendMinorCivQuestNoInterest(PlayerTypes, bool);
+    // src: SDK
+    virtual void sendMinorCivQuestCompleted(PlayerTypes, bool);
+    // src: SDK
+    virtual void sendMinorCivIntrusion(PlayerTypes, int);
+    // src: SDK
+    virtual void sendPlayerHurry(HurryTypes);
+    // src: SDK
+    virtual void hotJoinComplete() const;
+    // src: SDK
+    virtual int getMillisecsPerTurn();
+    // src: SDK
+    virtual float getSecsPerTurn();
+    // src: SDK
+    virtual int getTurnsPerSecond();
+    // src: SDK
+    virtual int getTurnsPerMinute();
+    // src: SDK
+    virtual void InitGlobals();
+    // src: SDK
+    virtual void UninitGlobals();
+    // src: SDK
+    virtual void SetDone(bool value);
+    // src: SDK
+    virtual bool GetDone();
+    // src: SDK
+    virtual bool altKey();
+    // src: SDK
+    virtual bool shiftKey();
+    // src: SDK
+    virtual bool ctrlKey();
+    // src: SDK
+    virtual void sendPbemTurn(PlayerTypes);
+    // src: SDK
+    virtual bool GetAdvisorBadAttackInterrupt();
+    // src: SDK
+    virtual bool GetAdvisorCityAttackInterrupt();
+    // src: SDK
+    virtual int GetTutorialLevel();
+    // src: SDK
+    virtual bool TunerConnected();
+    // src: SDK
+    virtual bool TunerEverConnected();
 
 private:
     // src: GUESS (confidence: high)

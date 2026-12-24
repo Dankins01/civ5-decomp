@@ -1,0 +1,1 @@
+0x1009e0e90 __ZNK12Localization12PluralRule1013GetPluralFormEi

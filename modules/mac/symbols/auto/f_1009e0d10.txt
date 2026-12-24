@@ -1,0 +1,1 @@
+0x1009e0d10 __ZNK12Localization11PluralRule517GetMaxPluralFormsEv

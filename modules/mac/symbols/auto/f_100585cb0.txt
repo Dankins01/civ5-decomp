@@ -1,0 +1,2 @@
+0x100585cb0 __ZN12CvDLLUtility7SetDoneEb
+0x100efc970 _gCiv5App

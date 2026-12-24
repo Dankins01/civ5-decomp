@@ -1,0 +1,2 @@
+0x100585f80 __ZN12CvDLLUtility8shiftKeyEv
+0x1038af098 _g_pUIManager
