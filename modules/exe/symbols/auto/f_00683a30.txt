@@ -1,0 +1,17 @@
+0x00401af0 ??1exception@stdext@@UAE@XZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x006278e0 ?_Incsize@?$list@UElem_006809c0@@V?$FSTL_Tagged_Allocator@UElem_006809c0@@$0A@$0BD@$03@@@std@@IAEXI@Z
+0x00675120 ?Call@LuaRef_009053f0@@QBE?AVLuaRef_00905220@@_N@Z
+0x006809c0 ?_Insert@?$list@UElem_006809c0@@V?$FSTL_Tagged_Allocator@UElem_006809c0@@$0A@$0BD@$03@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABUElem_006809c0@@@Z
+0x00683a30 ?PushModal@UIManager@@QAEXPAVLuaObject_0067f7e0@@_N@Z
+0x00683ab0 ?PopModal@UIManager@@QAEXPAVLuaObject_0067f7e0@@@Z
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ
+0x00a13e5c ??_C@_0BC@BDKFLDHL@unknown?5exception?$AA@
+0x00a13e70 ??_C@_07CIFAGBMG@unknown?$AA@
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@
+0x00a15f48 ??_C@_0BB@MOGOBHAF@list?$DMT?$DO?5too?5long?$AA@
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

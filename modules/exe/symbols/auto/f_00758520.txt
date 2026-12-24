@@ -1,0 +1,11 @@
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x00758520 ?LuaSetEndTurnTimerLength_00758520@@YAHPAUlua_State@@@Z
+0x00758600 ?LuaGetEndTurnTimerLength_00758600@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0088952e _lua_gettop
+0x00889552 _lua_tonumber
+0x00889558 _lua_pushnumber
+0x009970ac ??_C@_0BG@NMECHPGG@setEndTurnTimerLength?$AA@
+0x009970f4 ??_C@_0BG@CJBEKGCH@getEndTurnTimerLength?$AA@
+0x009971c0 ?kRequires1Arg_009971c0@@3QBDB
+0x00997210 ?kTakesNoArgs_00997210@@3QBDB

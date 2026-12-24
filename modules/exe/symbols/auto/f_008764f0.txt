@@ -1,0 +1,2 @@
+0x008764f0 ??$_Median@V?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@std@@@std@@YAXV?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@0@00@Z
+0x00876330 ??$_Med3@V?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@std@@@std@@YAXV?$_Vector_iterator@UElement_008765d0@@V?$allocator@UElement_008765d0@@@std@@@0@00@Z

@@ -1,0 +1,2 @@
+0x005878b0 ??$_Median@PAURecordEntry_005852a0@@@std@@YAXPAURecordEntry_005852a0@@00@Z
+0x00586ff0 ??$_Med3@PAURecordEntry_005852a0@@@std@@YAXPAURecordEntry_005852a0@@00@Z

@@ -1,0 +1,5 @@
+0x00707e90 ?l_QueueCall_00707e90@@YAHPAUlua_State@@@Z
+0x006dc690 ?ReadLuaRecord_006dc690@@YAXPAUlua_State@@PAULuaRecord_006dc690@@@Z
+0x006f81e0 ?PushRecord@FrameAllocator_006f81e0@@QAEPAUFrameRecord_006f81e0@@ABU2@@Z
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A

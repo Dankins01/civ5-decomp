@@ -1,0 +1,11 @@
+0x0079fce0 ?SetSize@?$FFastVector@UElem_0079fce0@@$0A@$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0079fce0@@$0A@@@@@QAEXI@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007d9a10@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ
+0x007a0010 ?WriteStringArray_007a0010@@YA_NABUStringArray_007a0010@@PAUPacketWriter_0065c1e0@@@Z
+0x007ac000 ?SendUnitTypes@Sender_007ac000@@QAEXXZ
+0x00a34454 ?g_kUnitTypes_00a34454@@3V?$map@IUUnitType_007ac000@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUUnitType_007ac000@@@std@@@3@@std@@A
+0x00a3443c ?g_szNames_00a3443c@@3PBDB
+0x009a9d28 ??_C@_0BA@LJDAOLMD@UpdateUnitTypes?$AA@

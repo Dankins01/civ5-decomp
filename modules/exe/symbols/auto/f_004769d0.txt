@@ -1,0 +1,4 @@
+0x004769d0 ?Startup@TempHeap@@QAEIIPAE@Z
+0x00481490 ??0WriteLock_Infinite@HeapLock@TempHeap@@QAE@ACJ@Z
+0x0045dbe0 _FSBAAllocate
+0x0093975c __imp___aligned_malloc

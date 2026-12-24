@@ -5,7 +5,7 @@ class Base_0067a250
 {
 public:
     // src: GUESS (confidence: low) [0x0067a250]
-    void Destroy();
+    ~Base_0067a250();
 };
 
 // src: GUESS (confidence: medium) [0x0045e060]
@@ -21,7 +21,7 @@ public:
 
 void* Object_0067a670::DeletingDestructor(unsigned int uiFlags)
 {
-    Destroy();
+    this->~Object_0067a670();
     if (uiFlags & 1)
         FStringFree(this);
     return this;

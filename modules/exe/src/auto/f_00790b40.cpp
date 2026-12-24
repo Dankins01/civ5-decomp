@@ -13,6 +13,10 @@ void __cdecl LogError(const char* format, ...);
 // src: GUESS (confidence: low) [0x02c63570]
 extern unsigned int g_uAudioFlags_02c63570;
 
+// The message, "%s could not be called: takes no arguments but received %i.".
+// src: GUESS (confidence: low) [0x009a5d18]
+extern const char g_szFormat_009a5d18[];
+
 // src: GUESS (confidence: low) [0x00790b40]
 int LuaEndAudioLogging_00790b40(lua_State* L)
 {
@@ -21,7 +25,6 @@ int LuaEndAudioLogging_00790b40(lua_State* L)
         g_uAudioFlags_02c63570 &= ~2u;
         return 0;
     }
-    LogError("%s could not be called: takes no arguments but received %i.", "EndAudioLogging",
-             lua_gettop(L));
+    LogError(g_szFormat_009a5d18, "EndAudioLogging", lua_gettop(L));
     return 0;
 }

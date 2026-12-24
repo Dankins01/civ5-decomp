@@ -1,0 +1,14 @@
+0x007a1a70 ?SendTypes@Sender_007a1a70@@QAEXXZ
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x0079fce0 ?SetSize@?$FFastVector@UElem_0079fce0@@$0A@$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0079fce0@@$0A@@@@@QAEXI@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x006a4750 ?Grow@ObjectPool_006a4750@@QAEXI@Z
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007d9a10@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ
+0x007a0010 ?WriteStringArray_007a0010@@YA_NABUStringArray_007a0010@@PAUPacketWriter_0065c1e0@@@Z
+0x007a0200 ?WriteColors_007a0200@@YA_NABUColorList_007a0200@@AAUWriter_007a0200@@@Z
+0x0079fd80 ?SetSize@?$FFastVector@UElem_0079fd80@@$0A@$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0079fd80@@$0A@@@@@QAEXI@Z
+0x007a0890 ?GrowSize@?$FFastVector@UElem_007a0890@@$0A@$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_007a0890@@$0A@@@@@QAEXI@Z
+0x00a1bc50 __real@3f800000
+0x009a89b8 ??_C@_0P@KEOOJILL@TeamColorTypes?$AA@

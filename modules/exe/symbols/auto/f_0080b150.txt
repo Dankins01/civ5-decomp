@@ -1,0 +1,2 @@
+0x0080b150 ?Resort_0080b150@@YAXPAUList_0080afb0@@@Z
+0x0080afb0 ?InsertNode_0080afb0@@YAXPAUList_0080afb0@@PAUListNode_0080afb0@@H@Z
