@@ -1,0 +1,7 @@
+0x004e64b0 ?Submit@Renderer_004e64b0@@QAEXPAUItem_004e64b0@@PAUTarget_004e64b0@@_N@Z
+0x004e2e90 ?Allocate@RecordPool_004e2e90@@QAEXPAPAURecord_004e2e90@@PAIG@Z
+0x004d9540 ?_Insert_n@?$vector@PAVObject_004d9540@@V?$FSTL_Tagged_Allocator@PAVObject_004d9540@@$0A@$0BN@$0IA@@@@std@@IAEXV?$_Vector_const_iterator@PAVObject_004d9540@@V?$FSTL_Tagged_Allocator@PAVObject_004d9540@@$0A@$0BN@$0IA@@@@2@IABQAVObject_004d9540@@@Z
+0x004e2710 ?SetUpMaterial_004e2710@Renderer_004e64b0@@QAEXPAVMesh_004fc630@@PAURecord_004e2e90@@@Z
+0x0091f170 ?Check_009bbd90@@YA_NPAUObj_009bbd90@@@Z
+0x00823010 ?Check@TableQuery_00823010@@QAE_NHHH@Z
+0x02ea1430 ?g_pTables_004e64b0@@3PAVTableQuery_00823010@@A

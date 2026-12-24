@@ -1,0 +1,8 @@
+0x006d3890 ?SendOrder@Interface_006d3890@@QAEXPAVUnit_006d3890@@H@Z
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUOwnedHandle_005d1de0@@XZ
+0x004c03f0 ?ToHex@MapGrid_004b68e0@@QBE?AUHexVector_004c0190@@UPosition_006d50c0@@@Z
+0x00c166e0 ?g_kHexGrid_00c166e0@@3UMapGrid_004b68e0@@A
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x006ce5e0 ?PushMessage2a_006ce5e0@MessageQueue_005d9d50@@QAEPAUMessageRecord_006ce5e0@@ABU2@PBUCopyStruct_00490310@@@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

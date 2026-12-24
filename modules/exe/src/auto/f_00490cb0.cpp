@@ -1,3 +1,4 @@
+// c5d-cflags: -/EHsc
 // FDebugHelper::GetInstance: makes the helper on first use. The pointer is set to 1 while it's
 // being made, so a call during that returns at once.
 

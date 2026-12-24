@@ -1,0 +1,6 @@
+0x007b9c70 ?AddLayer@Host_007b9920@@QAEHXZ
+0x007ba6a0 ??0Object_007ba6a0@@QAE@H@Z
+0x006a32b0 ?GetValue@Selection_007b97d0@@QBEHXZ
+0x00693280 ?GetValue@FieldHolder_00712c10@@QBEHXZ
+0x0045e0a0 ??2@YAPAXI@Z
+0x00644cc0 ?_Insert_n@?$vector@PAUElem_004b9280@@V?$allocator@PAUElem_004b9280@@@std@@@std@@IAEXV?$_Vector_const_iterator@PAUElem_004b9280@@V?$allocator@PAUElem_004b9280@@@std@@@2@IABQAUElem_004b9280@@@Z

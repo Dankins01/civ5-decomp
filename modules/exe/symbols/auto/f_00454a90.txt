@@ -1,0 +1,4 @@
+0x00454a90 ?GetCorners@View2D_005d65b0@@QBEXABUPlace_00454a90@@AAUVec2_005d65b0@@1@Z
+0x00a1bc50 __real@3f800000
+0x00a1bc70 __real@4f800000
+0x00a07900 _s_kHalf_00a07900

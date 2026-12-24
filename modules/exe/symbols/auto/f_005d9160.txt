@@ -1,2 +1,2 @@
 0x005d9160 ?Clear@Table_005d9160@@QAEXXZ
-0x005d8fe0 ?Erase@Table_005d9160@@QAE?AUPosition_005d9160@@ABHPAUNode_005d9160@@@Z
+0x005d8fe0 ?Insert@Table_005d9160@@QAE?AUPosition_005d9160@@ABHPAUNode_005d9160@@@Z

@@ -1,0 +1,2 @@
+0x00851dc0 ?Add@Owner_00851f30@@QAE_NPAUObject_00851f30@@H@Z
+0x00851b50 ?_Insert_n@?$vector@PAUObject_00851f30@@V?$FSTL_Tagged_Allocator@PAUObject_00851f30@@$0A@$0BN@$03@@@std@@IAEXV?$_Vector_const_iterator@PAUObject_00851f30@@V?$FSTL_Tagged_Allocator@PAUObject_00851f30@@$0A@$0BN@$03@@@2@IABQAUObject_00851f30@@@Z

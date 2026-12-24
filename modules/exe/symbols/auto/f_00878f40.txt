@@ -1,0 +1,7 @@
+0x00878f40 ?reserve@?$vector@URecord_00878f40@@V?$FSTL_Tagged_Allocator@URecord_00878f40@@$0A@$0M@$03@@@std@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x004da4f0 ?_Xlen@?$vector@URecord_00878f40@@V?$FSTL_Tagged_Allocator@URecord_00878f40@@$0A@$0M@$03@@@std@@KAXXZ
+0x00783150 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@URecord_00878f40@@$0A@$0M@$03@@@std@@YAXPAURecord_00878f40@@0AAV?$FSTL_Tagged_Allocator@URecord_00878f40@@$0A@$0M@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0086eb90 ?UninitCopy_0086eb90@@YAPAURecord_00782eb0@@UIter_0086eb90@@0PAU1@@Z

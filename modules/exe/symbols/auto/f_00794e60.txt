@@ -1,0 +1,11 @@
+0x00794e60 ?SetFunction@Automation_007942b0@@QAEXHULuaRef_00904ea0@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z
+0x0086b260 ??4LuaObject@@QAEAAV0@ABV0@@Z
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABU0@@Z
+0x0086b230 ??1LuaRef_00904ea0@@QAE@XZ
+0x0086b190 ?IsFunction@LuaRef_009053f0@@QBE_NXZ
+0x00794c80 ??AScripts_00794dc0@@QAEAAVNamed_00793e20@@ABH@Z
+0x00793ff0 ?find@Scripts_00794dc0@@QAE?AUIterator_00794dc0@@ABH@Z
+0x00794400 ?erase@Scripts_00794dc0@@QAEXPAUIterator_00794dc0@@U2@@Z
