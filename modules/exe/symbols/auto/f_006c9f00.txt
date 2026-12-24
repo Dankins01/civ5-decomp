@@ -1,0 +1,11 @@
+0x006c9f00 ?UpdateSlot_006c9f00@@YGXH@Z
+0x00985460 ?g_kGameInterface_00985460@@3UGuid_006c9f00@@B
+0x006c7ec0 ?CreateGameHandle_006c9f00@@YA?AUGameHandle_006c9f00@@XZ
+0x004295d0 ?GetOffset@Class_007e0b40@@QAEPADXZ
+0x007d30f0 ?IsSlotReady@Host_005e88c0@@QAEHH@Z
+0x02c712e4 ?g_netHost_02c712e4@@3PAVHost_005e88c0@@A
+0x00a13f97 _aDefault_009dea08
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939524 __imp_?empty@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBE_NXZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ

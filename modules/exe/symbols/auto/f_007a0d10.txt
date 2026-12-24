@@ -1,0 +1,7 @@
+0x007a0d10 ?SendFeatures@Metrics_007a0d10@@QAEXXZ
+0x006c7ea0 ?CreateGame_007a0d10@@YA?AUGameHandle_007a0d10@@XZ
+0x004d7320 ?Grow@Flags_007a0d10@@QAEXI@Z
+0x009a872c ??_C@_0BK@KNLIJHCD@NaturalWonderRestrictions?$AA@
+0x007a0a30 ?Send@Metrics_007a0d10@@QAEXPBDABHABVFlags_007a0d10@@AB_N3333@Z
+0x009a8748 ??_C@_0BE@MDCMMCGE@FeatureRestrictions?$AA@
+0x0045e080 ?FreeAligned_007a0d10@@YAXPAX@Z
