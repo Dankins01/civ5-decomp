@@ -1,0 +1,7 @@
+0x005d3a60 ?Remove@View_005d3a60@@QAEXH@Z
+0x005d3270 ?Get@States_005d3a60@@QAEPAUState_005d3a60@@ABUKey_005d3a60@@@Z
+0x0077d5c0 ?EraseRange@FadeList_005d3a60@@QAEXII@Z
+0x005d3650 ?RemoveFromPlot@View_005d3a60@@QAEXPBUState_005d3a60@@H@Z
+0x005cce00 ?EraseRange@LooseList_005d3a60@@QAEXII@Z
+0x0087f570 ?Find@States_005d3a60@@QAE?AUIterator@1@ABH@Z
+0x00880b50 ?Erase@States_005d3a60@@QAE?AUIterator@1@U21@@Z

@@ -1,0 +1,6 @@
+0x007a1130 ?SendImprovements@Metrics_007a1130@@QAEXXZ
+0x006c7ea0 ?CreateHandle_007a1130@@YA?AVHandle_007a1130@@XZ
+0x004d7320 ?Grow@Flags_007a1130@@QAEXI@Z
+0x007a0b30 ?Send@Metrics_007a1130@@QAEXPBDABHAB_NABVFlags_007a1130@@3@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x009a88b0 ??_C@_0BI@JCEMLCAE@ImprovementRestrictions?$AA@
