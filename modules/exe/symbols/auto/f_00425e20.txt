@@ -1,0 +1,7 @@
+0x00425e20 ?RegisterMessage_00425e20@@YAPAURegistration_00425e20@@XZ
+0x00425470 ?Unk_005c63f0@@YAXXZ
+0x00424450 ?CreateMessage_00424450@@YAPAXXZ
+0x060275c9 ?g_kRegistration_00425e20@@3URegistration_00425e20@@A
+0x060273e4 ?g_pkFactory_00425e20@@3PAVMessageFactory_00425e20@@A
+0x0042f0a0 ?GetOrAdd@HashMap_0042f0a0@@QAEAAHABH@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HHV?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHH@std@@V?$allocator@U?$pair@$$CBHH@std@@@2@@std@@ABH@Z

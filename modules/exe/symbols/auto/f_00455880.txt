@@ -1,0 +1,2 @@
+0x00455880 ?PickPiece@CellGrid_00455880@@QBE_NABUCellRect_00455880@@ABUHexPos_0044dad0@@AAU3@@Z
+0x0044dad0 ?GetNeighbours_0044dad0@@YAXABUHexPos_0044dad0@@PAU1@@Z

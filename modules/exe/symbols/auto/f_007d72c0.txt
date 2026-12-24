@@ -1,0 +1,11 @@
+0x007d72c0 ?Announce@Reconnect_007d72c0@@QAEXXZ
+0x006c7fd0 ?GetNetPlayer_007d72c0@@YA?AV?$Lent_007d72c0@VINetPlayer_007d72c0@@@@H@Z
+0x00939150 __imp_?toUTF8@String@Localization@@QAEPBDXZ
+0x009c17c8 ??_C@_0BL@FEGCBDKG@TXT_KEY_PLAYER_RECONNECTED?$AA@
+0x00939158 __imp_?Lookup@Localization@@YA?AVString@1@PBD@Z
+0x0093915c __imp_?PushArgument@String@Localization@@QAE_NPBD@Z
+0x0093914c __imp_??1String@Localization@@UAE@XZ
+0x00939800 __imp__memmove_s
+0x01893980 ?g_iHandler_007d72c0@@3HA
+0x01894600 ?g_akTraceRings_007d72c0@@3PAUTraceRing_007d72c0@@A
+0x00939414 __imp__InterlockedExchangeAdd@8
