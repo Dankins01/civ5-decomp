@@ -1,0 +1,8 @@
+0x007b9d50 ?Open@Stream_007b9d50@@QAEJPBDHHHPBUFormat_007b9d50@@PBUCallback_007b9d50@@@Z
+0x007b9720 ?OnEvent@Stream_007b9d50@@SGXPAX00@Z
+0x00693280 ?GetRecordBuffers@Device_007b9d50@@QBEHXZ
+0x007b9c70 ?MakeBuffers@Stream_007b9d50@@QAEXXZ
+0x007b9980 ?OnFilled@Stream_007b9d50@@QAEXH@Z
+0x007b9a00 ?OnReleased@Stream_007b9d50@@QAEXH@Z
+0x006a32b0 ?GetPlayBuffers@Device_007b9d50@@QBEHXZ
+0x00939600 __imp__strcpy_s

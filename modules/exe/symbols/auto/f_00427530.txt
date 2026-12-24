@@ -1,0 +1,7 @@
+0x00427530 ?Handle@VersionMessage_00427530@@QAEXPAVNet_00427530@@@Z
+0x00a13f97 _aDefault_009dea08
+0x060275d0 ?g_Global_06196b30@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@2@@std@@ABH@Z
+0x00a1785c ??_C@_0CA@ILGLFLJH@Version?5mismatch?4?5My?5Version?5?$DN?5?$AA@
+0x00a1787c ??_C@_09OBPOGKKI@?5Remote?5?$CI?$AA@
+0x00a17888 ??_C@_0N@FPJFAGCB@?$CJ?5Version?5?$DN?5?$AA@

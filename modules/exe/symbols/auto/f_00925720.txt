@@ -1,0 +1,10 @@
+0x00925720 ?IsSourceKind_00925720@@YA_NPBUDag_00923e70@@H@Z
+0x008ffee0 ?IsEdgeKind_008ffee0@@YA_NPBUSourceData_008ffee0@@@Z
+0x008fff20 ?GetNodeData_008fff20@@YAPAHPAUNode_00915680@@@Z
+0x00a10770 ?g_szFile_00a10770@@3QBDB
+0x00a10750 ?g_szRangeFormat_00a10750@@3QBDB
+0x00a10748 ?g_szIndex_00a10748@@3QBDB
+0x00a0db70 ?g_szFile_00a0db70@@3QBDB
+0x00a0db50 ?g_szNullFormat_00a0db50@@3QBDB
+0x00a0db48 ?g_szAtNode_00a0db48@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ

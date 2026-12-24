@@ -1,0 +1,2 @@
+0x0091fd10 ?GetInstanceSize_0091fd10@@YAHPAUDag_00923e70@@HH@Z
+0x00925e00 ?GetInstanceSize_00925e00@@YAHPAUDag_00923e70@@HH@Z

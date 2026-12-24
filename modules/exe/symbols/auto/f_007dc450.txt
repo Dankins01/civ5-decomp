@@ -1,0 +1,9 @@
+0x007dc450 ?Receive@SecureSocket_007dc450@@QAEXPAUssl_st@@PBUTimeout_007dc450@@@Z
+0x00a1cda8 __TI1H
+0x0088a09e __CxxThrowException@8
+0x00939a94 __imp__select@20
+0x0080e70c ___WSAFDIsSet@8
+0x0088b0a0 _SSL_read
+0x0088c570 _SSL_get_error
+0x00889ce8 _memcpy
+0x0088b080 _SSL_pending

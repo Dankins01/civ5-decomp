@@ -1,0 +1,5 @@
+0x0084f9f0 ??$_Uninit_fill_n@PAUGroup_0084f9f0@@IU1@V?$FSTL_Tagged_Allocator@UGroup_0084f9f0@@$0BAA@$0BL@$0A@@@@std@@YAXPAUGroup_0084f9f0@@IABU1@AAV?$FSTL_Tagged_Allocator@UGroup_0084f9f0@@$0BAA@$0BL@$0A@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x004da4f0 ?_Xlen@?$vector@UPair_0084f9f0@@V?$FSTL_Tagged_Allocator@UPair_0084f9f0@@$0BAA@$0BL@$0A@@@@std@@KAXXZ
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x004da4f0 ?_Xlen@?$vector@HV?$FSTL_Tagged_Allocator@H$0BAA@$0BL@$0A@@@@std@@KAXXZ

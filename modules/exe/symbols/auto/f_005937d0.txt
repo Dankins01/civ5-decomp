@@ -1,0 +1,8 @@
+0x005937d0 ?Write@Sorter_005937d0@@QAEXPAULists_005937d0@@@Z
+0x00580bd0 ?Reset@Lists_005937d0@@QAEXXZ
+0x02ea1430 ?g_pRenderer_005937d0@@3PAVRenderer_005937d0@@A
+0x00821bc0 ?LockIndexBuffer@Renderer_005937d0@@QAEPADHH@Z
+0x0057f2c0 ?GrowSize@Ranges_005937d0@@QAEXI@Z
+0x0082ca90 ?CopyMesh@Renderer_005937d0@@QAEXPAPAUMesh_005937d0@@PAII@Z
+0x006522e0 ?GrowSize@Meshes_005937d0@@QAEXI@Z
+0x00824f60 ?UnlockIndexBuffer@Renderer_005937d0@@QAEXHHH@Z

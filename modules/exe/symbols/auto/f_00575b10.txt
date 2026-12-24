@@ -1,0 +1,12 @@
+0x00575b10 ?Merge@Merger_00575b10@@QAEXABUSource_00575b10@@AAVMeshes_00575b10@@AAUPoints_00575b10@@H@Z
+0x005725a0 ?_Init@?$_Tree@V?$_Tmap_traits@IUS_00575b10@@U?$less@I@std@@V?$A_00575b10@H@@$0A@@std@@@std@@IAEXXZ
+0x006776f0 ?find@?$_Tree@V?$_Tmap_traits@IUS_00575b10@@U?$less@I@std@@V?$A_00575b10@H@@$0A@@std@@@std@@QAE?AViterator@12@ABI@Z
+0x00566750 ?GetFirst@Meshes_00575b10@@QAEPAUMesh_00575b10@@I@Z
+0x00574740 ?insert@?$_Tree@V?$_Tmap_traits@IUS_00575b10@@U?$less@I@std@@V?$A_00575b10@H@@$0A@@std@@@std@@QAE?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@IUS_00575b10@@U?$less@I@std@@V?$A_00575b10@H@@$0A@@std@@@std@@_N@2@ABU?$pair@$$CBIUS_00575b10@@@2@@Z
+0x00566770 ?GetSecond@Meshes_00575b10@@QAEPAUMesh_00575b10@@I@Z
+0x00573fd0 ?AddPositions@Merger_00575b10@@QAEXHHIAAUPoints_00575b10@@@Z
+0x00574050 ?AddPart@Merger_00575b10@@QAEXHHHIIHH@Z
+0x00680b60 ?erase@?$_Tree@V?$_Tmap_traits@IUS_00575b10@@U?$less@I@std@@V?$A_00575b10@H@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z

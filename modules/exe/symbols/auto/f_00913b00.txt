@@ -1,0 +1,6 @@
+0x00913b00 ?ReleaseBinding_00913b00@@YAXPAUBinding_00913b00@@@Z
+0x06027360 ?g_iReleases_00913b00@@3HA
+0x06027368 ?g_iUsed_00913b00@@3HA
+0x05f006ac ?g_pkFirstUnused_00913b00@@3PAUBinding_00913b00@@A
+0x05f006b0 ?g_pkLastUnused_00913b00@@3PAUBinding_00913b00@@A
+0x009138c0 ?TrimBindings_009138c0@@YAXXZ

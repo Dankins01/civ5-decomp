@@ -1,0 +1,8 @@
+0x008ffe70 ?GetEdgeSource_008ffe70@@YAHPBUSourceData_008ffee0@@PBUDag_00923e70@@@Z
+0x009ffaf4 ?g_szFile_009ffaf4@@3QBDB
+0x009ffae4 ?g_szNotTrueFormat_009ffae4@@3QBDB
+0x009ffacc ?g_sz1NodeDataEdgeCount_009ffacc@@3QBDB
+0x009ffb4c ?g_szFile_009ffb4c@@3QBDB
+0x009ffb3c ?g_szNotTrueFormat_009ffb3c@@3QBDB
+0x009ffb18 ?g_szEdgeSourceIndexDagSourceCount_009ffb18@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ

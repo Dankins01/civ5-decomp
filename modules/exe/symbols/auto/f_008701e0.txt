@@ -1,0 +1,5 @@
+0x008701e0 ?StartKind@Groups_008701e0@@QAE_NIAAV?$vector@HV?$allocator@H@std@@@std@@_N@Z
+0x0086ce40 ?FindItem@Groups_008701e0@@QAEPAUItem_008701e0@@I@Z
+0x0040e0f0 ?_Insert_n@?$vector@HV?$allocator@H@std@@@std@@IAEXV?$_Vector_const_iterator@HV?$allocator@H@std@@@2@IABH@Z
+0x0086c820 ?_Xran@?$bitset@$0IA@@std@@ABEXXZ
+0x00884470 ?Start@Child_00874620@@QAEXH@Z

@@ -1,0 +1,9 @@
+0x0090cf80 ?SetCallback_0090cf80@@YA_NPAUInstance_009156f0@@PAUNode_00915680@@HHH@Z
+0x0090cf10 ?GetNodeData_0090cf10@@YAPAHPAUNode_00915680@@@Z
+0x00a0ace0 ?g_szFile_00a0ace0@@3QBDB
+0x00a0acc0 ?g_szNullFormat_00a0acc0@@3QBDB
+0x00a0aca8 ?g_szCallbackInstanceData_00a0aca8@@3QBDB
+0x00a0ad2c ?g_szFile_00a0ad2c@@3QBDB
+0x00a0ad0c ?g_szNullFormat_00a0ad0c@@3QBDB
+0x00a0ad00 ?g_szNodeData_00a0ad00@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ

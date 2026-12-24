@@ -1,0 +1,16 @@
+0x00532a60 ?Draw@Overlay_00532a60@@QAEXPAVQueue_00532a60@@@Z
+0x00c16558 ?g_fScale_00532a60@@3MA
+0x00c16554 ?g_uiViews_00532a60@@3IA
+0x00c26858 ?g_iTarget_00532a60@@3HA
+0x00957df4 ?g_szTerrainCellOverlayRenderClear_00957df4@@3QBDB
+0x00833720 ?BeginBatch@Queue_00532a60@@QAEHHIIHPBDUVec4_00532a60@@M_N2I@Z
+0x00833ba0 ?Commit@Queue_00532a60@@QAEHXZ
+0x008334c0 ?Enqueue@Queue_00532a60@@QAEXH@Z
+0x00957e18 ?g_szTerrainScreenSpaceOverlayRender_00957e18@@3QBDB
+0x00c26c40 ?g_akProjections_00532a60@@3PAUMatrix_00532a60@@A
+0x00c26d40 ?g_kScreen_00532a60@@3UMatrix_00532a60@@A
+0x00c26880 ?g_kCamera_00532a60@@3UMatrix_00532a60@@A
+0x00c269c0 ?g_akInverses_00532a60@@3PAUMatrix_00532a60@@A
+0x00c268c0 ?g_akViews_00532a60@@3PAUMatrix_00532a60@@A
+0x005324b0 ?SetView@Overlay_00532a60@@QAEXPBUMatrix_00532a60@@0000MPAVQueue_00532a60@@@Z
+0x005394b0 ?Draw@Piece_00532a60@@QAEXPAVQueue_00532a60@@PBUMatrix_00532a60@@1@Z

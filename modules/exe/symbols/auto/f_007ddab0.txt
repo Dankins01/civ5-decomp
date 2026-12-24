@@ -1,0 +1,8 @@
+0x007ddab0 ?Send@Socket_007ddab0@@QAEXPBUTimeout_007ddab0@@@Z
+0x007dc6a0 ?SendSafely@Socket_007ddab0@@QAEXPAUssl_st@@PBUTimeout_007ddab0@@@Z
+0x00a1cda8 __TI1H
+0x0088a09e __CxxThrowException@8
+0x00939a94 __imp__select@20
+0x0080e70c ___WSAFDIsSet@8
+0x00939a50 __imp__send@16
+0x009393f0 __imp__OutputDebugStringA@4

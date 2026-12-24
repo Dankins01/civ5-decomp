@@ -1,0 +1,5 @@
+0x006188c0 ?Arrange@Lines_006188c0@@QAEXMPBH@Z
+0x007bb070 ?GetPoints@Line_006188c0@@QBEIXZ
+0x00626e10 ?GetPoint@Line_006188c0@@QAEAAUVec3_006188c0@@H@Z
+0x00a1bcd0 __mask@@NegFloat@
+0x00a1be5c __real@41000000

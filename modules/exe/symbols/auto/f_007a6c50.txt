@@ -1,0 +1,11 @@
+0x007a6c50 ?SendThumbnails@Link_007a6c50@@QAEXH@Z
+0x009a90ac ??_C@_0BE@GILOPILF@BeginThumnailUpdate?$AA@
+0x009a90c0 ??_C@_0BC@FAFGBOCO@SetThumbnailImage?$AA@
+0x007a5eb0 ?WriteImage_007a6c50@@YA_NABUImage_007a6c50@@AAUPacketWriter_007d9a10@@@Z
+0x009a90d4 ??_C@_0BB@KNGNHPOJ@SetThumbnailName?$AA@
+0x009a90e8 ??_C@_0BC@NMMACMLO@SetThumbnailIndex?$AA@
+0x009a90fc ??_C@_0N@GMLGNHNO@AddThumbnail?$AA@
+0x009a910c ??_C@_0BD@EPENOACN@EndThumbnailUpdate?$AA@
+0x004220a0 ??0PacketWriter_007d9a10@@QAE@PAUPacketBuffer_007d9a10@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007d9a10@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007d9a10@@QAEXXZ

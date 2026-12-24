@@ -1,0 +1,7 @@
+0x00822940 ?CreateTarget@Textures_00822940@@QAEXHHHHHHIH@Z
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x04001a40 ?g_akTextures_00822940@@3PAUTexture_00822940@@A
+0x008218a0 ?GetDepthView@Textures_00822940@@QAEHH@Z
+0x02cdae9c ?g_iDepthView_00822940@@3HA
+0x0082f510 ?GetTextureSize_00822940@@YAHIIIIH@Z
+0x03fdd208 ?g_akViews_00822940@@3PAUViews_00822940@@A

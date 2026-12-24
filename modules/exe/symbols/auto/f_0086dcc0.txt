@@ -1,0 +1,15 @@
+0x0086dcc0 ?UnloadContext@Audio_0086dcc0@@QAE_NH@Z
+0x009cee78 ?g_szAudioMGRnotinitd_009cee78@@3QBDB
+0x00422eb0 ?Log_0086dcc0@@YA_NHPBDZZ
+0x05efc9f0 ?g_bOff_0086dcc0@@3_NA
+0x0086d510 ??Breference@?$bitset@$0IA@@std@@QBE_NXZ
+0x009cee90 ??_C@_0DH@CGJBLCAM@WARNING?3?5Can?8t?5unload?5context?5?9?5@
+0x0086ce40 ?FindItem@Audio_0086dcc0@@QAEPAUItem_0086dcc0@@I@Z
+0x00884470 ?Unload@Sound_0086dcc0@@QAEXH@Z
+0x05efc9b0 ?g_pAudio_0086dcc0@@3PAVAudio_0086dcc0@@A
+0x009ce472 ?g_szText_009ce472@@3QBDB
+0x009ceec8 ??_C@_0EO@DCNPPLPL@Unload?5context?3?5Sound?5?$CFs?5should?5@
+0x05efca20 ?g_pLoader_0086dcc0@@3PAVLoader_0086dcc0@@A
+0x008807e0 ?GetQueue@Loader_0086dcc0@@QAEPAXXZ
+0x00881320 ?Remove@Loader_0086dcc0@@QAEXPAXH@Z
+0x0086c820 ?_Xran@?$bitset@$0IA@@std@@ABEXXZ

@@ -1,0 +1,10 @@
+0x009257a0 ?GetSourceOfNode_009257a0@@YAHPBUDag_00923e70@@H@Z
+0x008ffe70 ?GetEdgeSource_008ffe70@@YAHPBUSourceData_008ffee0@@PBUDag_00923e70@@@Z
+0x008fff20 ?GetNodeData_008fff20@@YAPAHPAUNode_00915680@@@Z
+0x00a10770 ?g_szFile_00a10770@@3QBDB
+0x00a10750 ?g_szRangeFormat_00a10750@@3QBDB
+0x00a10748 ?g_szIndex_00a10748@@3QBDB
+0x00a0db2c ?g_szFile_00a0db2c@@3QBDB
+0x00a0db0c ?g_szNullFormat_00a0db0c@@3QBDB
+0x00a0db04 ?g_szAtNode_00a0db04@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ

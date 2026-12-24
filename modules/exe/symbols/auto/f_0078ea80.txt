@@ -1,0 +1,13 @@
+0x0078ea80 ?PickNext@Music_0078ea80@@QAEXPAIPA_N@Z
+0x0045e5c0 ?GetInitData_0078ea80@@YAPAXXZ
+0x00423ec0 ??0Buffer_0078ea80@@QAE@AAVString_0078ea80@@@Z
+0x006c7f00 ?GetGame_0078ea80@@YA?AVHandle_0078ea80@@XZ
+0x0078e160 ?GetText@Music_0078ea80@@QAEXH_NAAVString_0078ea80@@@Z
+0x00b48858 ?g_kCrc_0078ea80@@3VCrc_0078ea80@@A
+0x0047e030 ?Update@Crc_0078ea80@@QBEIPBXII@Z
+0x05efc9b0 ?g_pSound_0078ea80@@3PAVSound_0078ea80@@A
+0x00782980 ?SetName@Sound_0078ea80@@QAEXIPBD@Z
+0x0078dfb0 ?CheckPlayer@Music_0078ea80@@QAE_NH@Z
+0x00421840 ?GetCrc@String_0078ea80@@QBEIXZ
+0x0040a6b0 ?Release@String_0078ea80@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

@@ -1,0 +1,2 @@
+0x0091fcb0 ?SetCallback_0091fcb0@@YA_NPAUInstance_009156f0@@PAUNode_00915680@@HHH@Z
+0x0090cf80 ?SetCallback_0090cf80@@YA_NPAUInstance_009156f0@@PAUNode_00915680@@HHH@Z

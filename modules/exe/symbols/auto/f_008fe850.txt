@@ -1,0 +1,6 @@
+0x008fe850 ?RemoveLast_008fe850@@YAXXZ
+0x05f01554 ?g_pkRoot_008fe850@@3PAUNode_008fecc0@@A
+0x05f0154c ?g_pkFirst_008fe850@@3PAUNode_008fecc0@@A
+0x05f01550 ?g_pkLast_008fe850@@3PAUNode_008fecc0@@A
+0x05f01548 ?g_pkRemoved_008fe850@@3PAUNode_008fecc0@@A
+0x008fe090 ?RightGotLower_008fe090@@YAHPAI@Z

@@ -1,0 +1,6 @@
+0x009134c0 ?RemoveFirst_009134c0@@YAXXZ
+0x05f006c0 ?g_pkRoot_009134c0@@3PAUBinding_00913b00@@A
+0x05f006b8 ?g_pkFirst_009134c0@@3PAUBinding_00913b00@@A
+0x05f006bc ?g_pkLast_009134c0@@3PAUBinding_00913b00@@A
+0x05f006b4 ?g_pkRemoved_009134c0@@3PAUBinding_00913b00@@A
+0x00912f90 ?LeftGotLower_00912f90@@YAHPAI@Z

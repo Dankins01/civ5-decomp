@@ -1,0 +1,14 @@
+0x004bb200 ?Create@LeaderScreen_004bb200@@QAEXXZ
+0x004605d0 ?GetInitData@PathText_004bb200@@SAPAXXZ
+0x0094b8e0 ??_C@_1FG@MBIFAOJO@?$AAA?$AAs?$AAs?$AAe?$AAt?$AAs?$AA?1?$AAU?$AAI?$AA?1?$AAI?$AAn?$AAG?$AAa?$AAm?$AAe?$AA?1?$AAL?$AAe?$AAa?$AAd?$AAe?$AAr?$AAH?$AAe?$AAa?$AAd?$AA?1?$AAL?$AAe?$AAa?$AAd@
+0x00461540 ?Assign@PathText_004bb200@@QAEXHPB_WH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0094b772 ?g_szEmpty_0094b772@@3QBDB
+0x006be5d0 ?SetText@Label_004bb200@@QAEXPBD@Z
+0x02c5941c ?g_pkInterface_004bb200@@3PAVInterface_004bb200@@A
+0x00682a90 ?Add@Interface_004bb200@@QAEXPAVControl_004bb200@@@Z
+0x004bacf0 ?OnMessage_004bb200@@YAXPAUMessage_004bb200@@@Z
+0x0049ad80 ?AddListener_004bb200@@YAXPBUListener_004bb200@@@Z
+0x00b49338 ?g_pkEngine_004bb200@@3PAUEngine_004bb200@@A
+0x02ea1430 ?g_pkTextures_004bb200@@3PAVTextures_004bb200@@A
+0x00823180 ?CreateRenderer@Textures_004bb200@@QAEPAVRenderer_004bb200@@HHHH@Z

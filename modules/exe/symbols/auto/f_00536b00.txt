@@ -1,0 +1,7 @@
+0x00536b00 ?GetPictures@Shadow_00536b00@@QAE_NXZ
+0x00532480 ?PopFixed@Owner_00536b00@@QAEHXZ
+0x00533c70 ?PushFixed@Owner_00536b00@@QAEXH@Z
+0x00532380 ?Pop@Owner_00536b00@@QAEHIPAI@Z
+0x00533e10 ?Push@Owner_00536b00@@QAEXH@Z
+0x00c164fc ?g_uiShadows_00c164fc@@3IA
+0x00c164e0 ?g_uiBlockSide_00c164e0@@3IA

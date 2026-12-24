@@ -1,0 +1,5 @@
+0x00797b00 ??0SaveHeader_00797b00@@QAE@XZ
+0x0045e5c0 ?GetInitData@String_00797b00@@SAPAXXZ
+0x006c7ea0 ?GetApplication_00797b00@@YA?AV?$Lent_00797b00@VApplication_00797b00@@@@XZ
+0x0045fda0 ?Assign@String_00797b00@@QAEXHPBDH@Z
+0x009a6e0c _g_kSaveId_00797b00

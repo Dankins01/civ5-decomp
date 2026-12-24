@@ -1,0 +1,5 @@
+0x00432060 ?Tell@Peer_00432060@@QAEXHH@Z
+0x060273e8 ?g_pkHost_00432060@@3PAVHost_00432060@@A
+0x00a17dec ??_7PairMessage_00432060@@6B@
+0x00a17e28 ??_7FirstMessage_00432060@@6B@
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@2@@std@@ABH@Z

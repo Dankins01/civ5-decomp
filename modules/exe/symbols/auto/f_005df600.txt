@@ -1,0 +1,10 @@
+0x005df600 ?Release@Landscape_005df600@@QAEXXZ
+0x02ea5140 ?g_kVertexBuffers_005df600@@3VBuffers_005df600@@A
+0x0045a3b0 ?Release@Buffers_005df600@@QAEHH@Z
+0x02ef9700 ?g_kIndexBuffers_005df600@@3VBuffers_005df600@@A
+0x02ea1430 ?g_pRenderer_004b8280@@3PAVRenderer_004b8280@@A
+0x0082a0f0 ?ReleaseTexture@Renderer_004b8280@@QAEXH@Z
+0x008255b0 ?ReleaseState@Renderer_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x0082a0e0 ?ReleaseHandle@Renderer_004b8280@@QAEXH@Z

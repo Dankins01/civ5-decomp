@@ -1,0 +1,13 @@
+0x004b2780 ?ReadLanguages_004b2780@@YG_NABVConnection@Database@@AAVRecords_004b2780@@@Z
+0x00946cd8 ??_C@_0GM@FIIKEAFC@select?5Type?0?5TableName?0?5TagColum@
+0x004b22c0 ?reserve@Records_004b2780@@QAEXI@Z
+0x004b26f0 ?push_back@Records_004b2780@@QAEXABURecord_004b2780@@@Z
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x00939078 __imp_?GetText@Results@Database@@QAEPBDH@Z
+0x009395a4 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009395c4 __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0093905c __imp_?Reset@Results@Database@@QAE_NXZ
+0x00939084 __imp_??1Results@Database@@UAE@XZ

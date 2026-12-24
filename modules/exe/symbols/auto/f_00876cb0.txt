@@ -1,0 +1,13 @@
+0x00876cb0 ?_Insert_n@?$vector@URow_00876cb0@@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@std@@IAEXV?$_Vector_const_iterator@URow_00876cb0@@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@2@IABURow_00876cb0@@@Z
+0x004da4f0 ?_Xlen@?$vector@URow_00876cb0@@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@std@@KAXXZ
+0x0086c8b0 ?allocate@?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@QAEPAURow_00876cb0@@I@Z
+0x00876b50 ?_Ufill@?$vector@URow_00876cb0@@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@std@@IAEPAURow_00876cb0@@PAU3@IABU3@@Z
+0x008763c0 ??$_Uninit_copy@PAURow_00876cb0@@PAU1@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@std@@YAPAURow_00876cb0@@PAU1@00AAV?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0086ea90 ?_Destroy@?$vector@URow_00876cb0@@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@std@@IAEXPAURow_00876cb0@@0@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00876be0 ??$_Umove@PAURow_00876cb0@@@?$vector@URow_00876cb0@@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@std@@IAEPAURow_00876cb0@@PAU2@00@Z
+0x008762b0 ??$_Fill@PAURow_00876cb0@@U1@@std@@YAXPAURow_00876cb0@@0ABU1@@Z
+0x0085b020 ??1Row_00876cb0@@QAE@XZ
+0x00876470 ??$_Unchecked_move_backward@PAURow_00876cb0@@PAU1@@stdext@@YAPAURow_00876cb0@@PAU1@00@Z
+0x008764a0 ??$_Uninit_fill_n@PAURow_00876cb0@@IU1@V?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@@std@@YAXPAURow_00876cb0@@IABU1@AAV?$FSTL_Tagged_Allocator@URow_00876cb0@@$0A@$0M@$0A@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x008762f0 ??$_Copy_backward_opt@PAURow_00876cb0@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURow_00876cb0@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

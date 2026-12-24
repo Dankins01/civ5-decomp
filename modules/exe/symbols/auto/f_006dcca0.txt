@@ -1,0 +1,13 @@
+0x006dcca0 ?ReadEvent_006dcca0@@YAXPAUlua_State@@PAUEvent_006dcca0@@@Z
+0x00985982 ?g_szNone_006dcca0@@3QBDB
+0x009860d8 ?g_szArgument_006dcca0@@3QBDB
+0x0088954c _lua_tointeger
+0x00889624 _luaL_optlstring
+0x00939808 __imp__strncpy_s
+0x0088952e _lua_gettop
+0x0088957c _lua_type
+0x008895f4 _luaL_argerror
+0x00889564 _lua_tolstring
+0x00889552 _lua_tonumber
+0x00889ed0 __ftol2_sse
+0x00889546 _lua_toboolean

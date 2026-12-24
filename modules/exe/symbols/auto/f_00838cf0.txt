@@ -1,0 +1,7 @@
+0x00838cf0 ?Clear@Model_00838cf0@@QAEXXZ
+0x0082a120 ?Clear@Material_00838cf0@@QAEXXZ
+0x02ea1430 ?g_pRenderer_00838cf0@@3PAVRenderer_00838cf0@@A
+0x0082a0e0 ?ReleaseTexture@Renderer_00838cf0@@QAEXH@Z
+0x0045e080 ?FreeAligned_00838cf0@@YAXPAX@Z
+0x00838860 ?FreeBlock@Mesh_00838cf0@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z

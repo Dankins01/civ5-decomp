@@ -1,0 +1,5 @@
+0x004d7610 ?AddLetter@Font_004d7610@@QAEXPAVQueue_004d7610@@_W@Z
+0x00889ce2 _memset
+0x00939214 __imp__ExtTextOutW@32
+0x00833bc0 ?UpdateTexture@Queue_004d7610@@QAEHHHUBox_004d7610@@PBXIHI@Z
+0x008334c0 ?Enqueue@Queue_004d7610@@QAEXH@Z

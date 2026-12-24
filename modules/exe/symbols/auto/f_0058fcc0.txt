@@ -1,0 +1,15 @@
+0x0058fcc0 ?BindTextures@Loader_0058fcc0@@QAEXPAUMaterial_0058fcc0@@IPBUBinding_0058fcc0@@PBUFileMaterial_0058fcc0@@H@Z
+0x0058b520 ?IsTextureSlot@Loader_0058fcc0@@QAE_NPBD@Z
+0x0058fb90 ?Bind@Loader_0058fcc0@@QAE_NPAUMaterial_0058fcc0@@HPBD1@Z
+0x0095e994 ?g_szUnabletobindtextureNamesSlots_0095e994@@3QBDB
+0x0045e5d0 ?FormatString_0058fcc0@@YA?AVString_0058fcc0@@HPBDZZ
+0x00c27d00 ?g_kView_0058fcc0@@3VView_0058fcc0@@A
+0x00589b30 ?Notify@View_0058fcc0@@QAEXABVString_0058fcc0@@@Z
+0x0045e5c0 ?GetInitData@String_0058fcc0@@SAPAXXZ
+0x0095e914 ?g_szLeader_Glass_0095e914@@3QBDB
+0x008521a0 ?c_str@Text_0058fcc0@@QBEPBDXZ
+0x0095e924 ?g_szDiffuseMap_0095e924@@3QBDB
+0x0095e930 ?g_szSREFMap_0095e930@@3QBDB
+0x0095e938 ?g_szTransparency_0095e938@@3QBDB
+0x0095e948 ??_C@_0EM@NBAAKIAE@Found?5texture?5slot?5with?5no?5textu@
+0x0045e060 ?FStringFree@@YAXPAX@Z

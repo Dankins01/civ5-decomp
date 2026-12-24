@@ -1,0 +1,12 @@
+0x004be7f0 ?OnMessage@Messages_004be7f0@@UAEXABVString_004be7f0@@@Z
+0x0045e5c0 ?GetInitData@String_004be7f0@@SAPAXXZ
+0x0094c25c ??_C@_0BF@MHIHPBEC@?$FLCOLOR0?3255?30?30?3255?$FN?$AA@
+0x0045fda0 ?Assign@String_004be7f0@@QAEXHPBDH@Z
+0x0045e5f0 ?Insert@String_004be7f0@@QAEXHHPBDH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0094c274 ?g_szNewLine_0094c274@@3QBDB
+0x0094c280 ?g_szLineBreak_0094c280@@3QBDB
+0x0045f640 ?Replace@String_004be7f0@@QAEHPBD0@Z
+0x004bdd70 ?push_back@Lines_004be7f0@@QAEXABULine_004be7f0@@@Z
+0x004bcfc0 ?pop_front@Lines_004be7f0@@QAEXXZ
+0x004bcdd0 ?ShowLines@Messages_004be7f0@@QAEXXZ

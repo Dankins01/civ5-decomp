@@ -1,0 +1,4 @@
+0x00921c40 ?FindNodeType_00921c40@@YAHPBD@Z
+0x00b44230 ?g_apkNodeTypes_00921c40@@3PAPAUNodeType_00921c40@@A
+0x060273c4 ?g_pfnCompare_00921c40@@3P6AHPBD0@ZA
+0x008ff2c0 ?StringsAreEqualLowercase_008ff2c0@@YA_NPBD0@Z

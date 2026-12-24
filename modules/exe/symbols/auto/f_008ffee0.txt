@@ -1,0 +1,5 @@
+0x008ffee0 ?IsEdgeKind_008ffee0@@YA_NPBUSourceData_008ffee0@@@Z
+0x009ffaa8 ?g_szFile_009ffaa8@@3QBDB
+0x009ffa98 ?g_szNotTrueFormat_009ffa98@@3QBDB
+0x009ffa80 ?g_sz1NodeDataEdgeCount_009ffa80@@3QBDB
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
