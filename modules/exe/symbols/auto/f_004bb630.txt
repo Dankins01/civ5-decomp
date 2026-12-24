@@ -1,0 +1,7 @@
+0x004bb630 ?ShowDemoMode@View_004bb630@@QAEX_N@Z
+0x0094c2ec ?g_szStopDemoMode_0094c2ec@@3QBDB
+0x0094c2fc ?g_szChangeLeaderDemo_0094c2fc@@3QBDB
+0x00679750 ?FindLabel@Menu_004bb630@@QAEPAVLabel_004bb630@@PBD@Z
+0x0094c2c8 ??_C@_0N@MKCGFEOC@StopDemoMode?$AA@
+0x0094c2d8 ??_C@_0BB@GFMMMHNH@ChangeLeaderDemo?$AA@
+0x0094c310 ??_C@_08IFDCAAJM@DemoMode?$AA@

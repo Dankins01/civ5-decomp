@@ -1,0 +1,5 @@
+0x007a0a30 ?SendFlags@Host_007a0a30@@QAEXPBDABHABUBytes_007a0a30@@ABD3333@Z
+0x004220a0 ??0PacketWriter_007a0a30@@QAE@PAUBuffer_007a0a30@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007a0a30@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007a0a30@@QAEXXZ
+0x007a0070 ?WriteBuffer_007a0a30@@YA_NABUBytes_007a0a30@@AAUPacketWriter_007a0a30@@@Z

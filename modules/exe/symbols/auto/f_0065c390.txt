@@ -1,0 +1,8 @@
+0x0065c390 ?Reset@Scene_0065c390@@QAEXXZ
+0x0065f400 ?Restart@Object_0065f2c0@@QAEXXZ
+0x0065a3f0 ?Clear@Atlas_0065a3f0@@QAEXXZ
+0x00655c50 ?Clear_00655c50@Part_00655c50@@QAEXXZ
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ
+0x0065c1c0 ?UnregisterHandlers@Scene_0065c390@@QAEXXZ
+0x0065ad40 ?ResetBase@Commands_00654a60@@QAEXXZ
+0x00939800 __imp__memmove_s

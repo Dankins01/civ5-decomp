@@ -1,0 +1,2 @@
+0x0045f4f0 ?Insert@String_0040a570@@QAEHHPBD@Z
+0x00460580 ?Reserve@String_0040a570@@QAEXH@Z

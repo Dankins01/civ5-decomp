@@ -1,0 +1,16 @@
+0x0056e3c0 ?FindBone_0056e3c0@SkinnedModel_0056eba0@@QBEIPBUgranny_bone@@@Z
+0x0040a6b0 ?Release@SaveString_007975e0@@QAEXXZ
+0x0045e5d0 ?FormatString_0045e5d0@@YA?AVSaveString_007975e0@@HPBDZZ
+0x00589b30 ?Notify@View_00567520@@QAEXABVSaveString_007975e0@@@Z
+0x00c27d00 ?g_kView_00c27d00@@3VView_00567520@@A
+0x0095c658 ?g_szLightInfo_0095c658@@3QBDB
+0x008528c0 ?HasLightInfo_008528c0@@YA_NPBUFile_008528c0@@@Z
+0x0091fe40 ?FindMember_0056e3c0@@YA_NPBUMember_0056e3c0@@PAXPBDPAUVariant_0056e3c0@@@Z
+0x00a2bc58 ?g_kKindType_0056e3c0@@3UTypeInfo_0056e130@@B
+0x0056c080 ?FindId@NameTables_0056c080@@QBE_NABUName_0056c080@@PAH@Z
+0x0056df60 ?LoadPointLight_0056e3c0@SkinnedModel_0056eba0@@ABEHPBUTypeInfo_0056e130@@PBXPBUgranny_bone@@@Z
+0x0056e240 ?AddSpotLight_0056e3c0@SkinnedModel_0056eba0@@ABEHPBUTypeInfo_0056e130@@PBXPBUgranny_bone@@@Z
+0x0056e130 ?AddDirectionalLight_0056e3c0@SkinnedModel_0056eba0@@ABEHPBUTypeInfo_0056e130@@PBXPBUgranny_bone@@@Z
+0x0091ffd0 _ConvertObject_0056e130
+0x0095c624 ??_C@_0DD@PIDHCDEO@Unsupported?5light?5type?3?5?8?$CFu?8?5for@
+0x0095c5ec ??_C@_0DH@KAACCLJO@Light?5bone?5named?3?5?8?$CFs?8?5is?5missin@

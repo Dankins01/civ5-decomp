@@ -1,0 +1,14 @@
+0x00469f70 ?Run@Application_00469f70@@QAEHXZ
+0x009399a0 __imp__PeekMessageW@20
+0x00939978 __imp__IsDialogMessageA@8
+0x0093997c __imp__IsWindow@4
+0x0046a510 ?erase@?$_Tree@V?$_Tset_traits@PAUHWND__@@U?$less@PAUHWND__@@@std@@V?$allocator@PAUHWND__@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x00939980 __imp__TranslateAcceleratorW@12
+0x00939984 __imp__TranslateMessage@4
+0x00939988 __imp__DispatchMessageW@4
+0x004668e0 ?OnQuit@Application_00492640@@QAEXXZ
+0x009398d8 __imp__UnhookWindowsHookEx@4
+0x009398dc __imp__WaitMessage@0
+0x009398e0 __imp__DestroyAcceleratorTable@4
+0x009398e8 __imp__DestroyWindow@4
+0x0093992c __imp__PostQuitMessage@4

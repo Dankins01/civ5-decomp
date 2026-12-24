@@ -1,0 +1,12 @@
+0x00851ea0 ?Add@OuterVecHolder@@QAE_NPAUObject_00851ea0@@I@Z
+0x00851550 ?ContainsPtr@OuterVecHolder@@QBE_NPAX@Z
+0x00856800 ?reserve@?$vector@UElem_00856800@@V?$FSTL_Tagged_Allocator@UElem_00856800@@$0A@$0BL@$03@@@std@@QAEXI@Z
+0x0084ef50 ?_Insert_n@?$vector@PAUObject_00851ea0@@V?$FSTL_Tagged_Allocator@PAUObject_00851ea0@@$0A@$0BL@$03@@@std@@IAEXV?$_Vector_const_iterator@PAUObject_00851ea0@@V?$FSTL_Tagged_Allocator@PAUObject_00851ea0@@$0A@$0BL@$03@@@2@IABQAUObject_00851ea0@@@Z
+0x004da4f0 ?_Xlen@?$vector@PAUObject_00851ea0@@V?$FSTL_Tagged_Allocator@PAUObject_00851ea0@@$0A@$0BL@$03@@@std@@KAXXZ
+0x00851b20 ?_Ufill@?$vector@PAUObject_00851ea0@@V?$FSTL_Tagged_Allocator@PAUObject_00851ea0@@$0A@$0BL@$03@@@std@@IAEPAPAUObject_00851ea0@@PAPAU3@IABQAU3@@Z
+0x00783030 ??$_Umove@PAPAUObject_00851ea0@@@?$vector@PAUObject_00851ea0@@V?$FSTL_Tagged_Allocator@PAUObject_00851ea0@@$0A@$0BL@$03@@@std@@IAEPAPAUObject_00851ea0@@PAPAU2@00@Z
+0x005cd0c0 ??$fill@PAPAUObject_00851ea0@@PAU1@@std@@YAXPAPAUObject_00851ea0@@0ABQAU1@@Z
+0x00782da0 ??$_Unchecked_move_backward@PAPAUObject_00851ea0@@PAPAU1@@stdext@@YAPAPAUObject_00851ea0@@PAPAU1@00@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

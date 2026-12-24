@@ -1,0 +1,9 @@
+0x007d6210 ?OnPlayerLost@Session_007d6210@@QAEXH@Z
+0x007d5870 ?AllocTrace_007d5870@@YAPAXXZ
+0x007cb630 ?AllocTrace_007cb630@@YAPAXXZ
+0x007bec30 ?IsFull_007bec30@@YA_NXZ
+0x006c8f80 ?IsEmptyOrNull@Text_007d5c40@@QBE_NXZ
+0x006c7ec0 ?CreateGame_007d6210@@YA?AVGameHandle_007d6210@@XZ
+0x007c1ab0 ??0NetMessage_007c1ab0@@QAE@H@Z
+0x00432250 ?IsReady@Lobby_007d4b10@@QAE_NXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

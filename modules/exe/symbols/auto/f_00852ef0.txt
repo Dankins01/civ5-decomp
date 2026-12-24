@@ -1,0 +1,3 @@
+0x00852ef0 ?FindIn@Name_00852ef0@@QAEHPAVList_00852ef0@@@Z
+0x004817f0 ?Find@Map_004fc6b0@@QAEPBDH@Z
+0x05df4700 ?g_kNames_05df4700@@3VStringPool_00481740@@A

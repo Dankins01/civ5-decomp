@@ -1,0 +1,10 @@
+0x0086fe90 ??4?$vector@UEl_0086fe90@@V?$FSTL_Tagged_Allocator@UEl_0086fe90@@$0A@$0M@$03@@@std@@QAEAAV01@ABV01@@Z
+0x007830a0 ?erase@?$vector@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@std@@QAE?AV?$_Vector_iterator@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@2@V?$_Vector_const_iterator@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@2@0@Z
+0x00783070 ?_Destroy@?$vector@UEl_0086fe90@@V?$FSTL_Tagged_Allocator@UEl_0086fe90@@$0A@$0M@$03@@@std@@IAEXPAUEl_0086fe90@@0@Z
+0x0086e420 ??$_Ucopy@PAUEl_0086fe90@@@?$vector@UEl_0086fe90@@V?$FSTL_Tagged_Allocator@UEl_0086fe90@@$0A@$0M@$03@@@std@@IAEPAUEl_0086fe90@@PAU2@00@Z
+0x0086d620 ?_Buy@?$vector@UEl_0086fe90@@V?$FSTL_Tagged_Allocator@UEl_0086fe90@@$0A@$0M@$03@@@std@@IAE_NI@Z
+0x00782a40 ??$unchecked_copy@PAUEl_0086fe90@@PAU1@@stdext@@YAPAUEl_0086fe90@@PAU1@00@Z
+0x0085b020 ??1El_0086fe90@@QAE@XZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB

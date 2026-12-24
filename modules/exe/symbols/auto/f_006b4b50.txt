@@ -1,0 +1,4 @@
+0x006b4b50 ?SetValue@SliderControl@@QAEXM@Z
+0x00a1bc50 ?g_float_009f72f4@@3MA
+0x00889ec0 _floor
+0x00699fd0 ?SetOffsetVal@ControlBase@@QAEXMM@Z

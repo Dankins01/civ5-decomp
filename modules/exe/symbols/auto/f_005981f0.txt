@@ -1,0 +1,5 @@
+0x005981f0 ?Create@Drawer_005981f0@@QAE_NPAPAUGroup_004e4ed0@@I@Z
+0x00849850 ?CollectItems_004e4ed0@@YAHPBUGroup_004e4ed0@@PAPAUResource_004e4ed0@@HH@Z
+0x00596a10 ?Reset@Object_00596a10@@QAEXXZ
+0x00851160 ?CreateResources@Renderer_004e4ed0@@QAE_NPAPAUResource_004e4ed0@@H@Z
+0x005973a0 ?Finish@Drawer_005981f0@@QAE_NXZ

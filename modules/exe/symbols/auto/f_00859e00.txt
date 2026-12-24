@@ -1,0 +1,4 @@
+0x00859e00 ?HasTrack@Part_00859f60@@QAE_NG@Z
+0x00865da0 ?GetNth@Holder865da0@@QAEPAXH@Z
+0x00850d80 ?GetMember@MemberGetter_008fee00@@QBEHXZ
+0x0084da70 ?CallEntry11@Ref_0084da40@@QAEHXZ

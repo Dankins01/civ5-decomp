@@ -1,0 +1,5 @@
+0x006698c0 ?OnMouseOver@Banner_006694b0@@QAEXPBUPosition_006698c0@@@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x006c8120 ?PlotXY_006c8120@@YA?AUPlotHandle_006c8120@@HHHH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006694b0 ?Update@Banner_006694b0@@QAE_NPAVICvPlot1_006c8120@@_N11@Z

@@ -1,0 +1,5 @@
+0x00502d70 ?Reserve@Buffer_00502d70@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00954d28 ?g_szFile_00954d28@@3QBDB
+0x00889ce8 _memcpy

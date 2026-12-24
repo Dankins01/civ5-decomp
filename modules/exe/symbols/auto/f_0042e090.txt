@@ -1,0 +1,3 @@
+0x0042e090 ?Close@Socket_0042dff0@@QAEXXZ
+0x00939a68 __imp__setsockopt@20
+0x00939a4c __imp__closesocket@4

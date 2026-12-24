@@ -1,0 +1,7 @@
+0x0042a5d0 ?Create@SteamLobby_0042a5d0@@QAEHABVString_00422d30@@H_N@Z
+0x0042bae0 ?OnLobbyCreated@SteamLobby_0042a5d0@@QAEXPAULobbyCreated_t@@_N@Z
+0x0042d870 ?Set@?$CCallResult@VSteamLobby_0042a5d0@@ULobbyCreated_t@@@@QAEX_KPAVSteamLobby_0042a5d0@@P82@AEXPAULobbyCreated_t@@_N@Z@Z
+0x00422d30 ??4String_00422d30@@QAEAAV0@ABV0@@Z
+0x00939e50 __imp__SteamMatchmaking
+0x00939e44 __imp__SteamAPI_UnregisterCallResult
+0x00939e40 __imp__SteamAPI_RegisterCallResult

@@ -1,0 +1,2 @@
+0x006b1ee0 ?SetV@Panel_006b1ee0@@UAEXH_N@Z
+0x0069a120 ?SetBase@Control_006ad840@@QAEXH_N@Z

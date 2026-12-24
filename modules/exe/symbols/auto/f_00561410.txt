@@ -1,0 +1,8 @@
+0x00561410 ??1Object_00561410@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_00561410@@YAPAXXZ
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x0082a120 ?Register@Entry_0082a120@@QAEXXZ
+0x00680c30 ?erase@?$_Tree@V?$_Tmap_traits@HUV680c30@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUV680c30@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z

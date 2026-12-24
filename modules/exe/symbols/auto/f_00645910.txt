@@ -1,0 +1,5 @@
+0x00645910 ?Clear@HandlerSet_00645880@@QAEXH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ
+0x0063e2a0 ??1Grid_0063e2a0@@UAE@XZ
+0x00645880 ?UnregisterHandlers@HandlerSet_00645880@@QAEXXZ

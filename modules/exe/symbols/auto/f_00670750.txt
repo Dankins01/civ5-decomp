@@ -1,0 +1,6 @@
+0x00670750 ?SelectUnit@UnitPanel_006699b0@@QAEXPAVUnit_00670750@@H@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
+0x0066ed90 ?PushMessage09@MessageQueue_005d9d50@@QAEPAUMessageBody09_0066ed90@@XZ
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A
+0x00665f80 ?GrowSize@?$FStaticVector@UElem_00665f80@@$0BJ@$00$0CN@$0A@@@QAEXI@Z

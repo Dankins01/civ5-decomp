@@ -1,0 +1,7 @@
+0x00874dc0 ?Stop@FSound@@QAE_NXZ
+0x00422eb0 ?Log_00874dc0@@YA_NHPBDZZ
+0x0086db70 ?GetSoundName@Engine_00874dc0@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkEngine_00874dc0@@3PAVEngine_00874dc0@@A
+0x00874710 ?Stop@Sound_00874710@@QAEXXZ
+0x009cfe60 ??_C@_0CG@JBOPEBKC@INFO?3?5Stop?3?5Stoping?5playback?5for@
+0x009cfe30 ??_C@_0DA@FFLELEAO@FSound?3?3Stop?$CI?$CJ?3?5Sound?5has?5no?5sha@

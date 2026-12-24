@@ -1,0 +1,3 @@
+0x005d6fc0 ?Find@Map_005d7490@@QAEHHPBUVec2_005d6fc0@@H@Z
+0x0044ce60 ?Find@Lookup_0044ce60@@QAEHHABUVec2_005d6fc0@@H@Z
+0x00a1bcd0 __mask@@NegFloat@

@@ -1,0 +1,2 @@
+0x0086d150 ?SetOrderCount@Groups_0086cd20@@QAEXIH@Z
+0x008760f0 ?SetCount@PlayOrder_00876040@@QAEXH@Z

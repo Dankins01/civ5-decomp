@@ -1,0 +1,9 @@
+0x00494e00 ?ReadDisabledSystems@App_00494e00@@QAEXPBD@Z
+0x0045f8c0 ?Format_0042d1e0@@YAXAAVSaveString_007975e0@@PBDZZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0093ce8c ?g_szDisableSystems_0093ce8c@@3QBDB
+0x0093ce7c ?g_szDisableSystems_0093ce7c@@3QBDB
+0x0093ce4c ?g_szDisableSystems_0093ce4c@@3QBDB
+0x00a25038 ?g_aszSystems_00a25038@@3PAPBDA
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0093ce5c ??_C@_0BO@KONEJPGM@Set?5to?51?5to?5disable?5?$CFs?5system?$AA@

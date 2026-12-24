@@ -1,0 +1,13 @@
+0x0086b430 ?GetField@LuaObject@@QBE?AV1@ABV1@@Z
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x0086b090 ?PushTable@LuaObject@@QBE_NXZ
+0x0086a120 ?LogError@@YAXPBDZZ
+0x008895b2 _lua_checkstack
+0x008895ac _lua_rawgeti
+0x0088957c _lua_type
+0x008895d6 _lua_rawget
+0x00889576 _lua_settop
+0x009cdeb4 ??_C@_0CG@HGKIIIEA@nil?5key?5sent?5to?5FLua?3?3Table?3?3Get@
+0x009cdedc ??_C@_0CK@HKCJIIKO@Invalid?5key?5sent?5to?5FLua?3?3Table?3@
+0x009cde70 ??_C@_0ED@KOALDOKA@Key?5sent?5to?5FLua?3?3Table?3?3GetFiel@

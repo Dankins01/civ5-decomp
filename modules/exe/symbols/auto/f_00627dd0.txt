@@ -1,0 +1,9 @@
+0x00627dd0 ?FindOwners_00627dd0@@YAHABVPairList_006277e0@@PAV?$list@UListItem_006278e0@@V?$allocator@UListItem_006278e0@@@std@@@std@@_N@Z
+0x006277e0 ?ContainsAll@Owner_006277e0@@QBE_NABVPairList_006277e0@@@Z
+0x00627830 ?Clear@List_00627830@@QAEXXZ
+0x02bf537c ?g_ppOwnersBegin_02bf537c@@3PAPAVOwner_00627c80@@A
+0x02bf5380 ?g_ppOwnersEnd_02bf5380@@3PAPAVOwner_00627c80@@A
+0x0045e0a0 ??2@YAPAXI@Z
+0x006278e0 ?_Incsize@?$list@UListItem_006278e0@@V?$allocator@UListItem_006278e0@@@std@@@std@@IAEXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@

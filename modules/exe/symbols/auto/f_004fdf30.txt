@@ -1,0 +1,6 @@
+0x004fdf30 ??1Record_004fdf30@@QAE@XZ
+0x00850ed0 ?Clear@Object_00851010@@QAEXXZ
+0x00851010 ?Destroy@Object_00851010@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ

@@ -1,0 +1,8 @@
+0x00874760 ?Unload@Sound_00874760@@QAE_NXZ
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0086e590 ?Restart_0086e590@Groups_0086ce40@@QAE_NIPAVChild_00874620@@_N@Z
+0x0086bf80 ?GetFieldc0@Engine_0086db70@@QBEDXZ
+0x0086db70 ?GetDeviceName@Engine_0086db70@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkEngine_0086db70@@3PAVEngine_0086db70@@A
+0x00874710 ?Stop@Sound_00874710@@QAEXXZ
+0x009cfe88 ??_C@_0CK@IDCNHJGN@INFO?3?5Unloading?5a?5sound?5instance@

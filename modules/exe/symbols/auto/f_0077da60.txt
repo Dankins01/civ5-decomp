@@ -1,0 +1,16 @@
+0x0077ce80 ?ToStack_0077ce80@@YAXPAUlua_State@@ABVLuaRef_0077e3f0@@@Z
+0x0077da60 ??0Reader_0077e3f0@@QAE@PAVObject_0077e3f0@@VLuaRef_0077e3f0@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086ac70 ??0LuaObject@@QAE@ABV0@@Z
+0x0086ac70 ??0LuaRef_0077e3f0@@QAE@ABV0@@Z
+0x0086b090 ?PushTable@LuaRef_0077e3f0@@QBE_NXZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b230 ??1LuaRef_0077e3f0@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x00889576 _lua_settop
+0x008895ac _lua_rawgeti
+0x008895b2 _lua_checkstack
+0x008895b8 _lua_pushnil
+0x05efc9ac ?g_bAllowOtherState_05efc9ac@@3_NA
+0x009a2af0 ?g_szTableOtherState_009a2af0@@3QBDB

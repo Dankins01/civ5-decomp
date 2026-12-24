@@ -1,0 +1,9 @@
+0x007b67e0 ?Load@Settings_007b67e0@@QAE_NAAVPath_0079aaf0@@@Z
+0x00484f20 ??0Reader_0079aaf0@@QAE@XZ
+0x00484fa0 ??1Reader_0079aaf0@@QAE@XZ
+0x00484d40 ?Open@Reader_0079aaf0@@QAE_NHHHH@Z
+0x005cc5b0 ?GetText@Path_0079aaf0@@QAEHXZ
+0x00797b00 ??0SaveHeader_007b67e0@@QAE@XZ
+0x00797c70 ??1SaveHeader_007b67e0@@QAE@XZ
+0x007992e0 ?Read@SaveHeader_007b67e0@@QAE_NAAVReader_0079aaf0@@@Z
+0x007b58f0 ?Apply_007b58f0@Settings_007b67e0@@QAE_NAAVSaveHeader_007b67e0@@@Z

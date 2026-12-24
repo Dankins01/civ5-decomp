@@ -1,0 +1,6 @@
+0x0086bad0 ?RegisterFunctions_0086bad0@@YAXPAUlua_State@@@Z
+0x0088956a _lua_pushcclosure
+0x00889528 _lua_setfield
+0x0086a5e0 ?Describe_0086a5e0@@YAXPAUlua_State@@PBD@Z
+0x00b4f7f0 ?s_kRegistry@?1??GetRegistry_0086bad0@@YAAAURegistry_0086bad0@@XZ@4U2@A
+0x00b547f8 ??_B?1??GetRegistry_0086bad0@@YAAAURegistry_0086bad0@@XZ@51

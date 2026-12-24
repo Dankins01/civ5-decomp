@@ -1,0 +1,14 @@
+0x004b8190 ?Init@State_004b8280@@QAEXXZ
+0x00823b90 ?GetBackBufferSize@Renderer_004b8280@@QAEXPAI0@Z
+0x0082c6f0 ?AddTarget@Renderer_004b8280@@QAEHHHHHPBDHH@Z
+0x0082ca50 ?AcquireRecord@Renderer_004b8280@@QAEXPAPAURecord_004b8190@@PAHH@Z
+0x00823180 ?CreateState@Renderer_004b8280@@QAEHHHHH@Z
+0x02ea1430 ?g_pRenderer_004b8280@@3PAVRenderer_004b8280@@A
+0x004e3000 ?AddRef@Cache_004b8280@@QAEHH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x007f7760 ?MakeConstants_004b8190@@YAXHPAH@Z
+0x00c16532 ?g_bLinearize_00c16532@@3_NA
+0x00c26868 ?g_iSharedTarget_00c26868@@3HA
+0x02ea1428 ?g_iHeight_00583610@@3HA
+0x02ea142c ?g_iWidth_00583610@@3HA
+0x0094a644 ??_C@_0O@LNCANEIA@LinearizeTemp?$AA@

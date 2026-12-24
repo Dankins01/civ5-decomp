@@ -1,0 +1,4 @@
+0x004fef40 ?DeleteLists@Object_004ff110@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004fdf30 ??1Item_004fef40@@QAE@XZ

@@ -1,0 +1,6 @@
+0x004e8dd0 ?Free@Holder_004e8dd0@@QAEXXZ
+0x004e84c0 ?RemoveFromScene@Holder_004e8dd0@@QAEXXZ
+0x00850da0 ??1Model_004e8dd0@@QAE@XZ
+0x004d99f0 ??1Lists_004e8dd0@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00939800 __imp__memmove_s

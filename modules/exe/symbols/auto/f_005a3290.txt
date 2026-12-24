@@ -1,0 +1,9 @@
+0x005a3290 ?Draw@EffectData_005a24b0@@QAEXPAXIH@Z
+0x007e1320 ?Map@ConstantBuffer_0059fdc0@@QAEPAUConstants_0059fdc0@@H@Z
+0x0084d8c0 ?Unmap@ConstantBuffer_0059fdc0@@QAEXH@Z
+0x04daec48 ?g_akBuffers_0059fdc0@@3PAVConstantBuffer_0059fdc0@@A
+0x00833510 ?Reset@Queue_005a24b0@@QAEXXZ
+0x008334e0 ?EnqueueAll@Queue_005a24b0@@QAEXXZ
+0x0085eea0 ?HasNonZero@Host_008f94a0@@QBE_NH@Z
+0x0085e550 ?GetItem@ItemList_0059fdc0@@QAEPAUMatrix_0059fdc0@@H@Z
+0x005a24b0 ?Draw@Particles_005a24b0@@QAEXPAUEffect_005a24b0@@HPAVQueue_005a24b0@@PAX2222IIH@Z

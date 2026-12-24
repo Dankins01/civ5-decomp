@@ -1,0 +1,2 @@
+0x0080e3f0 ?RelocateRecords_0080e3f0@@YAXPAURelocHeader_0080e290@@@Z
+0x0080e290 ?RelocateBlob_0080e290@@YAXI@Z

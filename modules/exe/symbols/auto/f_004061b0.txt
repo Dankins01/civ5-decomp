@@ -1,0 +1,4 @@
+0x00401b70 ??1LogicError_00401b70@@UAE@XZ
+0x004061b0 ??_GDerived_004061b0@@UAEPAXI@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00a14244 ??_7Derived_004061b0@@6B@

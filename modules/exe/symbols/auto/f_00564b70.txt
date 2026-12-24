@@ -1,0 +1,7 @@
+0x00564b70 ?CreateIndexBuffer@Lists_00564800@@QAEHHHHH@Z
+0x00564a20 ?push_back@BlockList_00564880@@QAEIABUBlock_00564880@@@Z
+0x00564880 ?TakeBlock_00564880@@YGHHPAUBlockList_00564880@@HI@Z
+0x004e3000 ?AddRef@RefTable_00706290@@QAEHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x0082c320 ?CreateIndexBuffer_0082c320@@YGHHHHH@Z
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A

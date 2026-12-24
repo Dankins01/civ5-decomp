@@ -1,0 +1,9 @@
+0x004a5e80 ?LoadLandmarkArt_004a5e80@@YAXABV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@PAVConnection@Database@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004798e0 ??1XmlDocument_004fed30@@QAE@XZ
+0x00626ac0 ?LoadDocuments_00626ac0@@YAHABVFileNames_00626ac0@@PAVDocumentList_00626ac0@@@Z
+0x004a5100 ?ReadLandmarkTypes_004a5100@@YAXPAVConnection@Database@@AAVXmlDocument_004fed30@@@Z
+0x004a5410 ?ReadLandmarks_004a5410@@YAXPAVConnection@Database@@AAVXmlDocument_004fed30@@@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@

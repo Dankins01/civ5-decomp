@@ -1,0 +1,2 @@
+0x00867e90 ?FindUsers@Resources_00867e90@@QBEXPBUKey_00867e90@@AAV?$vector@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@std@@@Z
+0x008673d0 ?_Insert_n@?$vector@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@std@@IAEXV?$_Vector_const_iterator@PBUKey_00867e90@@V?$allocator@PBUKey_00867e90@@@std@@@2@IABQBUKey_00867e90@@@Z

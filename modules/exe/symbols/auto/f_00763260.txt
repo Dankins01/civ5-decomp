@@ -1,0 +1,5 @@
+0x00763260 ?l_IsNilOrWhitespace_004352a0@@YAHPAUlua_State@@@Z
+0x00762d30 ?DecodeUtf8_00762d30@@YAEPBDHPAI@Z
+0x008895fa _luaL_checklstring
+0x0088953a _lua_pushboolean
+0x0088957c _lua_type

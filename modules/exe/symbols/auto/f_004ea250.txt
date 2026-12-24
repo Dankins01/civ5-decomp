@@ -1,0 +1,3 @@
+0x004ea250 ?Reset@Third_004fbd10@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004e9600 ?Clear@Grid_004e9600@@QAEXXZ

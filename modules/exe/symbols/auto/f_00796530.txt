@@ -1,0 +1,6 @@
+0x00796530 ?ReadPackages_00796530@@YAXAAVStream_0082bde0@@AAV?$vector@UE_00796490@@V?$allocator@UE_00796490@@@std@@@std@@@Z
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x00795b20 ?ReadDlcEntry_00795b20@@YAAAVStream_0082bde0@@AAV1@AAUSaveDlcEntry_0078bd50@@@Z
+0x00796490 ?push_back@?$vector@UE_00796490@@V?$allocator@UE_00796490@@@std@@@std@@QAEXABUE_00796490@@@Z
+0x00889ce2 _memset
+0x00797270 ??$_Copy_opt@PAUE_00796490@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAUE_00796490@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

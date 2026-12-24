@@ -1,0 +1,4 @@
+0x005fd050 ?ClearSecond@World_00604400@@AAEXXZ
+0x004dee60 ?Remove@Owner_004dee60@@QAEXABI@Z
+0x00b562f8 ?g_kOwner_00b562f8@@3VOwner_004dee60@@A
+0x005fad80 ?UnLink@?$FCustomList_Core@U?$MultiListNodePolicy@UItem_005fad80@@@@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005fad80@@@@$0A@@@V?$FCustomList_Tail_Pointer@V?$FFastAllocator@U?$MultiListNodePolicy@UItem_005fad80@@@@$0A@@@@@@@IAEXII@Z

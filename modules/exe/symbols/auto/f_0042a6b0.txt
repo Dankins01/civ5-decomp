@@ -1,0 +1,2 @@
+0x0042a6b0 ?StopRefresh@Base_0042a6b0@@QAEXXZ
+0x004391c0 ?Clear@List_004391c0@@SGXPAV1@@Z

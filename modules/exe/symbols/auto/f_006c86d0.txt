@@ -1,0 +1,12 @@
+0x006c86d0 ?LoadGameCore_006c86d0@@YA_NAAVSelfReturner_006a9650@@@Z
+0x005cc5b0 ?GetSelf@SelfReturner_006a9650@@QAEPAV1@XZ
+0x00984bc4 ?g_szLog_00984bc4@@3QBDB
+0x00984c0c ?g_szLog_00984c0c@@3QBDB
+0x02c62d84 ?g_hModule_02c62d84@@3PAUHINSTANCE__@@A
+0x006c7da0 ?LogLastError_006c7da0@@YAXPBD0@Z
+0x006c7e60 ?Unload_006c7e60@@YA_NXZ
+0x02c62d88 ?g_pfnFactory_006c7e60@@3P6APAXXZA
+0x00889ce2 _memset
+0x00984bb8 ??_C@_0M@MBOFDDHE@LoadLibrary?$AA@
+0x00984bd4 ??_C@_0BC@GMNDHKFF@DllGetGameContext?$AA@
+0x00984be8 ??_C@_0CE@MFJFPDO@GetProcAddress?$CI?8DllGetGameContex@

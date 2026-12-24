@@ -1,0 +1,5 @@
+0x00598020 ?GrowSize@?$FFastVector@UTextureRef_004d99f0@@$0A@$0DB@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UTextureRef_004d99f0@@$0A@@@@@QAEXI@Z
+0x0082a120 ??1TextureRef_004d99f0@@QAE@XZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

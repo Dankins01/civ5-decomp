@@ -1,0 +1,4 @@
+0x0066d310 ?OnFight@Panel_00673b40@@QAEXHPAVUnit_0066d310@@HH@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x0066a250 ??$?0UDerived_0066a250@@@?$shared_ptr@UObject_00665f00@@@tr1@std@@QAE@PAUDerived_0066a250@@@Z
+0x0066d080 ?push_back@?$FFastVector@UElem_0066b940@@$00$0CN@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0066b940@@$00@@@@QAEIABUElem_0066b940@@@Z

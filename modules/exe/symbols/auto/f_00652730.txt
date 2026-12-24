@@ -1,0 +1,15 @@
+0x00652730 ?Close@Pieces_007a8d70@@QAEXXZ
+0x00514280 ?Close@Owner_00514280@@QAEXXZ
+0x00652060 ?Shutdown@Scene_00652060@@QAEXXZ
+0x008255b0 ?DeleteTask@Textures_0044d0f0@@QAEXPAUTask_0044d0f0@@@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x00c26868 ?g_iSharedTarget_00c26868@@3HA
+0x00c2686c ?g_iSharedTarget_00c2686c@@3HA
+0x00c2685c ?g_iTexture_00c2685c@@3HA
+0x00c164fc ?g_uiShadows_00c164fc@@3IA
+0x0082f4f0 ?FreeBuffer@BufferOwner_0082f4f0@@QAEXXZ
+0x004d0fd0 ?Unregister_004d0fd0@@YAXABUDelegate_004d0fd0@@@Z
+0x00652560 ?OnEvent_00652560@Pieces_007a8d70@@QAEXH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

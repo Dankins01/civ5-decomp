@@ -1,0 +1,5 @@
+0x004af4a0 ?Read@Item_004af4a0@@QAEXAAVStream_0082bde0@@@Z
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x00478e80 ?Read@Stream_0082bde0@@QAEXPAX@Z
+0x00478ec0 ?ReadString_00478ec0@Stream_0082bde0@@QAEXAAUString_007c5510@@@Z
+0x004794a0 ?Read64_004794a0@Stream_0082bde0@@QAEXPA_K@Z

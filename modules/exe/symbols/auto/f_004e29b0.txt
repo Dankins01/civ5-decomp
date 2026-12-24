@@ -1,0 +1,4 @@
+0x004e29b0 ?ReadGroups_004e29b0@@YAXPAUgranny_variant@@PAUReader_004e2550@@@Z
+0x004e2550 ?Visit@Reader_004e2550@@QAEXPAUgranny_data_type_definition@@PAX@Z
+0x0091fde0 _GrannyGetMemberTypeSize
+0x0091feb0 _GrannyGetTotalObjectSize

@@ -1,0 +1,4 @@
+0x00426a40 ?Apply@Change_00426a40@@QAEXPAVItem_00426a40@@@Z
+0x004242d0 ??0RemovedMessage_004242d0@@QAE@HH@Z
+0x00a17cc4 ??_7RefusedMessage_00426a40@@6B@
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUSlot_00426a40@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUSlot_00426a40@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUSlot_00426a40@@@std@@V?$allocator@U?$pair@$$CBHPAUSlot_00426a40@@@std@@@2@@std@@ABH@Z

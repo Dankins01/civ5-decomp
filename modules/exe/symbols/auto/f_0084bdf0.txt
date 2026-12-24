@@ -1,0 +1,8 @@
+0x0084bdf0 ?IsFtsXmlName_0084bdf0@@YG_NPBD@Z
+0x004892e0 ??0FixedBuffer_004892e0@@QAE@AAVText_004892e0@@@Z
+0x0045fda0 ?Assign@String_0078ff00@@QAEXHPBDH@Z
+0x0045f830 ?Find@String_0078ff00@@QBEHPBDH@Z
+0x00939664 __imp___strlwr
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0078ff00@@SAPAXXZ
+0x009ca530 ??_C@_07JHEKAIEO@?4ftsxml?$AA@

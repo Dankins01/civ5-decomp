@@ -1,0 +1,3 @@
+0x0084d770 ?GetTreeSize_0084d770@@YAIPBUTreeNode_0084d6f0@@PAH1@Z
+0x0084d6f0 ?GetTreeDepth_0084d6f0@@YAIPBUTreeNode_0084d6f0@@@Z
+0x0084d730 ?CountTreeNodes_0084d730@@YAII@Z

@@ -1,0 +1,2 @@
+0x0084dd60 ?ClearMask@Sorter_0084dd60@@QAEXI@Z
+0x0091f2e0 ?SetTrackMaskData_0091f2e0@@YAXAAUTrackMask_0091f2e0@@PAX_N@Z

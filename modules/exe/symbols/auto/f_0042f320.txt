@@ -1,0 +1,8 @@
+0x0042f320 ?SetTimeoutCheck_0042f320@@YAX_N@Z
+0x00468360 ?GetLogFileMgr_0042f320@@YAPAVLogFileMgr_0042f320@@XZ
+0x00b41ff8 ?g_bTimeoutCheck_00b41ff8@@3_NA
+0x009392c8 __imp__IsDebuggerPresent@0
+0x060288a0 ?$S1@?1??SetTimeoutCheck_0042f320@@YAX_N@Z@4IA
+0x0602889c ?s_pManager@?1??SetTimeoutCheck_0042f320@@YAX_N@Z@4PAVLogFileMgr_0042f320@@A
+0x00a186b0 ??_C@_0BG@KJDADFAL@setTimeoutCheck?$CItrue?$CJ?$AA@
+0x00a186c8 ??_C@_0BH@MHDMACJA@setTimeoutCheck?$CIfalse?$CJ?$AA@

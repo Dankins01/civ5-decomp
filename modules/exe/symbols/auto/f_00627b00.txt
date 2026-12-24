@@ -1,0 +1,4 @@
+0x00627b00 ?FreeBlocks@Owner_00627b00@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00627510 ?_Erase@?$_Tree@V?$_Tmap_traits@HPAVScene_0058a210@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAVScene_0058a210@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HPAVScene_0058a210@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHPAVScene_0058a210@@@std@@$0A@$0A@$0A@@@$0A@@std@@@2@@Z

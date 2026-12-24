@@ -1,0 +1,8 @@
+0x006affb0 ??1PullDown_006affb0@@UAE@XZ
+0x0097fc18 ??_7PullDown_006affb0@@6B@
+0x0069f5a0 ?Destroy@Base_0069f5a0@@QAEXXZ
+0x0086b230 ?Release@LuaRef_00905220@@QAEXXZ
+0x006a5090 ??1Image_006a5090@@UAE@XZ
+0x006b2210 ??1Widget_006b2210@@UAE@XZ
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x00678f70 ?erase@Items_006affb0@@QAE?AUIterator_006affb0@@U2@0@Z

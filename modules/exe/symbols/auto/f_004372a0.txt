@@ -1,0 +1,7 @@
+0x004372a0 ?Shutdown@SteamServer_004358b0@@QAEXXZ
+0x004358b0 ?GetHostItem@SteamServer_004358b0@@QAEPAVItem_004358b0@@XZ
+0x060274f4 _s_pLogFileMgr
+0x00939e14 __imp__SteamGameServer
+0x00939dfc __imp__SteamGameServer_Shutdown
+0x00a17f60 ??_C@_0BJ@DCDNCAOD@net_connection_debug?4log?$AA@
+0x00a18fe0 ??_C@_0CC@OINDPFBI@STEAM?3?5Shutting?5down?5game?5server@

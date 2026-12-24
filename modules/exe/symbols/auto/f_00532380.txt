@@ -1,0 +1,2 @@
+0x00532380 ?Take@Textures_00532380@@QAEHIPAI@Z
+0x00c164fc ?g_iKeepTextures_00c164fc@@3HA

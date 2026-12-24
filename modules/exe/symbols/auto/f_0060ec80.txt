@@ -1,0 +1,2 @@
+0x0060ec80 ?Erase@List_0060ec80@@QAEXII@Z
+0x0060ea10 ?Free@Pool_0060ea10@@QAE_NI@Z

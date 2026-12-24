@@ -1,0 +1,13 @@
+0x00486670 ?SetAttribute@XmlNode_00486670@@QAE_NPBDIM@Z
+0x00486760 ?SetAttribute@XmlNode_00486670@@QAE_NPBDIH@Z
+0x0047aca0 ?first_attribute_0047aca0@@YGPAUxml_attribute_0047aca0@@PBUxml_node_0047aca0@@PBDI@Z
+0x0047a980 ?AddAttribute@XmlNode_00486670@@QAE_NPAVXmlAttribute_00486670@@@Z
+0x0047a540 ?SetName@XmlAttribute_00486670@@QAE_NPBDI@Z
+0x0047a5f0 ?SetValue@XmlAttribute_00486670@@QAE_NPBDI@Z
+0x00a1b42c ??_7XmlAttribute_00486670@@6B@
+0x00939588 __imp_??0?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@H@Z
+0x009395e0 __imp_?str@?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBE?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ
+0x009395dc __imp_??_D?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEXXZ
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0093955c __imp_??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@H@Z
+0x00939560 __imp_??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QAEAAV01@M@Z

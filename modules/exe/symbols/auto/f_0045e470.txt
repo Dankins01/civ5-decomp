@@ -1,0 +1,13 @@
+0x0045e470 ??0FBuffer@FStringA@@QAE@AAV1@H_N@Z
+0x0045e4c0 ??1FBuffer@FStringA@@QAE@XZ
+0x00478c70 ?ReadString@FDataStream@@QAEIAAVFStringA@@@Z
+0x00460580 ?SetLength@FStringA@@IAEXI@Z
+0x00422de0 ?Assign@CountedString_0046f5e0@@QAEXPBD@Z
+0x00406220 ??0RuntimeError_00406220@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00406280 ??1RuntimeError_00406220@@UAE@XZ
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x009f5f61 ?g_szEmpty_009f5f61@@3QBDB
+0x009f848c ??_C@_0BN@GEJIPLFO@FDataStream?5ReadString?5error?$AA@
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00478ea0 ?ReadString_00478ea0@Stream_0082bde0@@QAEXPAVFStringA@@@Z

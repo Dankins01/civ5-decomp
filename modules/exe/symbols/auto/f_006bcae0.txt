@@ -1,0 +1,10 @@
+0x006bcae0 ??4?$vector@URecord_006b9e70@@V?$Alloc_006bcae0@URecord_006b9e70@@@@@std@@QAEAAV01@ABV01@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x006b9e70 ??$_Copy_opt@PAURecord_006b9e70@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURecord_006b9e70@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x006b9e70 ??$_Copy_opt@PBURecord_006b9e70@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURecord_006b9e70@@PBU1@0PAU1@Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x006baab0 ??$copy@PBURecord_006b9e70@@PAU1@@std@@YAPAURecord_006b9e70@@PBU1@0PAU1@@Z
+0x006bcab0 ??$_Ucopy@PBURecord_006b9e70@@@?$vector@URecord_006b9e70@@V?$Alloc_006bcae0@URecord_006b9e70@@@@@std@@IAEPAURecord_006b9e70@@PBU2@0PAU2@@Z
+0x006baf40 ?_Buy@?$vector@URecord_006b9e70@@V?$Alloc_006bcae0@URecord_006b9e70@@@@@std@@IAE_NI@Z
+0x006baab0 ??$unchecked_copy@PAURecord_006b9e70@@PAU1@@stdext@@YAPAURecord_006b9e70@@PAU1@00@Z
+0x006bcab0 ??$_Ucopy@PAURecord_006b9e70@@@?$vector@URecord_006b9e70@@V?$Alloc_006bcae0@URecord_006b9e70@@@@@std@@IAEPAURecord_006b9e70@@PAU2@00@Z
+0x006bb060 ??$_Uninit_copy@PAURecord_006b9e70@@PAU1@V?$Alloc_006bcae0@URecord_006b9e70@@@@@std@@YAPAURecord_006b9e70@@PAU1@00AAV?$Alloc_006bcae0@URecord_006b9e70@@@@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z

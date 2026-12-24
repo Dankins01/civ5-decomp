@@ -1,0 +1,7 @@
+0x0047a000 ?AppendDeclaration@XmlDocument_00479720@@QAE_NPAUXmlElementRef_00479720@@PBD11@Z
+0x0047af20 ?Allocate@XmlPool_00479720@@QAEPAXI@Z
+0x0047ad50 ?InsertNode@XmlNode_00479720@@QAEXPAU1@0@Z
+0x0047b450 ?AddAttribute@XmlElementRef_00479720@@QAE_NPBDI0@Z
+0x009f83c0 ??_C@_07CPCPJPKL@version?$AA@
+0x009f83c8 ??_C@_08MLPGAEIK@encoding?$AA@
+0x009f83d4 ??_C@_0L@FLHGMILF@standalone?$AA@

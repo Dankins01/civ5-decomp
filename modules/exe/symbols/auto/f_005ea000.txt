@@ -1,0 +1,3 @@
+0x005ea000 ?GetNeighbor_005ea000@@YA?AUHexVector_004c0190@@ABU1@0@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x004d0cf0 ?WrapHex_004d0cf0@@YAXPAUHexVector_004c0190@@@Z

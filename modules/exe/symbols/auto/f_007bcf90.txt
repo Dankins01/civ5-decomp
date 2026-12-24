@@ -1,0 +1,5 @@
+0x007bcf90 ?Scroll@HorizontalLayout_007bcee0@@QAEXH@Z
+0x007bae90 ?Add@Owner_007bae90@@QAE_NPAVItem_007bae90@@@Z
+0x007badf0 ?RemoveAt@Owner_007badf0@@QAE_NH@Z
+0x007bab40 ?Get@PtrList_0048c8e0@@QBEPAXH@Z
+0x007bcee0 ?Arrange@HorizontalLayout_007bcee0@@QAEXXZ

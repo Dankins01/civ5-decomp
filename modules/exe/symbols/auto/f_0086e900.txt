@@ -1,0 +1,4 @@
+0x0086e900 ?Draw@Engine_00841aa0@@QAEHHHH@Z
+0x00669f00 ?find@AudioTagMap_0086e740@@QBE?AUiterator@1@ABI@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x009cf538 ??_C@_0DO@BNGLCGNA@ERROR?3?5GetAudioTagIndex?$CI?$CJ?3?5Could@

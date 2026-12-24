@@ -1,0 +1,5 @@
+0x004dd140 ?GetNamedTransform_004dd140@@YA?AUMatrix_004dd140@@PAUHost_0043e7d0@@HPBD@Z
+0x004dbd50 ?GetRootTransform_004dd140@@YA?AUMatrix_004dd140@@PAUHost_0043e7d0@@H@Z
+0x004dd020 ?GetNodeTransform_004dd140@@YA?AUMatrix_004dd140@@PAUHost_0043e7d0@@HI@Z
+0x00481440 ?StringCrc_00481440@@YAIPBD@Z
+0x00950c78 ??_C@_04BNGIIOIP@ROOT?$AA@

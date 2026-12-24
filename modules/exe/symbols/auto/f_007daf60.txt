@@ -1,0 +1,11 @@
+0x007daf60 ?OnGameListUpdate_007daf60@@YGXHHHPBULobby_007daf60@@@Z
+0x00468360 ?GetLogFileMgr_007daf60@@YAPAVLogFileMgr_007daf60@@XZ
+0x007dad80 ?ClearUpdates_007daf60@@YAXXZ
+0x007dade0 ?CompleteUpdates_007daf60@@YAXXZ
+0x007dae40 ?AddUpdate_007daf60@@YAPAUUpdate_007daf60@@XZ
+0x0043a560 ?FindThird@Table_0043a3f0@@QAEPAUItem_0043a480@@H@Z
+0x060273e8 ?g_pHost_007daf60@@3PAVTable_0043a3f0@@A
+0x009c1d24 ?g_szLogFile_009c1d24@@3QBDB
+0x009c1e2c ??_C@_0CF@BHPLDKCB@GameListUpdate?3?5GAMELISTUPDATE_C@
+0x009c1e54 ??_C@_0CI@NGACPNFH@GameListUpdate?3?5GAMELISTUPDATE_C@
+0x009c1e88 ??_C@_0EE@CMJMOOAI@GameListUpdate?3?5Action?$CI?$CFi?$CJ?5Lobby@

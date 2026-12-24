@@ -1,0 +1,8 @@
+0x0085aa60 ?OpenLog@Object_0085aa60@@UAEPAVLogFile_0042f320@@PBDH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x009cb71c ?g_szStartState_009cb71c@@3QBDB
+0x004218f0 ??0Name_0085aa60@@QAE@PBD@Z
+0x0045e5c0 ?GetInitData@Name_0085aa60@@SAPAXXZ
+0x00468360 ?GetLogFileMgr_0042f320@@YAPAVLogFileMgr_0042f320@@XZ
+0x008634e0 ?GetField214@Field214Holder_008fd9d0@@QBEHXZ
+0x008678b0 ?FindById_00901af0@@YA?AV?$_Vector_iterator@PAVItem_00901af0@@V?$allocator@PAVItem_00901af0@@@std@@@std@@V12@0UHasId_00901af0@@@Z

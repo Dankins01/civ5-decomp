@@ -1,0 +1,13 @@
+0x0085ad10 ??1Base_0085ad10@@QAE@XZ
+0x009cb850 ??_7Base_0085ad10@@6B@
+0x00a1b844 ??_7IBase0_00859fb0@@6B@
+0x00a1b5ac ??_7IBase1_00859fb0@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x00680c30 ?erase@Table_0085ad10@@QAE?AUIterator_0085ad10@@U2@0@Z
+0x0091fed0 _FreeControl_0085a1b0
+0x009ca87c ??_7IBase2_00859fb0@@6B@
+0x009cb768 ??_7IBase3_00859fb0@@6B@
+0x009cb740 ??_7IBase4_00859fb0@@6B@
+0x009cb750 ??_7IBase5_00859fb0@@6B@
+0x009cb784 ??_7IBase6_00859fb0@@6B@

@@ -1,0 +1,8 @@
+0x004bac30 ?Init@Screen_004bac30@@QAEXABVNames_004bac30@@ABVPath_004bac30@@H_N2222@Z
+0x004baa40 ??4Names_004bac30@@QAEAAV0@ABV0@@Z
+0x004d69e0 ??4Path_004bac30@@QAEAAV0@ABV0@@Z
+0x0058a1c0 ?Push@Leaders_004bac30@@QAEXPAVListener_004bac30@@@Z
+0x0085b020 ?Reset_0085b020@Leaders_004bac30@@QAEXXZ
+0x00c27d00 ?g_kLeaders_004bac30@@3VLeaders_004bac30@@A
+0x02ea1430 ?g_pRenderer_004bac30@@3PAURenderer_004bac30@@A
+0x00c2dcb4 ?g_iMode_00c2dcb4@@3HA

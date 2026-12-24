@@ -1,0 +1,10 @@
+0x0065a300 ?Setup@Farms_0065a300@@QAEX_N@Z
+0x006644b0 ?GetMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ
+0x00664480 ?GetInverseMatrix@HexPlacement_006642d0@@QBE?AUIntMatrix_00562a20@@XZ
+0x0065a120 ?RegisterHandlers@HandlerSet_0065a120@@QAEXXZ
+0x0082c5e0 ?Find_0082c5e0@Textures_0044d0f0@@QAEHPBD@Z
+0x00656590 ?LoadTypes_00656590@Farms_0065a300@@QAEXPBD@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x00c374b0 ?g_kSettings_00c374b0@@3USettings_00c374b0@@A
+0x0096cf38 ??_C@_0BC@EBGEBEJN@blank_texture?4dds?$AA@
+0x0096cf4c ??_C@_0P@NMNODGIC@farm_types?4xml?$AA@

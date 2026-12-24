@@ -1,0 +1,3 @@
+0x00429060 ?Apply@Change_00429060@@QAEXPAVPlayer_00429060@@@Z
+0x00439100 ?NotifyItem@Owned_00439100@@QAEXHH@Z
+0x00a17ef0 ??_7ChangeMessage_00429060@@6B@

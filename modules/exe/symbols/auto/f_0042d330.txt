@@ -1,0 +1,5 @@
+0x0042d330 ?SetAuthTicket@Connection_0042d3d0@@QAEXI@Z
+0x060274f4 _s_pLogFileMgr
+0x00939e38 __imp__SteamUser
+0x00a17f60 ??_C@_0BJ@DCDNCAOD@net_connection_debug?4log?$AA@
+0x00a1841c ??_C@_0CH@IHHJEOEL@STEAM?3?5Releasing?5authentication?5@

@@ -1,0 +1,6 @@
+0x004f66e0 ??0Object_004f66e0@@QAE@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004d7290 ??0Placed_004d7290@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x00850fb0 ??0Record_00850fb0@@QAE@XZ
+0x00850d00 ??0OwnerHolder_00850d00@@QAE@XZ

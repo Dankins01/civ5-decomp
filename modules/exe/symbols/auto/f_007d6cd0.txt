@@ -1,0 +1,8 @@
+0x007d6cd0 ?Open@Host_007d4b10@@QAEHVSaveString_007975e0@@HH@Z
+0x00432250 ?IsReady@Lobby_007d4b10@@QAE_NXZ
+0x007d3eb0 ?Prepare_007d3eb0@Host_007d4b10@@QAE_NH@Z
+0x007d5c40 ?Open_007d5c40@Host_007d4b10@@QAEHVSaveString_007975e0@@HH@Z
+0x006c7ec0 ?CreateGameHandle_007d4b10@@YA?AUGameHandle_007d4b10@@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

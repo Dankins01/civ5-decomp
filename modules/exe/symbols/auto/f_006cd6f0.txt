@@ -1,0 +1,11 @@
+0x006cd6f0 ??0Screen_006cc420@@QAE@XZ
+0x00a17c60 ??_7Connection_006cd6f0@@6B@
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x0047e410 ??0Derived_0047e410@@QAE@XZ
+0x004d6a90 ??0ZeroStruct_0062b0c0@@QAE@XZ
+0x004d6e90 ?Assign@PathResource_004d6c60@@QAEAAV1@PB_W@Z
+0x00477420 ?GetFolder@Folders_004964f0@@QAEPB_WH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006cc420 ??1Screen_006cc420@@UAE@XZ
+0x00889ce2 _memset
+0x009854a0 ??_7Screen_006cc420@@6B@

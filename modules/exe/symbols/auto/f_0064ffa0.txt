@@ -1,0 +1,4 @@
+0x0064ffa0 ?UpdateDecal_0064ffa0@@YGXPAVDecal_0064f2e0@@PAUInfo_0064f2e0@@@Z
+0x0064fe60 ?AllocTrace_0064fe60@@YAPAXXZ
+0x0064fec0 ?AllocTrace_0064fec0@@YAPAXXZ
+0x0064f2e0 ?SetInfo@Decal_0064f2e0@@QAEXABUInfo_0064f2e0@@@Z

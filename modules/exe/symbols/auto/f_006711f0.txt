@@ -1,0 +1,8 @@
+0x006711f0 ?SendUnitHex_006711f0@@YGXPAVUnit_006711f0@@@Z
+0x006c7ea0 ?GetGame_006711f0@@YA?AUGameRef_006711f0@@XZ
+0x004c03f0 ?FromPosition@Transform_006d50c0@@QBE?AUHex_006d50c0@@HH@Z
+0x00c166e0 ?g_kTransform_006d50c0@@3VTransform_006d50c0@@A
+0x004ca3e0 ?PushMessage_004ca3e0@MessageQueue_005d9d50@@QAEPAUMessageData_004ca3e0@@XZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A

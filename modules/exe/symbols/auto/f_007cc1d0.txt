@@ -1,0 +1,8 @@
+0x007cc1d0 ?ReadIds_007cc1d0@@YAXAAVStream_004795d0@@AAV?$list@UListItem_005cd6b0@@V?$allocator@UListItem_005cd6b0@@@std@@@std@@@Z
+0x004795d0 ?Read32@Stream_004795d0@@QAEXPAX@Z
+0x0047dce0 ?TransferGuid_0047dce0@@YAAAVStream_0047dce0@@AAV1@AAUGuid_0047dce0@@@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x005cd6b0 ?_Incsize@?$list@UListItem_005cd6b0@@V?$allocator@UListItem_005cd6b0@@@std@@@std@@IAEXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

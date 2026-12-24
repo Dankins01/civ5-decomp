@@ -1,0 +1,17 @@
+0x00666b80 ?OnEndGame@Panel_00673b40@@QAEXH@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x00492c90 ?GetValue@Engine_00667150@@QBEHH@Z
+0x004926f0 ?SetValue@Engine_00667150@@QAEXH@Z
+0x00496cc0 ?RestoreGameSetup@App_00496cc0@@QAEXXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x004c9240 ?Refresh@Target_004c9240@@QAEXH@Z
+0x004d0c00 ?SetActive@Screen_004d0c00@@QAEX_N@Z
+0x006c8560 ?ResetGame_006c8560@@YAXXZ
+0x0085b020 ?DefaultFunc_0085b020@@YAXXZ
+0x00799bc0 ?ResetHost_00799bc0@@YAXXZ
+0x00427ac0 ??0Mode_00427ac0@@QAE@H@Z
+0x007d3080 ?VirtualCall@Host_005e88c0@@QAEXH@Z
+0x007d7990 ?Leave@Host_00799bd0@@QAEX_N@Z
+0x007d3e70 ?Close@Host_00799bd0@@QAEXXZ
+0x007d3790 ?GetLocalPlayer@Host_007d5c40@@QAEHXZ
+0x02c712e4 ?g_pHost_004976c0@@3PAUHost_004976c0@@A

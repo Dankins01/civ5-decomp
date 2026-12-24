@@ -1,0 +1,9 @@
+0x007d0f70 ?Read@NamedRecord_007d0f70@@QAEXPAVStream_0082bde0@@@Z
+0x0045e5c0 ?GetInitData@Text_007d0f70@@SAPAXXZ
+0x00423ec0 ??0Room_007d0f70@@QAE@AAVText_007d0f70@@@Z
+0x0045fda0 ?Assign@Text_007d0f70@@QAEXHPBDH@Z
+0x004234b0 ?ReadFrom@Record_007dac90@@QAEXPAVStream_0082bde0@@@Z
+0x007ceb20 ?erase@List_007d0f70@@QAE?AUIterator@1@U21@0@Z
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x00478ea0 ?ReadString_00478ea0@Stream_0082bde0@@QAEXPAVFStringA@@@Z
+0x007d0de0 ?Add@List_007d0f70@@QAEXABUElem_007d0f70@@@Z

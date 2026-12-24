@@ -1,0 +1,7 @@
+0x0085c9c0 ?Release@Owner_0085c9c0@@QAEXPBD@Z
+0x0047e030 ?Update@Crc32_00830890@@QBEIPBEII@Z
+0x00b48858 ?g_kCrc32_00b48858@@3VCrc32_00830890@@A
+0x0045a540 ?Release_0085c9c0@Cache_0085c9c0@@QAEHH@Z
+0x03fcf180 ?g_kCache_0085c9c0@@3VCache_0085c9c0@@A
+0x005a2210 ?lower_bound@?$_Hash@V?$_Hmap_traits@IHULess_0085c9c0@@V?$allocator@U?$pair@$$CBIH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBIH@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@@std@@ABI@Z
+0x00880b50 ?erase@?$_Hash@V?$_Hmap_traits@IHULess_0085c9c0@@V?$allocator@U?$pair@$$CBIH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBIH@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@@std@@V?$_Const_iterator@$0A@@45@@Z

@@ -1,0 +1,11 @@
+0x007919a0 ?Open@Log_00792630@@AAE_NXZ
+0x0086ac70 ??0LuaRef_00904ea0@@QAE@ABU0@@Z
+0x0086b230 ??1LuaRef_00904ea0@@QAE@XZ
+0x0086b730 ?CreateTable_0086b730@@YA?AULuaRef_00904ea0@@PAUlua_State@@HH@Z
+0x0077e490 ?MakeValue@LuaHost_0077e490@@QAE?AULuaValue_0077e490@@PBD@Z
+0x0086b260 ??4LuaObject@@QAEAAV0@ABV0@@Z
+0x006dd160 ?SetInteger_006dd160@LuaObject@@QAEXABV1@H@Z
+0x006e0b90 ?SetTable_007919a0@LuaObject@@QAEXABULuaRef_00904ea0@@U2@@Z
+0x009a5664 ?g_szCount_009a5664@@3QBDB
+0x02c62ec8 ?g_pkScripts_006da600@@3PAUScriptSystem_006da600@@A
+0x009a566c ??_C@_0BA@HHMFJPAK@TriggeredSounds?$AA@

@@ -1,0 +1,6 @@
+0x005a1ce0 ?Init@Particles_005a1ce0@@QAEXHHHHHIHPAVBlock_005a1ce0@@@Z
+0x004690a0 ?GetLimit_004690a0@@YAIXZ
+0x00823180 ?CreateBuffers@Renderer_005a1ce0@@QAEPAUBuffers_005a1ce0@@HHHH@Z
+0x0082cba0 ?CreatePage@Renderer_005a1ce0@@QAEPAUPage_005a1ce0@@HI@Z
+0x02ea1430 ?g_pRenderer_005a1ce0@@3PAVRenderer_005a1ce0@@A
+0x004da320 ?Fill@Block_005a1ce0@@QAEXH@Z

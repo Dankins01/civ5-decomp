@@ -1,0 +1,5 @@
+0x00590340 ??1Part_00590340@@QAE@XZ
+0x0058e190 ?EraseRange@Tree_0058e190@@QAE?AUIterator_0058e190@@U2@0@Z
+0x0083c750 ?Release@Owner_0083c750@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0058e210 ?erase@?$_Tree@V?$_Tmap_traits@VSaveString_007975e0@@HU?$less@VSaveString_007975e0@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBVSaveString_007975e0@@H@std@@$0A@$0CO@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z

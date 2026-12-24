@@ -1,0 +1,7 @@
+0x007901b0 ?CountSongs@Music_0078ff00@@QAEHPBD@Z
+0x0078ff00 ?GetSongName@Music_0078ff00@@QAEXAAVString_0078ff00@@PBDH@Z
+0x00841a80 ?Play@Device_00785670@@QAEHHPBDHH@Z
+0x05de5df4 ?g_pkDevice_00785670@@3PAVDevice_00785670@@A
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0078ff00@@SAPAXXZ
+0x00423ec0 ??0StringBuffer_007901b0@@QAE@AAVString_0078ff00@@@Z

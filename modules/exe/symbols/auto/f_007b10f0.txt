@@ -1,0 +1,12 @@
+0x007b10f0 ?SortPackages_007b10f0@@YAXAAVOwner_00621b10@@@Z
+0x005cd6b0 ?_Incsize@?$list@U_GUID@@V?$Allocator_00623a50@U_GUID@@@@@std@@IAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00621b10 ?HasGuid@Owner_00621b10@@QBE_NABU_GUID@@@Z
+0x006237d0 ??0Owner_00621b10@@QAE@XZ
+0x00623830 ??4Owner_00621b10@@QAEAAV0@ABV0@@Z
+0x00622c30 ?Remove@KeyList_00622c30@@QAE_NABUKey_00622c30@@@Z
+0x009ab570 ?g_akPackages_009ab570@@3QBU_GUID@@B
+0x0045e0a0 ??2@YAPAXI@Z
+0x00622fa0 ?_Insert@?$list@UElem_00622fa0@@V?$Al_00622fa0@UElem_00622fa0@@@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABUElem_00622fa0@@@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@

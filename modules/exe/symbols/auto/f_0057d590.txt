@@ -1,0 +1,12 @@
+0x0057d590 ?Allocate@Target_00581060@@AAEXH@Z
+0x00822900 ?GetRecord_00822900@Renderer_004b8280@@QAEPAURecordView_005852a0@@I@Z
+0x0082c6f0 ?AddTarget@Renderer_004b8280@@QAEHHHHHPBDHH@Z
+0x0082c740 ?CreateCubeTexture@Renderer_004b8280@@QAEHHIHPBD@Z
+0x0082ca10 ?AddDepthBuffer@Renderer_004b8280@@QAEHHHHHH@Z
+0x02ea1430 ?g_pRenderer_004b8280@@3PAVRenderer_004b8280@@A
+0x004e3000 ?AddRef@Cache_004b8280@@QAEHH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x00c26868 ?g_iSharedTarget_00c26868@@3HA
+0x00c2686c ?g_iSharedTarget_00c2686c@@3HA
+0x0095da64 ??_C@_0BC@LFMOPPMI@Leader?5Shadow?5Map?$AA@
+0x0095da54 ??_C@_0BA@OEPBFDIL@Leader?5Cube?5Map?$AA@

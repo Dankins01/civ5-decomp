@@ -1,0 +1,7 @@
+0x0046aa20 ??0NamedFile_0046aa20@@QAE@PBDHIH@Z
+0x00464ce0 ??0FixedBuffer_0046cc20@@QAE@AAVStringBase_0046cc20@@@Z
+0x004834c0 ?Open_004834c0@NamedFile_0046aa20@@AAE_NPBDHIH@Z
+0x060274c8 ?g_empty_00435a30@@3DA
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x00a1a3b4 ??_7File_0046cc20@@6B@
+0x00a1a5d0 ??_7NamedFile_0046aa20@@6B@

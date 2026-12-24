@@ -1,0 +1,6 @@
+0x00623c10 ?Set@PairList_00623c10@@QAEXPBD0@Z
+0x0045e5c0 ?GetInitData@CountedString_0046f5e0@@SAPAXXZ
+0x00422de0 ?Assign@CountedString_0046f5e0@@QAEXPBD@Z
+0x00493fd0 ??1StringPair_00493fd0@@QAE@XZ
+0x00621ad0 ?Find@List_00621ad0@@QBEPAVText_00621ad0@@ABV2@@Z
+0x00623b70 ?_Insert@?$list@UStringPair_00622be0@@V?$allocator@UStringPair_00622be0@@@std@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABUStringPair_00622be0@@@Z

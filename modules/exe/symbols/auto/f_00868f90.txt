@@ -1,0 +1,8 @@
+0x00868f90 ?Get@Textures_00868f90@@QAEPAVRefCounted_00843500@@PBD@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045da80 ??0FixedBuffer_0045da80@@QAE@AAVSaveString_007975e0@@@Z
+0x00422eb0 ?AssertMsg_0086ecb0@@YA_NHPBDZZ
+0x00868c60 ?Find@Lookup_00868f90@@QAE?AUPosition_00868f90@@ABVSaveString_007975e0@@@Z
+0x009ccae4 ??_C@_0BI@FIJICPGN@TEXTURE?3?5?$CFs?5get?5at?50x?$CFx?$AA@

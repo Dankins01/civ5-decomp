@@ -1,0 +1,10 @@
+0x007de0a0 ?StartEncryption@Task_007de030@@QAEXXZ
+0x00b2a740 ?g_akSlots_007de030@@3PAUSlot_007de030@@A
+0x007dc290 ?HasCommandLineOption_007dc290@@YA_NPBD0@Z
+0x007ddab0 ?Begin@Task_007de030@@AAEXPAUSlot_007de030@@@Z
+0x007ddd50 ?Run@Task_007de030@@AAEXPAUSlot_007de030@@@Z
+0x007dc8b0 ?Handshake@SecureSocket_007dc8b0@@QAEXXZ
+0x00a1cda8 __TI1H
+0x0088a09e __CxxThrowException@8
+0x009c2fe8 ??_C@_08EBJFDHCC@STARTTLS?$AA@
+0x009c2ff4 ??_C@_0L@ONDINJGD@STARTTLS?$AN?6?$AA@

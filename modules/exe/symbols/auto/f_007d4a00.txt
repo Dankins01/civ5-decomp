@@ -1,0 +1,6 @@
+0x007d4a00 ?Connect@Session_007d8060@@QAEXXZ
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x00771860 ??0SaveString_007975e0@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x02c712e8 ?g_kNetConfig_007d4a00@@3UNetConfig_007d4a00@@A
+0x007d35d0 ?LoadMultiplayerAssertConfig_007d35d0@@YAXXZ
+0x007d36a0 ?OpenNet@Session_007d8060@@QAEXXZ

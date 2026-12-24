@@ -1,0 +1,5 @@
+0x00465200 ?reserve@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@QAEXI@Z
+0x0045dbe0 _FSBAAllocate
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00475740 ?_Xlen@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@KAXXZ
+0x004658e0 ??$_Umove@PAUPlace_004215e0@@@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@IAEPAUPlace_004215e0@@PAU2@00@Z

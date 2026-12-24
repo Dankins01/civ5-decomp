@@ -1,0 +1,10 @@
+0x00596280 ?AddIndices@MeshBuilder_00596280@@QAEHPAUgranny_mesh@@H@Z
+0x0091f7a0 _GrannyConvertIndices
+0x0091f150 ?GetSubPtr_009bbd70@@YAPAXPBUHost_009bbd70@@@Z
+0x0091f120 ?GetFlags_0091f120@@YAHPAUUnkOuter_0091f120@@@Z
+0x0091f100 ?GetChoiceValue_009bbd20@@YAHPAUUnkChoiceOwner@@@Z
+0x0082c320 ?CreateIndexBuffer@Renderer_00596280@@QAEHHIHH@Z
+0x00824f20 ?LockIndexBuffer@Renderer_00596280@@QAEPAXHH@Z
+0x00824f60 ?UnlockIndexBuffer@Renderer_00596280@@QAEXHHH@Z
+0x02ea1430 ?g_pRenderer_00596280@@3PAURenderer_00596280@@A
+0x0059c7b0 ?OnAdded@MeshBuilder_00596280@@AAEXPAUAdded_00596280@@@Z

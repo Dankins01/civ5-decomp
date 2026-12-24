@@ -1,0 +1,4 @@
+0x00655c50 ?Reset@HandlerSet_00655a20@@QAEXXZ
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ
+0x0065ad40 ?ResetBase@Commands_00654a60@@QAEXXZ
+0x00655ae0 ?UnregisterHandlers@HandlerSet_00655a20@@QAEXXZ

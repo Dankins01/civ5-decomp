@@ -1,0 +1,5 @@
+0x0065f430 ?LoadPictures@Object_0065f2c0@@QAEXXZ
+0x008477c0 ?LoadContent_008477c0@@YAPAXPBDHH@Z
+0x00a2b558 ?g_szFirst_00a2b558@@3PBDB
+0x00a2b55c ?g_szSecond_00a2b55c@@3PBDB
+0x00a2b560 ?g_aszIcons_00a2b560@@3PAPBDA

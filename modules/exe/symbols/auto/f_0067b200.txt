@@ -1,0 +1,6 @@
+0x0067b200 ?Write@LabelTrace_0067b200@@QAEXHHPBD@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x0067b0e0 ?AllocRect@FrameAllocator_004c4620@@QAEPAUFrameRectCommand_004c4620@@XZ
+0x01893980 ?g_currentHandler_00668db0@@3HA
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x00c166e0 ?g_kHexGrid_00c166e0@@3UMapGrid_004b68e0@@A

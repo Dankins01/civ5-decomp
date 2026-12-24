@@ -1,0 +1,13 @@
+0x0079ad20 ?Save@Saver_0079ae20@@QAE_NABUPath_0079ae20@@H@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AU?$Holder_006d8e10@VGame_0079ad20@@@@XZ
+0x00644090 ?HasItems@QueueContainer_006b02f0@@QBE_NXZ
+0x02bf5728 ?g_kPlayers_0079ad20@@3VQueueContainer_006b02f0@@A
+0x004cb140 ?PushMessage_004cb140@MessageQueue_005d9d50@@QAEPAJXZ
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x004d69e0 ??4Record_004d6980@@QAEAAU0@ABU0@@Z
+0x0079ab40 ?Handle_0079ac90@@YAXXZ
+0x0079ab90 ?Unregister_0079ab90@@YAXABUDelegate_0079ab90@@@Z
+0x0079acc0 ?PostNetSession_0079acc0@@YAXH@Z
+0x0079aaf0 ?Save@Layers_0079aaf0@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A

@@ -1,0 +1,5 @@
+0x005221d0 ??1ItemMap_005220c0@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x005133c0 ?Clear@Grid_005220c0@@QAEXXZ
+0x005145f0 ?DestroyRange@EntryVector_005145f0@@QAEXPAUEntry_005145f0@@I@Z

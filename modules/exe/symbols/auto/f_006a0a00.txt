@@ -1,0 +1,5 @@
+0x006a0a00 ?SetText@TextBox_006a0a00@@QAE_NPB_W@Z
+0x006be5d0 ?SetText@Label_006a0ab0@@QAEXPBD@Z
+0x00699fd0 ?SetOffset@Image_006a0ab0@@QAEXMM@Z
+0x006a01c0 ?Prepare@TextBox_006a0a00@@AAEXXZ
+0x006a0250 ?Layout@TextBox_006a0a00@@AAEXXZ

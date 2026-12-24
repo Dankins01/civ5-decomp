@@ -1,0 +1,3 @@
+0x007b9b80 ??1Manager_007b9ae0@@UAE@XZ
+0x009ad780 ??_7Manager_007b9ae0@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

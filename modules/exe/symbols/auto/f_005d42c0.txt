@@ -1,0 +1,7 @@
+0x005d42c0 ?OnMark@PlotTable_005d3890@@QAEXPBUMessage_005d42c0@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x005d3270 ??AMap_005d3270@@QAEAAUValue_005d3270@@ABH@Z
+0x005d3950 ?Update_005d3950@PlotTable_005d3890@@QAEXH@Z
+0x00c166e0 ?g_kHexMatrix_00c166e0@@3UHexMatrix_004c0190@@A
+0x00c16774 ?g_iMapWidth_00c16774@@3HA
+0x00c16778 ?g_iMapHeight_00c16778@@3HA

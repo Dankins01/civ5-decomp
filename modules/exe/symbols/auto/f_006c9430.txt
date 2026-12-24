@@ -1,0 +1,8 @@
+0x006c9430 ?Close@Screen_006cc420@@AAEXXZ
+0x006c9360 ?Wait@Session_006c9360@@QAEXXZ
+0x004770b0 ?RequestStop@Thread_004770e0@@QAEXXZ
+0x00477210 ?Resume@Worker_0082a320@@QAEXXZ
+0x004868f0 ?Wait@Synch_00838f50@@QAE_NK@Z
+0x02c62d98 ?g_pkWorker_006c9360@@3PAVWorker_006c9360@@A
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

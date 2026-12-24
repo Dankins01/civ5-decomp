@@ -1,0 +1,7 @@
+0x007ce8b0 ?ClearReady_007ce8b0@@YAXXZ
+0x006c7ec0 ?GetPreGame_007ce8b0@@YA?AUPreGameRef_007ce8b0@@XZ
+0x007ce000 ??0Message_007ce8b0@@QAE@H@Z
+0x004adc70 ??1Message_007ce8b0@@QAE@XZ
+0x007d3790 ?GetLocalPlayer@Host_007ce8b0@@QAEHXZ
+0x007d3080 ?Send@Host_007ce8b0@@QAEXPBVMessage_007ce8b0@@@Z
+0x02c712e4 ?g_pHost_007ce8b0@@3PAVHost_007ce8b0@@A

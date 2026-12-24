@@ -1,0 +1,7 @@
+0x004a7e70 ?ReloadCoreDatabase_004a7e70@@YA_NAAVConnection@Database@@@Z
+0x0093e3fc ??_7Logger_00494950@@6B@
+0x004a0ef0 ?Alloc_004a0ef0@@YAPAXI@Z
+0x00493570 ??1Logger_00494950@@UAE@XZ
+0x00b4f468 ?g_flag_00ccef38@@3_NA
+0x004a5ad0 ?LoadCoreDatabase_004a5ad0@@YA_NAAVConnection@Database@@_N@Z
+0x004a7110 ?CreateCoreDatabase_004a7110@@YA_NPAVConnection@Database@@@Z

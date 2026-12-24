@@ -1,0 +1,5 @@
+0x0047e490 ?Read@MemoryStream_0047e510@@QAEHHPAX@Z
+0x00406220 ??0RuntimeError_00406220@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00406280 ??1RuntimeError_00406220@@UAE@XZ
+0x00889ce8 _memcpy
+0x009f8134 ??_C@_0DE@KCFGCGDA@FMemoryStream?5Attempting?5to?5read@

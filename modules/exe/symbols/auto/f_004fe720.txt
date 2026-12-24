@@ -1,0 +1,7 @@
+0x004fe720 ?Add@Lists_004fe720@@QAEHI@Z
+0x004fdd10 ?GrowSize@?$FFastVector@UElem_004fdd10@@$00$0DF@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_004fdd10@@$00@@@@QAEXI@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x00953728 ?g_szFile_00953728@@3QBDB
+0x004fe020 ?SetSize@Vector_004fe020@@QAEXI@Z

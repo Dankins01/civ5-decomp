@@ -1,0 +1,2 @@
+0x006c8030 ?GetPlotDirection_006c8030@@YA?AUPlotHandle_006c8230@@HHH@Z
+0x02c62d88 ?g_handleFactory_02dd201c@@3P6APAXXZA

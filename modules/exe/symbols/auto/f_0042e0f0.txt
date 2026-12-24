@@ -1,0 +1,7 @@
+0x0042e0f0 ?GetRemoteAddress@Socket_0042e210@@QAE?AVAddress_0042e0f0@@PAG@Z
+0x0042e160 ?GetLocalAddress@Socket_0042e210@@QAE?AVAddress_0042e0f0@@PAG@Z
+0x004223b0 ??0Base_004224e0@@QAE@H@Z
+0x00a17494 ??_7Address_0042e0f0@@6B@
+0x00939a6c __imp__getpeername@12
+0x00939a1c __imp__getsockname@12
+0x00939a60 __imp__ntohs@4

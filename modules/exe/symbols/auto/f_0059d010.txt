@@ -1,0 +1,7 @@
+0x0059d010 ?PostStates@Poster_0059dc20@@QAEXH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x01893980 ?g_kMessageHandlers_0059d010@@3HA
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x005a3ad0 ?CopyValuesTo_0059d010@System_0059dc20@@QAEXPAUVec_005a1190@@@Z
+0x0059f690 ?Update_0059d010@System_0059dc20@@QAEHH@Z
+0x0059cdc0 ?AllocText@FrameAllocator_004c4620@@QAEPAUFrameTextCommand_004c4620@@XZ

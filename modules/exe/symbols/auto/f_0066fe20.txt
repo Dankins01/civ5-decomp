@@ -1,0 +1,2 @@
+0x0066fe20 ?AddUnit@UnitPanel_0066fe20@@QAE_NPAVUnit_0066fe20@@@Z
+0x006bc8d0 ?_Insert_n@?$vector@UElem_004a1e10@@V?$allocator@UElem_004a1e10@@@std@@@std@@IAEXV?$_Vector_const_iterator@UElem_004a1e10@@V?$allocator@UElem_004a1e10@@@std@@@2@IABUElem_004a1e10@@@Z

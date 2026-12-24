@@ -1,0 +1,7 @@
+0x00666ff0 ?MoveSelected@Panel_00666ff0@@QAEXH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006c8030 ?GetPlotDirection_006c8030@@YA?AUPlotHandle_006c8230@@HHH@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x00c16554 ?g_uiParts_00c16554@@3IA
+0x00c27170 ?g_akFirst_00c27170@@3PAUCorner_00666ff0@@A
+0x00c27190 ?g_akLast_00c27190@@3PAUCorner_00666ff0@@A

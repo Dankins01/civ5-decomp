@@ -1,0 +1,9 @@
+0x0086b680 ?ToText@LuaRef_0086b680@@QBE?AV1@XZ
+0x008895b2 _lua_checkstack
+0x00889582 _lua_getfield
+0x008895ac _lua_rawgeti
+0x00889576 _lua_settop
+0x0086b2e0 ?Set@LuaRef_0086b680@@QAEXPAUlua_State@@H@Z
+0x0086a2a0 ?CallFunction_0086a2a0@@YA_NPAUlua_State@@HH@Z
+0x0086b230 ??1LuaRef_0086b680@@QAE@XZ
+0x009cddcc ??_C@_08FNIIFOJC@tostring?$AA@

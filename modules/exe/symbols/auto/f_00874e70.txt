@@ -1,0 +1,7 @@
+0x00874e70 ?Pause_00874e70@Sound_00875ba0@@QAE_NXZ
+0x0086bf80 ?CanPause_0086bf80@Engine_0086db70@@QBE_NXZ
+0x0086db70 ?GetDeviceName@Engine_0086db70@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkEngine_0086db70@@3PAVEngine_0086db70@@A
+0x00422eb0 ?AudioLog_00422eb0@@YA_NHPBDZZ
+0x00874710 ?Stop@Sound_00875ba0@@QAEXXZ
+0x009cfce4 ??_C@_0BJ@JJMMDLGG@INFO?3?5Pausing?5sound?5?8?$CFs?8?$AA@

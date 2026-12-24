@@ -1,0 +1,16 @@
+0x00765d50 ?WriteReport_00765d50@@YAXPBD@Z
+0x0045e5c0 ?GetInitData_00765d50@Text_00435220@@SAPAXXZ
+0x0045f8c0 ?Format_0042d1e0@@YAXAAVText_00435220@@PBDZZ
+0x008648e0 ?_Inc@const_iterator@?$_Tree@V?$_Tmap_traits@HUBlock_00765d50@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUBlock_00765d50@@@std@@@3@$0A@@std@@@std@@QAEXXZ
+0x02c62e9c ?g_kBlocks_02c62e9c@@3V?$map@HUBlock_00765d50@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUBlock_00765d50@@@std@@@3@@std@@A
+0x02c62e90 ?g_kStacks_02c62e90@@3V?$map@HUStack_00765d50@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUStack_00765d50@@@std@@@3@@std@@A
+0x00435220 ??0FixedBuffer_00435220@@QAE@AAVText_00435220@@@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0045a220 ??0File_0045a220@@QAE@PBDHHH@Z
+0x00b2529c ?g_akPoolTags_00b2529c@@3PAUPoolTag_00765d50@@A
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0099a340 ??_C@_0CM@IDIGCIBH@?4?2App?2LuaSupport?2cvLuaMemTracker@
+0x0099a36c ??_C@_0CH@NFKOHCCI@Alc?3?5?$CF08x?0?5cstk?50x?$CF08x?0?5pl?50?0?5ta@
+0x0099a394 ??_C@_0BG@MIIMKPGE@CallStackID?3?50x?$CF08x?$AN?6?$AA@
+0x0099a3ac ??_C@_0O@KPJBABOM@Pool?3?50?5Lua?$AN?6?$AA@
+0x0099a3bc ??_C@_0BB@MOGGDLEI@PoolTag?3?5?$CFd?5?$CFs?$AN?6?$AA@

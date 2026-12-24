@@ -1,0 +1,4 @@
+0x004fdeb0 ??0Record_004fdf30@@QAE@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x00850fb0 ??0Object_00851010@@QAE@XZ
+0x00889ce2 _memset

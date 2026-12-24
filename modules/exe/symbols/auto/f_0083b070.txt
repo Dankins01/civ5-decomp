@@ -1,0 +1,2 @@
+0x0083b070 ?ReadBitCounts_0083b070@@YAXAAVDecoder_0083afd0@@AAI1PAY02UBits_0083b070@@@Z
+0x0083ae70 ?Remove@Decoder_0083afd0@@QAEXII@Z

@@ -1,0 +1,8 @@
+0x00886540 ?PauseSound@AudioSystemMiles_008863b0@@QAE_NHH_N@Z
+0x00422eb0 ?AssertMsg_008863b0@@YA_NHPBDZZ
+0x00888d10 ?MSS_PauseSample@@YAXPAX_N@Z
+0x00888d30 ?PauseStream_00923140@@YAXPAX_N@Z
+0x008863b0 ?RegisterSampleDoneCallback@AudioSystemMiles_008863b0@@QAE_NHH_N@Z
+0x00885f00 ?GetFirstValue@Unk_00920300@@QAEHH@Z
+0x00885f20 ?GetSecondValue@Unk_00920300@@QAEHH@Z
+0x009d3688 ??_C@_0DP@PEBONOLB@FAudioSystemMiles?3?3PauseSound?3?5I@

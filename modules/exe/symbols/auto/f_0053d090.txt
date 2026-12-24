@@ -1,0 +1,2 @@
+0x0053d090 ?Reset@Flags_0053d090@@QAEXABUSize_0053d090@@ABUHexPlacement_006642d0@@@Z
+0x0053cee0 ?SetPlacement@PlacedMatrices_004c0c20@@QAEXABUHexPlacement_006642d0@@@Z

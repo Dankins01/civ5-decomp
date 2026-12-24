@@ -1,0 +1,10 @@
+0x00790db0 ?GetVolumeKnobIDFromName_00790db0@@YAHPAUlua_State@@@Z
+0x02c63570 ?g_kOptions_00665480@@3VOptions_00665480@@A
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x0086e740 ?GetAudioTagIndex@AudioManager_0086e740@@QAEHHPBDH_N@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x009a556c ?g_szFunction_009a556c@@3QBDB
+0x009a5ab4 ?g_szOneArgument_009a5ab4@@3QBDB
+0x0088952e _lua_gettop
+0x00889540 _lua_pushinteger
+0x00889564 _lua_tolstring

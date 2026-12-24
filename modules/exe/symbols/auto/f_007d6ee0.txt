@@ -1,0 +1,8 @@
+0x007d6ee0 ?HandleWaiting@Host_007d4b10@@QAEXXZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7ec0 ?CreateHandle_007d6ee0@@YA?AUHandle_007d6ee0@@XZ
+0x009c1850 ?g_kGuid_009c1850@@3UGuid_007d2c70@@B
+0x00432250 ?IsReady@Lobby_007d4b10@@QAE_NXZ
+0x007d41d0 ?HandlePlayer_007d41d0@Host_007d4b10@@QAEXH@Z
+0x007d4c80 ?Update_007d4c80@Host_007d4b10@@QAEXXZ
+0x00939800 __imp__memmove_s

@@ -1,0 +1,6 @@
+0x007a5ca0 ?ResetCamera@View_007a5ca0@@QAEXXZ
+0x0079c350 ?LookAt@Camera_007aa6f0@@QAEXABUVector3_007aa6f0@@00@Z
+0x00a1bc50 __real@3f800000
+0x0095e1a0 __real@43fa0000
+0x009a9418 __real@c2c80000
+0x00a1bd38 __real@3f400000

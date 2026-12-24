@@ -1,0 +1,10 @@
+0x008478e0 ?IsCubeMap_008478e0@@YA_NPBUDdsHeader_008478e0@@PBDH@Z
+0x0045e5c0 ?GetInitData@Text_008478e0@@SAPAXXZ
+0x0045da80 ??0Room_008478e0@@QAE@AAVText_008478e0@@@Z
+0x0045fda0 ?Assign@Text_008478e0@@QAEXHPBDH@Z
+0x0045ecf0 ?GetExtension@Text_008478e0@@QBEXPAV1@D@Z
+0x0048ac00 ?GetByteOrder_0083d090@@YAHXZ
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0093982c __imp___stricmp
+0x009c9db4 ??_C@_04LIKELABK@?4dds?$AA@
+0x009c9dbc ??_C@_0BA@BPCBMCMD@?$CFs?5is?5a?5cubemap?$AA@

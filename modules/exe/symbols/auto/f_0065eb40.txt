@@ -1,0 +1,8 @@
+0x0065eb40 ?Remove@Layer_0065ac70@@QAEXUHexVector_004c0190@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x005ca8a0 ?Remove@List_0065a4b0@@QAEXPAH@Z
+0x00c36958 ?g_kList_0065a4b0@@3VList_0065a4b0@@A
+0x00c37478 ?g_kInstances_00c37478@@3UInstances_0065eb40@@A
+0x0065c4f0 ?freeNode@F65C4F0@@QAEXI@Z

@@ -1,0 +1,2 @@
+0x004e58b0 ??A?$map@HHUPooledStringLess_004c19a0@@V?$allocator@U?$pair@$$CBHH@std@@@std@@@std@@QAEAAHABH@Z
+0x004e5580 ?insert@?$_Tree@V?$_Tmap_traits@HHUPooledStringLess_004c19a0@@V?$allocator@U?$pair@$$CBHH@std@@@std@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@ABU?$pair@$$CBHH@2@@Z

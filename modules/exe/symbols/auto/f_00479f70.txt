@@ -1,0 +1,2 @@
+0x00479f70 ?AppendElement@XmlDocument_00479720@@QAE_NPAUXmlElementRef_00479720@@@Z
+0x0047af20 ?Allocate@XmlPool_00479720@@QAEPAXI@Z

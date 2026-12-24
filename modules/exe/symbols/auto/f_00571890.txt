@@ -1,0 +1,2 @@
+0x00571890 ?Copy_00571890@@YA?AV?$_Temp_iterator@URecord_00572a10@@@std@@PAURecord_00572a10@@0V12@Uforward_iterator_tag@2@U_Nonscalar_ptr_iterator_tag@2@U_Range_checked_iterator_tag@2@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

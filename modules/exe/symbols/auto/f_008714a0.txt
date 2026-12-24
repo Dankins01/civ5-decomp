@@ -1,0 +1,6 @@
+0x008714a0 ?Clear@Manager_008714a0@@QAEXXZ
+0x00783150 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@URecord_008714a0@@$0A@$0A@$03@@@std@@YAXPAURecord_008714a0@@0AAV?$FSTL_Tagged_Allocator@URecord_008714a0@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x00782dd0 ??4Record_008714a0@@QAEAAU0@ABU0@@Z
+0x007830a0 ?erase@?$vector@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@std@@QAE?AV?$_Vector_iterator@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@2@V?$_Vector_const_iterator@VElem_0086f300@@V?$allocator@VElem_0086f300@@@std@@@2@0@Z

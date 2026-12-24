@@ -1,0 +1,12 @@
+0x008255d0 ?Present@FGXRenderer11@@QAE_NXZ
+0x02ea1440 ?g_comObject_03010580@@3PAVUnkComObject_03010580@@A
+0x02df6cff ?g_bVSync_02df6cff@@3_NA
+0x00468360 ?GetLogFileMgr_004455a0@@YAPAVLogFileMgr_004455a0@@XZ
+0x00939960 __imp__MessageBoxA@16
+0x00939730 __imp___exit
+0x008e6bf0 _D3DPERF_BeginEvent@8
+0x009c81c0 ??_C@_0M@EGEFGCGM@asserts?4log?$AA@
+0x009c81d0 ??_C@_0EM@PHGOEMBA@FGXRenderer11?3?3Present?5failed?5hr@
+0x009c821c ??_C@_0N@IHANIFPP@Render?5Error?$AA@
+0x009c827c ??_C@_1BM@OMILOIBF@?$AAB?$AAe?$AAt?$AAw?$AAe?$AAe?$AAn?$AAF?$AAr?$AAa?$AAm?$AAe?$AAs?$AA?$AA@
+0x009c8230 ?g_szDriverFailure_009c8230@@3QBDB

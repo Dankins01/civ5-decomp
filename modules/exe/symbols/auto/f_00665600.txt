@@ -1,0 +1,4 @@
+0x00665600 ?HandleNetEvent_00665600@@YA_NXZ
+0x00498970 ?OnJoin@Application_0049ce50@@QAEXPAUJoinEvent_0049ce50@@@Z
+0x00498a70 ?OnServer@Application_0049ce50@@QAEXPAUServerEvent_0049ce50@@@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A

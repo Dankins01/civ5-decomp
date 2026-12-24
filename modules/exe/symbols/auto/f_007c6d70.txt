@@ -1,0 +1,14 @@
+0x007c6d70 ?ToString@NetUpdatePolicies_007c6d70@@UAEXPADI@Z
+0x006c7ea0 ?CreateGame_0078ff00@@YA?AU?$Handle_0078ff00@VGame_0078ff00@@@@XZ
+0x009be678 ?g_szTrue_009be678@@3QBDB
+0x009be680 ?g_szFalse_009be680@@3QBDB
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x009395c4 __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x00939604 __imp__sprintf_s
+0x009be614 ?g_szTrue_009be614@@3QBDB
+0x009be61c ?g_szFalse_009be61c@@3QBDB
+0x009be60c ??_C@_07NFANNNEC@UNKNOWN?$AA@
+0x009be628 ??_C@_0FA@NOAAAGOO@NetUpdatePolicies?5?3?5Update?5Polic@
+0x009be688 ??_C@_0FC@LBJOGKCD@NetUpdatePolicies?5?3?5Update?5Polic@

@@ -1,0 +1,11 @@
+0x00476fb0 ??0Unk_00b88b8c@@QAE@HI@Z
+0x00477170 ?SetPriority@Unk_00b88b8c@@QAEXH@Z
+0x00a1a89c ??_7Unk_00b88b8c@@6B@
+0x00b4884c ?g_kCurrentThread_00b4884c@@3UThreadLocal_00b4884c@@A
+0x06027504 ?g_pMainThread_06027504@@3PAVUnk_00b88b8c@@A
+0x00477250 ?ThreadMain_00477250@@YGKPAX@Z
+0x00939308 __imp__InitializeCriticalSection@4
+0x00939438 __imp__CreateSemaphoreA@16
+0x0093944c __imp__CreateThread@24
+0x00939260 __imp__TlsSetValue@8
+0x0093925c __imp__TlsGetValue@4

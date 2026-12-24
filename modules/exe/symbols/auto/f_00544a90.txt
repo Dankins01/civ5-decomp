@@ -1,0 +1,4 @@
+0x00544a90 ?Push@Heap_00541db0@@QAEIABUValue_00544a90@@@Z
+0x00541db0 ?SiftUp@Heap_00541db0@@QAEXI@Z
+0x00542310 ?GrowSize@?$FFastVector@UElem_00542310@@$00$0CM@$02UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x00543cf0 ?push_back@?$FFastVector@UElem_00541f50@@$00$0CM@$02UTempHeapAllocator_0050cdf0@@@@QAEIABUElem_00541f50@@@Z

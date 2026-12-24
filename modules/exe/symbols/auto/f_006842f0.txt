@@ -1,0 +1,4 @@
+0x006842f0 ?_Growmap@?$deque@_WV?$allocator@_W@std@@@std@@IAEXI@Z
+0x007baac0 ??$_Allocate@PA_W@std@@YAPAPA_WIPAPA_W@Z
+0x00785920 ?_Xlen@?$deque@_WV?$allocator@_W@std@@@std@@KAXXZ
+0x00939538 __imp_?max_size@?$allocator@_W@std@@QBEIXZ

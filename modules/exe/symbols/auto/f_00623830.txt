@@ -1,0 +1,4 @@
+0x00623830 ??4Owner_00621b10@@QAEAAV0@ABV0@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00621b10 ?HasGuid@Owner_00621b10@@QBE_NABU_GUID@@@Z
+0x00622fa0 ?_Insert@?$list@U_GUID@@V?$Allocator_00623a50@U_GUID@@@@@std@@QAEXV?$_Const_iterator@$0A@@12@ABU_GUID@@@Z

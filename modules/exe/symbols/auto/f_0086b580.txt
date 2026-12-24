@@ -1,0 +1,8 @@
+0x0086b580 ?Next@LuaIterator_0086b580@@QAEXXZ
+0x0086b090 ?PushTable@LuaRef_009052f0@@QBE_NXZ
+0x0086b2e0 ?Set@LuaRef_00905510@@QAEXPAUlua_State@@H@Z
+0x008896f0 _luaL_unref
+0x008895b2 _lua_checkstack
+0x0088963c _lua_next
+0x008895ac _lua_rawgeti
+0x00889576 _lua_settop

@@ -1,0 +1,4 @@
+0x005d1740 ?AddTail@NodeList_005ccf10@@QAEIABUItem_005d1740@@@Z
+0x005cd3e0 ??0Record_005cd3e0@@QAE@ABU0@@Z
+0x005ce720 ?Add@Pool_005ce720@@QAEIABUElem_005ce720@@@Z
+0x005ccf10 ?InsertAfter@NodeList_005ccf10@@AAEXHH@Z

@@ -1,0 +1,15 @@
+0x004a5100 ?ReadLandmarkTypes_004a5100@@YA_NPAVConnection@Database@@AAVXmlDocument_004fed30@@@Z
+0x0094319c ?g_szImprovementTypes_0094319c@@3QBDB
+0x00943204 ?g_szLandmarkTypes_00943204@@3QBDB
+0x00943214 ?g_szImprovement_00943214@@3QBDB
+0x00943220 ?g_szLandmarkTypes_00943220@@3QBDB
+0x00943230 ?g_szResourceTypes_00943230@@3QBDB
+0x00943240 ?g_szResource_00943240@@3QBDB
+0x0094324c ?g_szLandmarkTypes_0094324c@@3QBDB
+0x0094325c ?g_szLayoutHandlerTypes_0094325c@@3QBDB
+0x00943270 ?g_szLayoutHandler_00943270@@3QBDB
+0x0047a500 ??1XmlNode_004a5200@@QAE@XZ
+0x0047da50 ??0XmlCursor_004a5200@@QAE@XZ
+0x00626710 ?FindElement_00626710@@YA_NPAVXmlNode_004a5200@@PBVXmlDocument_004fed30@@PBD2@Z
+0x004a4ff0 ?ReadTypes_004a4ff0@@YA_NAAVResults@Database@@ABVXmlNode_004a5200@@PBDI@Z
+0x009431b0 ??_C@_0FE@MLLLJIDK@INSERT?5INTO?5ArtDefine_LandmarkTy@

@@ -1,0 +1,4 @@
+0x004f25b0 ?CreateState@HighlightSystem_004f50a0@@QAEXAAUHighlight_004f25b0@@PBD@Z
+0x0082ca50 ?AcquireRecord@Textures_0044d0f0@@QAEXPAPAURecord_004f25b0@@PAIF@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x008477c0 ?LoadTexture_008477c0@@YAGPBDHH@Z
