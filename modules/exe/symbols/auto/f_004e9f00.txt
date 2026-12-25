@@ -1,0 +1,8 @@
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004e9290 ?At@CellGrid_004e9290@@QAEAAUCell_004e9290@@UCoord_004b68e0@@@Z
+0x004e9ab0 ?AtHex@CellGrid_004e9290@@QAEAAUCell_004e9290@@ABUHexVector_004c0190@@@Z
+0x004e9f00 ?Compare@EdgeWalker_004e9f00@@QAEHABUEdge_0062c830@@00@Z
+0x004ea0c0 ?GetNextEdge_004ea0c0@@YA_NUEdge_0062c830@@PAU1@PAVEdgeWalker_004e9f00@@@Z
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB
+0x00951ab4 ?g_aucSides_0062c830@@3QBEB
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A

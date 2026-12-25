@@ -1,0 +1,5 @@
+0x00622e00 ??1Item_00622f10@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x004644d0 ?Release_004644d0@@YAXPAVResource_00622e00@@H@Z

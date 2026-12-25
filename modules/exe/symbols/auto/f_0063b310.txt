@@ -1,0 +1,2 @@
+0x0063b310 ?RemoveUnit@Owner_006363c0@@QAEXPAUUnit_0063b310@@@Z
+0x0063a060 ?Post@Units_00641bb0@@QAEXPBUEvent_00641bb0@@H@Z

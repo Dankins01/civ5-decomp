@@ -1,0 +1,8 @@
+0x00874660 ?IsActive@Sound_00665d50@@QAE_NXZ
+0x0086c1e0 ?Find@Engine_00665d50@@QAEPAVSound_00665d50@@H@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x00841780 ?StopSound@Device_00665d50@@QAEXPAPAVSound_00665d50@@M@Z
+0x05de5df4 ?g_pkDevice_00665d50@@3PAVDevice_00665d50@@A
+0x00785e30 ?StopSounds@Screen_00785e30@@QAEXXZ
+0x00785df0 ?StopSound_00785df0@@YGXH@Z
+0x00a1bd28 __real@bf800000

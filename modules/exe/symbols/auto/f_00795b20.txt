@@ -1,0 +1,9 @@
+0x00795b20 ?ReadDlcEntry_00795b20@@YAAAVStream_0082bde0@@AAV1@AAUSaveDlcEntry_0078bd50@@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00479540 ?Read32@SwappingStream_00479540@@QAEXPAX@Z
+0x00479570 ?Read16@Stream_0082bde0@@QAEXPAX@Z
+0x00478e80 ?Read@Stream_0082bde0@@QAEXPAX@Z
+0x004795d0 ?ReadInt@Stream_0082bde0@@QAEXPAH@Z
+0x00478ea0 ?ReadString_00478ea0@Stream_0082bde0@@QAEXPAVFStringA@@@Z
+0x00939600 __imp__strcpy_s

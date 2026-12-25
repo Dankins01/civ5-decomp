@@ -1,0 +1,12 @@
+0x008605b0 ?AddObject@Builder_008605b0@@QAEXPAUObject_008605b0@@H@Z
+0x00860020 ?FinishEntry@Builder_008605b0@@QAEXH@Z
+0x008602c0 ?AddEntry_008605b0@@YGXH@Z
+0x008603b0 ?SetMode@Builder_008605b0@@QAEXH@Z
+0x008604b0 ?SetBlending@Builder_008605b0@@QAEXH@Z
+0x00860470 ?SetTexture@Builder_008605b0@@QAEXH@Z
+0x0085fa70 ?AddShape@Builder_008605b0@@QAEXPAUObject_008605b0@@PBUTransform_008605b0@@@Z
+0x007fbae0 ?GetMaterial_008605b0@@YAPAUMaterial_008605b0@@PAUObject_008605b0@@@Z
+0x007fd7f0 ?GetBlending_008605b0@@YAHPAUMaterial_008605b0@@@Z
+0x007fd5a0 ?GetTexture_008605b0@@YAHPAUMaterial_008605b0@@HPAPAUTexture_008605b0@@@Z
+0x007fdcd0 ?GetTextureHandle_008605b0@@YAHPAUTexture_008605b0@@@Z
+0x00a1bc74 ?g_fColourScale_00a1bc74@@3MB

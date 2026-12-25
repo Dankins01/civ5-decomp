@@ -1,0 +1,5 @@
+0x00682090 ?AddBlock_00682090@@YAPAUElem_0067ebf0@@I@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00b21d88 ?g_kBlocks_00b21d88@@3V?$FStaticVector@UElem_0067ebf0@@$03$0A@$0BD@$00@@A
+0x0067ebf0 ?GrowSize@?$FStaticVector@UElem_0067ebf0@@$03$0A@$0BD@$00@@QAEXI@Z
+0x009720c0 ??_C@_0BH@HNFECAGI@?4?2App?2UI?2UIManager?4cpp?$AA@

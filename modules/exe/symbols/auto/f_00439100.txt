@@ -1,0 +1,3 @@
+0x00439100 ?NotifyItem@Owned_00439100@@QAEXHH@Z
+0x060273e8 ?g_pkHost_00439100@@3PAVHost_00439100@@A
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_00439100@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_00439100@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_00439100@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_00439100@@@std@@@2@@std@@ABH@Z

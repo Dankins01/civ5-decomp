@@ -1,0 +1,14 @@
+0x0078e160 ?GetLeaderSongName@Music_0078e160@@QAEXH_NAAVString_0078ff00@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0078ff00@@SAPAXXZ
+0x0045f8c0 ?Format@String_0078ff00@@QAAXPBDZZ
+0x0045fda0 ?Assign@String_0078ff00@@QAEXHPBDH@Z
+0x0045f480 ?RemoveAll@String_0078ff00@@QAEHPBD@Z
+0x00466be0 ??0StringBuffer_0078ff00@@QAE@AAVString_0078ff00@@@Z
+0x006c7fd0 ?CreatePlayer_0078ff00@@YA?AU?$Handle_0078ff00@VPlayer_0078ff00@@@@H@Z
+0x00939690 __imp___strupr
+0x009a4e5c ??_C@_07GFHKJJOA@LEADER_?$AA@
+0x009a4e70 ??_C@_0BI@LOLAFCLJ@AS2D_LEADER_MUSIC_?$CFs_?$CFs?$AA@
+0x009a4e50 ??_C@_0L@FKGDKBKN@WASHINGTON?$AA@
+0x009a4e64 ?g_szWar_009a4e64@@3QBDB
+0x009a4e68 ?g_szPeace_009a4e68@@3QBDB

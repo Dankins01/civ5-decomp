@@ -1,0 +1,13 @@
+0x004e74d0 ?Read@Model_004e74d0@@QAEXPBVElement_004e74d0@@H@Z
+0x0045e5c0 ?GetInitData@Text_004e74d0@@SAPAXXZ
+0x00461890 ??0Room_004e74d0@@QAE@AAVText_004e74d0@@@Z
+0x0045fda0 ?Assign@Text_004e74d0@@QAEXHPBDH@Z
+0x0047a4c0 ??0Attribute_004e74d0@@QAE@XZ
+0x0047a500 ??1Attribute_004e74d0@@QAE@XZ
+0x0047a270 ?ReadFloat@Attribute_004e74d0@@QAE_NPAM@Z
+0x0047a370 ?ReadString@Attribute_004e74d0@@QAE_NAAVText_004e74d0@@@Z
+0x0047a770 ?GetAttribute@Element_004e74d0@@QBE_NPAVAttribute_004e74d0@@PBDH@Z
+0x004e71f0 ?Load@Model_004e74d0@@QAEXPBDH@Z
+0x00939878 __imp__strncpy
+0x00950e90 ??_C@_06EKABDFK@fScale?$AA@
+0x00950e98 ??_C@_06GGMKDNOE@Granny?$AA@

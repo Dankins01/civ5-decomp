@@ -1,0 +1,4 @@
+0x00595820 ?Reset@Playback_00595820@@QAEXXZ
+0x005951e0 ?Update@Playback_00595820@@QAEXXZ
+0x02c5941c ?g_pUI_00595820@@3PAUUI_00595820@@A
+0x004c6fa0 ?remove@?$list@UElem_004c6fa0@@V?$FSTL_Tagged_Allocator@UElem_004c6fa0@@$0A@$0BD@$03@@@std@@QAEXABUElem_004c6fa0@@@Z

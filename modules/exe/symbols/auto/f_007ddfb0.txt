@@ -1,0 +1,8 @@
+0x007ddfb0 ?Greet@Task_007de030@@QAEXXZ
+0x00b2a740 ?g_akSlots_007de030@@3PAUSlot_007de030@@A
+0x007ddab0 ?Begin@Task_007de030@@AAEXPAUSlot_007de030@@@Z
+0x007ddd50 ?Run@Task_007de030@@AAEXPAUSlot_007de030@@@Z
+0x00939824 __imp__sprintf
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x009c2fcc ??_C@_06LKIIGAOE@domain?$AA@
+0x009c2fd4 ??_C@_09EIONPJKJ@EHLO?5?$CFs?$AN?6?$AA@

@@ -1,0 +1,6 @@
+0x0084a800 ?Add@Names_0084a800@@QAEXPBD0@Z
+0x0084a780 ?resize@?$vector@UE_0084a800@@V?$allocator@UE_0084a800@@@std@@@std@@QAEXI@Z
+0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z
+0x0086e740 ?GetAudioTagIndex@AudioManager_0086e740@@QAEHHPBDH_N@Z
+0x0086cb30 ?GetEntry@Owner_0086cb30@@QAEPAUElem_0086cb30@@H@Z
+0x05efc9b0 ?g_pkAudio_0084a800@@3PAVAudioManager_0086e740@@A

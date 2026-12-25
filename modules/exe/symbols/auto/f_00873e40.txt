@@ -1,0 +1,3 @@
+0x00873e40 ?AddEntry@Table_00873e40@@QAEPAUEl_00873cc0@@XZ
+0x00873cc0 ?push_back@?$vector@UEl_00873cc0@@V?$allocator@UEl_00873cc0@@@std@@@std@@QAEXABUEl_00873cc0@@@Z
+0x008721b0 ??1Owner_008721b0@@QAE@XZ

@@ -1,0 +1,3 @@
+0x00479080 ??6FDataStream@@QAEXAB_J@Z
+0x00478a70 ?SwapBytes8_00478a70@@YAXPAE@Z
+0x00b41a84 ?g_byteOrder_00cb0ae4@@3HA

@@ -1,0 +1,4 @@
+0x004e5320 ?SetSize@List_005c3490@@QAEXABUShader_005c3490@@I@Z
+0x004e4a70 ?Grow_004e4a70@List_005c3490@@QAEXI@Z
+0x008289b0 ?AddRef@Textures_004da420@@QAEXH@Z
+0x02ea1430 ?g_pTextures_004da420@@3PAVTextures_004da420@@A

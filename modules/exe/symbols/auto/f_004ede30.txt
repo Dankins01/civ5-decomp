@@ -1,0 +1,9 @@
+0x004ede30 ?OnEvent_004ede30@Layer_004ee0f0@@QAEXPBUMessage_004ede30@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x004c0480 ?WrapCoord@MapGrid_004b68e0@@QBE?AUCoord_004b68e0@@HH@Z
+0x00c166e0 ?g_kHexMatrix_00c166e0@@3UHexMatrix_004c0190@@A
+0x004ec370 ?Build@Layer_004ee0f0@@AAEXXZ
+0x004eb3c0 ?BuildEdges@Layer_004ee0f0@@AAEXXZ
+0x004eb8c0 ?BuildCorners@Layer_004ee0f0@@AAEXXZ
+0x004ebc70 ?BuildColors@Layer_004ee0f0@@AAEXXZ
+0x004edd70 ?Upload@Layer_004ee0f0@@AAEXXZ

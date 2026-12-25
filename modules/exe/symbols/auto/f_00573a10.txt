@@ -1,0 +1,8 @@
+0x00573a10 ?BufferedRotate_00573a10@@YAPAURecord_00572a10@@PAU1@00HHAAV?$_Temp_iterator@URecord_00572a10@@@std@@@Z
+0x00572a10 ?CopyRun_00572a10@@YA?AV?$_Temp_iterator@URecord_00572a10@@@std@@PAURecord_00572a10@@0V12@@Z
+0x00570d50 ?CopyRecords_0074d770@@YAPAURecord_0074d770@@PBU1@0PAU1@@Z
+0x004d8e30 ?CopyRecordsBackward_00751e50@@YAPAURecord_00751e50@@PBU1@0PAU1@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00572770 ?_Maxlen@?$_Temp_iterator@UBlock64_005715c0@@@std@@QAEHXZ
+0x00570640 ??$_Rotate@PAUElem64_00570640@@HU1@@std@@YAXPAUElem64_00570640@@00PAH0@Z
+0x005715c0 ??$get_temporary_buffer@UBlock64_005715c0@@@std@@YA?AU?$pair@PAUBlock64_005715c0@@H@0@H@Z

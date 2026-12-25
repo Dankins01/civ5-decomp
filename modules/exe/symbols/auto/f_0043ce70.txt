@@ -1,0 +1,2 @@
+0x0043ce70 ?Contains@Registry_0043ce70@@QAE_NHH@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HV?$vector@HV?$allocator@H@std@@@std@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHV?$vector@HV?$allocator@H@std@@@std@@@std@@@2@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHV?$vector@HV?$allocator@H@std@@@std@@@std@@V?$allocator@U?$pair@$$CBHV?$vector@HV?$allocator@H@std@@@std@@@std@@@2@@std@@ABH@Z

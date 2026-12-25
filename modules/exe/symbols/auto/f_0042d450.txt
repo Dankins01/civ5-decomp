@@ -1,0 +1,11 @@
+0x0042d450 ?SendAuthTicket@Connection_0042d3d0@@QAEHHHH@Z
+0x00435c10 ??0TicketMessage_00435c10@@QAE@VCSteamID@@@Z
+0x0042d330 ?SetAuthTicket@Connection_0042d3d0@@QAEXI@Z
+0x00429a50 ?GetLog_007ecc20@@YAPAVFILogFile@@XZ
+0x060273e8 ?g_pkHost_0042d3d0@@3PAVHost_0042d3d0@@A
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAVItem_0042d3d0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAVItem_0042d3d0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAVItem_0042d3d0@@@std@@V?$allocator@U?$pair@$$CBHPAVItem_0042d3d0@@@std@@@2@@std@@ABH@Z
+0x060274f4 _s_pLogFileMgr
+0x00939e38 __imp__SteamUser
+0x00a17f60 ??_C@_0BJ@DCDNCAOD@net_connection_debug?4log?$AA@
+0x00a18444 ??_C@_0DM@OOICHJIO@STEAM?3?5Sending?5authentication?5re@
+0x00a18480 ??_C@_0CL@OMCPNMAA@STEAM?3?5Failed?5to?5get?5authenticat@

@@ -1,0 +1,5 @@
+0x00871260 ??0Item_00873120@@QAE@ABU0@@Z
+0x00870740 ??0Names_00871260@@QAE@ABV0@@Z
+0x0086d5c0 ?_Buy@?$vector@UElem_0086d5c0@@V?$FSTL_Tagged_Allocator@UElem_0086d5c0@@$0A@$0M@$03@@@std@@IAE_NI@Z
+0x0086f5f0 ??0?$vector@UElem_0086d620@@V?$FSTL_Tagged_Allocator@UElem_0086d620@@$0A@$0M@$03@@@std@@QAE@ABV01@@Z
+0x0066bc80 ??$_Ucopy@V?$_Vector_const_iterator@UElem_0086d5c0@@V?$FSTL_Tagged_Allocator@UElem_0086d5c0@@$0A@$0M@$03@@@std@@@?$vector@UElem_0086d5c0@@V?$FSTL_Tagged_Allocator@UElem_0086d5c0@@$0A@$0M@$03@@@std@@IAEPAUElem_0086d5c0@@V?$_Vector_const_iterator@UElem_0086d5c0@@V?$FSTL_Tagged_Allocator@UElem_0086d5c0@@$0A@$0M@$03@@@1@0PAU2@@Z

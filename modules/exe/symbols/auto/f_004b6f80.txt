@@ -1,0 +1,11 @@
+0x004b6f80 ?Refresh_007bfc10@@YAXXZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x0094a49c ?g_guid_0094a49c@@3UGuid_004b5090@@B
+0x00b4f64c ?g_bFirst_00b4f64c@@3_NA
+0x00b4f64d ?g_bSecond_00b4f64d@@3_NA
+0x00b4f650 ?g_strName_00b4f650@@3V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@A
+0x007ce000 ??0Settings_004adc70@@QAE@H@Z
+0x004adc70 ??1Settings_004adc70@@UAE@XZ
+0x02c712e4 ?g_pHost_00667cf0@@3PAVHost_00667cf0@@A
+0x007d3080 ?Send@Host_00667cf0@@QAEXPBVMessage_00667cf0@@@Z

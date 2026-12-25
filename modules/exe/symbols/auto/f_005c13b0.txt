@@ -1,0 +1,4 @@
+0x005c13b0 ?Check_005c13b0@@YA_NUHex_005c13b0@@@Z
+0x004c0190 ?Apply@Transform_005c13b0@@QBE?AUHex_005c13b0@@ABU2@@Z
+0x00c166e0 ?g_kTransform_005c13b0@@3VTransform_005c13b0@@A
+0x006c7f60 ?CreateMap_005c13b0@@YA?AU?$Created_005c13b0@VMap_005c13b0@@@@XZ

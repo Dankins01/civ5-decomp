@@ -1,0 +1,2 @@
+0x008519c0 ??1Object_00851970@@QAE@XZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

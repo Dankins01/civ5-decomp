@@ -1,0 +1,5 @@
+0x007da1d0 ?Find_007da1d0@Object_007da1d0@@QAEHPBD@Z
+0x007d9ad0 ?Find_007d9ad0@Object_007da1d0@@QAEHVSaveString_007975e0@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z

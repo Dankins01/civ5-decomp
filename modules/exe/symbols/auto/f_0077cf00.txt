@@ -1,0 +1,4 @@
+0x0077cf00 ?SendText@Connection_0077cf80@@QAE_NPBD@Z
+0x0042e2b0 ?IsConnected@Channel_0077cf80@@QBE_NXZ
+0x0077ccd0 ?Append@?$FixedStringBuffer@$0BAAA@@@QAEXPBD@Z
+0x009a265c ??_C@_01MJMHLOMK@O?$AA@

@@ -1,0 +1,3 @@
+0x004e13b0 ?AllocateRecord_004e13b0@@YAPAXIAAVAllocator_004e13b0@@@Z
+0x004d93e0 ??1Record_004de860@@QAE@XZ
+0x004e04a0 ?GrowSize@RecordVector_004e13b0@@QAEXI@Z

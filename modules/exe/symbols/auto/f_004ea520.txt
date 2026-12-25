@@ -1,0 +1,4 @@
+0x004ea520 ?ClearDrawing@Border_004ea520@@QAEXXZ
+0x0082a0e0 ?ReleaseHandle@Textures_0044d0f0@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x004e9d10 ?GrowSize@?$FStaticVector@UElem_004e9d10@@$03$00$0CK@$0A@@@QAEXI@Z

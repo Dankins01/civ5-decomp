@@ -1,0 +1,4 @@
+0x00684280 ??0?$deque@_WV?$allocator@_W@std@@@std@@QAE@XZ
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@

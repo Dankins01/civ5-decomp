@@ -1,0 +1,8 @@
+0x007b46f0 ?GetMapScripts@Mods_007b46f0@@QAEHAAV?$vector@UE_004a6b10@@V?$allocator@UE_004a6b10@@@std@@@std@@@Z
+0x00496290 ??1Host_006d7950@@QAE@XZ
+0x004d6df0 ?MakePath_004d6df0@@YA?AVPathResource_004d6c60@@PBD@Z
+0x004d6fc0 ??0Timer_004a5ad0@@QAE@PBDH@Z
+0x004d7080 ??1Timer_004a5ad0@@QAE@XZ
+0x004a6b10 ?push_back@?$vector@UE_004a6b10@@V?$allocator@UE_004a6b10@@@std@@@std@@QAEXABUE_004a6b10@@@Z
+0x009aa798 ??_C@_0BP@PALMBIBG@Discovering?5Modder?5Map?5Scripts?$AA@
+0x009aa7b8 ??_C@_0BGB@LPEOKLIA@SELECT?5ModFiles?4EvaluatedPath?5FR@

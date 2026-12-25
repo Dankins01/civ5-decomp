@@ -1,0 +1,3 @@
+0x0051f530 ?Clear@Terrain_0051f530@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0051c230 ?UnLink@CellList_0051f530@@QAEXII@Z

@@ -1,0 +1,10 @@
+0x0067fbf0 ?ReloadStyles@UIManager_004d3970@@QAEXXZ
+0x00795000 ?IsSet@Flag_004ee0f0@@QBE_NXZ
+0x00795040 ?Reset@Flag_004ee0f0@@QAEXXZ
+0x00496290 ??1Path_004b8ef0@@QAE@XZ
+0x004d6570 ?GetEntryPath_004d6570@@YA?AVPath_004d6570@@PBD@Z
+0x005cc5b0 ?c_str@Path_004acae0@@QAEPB_WXZ
+0x00479a90 ?Load@XmlDocument_00479720@@QAE_NPB_W@Z
+0x00479c50 ?FindActive@Finder_0082c630@@QBE_NPAUResult_0082c630@@@Z
+0x00971ea8 ??_C@_0BE@IFKHNCAC@UI?5Styles?5Reloaded?6?$AA@
+0x00971ebc ??_C@_0BF@GLPHCCPB@Assets?1UI?1Styles?4xml?$AA@

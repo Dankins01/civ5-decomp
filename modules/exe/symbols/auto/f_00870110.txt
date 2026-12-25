@@ -1,0 +1,8 @@
+0x00870110 ?Touch@Manager_00870110@@QAE_NPAUSound_00870110@@@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x00884470 ?SetVal@Class_0091e8f0@@QAEXD@Z
+0x00884360 ?GetTotal@SlotSet_0091e7e0@@QBEHXZ
+0x0086cae0 ?FindInSecond@Owner_0086ca90@@QBEHH@Z
+0x0086fce0 ?_Insert_n@?$vector@PAUElem_00870040@@V?$allocator@PAUElem_00870040@@@std@@@std@@IAEXV?$_Vector_const_iterator@PAUElem_00870040@@V?$allocator@PAUElem_00870040@@@std@@@2@IABQAUElem_00870040@@@Z
+0x00870040 ?insert@?$vector@PAUElem_00870040@@V?$allocator@PAUElem_00870040@@@std@@@std@@QAE?AV?$_Vector_iterator@PAUElem_00870040@@V?$allocator@PAUElem_00870040@@@std@@@2@V?$_Vector_const_iterator@PAUElem_00870040@@V?$allocator@PAUElem_00870040@@@std@@@2@ABQAUElem_00870040@@@Z
+0x009ceba8 ??_C@_0EG@LPLEAFEO@Sound?5ID?3?5?$CFd?5is?5marked?5cached?5bu@

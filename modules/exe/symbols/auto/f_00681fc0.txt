@@ -1,0 +1,2 @@
+0x00681fc0 ?DequeuePopup@UIManager_004d3970@@QAEXPAVScreen_00681fc0@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

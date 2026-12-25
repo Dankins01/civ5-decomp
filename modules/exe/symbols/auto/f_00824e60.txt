@@ -1,0 +1,10 @@
+0x00824e60 ?SetVertexBufferData_00824e60@@YGXHPBXH@Z
+0x00825010 ?SetIndexBufferData_00825010@@YGXHPBXH@Z
+0x00823df0 ?Allocate@BufferMemory_00823df0@@QAEPAXI_N@Z
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x02ea2108 ?g_kBufferMemory_02ea2108@@3VBufferMemory_00823df0@@A
+0x02eb1700 ?g_akVertexBuffers_02eb1700@@3PAUVertexBuffer_0082c280@@A
+0x02eab5c8 ?g_apBuffers_02eab5c8@@3PAPAUID3D11Buffer@@A
+0x02f05cc0 ?g_akIndexBuffers_02f05cc0@@3PAUIndexBuffer_0082c280@@A
+0x02effb88 ?g_apBuffers_02effb88@@3PAPAUID3D11Buffer@@A
+0x00889ce8 _memcpy

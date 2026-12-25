@@ -1,0 +1,6 @@
+0x0052b230 ?GrowSize@?$FFastVector@UElem_0052b230@@$0A@$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x005298e0 ??0?$FFastVector@UElem_00529730@@$00$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAE@ABV0@@Z
+0x00529820 ??0?$FFastVector@UElem_005296e0@@$00$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAE@ABV0@@Z
+0x00529880 ??0?$FFastVector@UElem_0051b120@@$00$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAE@ABV0@@Z
+0x0051b240 ?Alloc@?$FFastVector@UElem_0052b230@@$0A@$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAEPAUElem_0052b230@@I@Z
+0x0051fbb0 ?Free@?$FFastVector@UElem_0052b230@@$0A@$0CL@$0BAL@UTempHeapAllocator_0050cdf0@@@@QAEXPAUElem_0052b230@@I@Z

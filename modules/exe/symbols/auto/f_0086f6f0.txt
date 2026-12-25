@@ -1,0 +1,4 @@
+0x0066bc80 ??$_Ucopy@PAUElem_0086d5c0@@@?$vector@UElem_0086d5c0@@V?$FSTL_Tagged_Allocator@UElem_0086d5c0@@$0A@$0M@$03@@@std@@IAEPAUElem_0086d5c0@@PAU2@00@Z
+0x0084de60 ??$unchecked_copy@PAUElem_0086d5c0@@PAU1@@stdext@@YAPAUElem_0086d5c0@@PAU1@00@Z
+0x0084ec60 ?clear@?$vector@UElem_0086d5c0@@V?$FSTL_Tagged_Allocator@UElem_0086d5c0@@$0A@$0M@$03@@@std@@QAEXXZ
+0x0086f6f0 ??4?$vector@UElem_0086d5c0@@V?$FSTL_Tagged_Allocator@UElem_0086d5c0@@$0A@$0M@$03@@@std@@QAEAAV01@ABV01@@Z

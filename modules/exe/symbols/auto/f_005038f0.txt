@@ -1,0 +1,2 @@
+0x005038f0 ?SetCounts@Overlay_00502bf0@@QAEXII@Z
+0x00502bf0 ?UpdateCounts@Overlay_00502bf0@@QAEXXZ

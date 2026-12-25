@@ -1,0 +1,4 @@
+0x00543b50 ?Remove@NodeHeap_00541e40@@QAEXI@Z
+0x00541db0 ?SiftUp@Heap_00541db0@@QAEXI@Z
+0x00541e40 ?SiftDown@NodeHeap_00541e40@@QAEXI@Z
+0x00541d60 ?IsLess@NodeHeap_00541e40@@QBE_NII@Z

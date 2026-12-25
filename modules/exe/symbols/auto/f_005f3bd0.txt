@@ -1,0 +1,5 @@
+0x005f3bd0 ??A?$map@HVSaveString_007975e0@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHVSaveString_007975e0@@@std@@$0A@$0A@$0A@@@@std@@QAEAAVSaveString_007975e0@@ABH@Z
+0x005f3a60 ?insert@?$_Tree@V?$_Tmap_traits@HVSaveString_007975e0@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHVSaveString_007975e0@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@ABU?$pair@$$CBHVSaveString_007975e0@@@2@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

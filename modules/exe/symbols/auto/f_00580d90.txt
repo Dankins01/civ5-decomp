@@ -1,0 +1,2 @@
+0x00580d90 ?AddEntries@Renderer_00589370@@QAEXABV?$FFastVector@UEntry_00580d90@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UEntry_00580d90@@$00@@@@AAV?$FFastVector@UElem_00564980@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00564980@@$00@@@@@Z
+0x00564980 ?GrowSize@?$FFastVector@UElem_00564980@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00564980@@$00@@@@QAEXI@Z

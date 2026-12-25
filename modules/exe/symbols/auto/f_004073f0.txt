@@ -1,0 +1,3 @@
+0x004073f0 ?dynamic_link@internal@tbb@@YA_NPAUHINSTANCE__@@QBUdynamic_link_descriptor@12@II@Z
+0x0093937c __imp__GetProcAddress@8
+0x00889fb0 __alloca_probe_16

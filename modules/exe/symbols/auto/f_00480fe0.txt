@@ -1,0 +1,3 @@
+0x00480fe0 ?Clear@Part_00845b50@@QAEXXZ
+0x00481310 ??$_Copy_opt@PAURefPtr_0061fe80@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURefPtr_0061fe80@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x00481360 ?DestroyRefPtrs_00847410@@YAXPAURefPtr_0061fe80@@0ABUAlloc_00847410@@U2@@Z

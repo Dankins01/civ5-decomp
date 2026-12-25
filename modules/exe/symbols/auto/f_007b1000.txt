@@ -1,0 +1,5 @@
+0x007b1000 ??0ModInfo_007b1000@@QAE@XZ
+0x0047dc50 ?Zero16_008304b0@@YAXPAX@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@

@@ -1,0 +1,9 @@
+0x00592420 ?AddSortStats_00592420@@YAXAAVSaveString_007975e0@@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045f8c0 ?Format@SaveString_007975e0@@QAAXPBDZZ
+0x0045e5f0 ?Insert@SaveString_007975e0@@QAEXHHPBDH@Z
+0x00c2e740 ?g_uiSortedTriangles_00c2e740@@3IA
+0x00c2e744 ?g_fSortTime_00c2e744@@3MA
+0x0095f3ac ??_C@_0CD@NGIKLPMN@Sort?5tris?3?5?$CFu?4?5Sort?5time?3?5?$CF?42f?5m@
+0x0094b6c0 __real@447a0000

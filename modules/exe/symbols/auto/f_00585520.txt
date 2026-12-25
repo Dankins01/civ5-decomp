@@ -1,0 +1,8 @@
+0x00585520 ?ReadSettings_00585520@Layout_0058b020@@QAEXPBVNode_00585790@@@Z
+0x0095e06c ?g_szMaxWidth_0095e06c@@3QBDB
+0x0047a4c0 ??0Attribute_00585790@@QAE@XZ
+0x0047a500 ??1Attribute_00585790@@QAE@XZ
+0x0047a270 ?ReadFloat@Attribute_00585790@@QAE_NPAM@Z
+0x0047a6d0 ?FindAttribute@Node_00585790@@QBE_NPAVAttribute_00585790@@PBDI@Z
+0x0095e078 ??_C@_0O@CLKOLEAF@blur_distance?$AA@
+0x0095e088 ??_C@_0O@FIEIMKNE@ramp_distance?$AA@

@@ -1,0 +1,11 @@
+0x007aeaa0 ?UseSpokenLanguage_007aeaa0@@YG_NPBD@Z
+0x00494510 ?SetSpokenLanguagePath@EngineOwner_007aeaa0@@QAEXPBDH@Z
+0x00b49338 ?g_pEngineOwner_007aeaa0@@3PAUEngineOwner_007aeaa0@@A
+0x0093912c __imp_??0Results@Database@@QAE@PBD@Z
+0x00939070 __imp_?Execute@Connection@Database@@QBE_NAAVResults@2@PBDH@Z
+0x0093904c __imp_?Bind@Results@Database@@QAE_NHPBDH_N@Z
+0x00939074 __imp_?Step@Results@Database@@QAE_NXZ
+0x00939078 __imp_?GetText@Results@Database@@QAEPBDH@Z
+0x00939084 __imp_??1Results@Database@@UAE@XZ
+0x009aaf38 ??_C@_0ED@KKMNJGLD@Select?5Path?5from?5Localization?4Sp@
+0x009aaef0 ??_C@_0EF@EMFKGFJD@Select?5Path?5from?5Localization?4Sp@

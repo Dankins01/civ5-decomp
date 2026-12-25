@@ -1,0 +1,4 @@
+0x0045ec50 ?GetFolder@FStringRef_0045ec50@@QBEXPAV1@D@Z
+0x0045e910 ?Mid@FStringRef_0045ec50@@QBEXPAV1@HH@Z
+0x00939644 __imp__strrchr
+0x009396b0 __imp__strchr

@@ -1,0 +1,15 @@
+0x007c92b0 ?Update_007c92b0@@YAXXZ
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x0045f8c0 ?Format@String_0078ff00@@QAAXPBDZZ
+0x007d1ce0 ?AllLoadingSlotsInGame_007d1ce0@@YA_NXZ
+0x007d1c30 ?CountLoadingSlots_007d1c30@@YAHXZ
+0x007d1e20 ?CountReadySlotsA_007d1e20@@YAHXZ
+0x007bdc00 ?Log_007beb90@@YAXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00b29da8 ?g_netValue_00b29da8@@3HA
+0x007d3340 ?GetMember@MemberGetter_0075bfc0@@QBEHXZ
+0x02c712e4 ?g_netHost_007bdbe0@@3PAVMemberGetter_0075bfc0@@A
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0078ff00@@SAPAXXZ
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009bf768 ??_C@_0DC@OIEBLMOK@InitialAIProcessingCompleted?0?5Ga@

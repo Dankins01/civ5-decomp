@@ -1,0 +1,4 @@
+0x00502df0 ?ApplyScale@InstanceDrawer_00502ec0@@QAEXPAUSceneInstance_00502ec0@@H@Z
+0x0080e772 _D3DXMatrixScaling@16
+0x0080e73c _D3DXMatrixMultiply@12
+0x0084b4a0 ?Draw_0084b4a0@InstanceDrawer_00502ec0@@QAEXPAUSceneInstance_00502ec0@@0H@Z

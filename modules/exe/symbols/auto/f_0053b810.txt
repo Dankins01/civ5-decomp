@@ -1,0 +1,5 @@
+0x0053b810 ?Reset@Banner_0053b810@@QAEX_N00@Z
+0x0053b720 ?Refresh@Banner_0053b810@@QAEXXZ
+0x00533e10 ?Release@Textures_0053b8c0@@QAEXH@Z
+0x00533c70 ?ReleaseLater@Textures_0053b8c0@@QAEXI@Z
+0x00c164fc ?g_iKeepTextures_00c164fc@@3HA

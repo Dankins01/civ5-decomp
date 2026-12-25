@@ -1,0 +1,12 @@
+0x00844810 ?GetMap@ResourceManager_00844810@@QAEPAV?$set@UElem_008430f0@@U?$less@UElem_008430f0@@@std@@V?$FSTL_Tagged_Allocator@UElem_008430f0@@$0A@$0CB@$03@@@std@@H@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x00843fe0 ??AMap_00843fe0@@QAEAAHABH@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x008430f0 ?_Init@?$_Tree@V?$_Tset_traits@UElem_008430f0@@U?$less@UElem_008430f0@@@std@@V?$FSTL_Tagged_Allocator@UElem_008430f0@@$0A@$0CB@$03@@$0A@@std@@@std@@IAEXXZ
+0x005cdb20 ?find@?$_Tree@V?$_Tmap_traits@HUMapValue_005cdb20@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUMapValue_005cdb20@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@ABH@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a14244 ??_7out_of_range@std@@6B@
+0x009c98a0 ??_C@_0CK@IHOCLBC@Creating?5new?5resource?5map?5for?5re@
+0x009c98cc ??_C@_0P@EPPGOOED@?4?4?2FResMgr?4cpp?$AA@

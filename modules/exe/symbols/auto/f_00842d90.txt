@@ -1,0 +1,4 @@
+0x004f1d70 ?Find@Table_004f20d0@@QAEHH@Z
+0x00842b30 ?find@?$_Tree@V?$_Tmap_traits@IUValue_00842b30@@U?$less@I@std@@U?$Allocator_00842b30@U?$pair@$$CBIUValue_00842b30@@@std@@@@$0A@@std@@@std@@QAE?AViterator@12@ABI@Z
+0x00842d90 ?GetFloatSetting_00842d90@@YAMHM@Z
+0x05de5df0 ?g_pkSource_004f20d0@@3PAVSource_004f20d0@@A

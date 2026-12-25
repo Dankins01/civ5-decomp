@@ -1,0 +1,3 @@
+0x0042e7a0 ?Open@StreamSocket_0042e500@@UAEHXZ
+0x0042e090 ?Close@Socket_0042dff0@@QAEXXZ
+0x00939a3c __imp__socket@12

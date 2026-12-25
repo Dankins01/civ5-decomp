@@ -1,0 +1,8 @@
+0x0058bb70 ?GetFileNames@Environment_0058bc40@@QAEXPBDPAVString_0058bc40@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0058bc40@@SAPAXXZ
+0x0045fda0 ?Assign@String_0058bc40@@QAEXHPBDH@Z
+0x0045f8c0 ?Format@String_0058bc40@@QAAXPBDZZ
+0x0095ecc8 ??_C@_0BG@LCGKJMCO@?$CFs_Environment_?$CFd?4dds?$AA@
+0x0095ec8c ??_C@_0BL@LAEMIDFL@?$CFs_Environment_diffuse?4dds?$AA@
+0x0095eca8 ??_C@_0BO@CEFLLILN@?$CFs_Environment_reflection?4dds?$AA@

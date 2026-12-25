@@ -1,0 +1,4 @@
+0x00571c60 ?Load@Owner_00567120@@QAE_NPBDHU?$Ref_00571c60@VRefCounted_00571c60@@@@@Z
+0x05de5dd8 ?g_pCache_0083ded0@@3PAVCache_0083ded0@@A
+0x00851dc0 ?Load@Mesh_004fe300@@QAEXHH@Z
+0x00567120 ?AddAll@Owner_00567120@@QAEXPAVItemList_00595bd0@@H@Z

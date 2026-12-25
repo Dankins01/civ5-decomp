@@ -1,0 +1,6 @@
+0x0065efd0 ?OnEvent_0065efd0@HandlerSet_0065efd0@@QAEXH@Z
+0x0065eb40 ?Rebuild_0065eb40@HandlerSet_0065efd0@@AAEXUHexVector_004c0190@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c16774 ?g_iMapWidth_00c16774@@3HA
+0x00c16778 ?g_iMapHeight_00c16778@@3HA
+0x0064b6d0 ?Add@Queue_0061f120@@QAEXHABUHandler_0061f120@@H@Z

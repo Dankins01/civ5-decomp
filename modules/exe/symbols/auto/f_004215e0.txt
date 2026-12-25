@@ -1,0 +1,8 @@
+0x004215e0 ?_Insert_n@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@IAEXV?$_Vector_const_iterator@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@2@IABUPlace_004215e0@@@Z
+0x00421570 ?deallocate@Allocator_00421570@@QAEXPAXI@Z
+0x00475740 ?_Xlen@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@KAXXZ
+0x004217a0 ??$_Allocate@UPlace_004215e0@@@std@@YAPAUPlace_004215e0@@IPAU1@@Z
+0x00478680 ?_Ufill@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@IAEPAUPlace_004215e0@@PAU3@IABU3@@Z
+0x004658e0 ??$_Umove@PAUPlace_004215e0@@@?$vector@UPlace_004215e0@@V?$Allocator_004215e0@UPlace_004215e0@@@@@std@@IAEPAUPlace_004215e0@@PAU2@00@Z
+0x00421820 ??$fill@PAUPlace_004215e0@@U1@@std@@YAXPAUPlace_004215e0@@0ABU1@@Z
+0x004786e0 ??$_Unchecked_move_backward@PAUPlace_004215e0@@PAU1@@stdext@@YAPAUPlace_004215e0@@PAU1@00@Z

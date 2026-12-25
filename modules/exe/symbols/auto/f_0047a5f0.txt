@@ -1,0 +1,2 @@
+0x0047a5f0 ?SetValue@XmlAttributeRef_00479720@@QAE_NPBDI@Z
+0x0047ae20 ?AllocateString@XmlPool_00479720@@QAEPADPBDI@Z

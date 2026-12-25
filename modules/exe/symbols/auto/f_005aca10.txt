@@ -1,0 +1,6 @@
+0x005aca10 ??0Fog_005aca10@@QAE@XZ
+0x005af000 ??0Fluid_005af000@@QAE@XZ
+0x004b9d30 ??0Der_004b9d30@@QAE@XZ
+0x004c2890 ??0Object_004c2890@@QAE@XZ
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004c18a0 ??0Placed_004c18a0@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z

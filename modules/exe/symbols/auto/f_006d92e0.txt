@@ -1,0 +1,4 @@
+0x006d92e0 ?SendUnitSeen_006d92e0@@YGXPAVUnit_006d92e0@@@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AU?$Holder_006d8e10@VGame_006d92e0@@@@XZ
+0x00493090 ??0Record_00493090@@QAE@XZ
+0x006d22b0 ?Post@MessageRecord_006d0800@@QAEJPBUCopyStruct_00490310@@@Z

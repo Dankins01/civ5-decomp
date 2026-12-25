@@ -1,0 +1,3 @@
+0x004b9090 ?_Trim@?$vector@_NV?$allocator@_N@std@@@std@@IAEXI@Z
+0x004b8400 ?_Xlen@?$vector@_NV?$allocator@_N@std@@@std@@IBEXXZ
+0x00939800 __imp__memmove_s

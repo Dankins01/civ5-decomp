@@ -1,0 +1,10 @@
+0x004a5a60 ?SaveDebugDatabase_004a5a60@@YA_NXZ
+0x00b49338 ?g_pEngineOwner_004a5a60@@3PAUEngineOwner_004a5a60@@A
+0x00477420 ?GetFolder@Folders_004b8ef0@@QAEPB_WH@Z
+0x004d6e50 ??0Path_004b8ef0@@QAE@PB_W@Z
+0x004d6ec0 ?Append@Path_004b8ef0@@QAEXPB_W@Z
+0x004d6b90 ?GetUtf8Path@Path_004b8ef0@@QAEPBDXZ
+0x00496290 ??1Path_004b8ef0@@QAE@XZ
+0x0093902c __imp_??0BinaryIO@Database@@QAE@PBD@Z
+0x00939030 __imp_?Save@BinaryIO@Database@@QAE_NAAVConnection@2@@Z
+0x00943a38 ??_C@_1CK@LFINLEJP@?$AAC?$AAi?$AAv?$AA5?$AAD?$AAe?$AAb?$AAu?$AAg?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAb?$AA?$AA@

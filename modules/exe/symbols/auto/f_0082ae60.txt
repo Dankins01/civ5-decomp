@@ -1,0 +1,6 @@
+0x0082ae60 ?Upload_0082ae60@@YGXPAUID3D11DeviceContext@@@Z
+0x02ea1cd0 ?g_apStatesD_02ea1cd0@@3PAPAUID3D11Resource@@A
+0x02d36d08 ?g_akUploads_02d36d08@@3PAUSortEntry_00827d30@@A
+0x02ea20e8 ?g_uiUploads_02ea20e8@@3IA
+0x0082a500 ??$_Sort@PAUSortEntry_00827d30@@H@std@@YAXPAUSortEntry_00827d30@@0H@Z
+0x02ea2100 ?g_pfnCopy_02ea2100@@3P6AXPAXPBXI@ZA

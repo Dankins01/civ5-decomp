@@ -1,0 +1,11 @@
+0x004e2710 ?SetUpBuildingMaterial_004e2710@@YGXPAVMesh_004fc630@@PAUMaterial_004e2710@@@Z
+0x00851660 ?SetUpMaterial_004e2710@@YGXPAVMesh_004fc630@@PAUMaterial_004e2710@@@Z
+0x008477c0 ?LoadTexture_008477c0@@YAGPBDHH@Z
+0x00c26864 ?g_usTexture_00c26864@@3GA
+0x00c16438 ?g_usTexture_00c16438@@3GA
+0x00c2685c ?g_iTexture_00c2685c@@3HA
+0x00c26860 ?g_usTexture_00c26860@@3GA
+0x00c16410 ?g_usTexture_00c16410@@3GA
+0x00950f4c ??_C@_0CM@CIHMLNMI@Assets?1Buildings?1City?1HiConReflM@
+0x00950f78 ??_C@_0CN@KBFPNBHK@Assets?1Buildings?1City?1HiConReflM@
+0x00950fa8 ??_C@_0DJ@BCNELNCG@Assets?1Buildings?1Improvements?1Im@

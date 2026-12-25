@@ -1,0 +1,15 @@
+0x0077cd80 ?ToStack_0077cd80@@YAXPAUlua_State@@ABVLuaRef_009050d0@@@Z
+0x0077dcf0 ??0Entry_0077e4e0@@QAE@PAVTable_0077e4e0@@UValue_0077e4e0@@@Z
+0x0086a120 ?LogError@@YAXPBDZZ
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086ac70 ??0LuaObject@@QAE@ABV0@@Z
+0x0086aea0 ?Push@LuaRef_009050d0@@QAE_NXZ
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x0086b430 ?GetField@LuaObject@@QBE?AV1@ABV1@@Z
+0x00889576 _lua_settop
+0x008895ac _lua_rawgeti
+0x008895b2 _lua_checkstack
+0x008895b8 _lua_pushnil
+0x009a2a78 ??_C@_0DL@EAOJMHKE@Can?8t?5push?5lua?5value?4?5?5It?5belong@
+0x05efc9ac ?g_bAllowOtherState_05efc9ac@@3_NA

@@ -1,0 +1,5 @@
+0x0059c700 ?OnAdded@Buffer_00596180@@QAEXPAUAdded_00596180@@@Z
+0x0059c5a0 ?GrowSize@?$FFastVector@UElem_0059c5a0@@$0A@$0DB@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0059c5a0@@$0A@@@@@QAEXI@Z
+0x0045e0a0 ??_U@YAPAXIPBDHHH@Z
+0x0095ff9c ?g_szFile_0095ff9c@@3QBDB
+0x00889ce8 _memcpy

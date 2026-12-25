@@ -1,0 +1,5 @@
+0x00794330 ?SetState@Automation_007942b0@@QAEXH@Z
+0x0086b230 ??1LuaResult_007942b0@@QAE@XZ
+0x0086b190 ?IsFunction@LuaRef_007942b0@@QBE_NXZ
+0x00674a50 ?Call@LuaRef_007942b0@@QBE?AVLuaResult_007942b0@@XZ
+0x007940e0 ?Load@Automation_007942b0@@QAEXH@Z

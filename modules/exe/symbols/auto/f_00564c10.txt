@@ -1,0 +1,8 @@
+0x00564c10 ?CreateDynamicVertexBuffer@Lists_00564800@@QAEHHHHH@Z
+0x00564a20 ?push_back@BlockList_00564880@@QAEIABUBlock_00564880@@@Z
+0x00564880 ?TakeBlock_00564880@@YGHHPAUBlockList_00564880@@HI@Z
+0x004e3000 ?AddRef@RefTable_00706290@@QAEHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x02cdae28 ?g_aInts_02e49f68@@3PAHA
+0x0082c280 ?CreateDynamicVertexBuffer_0082c280@@YGHHHH@Z
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A

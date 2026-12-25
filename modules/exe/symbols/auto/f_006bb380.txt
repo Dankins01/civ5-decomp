@@ -1,0 +1,2 @@
+0x006bb380 ?Add@Drawer_006bb380@@QAEXPAUCommandList_006bb380@@HHPBUPlace_006bb380@@@Z
+0x006bac80 ?GrowSize@Commands_006bb380@@QAEXI@Z

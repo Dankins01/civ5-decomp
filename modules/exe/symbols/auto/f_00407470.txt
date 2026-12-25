@@ -1,0 +1,6 @@
+0x00407470 ?dynamic_link@internal@tbb@@YA_NPBDQBUdynamic_link_descriptor@12@IIPAPAUHINSTANCE__@@@Z
+0x004073f0 ?dynamic_link@internal@tbb@@YA_NPAUHINSTANCE__@@QBUdynamic_link_descriptor@12@II@Z
+0x00939274 __imp__GetModuleHandleA@4
+0x00939270 __imp__SetErrorMode@4
+0x00939238 __imp__LoadLibraryA@4
+0x00939380 __imp__FreeLibrary@4

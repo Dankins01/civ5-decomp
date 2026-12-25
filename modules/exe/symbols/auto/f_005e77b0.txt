@@ -1,0 +1,8 @@
+0x005e77b0 ?DestroyShaders@Waves_005e7850@@AAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0082a100 ?FindItem_0082a100@@YGHPBUItem_0082a100@@@Z
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x02ea1430 ?g_pkRenderer_005e77b0@@3PAVHandleUser_0082a0e0@@A
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A

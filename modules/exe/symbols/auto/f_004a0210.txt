@@ -1,0 +1,10 @@
+0x004a0210 ?AddLastError@CommandLog_004a0210@@QAEXPBD@Z
+0x0045e5c0 ?GetInitData@Text_004a0210@@SAPAXXZ
+0x004618d0 ??0Room_004a0210@@QAE@AAVText_004a0210@@@Z
+0x0045fda0 ?Assign@Text_004a0210@@QAEXHPBDH@Z
+0x0045f8c0 ?Format@Text_004a0210@@QAAXPBDZZ
+0x009393e0 __imp__GetLastError@0
+0x009393e4 __imp__FormatMessageA@28
+0x009395fc __imp__strcat_s
+0x0093ef20 ??_C@_0DC@ICILFGOC@Command?5?$CI?$CFs?$CJ?5failed?4?5?$CIGetLastErr@
+0x0093eee0 ??_C@_0DP@IBNFMKOO@Command?5?$CI?$CFs?$CJ?5failed?4?5FormatMessa@

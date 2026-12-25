@@ -1,0 +1,5 @@
+0x00842ba0 ?BuyNode@Tree_00842ba0@@QAEPAUNode_00842a70@@XZ
+0x0046fe80 ?GetSection_00496090@@YAPAUSection_00496090@@XZ
+0x00842a70 ?CreatePool@?$FSTLBlockAllocatorMT@UNode_00842a70@@$0BA@$0A@$03@@QAEXXZ
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

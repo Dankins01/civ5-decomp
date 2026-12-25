@@ -1,0 +1,5 @@
+0x007b18e0 ?reserve@?$vector@UElem_007b18e0@@V?$allocator@UElem_007b18e0@@@std@@@std@@QAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00415aa0 ?_Xlen@?$vector@UElem_007b18e0@@V?$allocator@UElem_007b18e0@@@std@@@std@@KAXXZ
+0x0040e540 ??$_Allocate@UElem_007b18e0@@@std@@YAPAUElem_007b18e0@@IPAU1@@Z
+0x0040d910 ?_Destroy@?$vector@UElem_007b18e0@@V?$allocator@UElem_007b18e0@@@std@@@std@@IAEXPAUElem_007b18e0@@0@Z

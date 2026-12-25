@@ -1,0 +1,6 @@
+0x00617ac0 ??1Owner_00617a80@@QAE@XZ
+0x00617980 ?Find@Queue_00617a80@@QAEPAURecord_00617a80@@H@Z
+0x02895780 ?g_iContext_00617a80@@3HA
+0x02896388 ?g_akQueues_00617a80@@3PAVQueue_00617a80@@A
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x009393dc __imp__InterlockedDecrement@4

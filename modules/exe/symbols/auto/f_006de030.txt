@@ -1,0 +1,16 @@
+0x006de030 ?PushParticleStats_006de030@@YAXPAUlua_State@@ABUParticleStats_006de030@@@Z
+0x006dd090 ?SetUnsigned_006dd090@LuaObject@@QAEXABV1@I@Z
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x0086ad10 ??0LuaObject@@QAE@PAUlua_State@@H@Z
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x0088951c _lua_pushstring
+0x00889534 _lua_createtable
+0x00889576 _lua_settop
+0x008895b2 _lua_checkstack
+0x00985d8c ??_C@_0BC@CPEOIIK@NumRenderedModels?$AA@
+0x00985d48 ??_C@_0BE@IEFMAEPA@NumSimulatedEffects?$AA@
+0x00985da0 ??_C@_0BF@KKOJMCNN@NumRenderedParticles?$AA@
+0x00985d5c ??_C@_0BF@OBCECIPD@NumSimulatedEmitters?$AA@
+0x00985d74 ??_C@_0BG@LOEACCPF@NumSimulatedParticles?$AA@
+0x00985db8 ??_C@_0BJ@ELDCIHGM@NumRenderedParticlePolys?$AA@

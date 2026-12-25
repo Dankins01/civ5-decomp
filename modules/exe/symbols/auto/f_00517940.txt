@@ -1,0 +1,2 @@
+0x00517940 ?PackRuns_00517940@@YAXPBGIAAV?$FFastVector@G$00$0CL@$0BAJ@UTerrainPieceAllocator_005084e0@@@@@Z
+0x00515ee0 ?GrowSize@?$FFastVector@G$00$0CL@$0BAJ@UTerrainPieceAllocator_005084e0@@@@QAEXI@Z

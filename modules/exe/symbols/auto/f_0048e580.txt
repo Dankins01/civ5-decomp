@@ -1,0 +1,2 @@
+0x0048e580 ?FindChild@XmlNode_004865e0@@QBE_NAAV1@PBDI@Z
+0x06027a70 ?g_emptyString_06027a70@@3QBDB

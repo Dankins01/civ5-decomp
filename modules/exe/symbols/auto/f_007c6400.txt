@@ -1,0 +1,17 @@
+0x007c6400 ?ToString@NetPushOrder_007c6400@@UAEXPADI@Z
+0x006c7ea0 ?CreateGame_0078ff00@@YA?AU?$Handle_0078ff00@VGame_0078ff00@@@@XZ
+0x006c7fd0 ?CreatePlayer_0078ff00@@YA?AU?$Handle_0078ff00@VPlayer_0078ff00@@@@H@Z
+0x009bde20 ?g_szUnknown_009bde20@@3QBDB
+0x009bde28 ?g_szUnknown_009bde28@@3QBDB
+0x009bd03f ?g_szEmpty_009bd03f@@3QBDB
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x009395c4 __imp_??4?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAEAAV01@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x0093959c __imp_?c_str@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QBEPBDXZ
+0x00939604 __imp__sprintf_s
+0x009bde3c ??_C@_0BA@IJOGBGHJ@ORDER_CONSTRUCT?$AA@
+0x009bde80 ??_C@_0EG@GOJKONAM@NetPushOrder?5?3?5City?5ID?5?$CFd?5?$CI?$CFs?$CJ?5p@
+0x009bde30 ??_C@_0M@MABAMEFF@ORDER_TRAIN?$AA@
+0x009bde4c ??_C@_0N@BFDDAEDG@ORDER_CREATE?$AA@
+0x009bde5c ??_C@_0O@JDLLIHHP@ORDER_PREPARE?$AA@
+0x009bde6c ??_C@_0P@BMKCDGDH@ORDER_MAINTAIN?$AA@

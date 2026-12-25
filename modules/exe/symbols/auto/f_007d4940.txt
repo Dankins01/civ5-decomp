@@ -1,0 +1,4 @@
+0x007d4940 ?Start@Starter_007d4940@@QAEXXZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x00432250 ?IsReady@Lobby_004455a0@@QAE_NXZ
+0x007da7e0 ?Announce_007da7e0@@YAXPAVSession_007d4940@@_N@Z

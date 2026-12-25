@@ -1,0 +1,12 @@
+0x00686860 ?Shutdown@UIManager_00683da0@@QAEXXZ
+0x0049a510 ?Unregister_0071f560@@YAXABUDelegate_0071f560@@@Z
+0x0082a120 ??1TextureRef_004d99f0@@QAE@XZ
+0x00561410 ??1Object_00561410@@QAE@XZ
+0x006a8a30 ?ReleaseMesh_006a8a30@@YAXXZ
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x00627b00 ?FreeBlocks@Owner_00627b00@@QAEXXZ
+0x02bf5148 ?g_kBlocks_02bf5148@@3VOwner_00627b00@@A
+0x00683da0 ?OnEvent@UIManager_00683da0@@QAEXPBUEvent_00683da0@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

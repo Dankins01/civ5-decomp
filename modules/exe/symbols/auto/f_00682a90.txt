@@ -1,0 +1,8 @@
+0x00682a90 ?AddScreen@UIManager_004d3970@@QAEXPAVScreen_00682a90@@@Z
+0x006278e0 ?_Incsize@?$list@PAVScreen_00682a90@@V?$FSTL_Tagged_Allocator@PAVScreen_00682a90@@$0A@$0BD@$03@@@std@@IAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@

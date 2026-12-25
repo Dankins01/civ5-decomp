@@ -1,0 +1,7 @@
+0x0084bc30 ?IsNodeLess_0084bc30@@YA_NPBVXmlNode_004134d0@@0@Z
+0x004134d0 ?ReadAttribute@XmlNode_004134d0@@QBE_NPAHPBDI@Z
+0x004865e0 ?ReadAttribute@XmlNode_004865e0@@QBE_NPAMPBDI@Z
+0x009ca4a0 ?g_szEc_009ca4a0@@3QBDB
+0x009ca4ac ?g_szTime_009ca4ac@@3QBDB
+0x009ca4a4 ??_C@_04CLCEDBPF@time?$AA@
+0x009ca49c ?g_szEc_009ca49c@@3QBDB

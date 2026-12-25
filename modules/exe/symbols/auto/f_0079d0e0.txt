@@ -1,0 +1,6 @@
+0x0079d0e0 ??ATable_0079d0e0@@QAEAAHABVSaveString_007975e0@@@Z
+0x00421270 ?LowerBound_00421270@Table_0079d0e0@@QAE?AUIterator@1@ABVSaveString_007975e0@@@Z
+0x0079ce60 ?Insert_0079ce60@Table_0079d0e0@@QAE?AUInserted@1@ABUValue_0079d0e0@@UIterator@1@@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z

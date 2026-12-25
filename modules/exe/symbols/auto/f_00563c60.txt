@@ -1,0 +1,14 @@
+0x00563c60 ?Apply_00563c60@@YAXXZ
+0x00c164b8 ?g_uiLimit_0058a330@@3IA
+0x00c164a0 ?g_iSize_0058b130@@3HA
+0x00c164a8 ?g_iSamples_0058b130@@3HA
+0x00c1649c ?g_bFull_0058b130@@3_NA
+0x00c164a4 ?g_iQuality_0058b130@@3HA
+0x00c164c0 ?g_bWarmed_0058b020@@3_NA
+0x00c16499 ?g_flagC_004b5060@@3_NA
+0x00c16490 ?g_pending_00c16490@@3USettingsBlock_004b3c80@@A
+0x00c16534 ?g_srcA_00c16534@@3HA
+0x00c16532 ?g_bLinearize_00c16532@@3_NA
+0x00c1649a ?g_bEnabled_00589b90@@3_NA
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x00823b30 ?GetQualityLevels_00823b30@@YGIII@Z

@@ -1,0 +1,3 @@
+0x004358b0 ?GetHostItem@SteamServer_004358b0@@QAEPAVItem_004358b0@@XZ
+0x060273e8 ?g_pkHost_004358b0@@3PAVHost_004358b0@@A
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAVItem_004358b0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAVItem_004358b0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAVItem_004358b0@@@std@@V?$allocator@U?$pair@$$CBHPAVItem_004358b0@@@std@@@2@@std@@ABH@Z

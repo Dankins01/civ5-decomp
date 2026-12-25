@@ -1,0 +1,2 @@
+0x00435c10 ??0TicketMessage_00435c10@@QAE@VCSteamID@@@Z
+0x00a1903c ??_7TicketMessage_00435c10@@6B@

@@ -1,0 +1,4 @@
+0x0049cd90 ??0Object_0049cd90@@QAE@H@Z
+0x0049ccf0 ??0Base_0049cd90@@QAE@H@Z
+0x0093e4cc ??_7Object_0049cd90@@6B@
+0x0045e0a0 ??2@YAPAXI@Z

@@ -1,0 +1,8 @@
+0x00766840 ?Lua_Func_00766840@@YAHPAUlua_State@@@Z
+0x00b49338 ?g_pEngineOwner_00766840@@3PAUEngineOwner_00766840@@A
+0x00408170 ?OpenUserData@ModsDatabase_00408170@@QAE_NPBDHAAVConnection@Database@@_N@Z
+0x008895fa _luaL_checklstring
+0x00889606 _luaL_checkinteger
+0x0088953a _lua_pushboolean
+0x0093908c __imp_??0Connection@Database@@QAE@XZ
+0x00939110 __imp_??1Connection@Database@@QAE@XZ

@@ -1,0 +1,2 @@
+0x00477170 ?SetPriority@Unk_00b88b8c@@QAEXH@Z
+0x009392f4 __imp__SetThreadPriority@8

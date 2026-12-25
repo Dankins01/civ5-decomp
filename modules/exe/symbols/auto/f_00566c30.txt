@@ -1,0 +1,10 @@
+0x00566c30 ??1Base_00566c30@@QAE@XZ
+0x00566600 ?erase@?$_Tree@V?$_Tset_traits@UElem_00566600@@U?$less@UElem_00566600@@@std@@V?$FSTL_Tagged_Allocator@UElem_00566600@@$0A@$0A@$03@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x008519c0 ??1Object_00851970@@QAE@XZ
+0x00566530 ?erase@?$_Tree@V?$_Tmap_traits@HUV566530@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUV566530@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x00566680 ?erase@?$_Tree@V?$_Tmap_traits@HUV566680@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUV566680@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x00680b60 ?erase@?$_Tree@V?$_Tmap_traits@HUV680b60@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUV680b60@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x004769c0 _GetTempHeap

@@ -1,0 +1,5 @@
+0x0044ccf0 ?SendToTarget@Holder_0044cb50@@QAE_NHH@Z
+0x0044c840 ?GetItem@Holder_0044cb50@@QAEPAUItem_0043a3f0@@XZ
+0x060273e8 ?g_pHost_007daf60@@3PAVTable_0043a3f0@@A
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUItem_0043a3f0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@V?$allocator@U?$pair@$$CBHPAUItem_0043a3f0@@@std@@@2@@std@@ABH@Z
+0x00432770 ?lower_bound@?$_Hash@V?$_Hmap_traits@HPAUEntry_0044cb50@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$allocator@U?$pair@$$CBHPAUEntry_0044cb50@@@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHPAUEntry_0044cb50@@@std@@V?$allocator@U?$pair@$$CBHPAUEntry_0044cb50@@@std@@@2@@std@@ABH@Z

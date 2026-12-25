@@ -1,0 +1,8 @@
+0x00679e80 ?AddInstance@Control_00679e80@@QAEPAV1@PBDVLuaObject_00679e80@@@Z
+0x0047e030 ?Update@Crc32_00679e80@@QBEIPBDII@Z
+0x00b48858 ?g_kCrc32_00679e80@@3VCrc32_00679e80@@A
+0x006776f0 ?find@Templates_00679e80@@QAE?AUIterator@1@ABI@Z
+0x006798d0 ??ATemplates_00679e80@@QAEAAUTemplate_00679e80@@ABI@Z
+0x006855a0 ?CreateFromTemplate@Interface_00679e80@@QAEPAVControl_00679e80@@AAUTemplate_00679e80@@PAV2@@Z
+0x02c5941c ?g_pInterface_00679e80@@3PAVInterface_00679e80@@A
+0x0086b230 ??1LuaObject_00679e80@@QAE@XZ

@@ -1,0 +1,8 @@
+0x0079a4f0 ?Check_0079a890@@YG_NH@Z
+0x007988d0 ?MakeHeader_007988d0@@YA?AVSaveHeader_0078bd50@@XZ
+0x00797c70 ??1SaveHeader_0078bd50@@QAE@XZ
+0x007978b0 ?Write@HeaderWriter_0079a4f0@@QAE_NAAVFDataStream@@@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x0045e5c0 ?GetInitData_0045e5c0@@YAPADXZ
+0x0040a6b0 ?Release@FStringRef_0040a6b0@@QAEXXZ
+0x00799e60 ?Write@Writer_0079a4f0@@QAE_NAAVFDataStream@@@Z

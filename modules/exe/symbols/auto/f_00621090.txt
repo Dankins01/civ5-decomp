@@ -1,0 +1,7 @@
+0x00621090 ?Shutdown@Screen_0061d580@@QAEXXZ
+0x00620dc0 ?UnregisterHandlers@HandlerSet_00620b60@@QAEXXZ
+0x0059cb90 ?RunAll@Queues_0061d580@@QAEXXZ
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ
+0x00939800 __imp__memmove_s
+0x0085b020 ?Clear@List_0061d580@@QAEXXZ
+0x0061d220 ?CloseInner@Screen_0061d580@@AAEXXZ

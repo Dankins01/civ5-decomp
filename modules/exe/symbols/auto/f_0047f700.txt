@@ -1,0 +1,6 @@
+0x0047f700 ?AddWideBuffer_0047f700@@YGXH@Z
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x06027850 ?g_kBuffers_06027850@@3UBuffers_0047f560@@A
+0x00480c70 ?InsertBuffer_00480c70@@YGXPAUBuffers_0047f560@@PAUNode_0047f560@@ABUBuffer_0047f560@@@Z
+0x0047f490 ?AllocateBuffer_0047f490@@YGXPAUBuffer_0047f560@@H@Z
+0x00939678 __imp__free

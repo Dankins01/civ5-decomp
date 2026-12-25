@@ -1,0 +1,8 @@
+0x00601fd0 ?OnEvent_00601fd0@HandlerSet_00603e40@@QAEXH@Z
+0x0064b6d0 ?Add@Commands_0064b6d0@@QAEXPBUBlock_0064b6d0@@0H@Z
+0x004dee60 ?Remove@Owner_004dee60@@QAEXABI@Z
+0x00b562f8 ?g_kOwner_00b562f8@@3VOwner_004dee60@@A
+0x005fc660 ?Release@SlotPool_006e3a50@@QAEXI@Z
+0x005fc6e0 ?SetHex@Grid_005fc6e0@@QAEXABUHexVector_004c0190@@ABF@Z
+0x005553e0 ?IsHexInside@Grid_005553e0@@QBE_NABUHexVector_004c0190@@@Z
+0x005fc750 ?AtHex@Grid_005fc750@@QAEAAFABUHexVector_004c0190@@@Z

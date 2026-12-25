@@ -1,0 +1,10 @@
+0x00626ac0 ?LoadDocuments_00626ac0@@YAHABV?$vector@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V?$allocator@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@@std@@PAV?$list@VXmlDocument_004fed30@@V?$allocator@VXmlDocument_004fed30@@@std@@@2@@Z
+0x00479830 ??0XmlDocument_004fed30@@QAE@ABV0@@Z
+0x0085baf0 ?_Incsize@?$list@VXmlDocument_004fed30@@V?$allocator@VXmlDocument_004fed30@@@std@@@std@@IAEXI@Z
+0x00479720 ??0XmlDocument_004fed30@@QAE@XZ
+0x004798e0 ??1XmlDocument_004fed30@@QAE@XZ
+0x00479980 ?Load@XmlDocument_004fed30@@QAE_NPBD@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z

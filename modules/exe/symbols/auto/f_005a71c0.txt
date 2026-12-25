@@ -1,0 +1,9 @@
+0x005a71c0 ?SetUpModelMaterial_005a71c0@@YGXPAVMesh_004fc630@@PAUMaterial_004e2710@@@Z
+0x00851660 ?SetUpMaterial_004e2710@@YGXPAVMesh_004fc630@@PAUMaterial_004e2710@@@Z
+0x008477c0 ?LoadTexture_008477c0@@YAGPBDHH@Z
+0x00c26864 ?g_usTexture_00c26864@@3GA
+0x00c16438 ?g_usTexture_00c16438@@3GA
+0x00c2685c ?g_iTexture_00c2685c@@3HA
+0x00c26860 ?g_usTexture_00c26860@@3GA
+0x00c16410 ?g_usTexture_00c16410@@3GA
+0x00961104 ??_C@_0CJ@MMOJNOGG@Assets?1Shared?1Improvements_Cubel@

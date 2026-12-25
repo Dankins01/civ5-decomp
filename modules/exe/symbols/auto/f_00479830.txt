@@ -1,0 +1,8 @@
+0x0045dac0 _GetSmallObjectAllocator
+0x0045e0a0 ??2@YAPAXI@Z
+0x00467570 ?Allocate@FSmallObjectAllocator@@QAEPAXI@Z
+0x00467680 ?GetAllocatorForSize@FSmallObjectAllocator@@QAEPAVFSmallBlockAllocator@@I@Z
+0x00479700 ?FireFree_00479700@@YAXPAX@Z
+0x00479830 ??0XmlDocument_00479720@@QAE@H@Z
+0x004798e0 ??1XmlDocument_00479720@@UAE@XZ
+0x00a1b428 ??_7XmlDocument_00479720@@6B@

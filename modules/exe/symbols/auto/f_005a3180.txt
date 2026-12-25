@@ -1,0 +1,11 @@
+0x005a3180 ?ReleaseTexture@Textures_005a3180@@QAEXPAUNode_008609a0@@@Z
+0x007fd660 ?GetTextureCount_005a3180@@YAHPAUMaterial_008605b0@@@Z
+0x007fd5a0 ?GetTexture_008605b0@@YAHPAUMaterial_008605b0@@HPAPAUTexture_008605b0@@@Z
+0x007fdcd0 ?GetTextureHandle_008605b0@@YAHPAUTexture_008605b0@@@Z
+0x008609a0 ?FindChild_008609a0@@YAPAUNode_008609a0@@PAU1@H@Z
+0x007fdc40 ?GetOffset_00897bb0@@YAPADPAD@Z
+0x007fddc0 ?GetOffset_00897d30@@YAPADPAD@Z
+0x00860a00 ?GetFileName_008fb000@@YAPBDPBD@Z
+0x007fdce0 ?SetField_00897c50@@YAXPAPAXPAX@Z
+0x005a2100 ?erase@List_005a1010@@QAE?AViterator@1@I@Z
+0x00960d08 ??_C@_0P@FPHBHGIL@FakeVolume?4txt?$AA@

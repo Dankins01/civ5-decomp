@@ -1,0 +1,2 @@
+0x004242d0 ??0RemovedMessage_004242d0@@QAE@HH@Z
+0x00a17cd8 ??_7RemovedMessage_004242d0@@6B@

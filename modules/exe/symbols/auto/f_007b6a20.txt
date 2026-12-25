@@ -1,0 +1,5 @@
+0x007b6a20 ?Load@Loader_007b6a20@@QAE_NPAUArchive_007b6a20@@HHPB_W@Z
+0x00939088 __imp_??0XMLSerializer@Database@@QAE@AAVConnection@1@@Z
+0x009390ac __imp_?LoadFromMemory@XMLSerializer@Database@@QAE_NPB_WPADI@Z
+0x00939094 __imp_??1XMLSerializer@Database@@QAE@XZ
+0x0040fee0 ?FreeSlot@Slots_0040fee0@@QAEXH@Z

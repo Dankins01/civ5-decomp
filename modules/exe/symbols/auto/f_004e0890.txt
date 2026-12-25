@@ -1,0 +1,4 @@
+0x004e0890 ?ChangeLook@Owner_004dee60@@QAEXABI0@Z
+0x004d9cf0 ?OnPartsAdded@City_004e0890@@QAEXXZ
+0x004d8a50 ?SetVal@City_004e0890@@QAEXDH@Z
+0x004df540 ?Vary@Owner_004dee60@@QAEXPAUCity_004e0890@@@Z

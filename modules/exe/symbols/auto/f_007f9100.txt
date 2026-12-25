@@ -1,0 +1,16 @@
+0x007f9100 ?CreatePools_007f9100@@YAHHHH@Z
+0x00809d50 ?CreatePool_00809d50@@YAHPAPAUPoolHeader_00809bc0@@HHH@Z
+0x007f9250 ?FreeBlocks_007f9250@@YAXXZ
+0x00809630 ?AllocBlock_008a35a0@@YAPAXIHHPAI@Z
+0x02c72cbc ?g_2c72cbc@@3PAHA
+0x02c72c90 ?g_uiBlock_02c72c90@@3IA
+0x02c72c94 ?g_uiBlock_02c72c94@@3IA
+0x02c72c98 ?g_uiBlock_02c72c98@@3IA
+0x02c72c9c ?g_uiBlock_02c72c9c@@3IA
+0x02c72ca0 ?g_uiBlock_02c72ca0@@3IA
+0x02c72ca4 ?g_uiBlock_02c72ca4@@3IA
+0x02c72cb4 ?g_val_02de1e24@@3HA
+0x06028940 ?g_slots_007f98b0@@3PAPAXA
+0x00b2fcac ?g_szSystemPool_00b2fcac@@3PADA
+0x00b2fcb8 ?g_szEmitterPool_00b2fcb8@@3PADA
+0x00889ce2 _memset

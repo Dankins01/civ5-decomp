@@ -1,0 +1,7 @@
+0x00874560 ?InitHandle@Sound_00874560@@QAE_NH@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0086bf80 ?GetFieldc0@Engine_0086db70@@QBEDXZ
+0x0086db70 ?GetDeviceName@Engine_0086db70@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkEngine_0086db70@@3PAVEngine_0086db70@@A
+0x009cfbf8 ??_C@_0EK@DMLPLMCI@ERROR?3?5Sound?5?8?$CFs?8?3?5Variation?5?8?$CFd@
+0x009cfc48 ??_C@_0GI@BGBJFEFP@ERROR?3?5InitHandle?$CI?$CJ?3?5SoundId?5?$CFd?5@

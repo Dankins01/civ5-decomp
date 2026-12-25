@@ -1,0 +1,8 @@
+0x007900d0 ?FindFirst@Playlist_007900d0@@QAEHXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@Text_00461890@@SAPAXXZ
+0x00461890 ??0FixedBuffer_00461890@@QAE@AAVText_00461890@@@Z
+0x00841aa0 ?Play@Device_00786f90@@QAEHHHH@Z
+0x05de5df4 ?g_pkDevice_00786f90@@3PAVDevice_00786f90@@A
+0x0086cd20 ?Get@Sounds_0078e3e0@@QAEPAUSound_0078e3e0@@I@Z
+0x05efc9b0 ?g_pkSounds_0078e3e0@@3PAVSounds_0078e3e0@@A

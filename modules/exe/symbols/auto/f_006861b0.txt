@@ -1,0 +1,11 @@
+0x006861b0 ?AcquireText_006861b0@@YGPAXI@Z
+0x00684d80 ?Acquire@PoolObject_00b21c74@@SAPAV1@XZ
+0x00684dd0 ?Acquire@PoolObject_00b21c90@@SAPAV1@XZ
+0x00684e20 ?Acquire@PoolObject_00b21cac@@SAPAV1@XZ
+0x00684e80 ?Acquire@PoolObject_00b21cc8@@SAPAV1@XZ
+0x00684ee0 ?Acquire@PoolObject_00b21ce4@@SAPAV1@XZ
+0x00684f40 ?Acquire@PoolObject_00b21d00@@SAPAV1@XZ
+0x00684fa0 ?Acquire@PoolObject_00b21d1c@@SAPAV1@XZ
+0x00685000 ?Acquire@PoolObject_00b21d38@@SAPAV1@XZ
+0x00685060 ?Acquire@PoolObject_00b21d54@@SAPAV1@XZ
+0x006850c0 ?Acquire@PoolObject_00b21d70@@SAPAV1@XZ

@@ -1,0 +1,9 @@
+0x006a0b10 ?SetDefaultText@Control_006a0b10@@QAEXPBD@Z
+0x02c5941c ?g_pInterface_006a0b10@@3PAVInterface_006a0b10@@A
+0x006861b0 ?Allocate@Interface_006a0b10@@QAEPAVText_006a0b10@@H@Z
+0x00939878 __imp__strncpy
+0x00939680 __imp__strnlen
+0x006be5d0 ?SetText@Part_006a0b10@@QAEXPBD@Z
+0x00699fd0 ?SetOffset@Part_006a0b10@@QAEXMM@Z
+0x006a0250 ?ScrollToCaret@Control_006a0b10@@QAEXXZ
+0x006a0370 ?Clear@Control_006a0b10@@QAEXXZ

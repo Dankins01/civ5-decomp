@@ -1,0 +1,5 @@
+0x007c30b0 ?NewMessage_007c30b0@@YAPAVMessage_007c30b0@@XZ
+0x009c01f4 ??_7Message_007c30b0@@6B@
+0x00422ed0 ??0Unk_00b859ac@@QAE@H@Z
+0x00a13f97 ?g_szEmpty_00a13f97@@3QBDB
+0x0045e0a0 ??2@YAPAXI@Z

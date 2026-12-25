@@ -1,0 +1,10 @@
+0x005e7230 ?Create@Waves_005e7850@@QAEXXZ
+0x00965640 ?g_szWaveSettings_00965640@@3QBDB
+0x00965654 ?g_szWaveCoastline_00965654@@3QBDB
+0x0082c5e0 ?Find@Renderer_005c3490@@QAEHPBD@Z
+0x00823180 ?CreateBuffers@Renderer_005c3490@@QAEPAXHHHH@Z
+0x02ea1430 ?g_pkRenderer_005c3490@@3PAVRenderer_005c3490@@A
+0x00835db0 ?Create@Constants_005c3490@@QAEPAXXZ
+0x02c71390 ?g_pConstants_005e7230@@3PAVConstants_005c3490@@A
+0x007f7760 ?MakeConstants_004b8190@@YAXHPAH@Z
+0x005e6810 ?ReadSettings_005e8640@@YAXPBDPAVWaves_005e8640@@@Z

@@ -1,0 +1,4 @@
+0x005b5170 ?EdgeHasFlags@Object_005b4de0@@QAE_NUHexEdge_004d0ca0@@ABHH@Z
+0x004d0ca0 ?GetOppositeEdge_004d0ca0@@YAXABUHexEdge_004d0ca0@@AAU1@@Z
+0x005553e0 ?IsHexInside@Grid_005553e0@@QBE_NABUHexVector_004c0190@@@Z
+0x005b4de0 ?HasFlags@Object_005b4de0@@QAE_NUHexVector_004c0190@@H@Z

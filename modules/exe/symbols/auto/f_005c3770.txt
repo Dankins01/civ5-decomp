@@ -1,0 +1,6 @@
+0x005c3770 ?SetTextures@Building_005c3770@@QAEXXZ
+0x00962f3c ?g_szCubelight_00962f3c@@3QBDB
+0x00962f68 ?g_szSharp_00962f68@@3QBDB
+0x00962f98 ?g_szSoft_00962f98@@3QBDB
+0x00962f18 ?g_szBlack_00962f18@@3QBDB
+0x008477c0 ?LoadTexture_008477c0@@YAGPBDHH@Z

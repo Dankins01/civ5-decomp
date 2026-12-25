@@ -1,0 +1,5 @@
+0x004e2550 ?Read@Reader_004e2550@@QAEXPAUgranny_data_type_definition@@PAX@Z
+0x00b48334 ?g_pkOverlayType_00b48334@@3PAUgranny_data_type_definition@@A
+0x0091ffd0 ?ConvertSingleObject_0091ffd0@@YAXPBUgranny_data_type_definition@@PBXPBUType_004e2550@@PAH@Z
+0x0091fe40 _GrannyFindMatchingMember
+0x00950f10 ??_C@_08CPBFELGP@Material?$AA@

@@ -1,0 +1,8 @@
+0x007bdc00 ?LogNetMessage_007bdc00@@YAXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00468360 ?GetLogFileMgr_00468360@@YAPAVFLogFileMgr@@XZ
+0x02c712e4 ?g_pHost_004976c0@@3PAUHost_004976c0@@A
+0x007d3340 ?GetMember@MemberGetter_0075bfc0@@QBEHXZ
+0x02c70c88 ?$S1@?4??LogNetMessage_007bdc00@@YAXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4IA
+0x02c70c84 ?pManager@?4??LogNetMessage_007bdc00@@YAXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4PAVFLogFileMgr@@A
+0x02c70c80 ?pLog@?4??LogNetMessage_007bdc00@@YAXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4PAVFILogFile@@A
+0x009bd1ac ?g_szLogName_009bd1ac@@3QBDB

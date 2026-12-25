@@ -1,0 +1,2 @@
+0x006b4c20 ?SetSize@SliderControl@@QAEXUPoint2_0069b1b0@@@Z
+0x006a7f20 ?UpdateSlices@GridControl@@QAEXXZ

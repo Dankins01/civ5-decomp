@@ -1,0 +1,8 @@
+0x005858f0 ?KeepParts@SaveString_007975e0@@QAEXD@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045ef70 ?GetFirst_0045ef70@SaveString_007975e0@@QBEXAAV1@D@Z
+0x0045f130 ?GetSecond_0045f130@SaveString_007975e0@@QBEXAAV1@D@Z
+0x0045e5f0 ?Insert@SaveString_007975e0@@QAEXHHPBDH@Z
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x00466be0 ??0StringBuffer_005858f0@@QAE@AAVSaveString_007975e0@@@Z

@@ -1,0 +1,8 @@
+0x004a1c60 ?_Insert_n@?$vector@UPlace_004a1c60@@V?$Allocator_007bae90@UPlace_004a1c60@@@@@std@@IAEXV?$_Vector_const_iterator@UPlace_004a1c60@@V?$Allocator_007bae90@UPlace_004a1c60@@@@@2@IABUPlace_004a1c60@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004da4f0 ?_Xlen@?$vector@UPlace_004a1c60@@V?$Allocator_007bae90@UPlace_004a1c60@@@@@std@@KAXXZ
+0x007baac0 ??$_Allocate@UPlace_004a1c60@@@std@@YAPAUPlace_004a1c60@@IPAU1@@Z
+0x0084bf10 ?_Ufill@?$vector@UPlace_004a1c60@@V?$Allocator_007bae90@UPlace_004a1c60@@@@@std@@IAEPAUPlace_004a1c60@@PAU3@IABU3@@Z
+0x0064a140 ??$_Umove@PAUPlace_004a1c60@@@?$vector@UPlace_004a1c60@@V?$Allocator_007bae90@UPlace_004a1c60@@@@@std@@IAEPAUPlace_004a1c60@@PAU2@00@Z
+0x005cd0c0 ??$fill@PAUPlace_004a1c60@@U1@@std@@YAXPAUPlace_004a1c60@@0ABU1@@Z
+0x0059cd90 ??$_Unchecked_move_backward@PAUPlace_004a1c60@@PAU1@@stdext@@YAPAUPlace_004a1c60@@PAU1@00@Z

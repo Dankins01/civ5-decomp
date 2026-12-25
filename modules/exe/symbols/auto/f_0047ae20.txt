@@ -1,0 +1,2 @@
+0x0047ae20 ?AllocateString@XmlPool_00479720@@QAEPADPBDI@Z
+0x0047af20 ?Allocate@XmlPool_00479720@@QAEPAXI@Z

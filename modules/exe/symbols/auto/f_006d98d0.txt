@@ -1,0 +1,9 @@
+0x006d98d0 ?Send@Sender_006d98d0@@QAEXHPAVUnit_006d98d0@@HH@Z
+0x006cd050 ?GetItem@Sender_006d98d0@@QAEHHPAVUnit_006d98d0@@H@Z
+0x006c7ea0 ?GetGame_006d98d0@@YA?AUOwnedGame_006d98d0@@XZ
+0x006c7f30 ?GetPlayers_006d98d0@@YA?AUOwnedPlayers_006d98d0@@XZ
+0x006c92e0 ??0MessageRecord_006d0ce0@@QAE@XZ
+0x006d23b0 ?Post@MessageRecord_006d0ce0@@QAEJPBUCopyStruct_00490310@@@Z
+0x006d2330 ?Post@MessageRecord_006d0b40@@QAEJPBUCopyStruct_00490310@@@Z
+0x004c03f0 ?FromPosition@Transform_006d50c0@@QBE?AUHex_006d50c0@@UPosition_006d50c0@@@Z
+0x00c166e0 ?g_kTransform_006d50c0@@3VTransform_006d50c0@@A
