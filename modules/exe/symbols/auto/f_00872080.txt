@@ -1,0 +1,8 @@
+0x00872080 ?LoadScripts@AudioManager_00783720@@UAE_NXZ
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0086c9e0 ?ClearBlocks@Entry_00872080@@QAEXXZ
+0x0086c920 ?ClearDefines@Entry_00872080@@QAEXXZ
+0x0086c980 ?ClearScripts@Entry_00872080@@QAEXXZ
+0x008714a0 ?ClearSoundscapes@Entry_00872080@@QAEXXZ
+0x009cf5d0 ??_C@_0BN@GPOMEIEN@Starting?5AUDIO?5XML?5loading?4?4?$AA@
+0x009cf5f0 ??_C@_0BO@CPPMFDDJ@AUDIO?5XML?5loading?5successful?$CB?$AA@

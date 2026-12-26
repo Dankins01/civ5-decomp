@@ -1,0 +1,8 @@
+0x00502690 ?Tell@Unit_00502690@@QAEXIH@Z
+0x005025c0 ?PushMessage_005025c0@MessageQueue_005d9d50@@QAEPAUMessageData_005025c0@@XZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_akQueues_004aed70@@3PAVMessageQueue_005d9d50@@A
+0x0084e1e0 ?IsEntryActive@Host_0084e1e0@@QAE_NI@Z
+0x0084dbd0 ?GetItemValue@ItemTable_008e7dd0@@QBEMIH@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x009543fc ??_C@_0M@DANICLNK@UNIT_ACTION?$AA@

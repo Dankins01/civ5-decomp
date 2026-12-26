@@ -1,0 +1,16 @@
+0x0078f620 ?Start@Player_0078f4b0@@QAEXXZ
+0x0078e600 ?_Incsize@?$list@VRecord_0078e6f0@@V?$allocator@VRecord_0078e6f0@@@std@@@std@@IAEXI@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x0078f1a0 ??0Playlist_0078fe30@@QAE@ABV0@@Z
+0x007905b0 ?Start@Playlist_0078fe30@@QAEX_NH@Z
+0x0078ca70 ??1Record_0078e6f0@@QAE@XZ
+0x0078f3c0 ?RegisterHandlers@HandlerSet_0078f220@@QAEXXZ
+0x0078e6f0 ?Share@Records_0078e6f0@@QAEXHH@Z
+0x0078df40 ??0?$FFastVector@D$00$0M@$0A@UFDefaultFastVectorAllocator@?$BaseVector@D$00@@@@QAE@ABV0@@Z
+0x0078f310 ??0Record_0078e6f0@@QAE@XZ
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@

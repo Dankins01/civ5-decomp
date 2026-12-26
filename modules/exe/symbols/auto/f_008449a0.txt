@@ -1,0 +1,7 @@
+0x008449a0 ?Forget@ResourceManager_008449a0@@QAE_NPAVResource_008449a0@@HM@Z
+0x00669f00 ?Find@Map_006282a0@@QBE?AUIterator_006282a0@@ABI@Z
+0x00844220 ?Find@Paths_00844220@@QAEHPBD@Z
+0x00844810 ?GetMap@ResourceManager_008449a0@@QAEPAVMap_006282a0@@H@Z
+0x00843e90 ?Remove@ResourceManager_008449a0@@QAE_NPAVResource_008449a0@@PAVMap_006282a0@@AAUIterator_006282a0@@HM@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

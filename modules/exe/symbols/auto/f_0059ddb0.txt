@@ -1,0 +1,3 @@
+0x0059ddb0 ?erase@?$_Hash@UTraits_0059ddb0@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHUValue_0059dcb0@@@std@@V?$Pool_0059ddb0@U?$pair@$$CBHUValue_0059dcb0@@@std@@@@@std@@V?$_Const_iterator@$0A@@45@0@Z
+0x005a97c0 ?clear@?$_Hash@UTraits_0059ddb0@@@stdext@@QAEXXZ
+0x00880b50 ?erase@?$_Hash@UTraits_0059ddb0@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CBHUValue_0059dcb0@@@std@@V?$Pool_0059ddb0@U?$pair@$$CBHUValue_0059dcb0@@@std@@@@@std@@V?$_Const_iterator@$0A@@45@@Z

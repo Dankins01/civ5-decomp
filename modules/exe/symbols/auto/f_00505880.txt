@@ -1,0 +1,6 @@
+0x00505880 ?Blink@Screen_00505880@@QAEXM@Z
+0x00954d0c __real@3ba3d70a
+0x00a2a3f8 ?g_ucFlash_00a2a3f8@@3EA
+0x00836480 ?SetByte@Buffer_00502740@@QAEXEH@Z
+0x00502180 ?ActivateAt@UnkTimeline_00502180@@QAEXM@Z
+0x005022b0 ?Update@View_005022b0@@QAEXXZ

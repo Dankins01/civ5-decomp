@@ -1,0 +1,6 @@
+0x0068a2d0 ?Move@Plots_0068b030@@QAEXABUPoint_00689e20@@000@Z
+0x00689b50 ?IsShown@Filter_00689b50@@QAE_NUPosition_00689b50@@@Z
+0x006899a0 ?Insert@PlotSet_0068b030@@QAE?AUPlace@1@ABUPosition_00689b50@@@Z
+0x00689500 ?EqualRange@PlotSet_0068b030@@QAE?AURange@1@ABUPosition_00689b50@@@Z
+0x00497550 ?Erase@PlotSet_0068b030@@QAE?AUIterator@1@U21@0@Z
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A

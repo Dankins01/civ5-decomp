@@ -1,0 +1,6 @@
+0x004dc2a0 ?AddBuilding@Host_004dc2a0@@QAEXABIABUBuilding_004dc2a0@@@Z
+0x004d8a10 ??4Place_006ae750@@QAEAAU0@ABU0@@Z
+0x005628a0 ?CopyPart_005628a0@@YAPAUPart_004dc2a0@@ABUMesh_004dc2a0@@AAUModel_004dc2a0@@II@Z
+0x004d9530 ?AddElem@City_004dc2a0@@QAEIABUElem_004d9010@@@Z
+0x00558600 ?PickRandomEntry@Groups_004dc2a0@@QAE_NIHPAPAUMesh_004dc2a0@@PAH1@Z
+0x004dba20 ?GetMatrix@Host_004dc2a0@@QAE?AUMatrix_004dbe10@@ABUElem_004d9010@@@Z

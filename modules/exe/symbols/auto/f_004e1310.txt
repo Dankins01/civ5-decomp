@@ -1,0 +1,3 @@
+0x004e1310 ?Restyle_004e1310@Owner_004dee60@@QAEXABIH@Z
+0x0055b150 ?AttachPlayer@Game_0055b150@@QAEXH@Z
+0x004e0b40 ?ChangeStyle@Owner_004dee60@@QAEXABH0@Z

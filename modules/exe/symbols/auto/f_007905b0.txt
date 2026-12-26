@@ -1,0 +1,4 @@
+0x007905b0 ?Start@Playlist_0078fe30@@QAEX_NH@Z
+0x0066cfb0 ?reserve@?$vector@UElem_0066cfb0@@V?$Allocator_0066cfb0@UElem_0066cfb0@@@@@std@@QAEXI@Z
+0x00790400 ?Load@Playlist_0078fe30@@QAEXXZ
+0x0078fe30 ?Shuffle@Playlist_0078fe30@@QAEXXZ

@@ -1,0 +1,6 @@
+0x00774200 ?Lua_Func_00774200@@YAHPAUlua_State@@@Z
+0x0047db00 ?ParseGuid_0047db00@@YA_NPBDAAUGuid_0047db00@@@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x00a13f97 _aDefault_009dea08
+0x0088953a _lua_pushboolean
+0x00889564 _lua_tolstring

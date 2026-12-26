@@ -1,0 +1,4 @@
+0x00492860 ?StartWorkers_00492860@Application_0049ce50@@QAEHXZ
+0x004927e0 ?GetNumCores_004927e0@@YAHXZ
+0x00469010 ?StartWorkers_00469010@@YAXII@Z
+0x0093941c __imp__GetSystemInfo@4

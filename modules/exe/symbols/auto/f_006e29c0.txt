@@ -1,0 +1,15 @@
+0x006e29c0 ?Lua_SetupGame_006e29c0@@YAHPAUlua_State@@@Z
+0x006c7ec0 ?CreateHandle_006e29c0@@YA?AV?$Lent_006e29c0@VGameSetup_006e29c0@@@@XZ
+0x00889582 _lua_getfield
+0x00889636 _lua_objlen
+0x008895ac _lua_rawgeti
+0x00889576 _lua_settop
+0x00889552 _lua_tonumber
+0x0088957c _lua_type
+0x00986888 ??_C@_09MCENMFNL@worldSize?$AA@
+0x00986894 ??_C@_07OBOIDDJ@climate?$AA@
+0x0098689c ??_C@_08IFFKBNMF@seaLevel?$AA@
+0x009868a8 ??_C@_03PJNAMBAK@era?$AA@
+0x009868ac ??_C@_04POIHOKKJ@slot?$AA@
+0x009868b4 ??_C@_0BB@EDHAEHFA@autorunTurnLimit?$AA@
+0x009868c8 ??_C@_0BB@GJNCGAKM@autorunTurnDelay?$AA@

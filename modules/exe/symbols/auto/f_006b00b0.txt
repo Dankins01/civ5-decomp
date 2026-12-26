@@ -1,0 +1,8 @@
+0x006b00b0 ??0PoolObject_00b23560@@QAE@XZ
+0x0097fc18 ??_7PoolObject_00b23560@@6B@
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x006a5770 ??0PoolObject_00b22fa0@@QAE@XZ
+0x006b20d0 ??0PoolObject_00b239b8@@QAE@XZ
+0x006b6a30 ??0StackControl_006b6a30@@QAE@XZ
+0x006769e0 ?Init@Numbers_00687450@@QAEXXZ

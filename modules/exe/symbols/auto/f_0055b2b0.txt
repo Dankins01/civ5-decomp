@@ -1,0 +1,5 @@
+0x0055b2b0 ?OnType@ColorKeyPanel_0055b870@@QAEXHH@Z
+0x009595b8 ?g_szDebugmenuColorkeyPanel_009595b8@@3QBDB
+0x006be5d0 ?SetText@Label_006be5d0@@QAEXPBD@Z
+0x00679750 ?FindLabel@Menu_004bb630@@QAEPAVLabel_004bb630@@PBD@Z
+0x00a2b3e8 ?g_aszColumns_0055b6f0@@3PAPBDA

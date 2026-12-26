@@ -1,0 +1,10 @@
+0x0051bd40 ?BlurShadows@Scene_0051bd40@@QAEXXZ
+0x00833720 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAXII00UBatchVec4_008337a0@@M_N2I@Z
+0x00833ba0 ?Commit@UnkEntryWriter_00833ba0@@QAEHXZ
+0x008334c0 ?Enqueue@Item_008334c0@@QAEXH@Z
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z
+0x00c1654c ?g_pending_00c1654c@@3HA
+0x00c2686c ?g_hShadowBlur_0051c970@@3HA
+0x02cdad9c ?g_valB_004b5060@@3HA
+0x00a2b684 ?g_b00a2b684@@3_NA
+0x009571c0 ??_C@_0M@CBCKNCCO@Shadow?5Blur?$AA@

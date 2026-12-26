@@ -1,0 +1,7 @@
+0x00786890 ?Lua_GetSoundListenerInfo_00786890@@YAHPAUlua_State@@@Z
+0x0086a120 ?LogError_007865b0@@YAXPBDZZ
+0x009a4be4 ?g_szNoArguments_00786890@@3QBDB
+0x00786670 ?DescribeEars_00786670@@YAPBDXZ
+0x0088952e _lua_gettop
+0x0088951c _lua_pushstring
+0x009a3da8 ??_C@_0BF@IEGDHHKA@GetSoundListenerInfo?$AA@

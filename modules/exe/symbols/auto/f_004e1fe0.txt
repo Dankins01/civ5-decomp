@@ -1,0 +1,14 @@
+0x004e1fe0 ?Close_004e1fe0@HandlerSet_004e1a90@@QAEXXZ
+0x0084c200 ??0Object_0084c200@@QAE@XZ
+0x0084bfd0 ??1Object_0084c200@@UAE@XZ
+0x0084bf80 ?Start@Object_0084c200@@QAE_NXZ
+0x0084bb60 ?Close@Object_0084c200@@QAE_NXZ
+0x004dc6e0 ?Release@Object_004dc6e0@@QAEXXZ
+0x004dc690 ?Release@Object_004dc690@@QAEXXZ
+0x004e5210 ?Clear@Object_004e57d0@@QAEXXZ
+0x00559a20 ?Clear@Object_00559a70@@QAEXXZ
+0x006bce10 ?Close@Menu_004e1fe0@@QAEXXZ
+0x00681a60 ?RemoveListener@UIManager_004e1fe0@@QAEXPAVMenu_004e1fe0@@@Z
+0x02c5941c ?g_pUI_004e1fe0@@3PAVUIManager_004e1fe0@@A
+0x004e1a90 ?UnregisterHandlers@HandlerSet_004e1a90@@QAEXXZ
+0x004e0580 ?CloseAll@HandlerSet_004e1a90@@QAEXXZ

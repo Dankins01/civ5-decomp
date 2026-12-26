@@ -1,0 +1,5 @@
+0x0086da40 ?CreateListener@AudioManager_00783720@@QAE_NXZ
+0x009ce6c0 ?g_szNoListener_009ce6c0@@3QBDB
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0087e170 ?CreateTexTransform_0087e170@@YAPAVTexTransform_0087dfb0@@XZ
+0x0087e100 ?Apply@CameraState_0087e100@@QAE_NABVObj87ded0@@@Z

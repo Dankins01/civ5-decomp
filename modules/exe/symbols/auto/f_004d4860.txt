@@ -1,0 +1,17 @@
+0x004d4860 ?Load@Object_004d4860@@QAEXXZ
+0x0094f304 ?g_szGlobalUnitScale_0094f304@@3QBDB
+0x0094f318 ?g_szGlobalunitscale_0094f318@@3QBDB
+0x0094f328 ?g_szDebugging_0094f328@@3QBDB
+0x0094f334 ?g_szAssetsUnitsUnitformation_0094f334@@3QBDB
+0x00560360 ?Load@Fog_00560360@@QAEX_N@Z
+0x0055b6f0 ?Load@ColorKeySystem_0055b6f0@@QAEX_N@Z
+0x00616bb0 ?Load@Formations_00501c50@@QAEXPBD@Z
+0x004763c0 ??0Object_004763c0@@QAE@XZ
+0x00476420 ??1Object_00476420@@QAE@XZ
+0x00476470 ?Open_00476470@Object_00476420@@QAE_NPBD@Z
+0x00476650 ?GetFloat@Settings_00508180@@QAE_NPBD0PAM0M@Z
+0x00c16474 ?g_kObject_00c16474@@3VHandle_00560620@@A
+0x00c16398 ?g_kObject_00c16398@@3VShared_007a9020@@A
+0x00a33f80 ?g_kFormations_00a33f80@@3VPairReset_00404990@@A
+0x00a33fb0 ?g_fUnitScale_00a33fb0@@3MA
+0x0094f2e4 ??_C@_0BP@NHFICFPF@Assets?2Units?2UnitVisConfig?4ini?$AA@

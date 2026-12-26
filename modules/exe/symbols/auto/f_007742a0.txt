@@ -1,0 +1,8 @@
+0x007742a0 ?Lua_Func_007742a0@@YAHPAUlua_State@@@Z
+0x0047db00 ?ParseGuid_0047db00@@YA_NPBDAAUGuid_0047db00@@@Z
+0x007aec20 ?LoadItem@Loader_007742a0@@QAE_NABUGuid_0047db00@@@Z
+0x00b49338 ?g_pkEngineOwner_007742a0@@3PAUEngineOwner_007742a0@@A
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x00a13f97 _aDefault_009dea08
+0x00889546 _lua_toboolean
+0x00889564 _lua_tolstring

@@ -1,0 +1,17 @@
+0x007a8bf0 ?Select@Terrain_007a8bf0@@QAEX_N@Z
+0x005553e0 ?IsHexInside@Grid_005553e0@@QBE_NABUHexVector_004c0190@@@Z
+0x00c166e0 ?g_kHexMatrix_00c166e0@@3UHexMatrix_004c0190@@A
+0x007a64f0 ?AtHex@Grid_007a64f0@@QAEAAUCell_007a64f0@@ABUHexVector_004c0190@@@Z
+0x004220a0 ??0PacketWriter_007a5e50@@QAE@PAUBuffer_007a5e50@@G@Z
+0x00420b70 ?WriteString@PacketWriter_007a5e50@@QAE_NPBD@Z
+0x004220e0 ?Flush@PacketWriter_007a5e50@@QAEXXZ
+0x007a5e50 ?Send@Host_007a5e50@@QAEXPBDABE@Z
+0x007a5d70 ?Send@Host_007a5d70@@QAEXPBDABH1@Z
+0x0079fe40 ?Send@Host_0079fe40@@QAEXPBDABH@Z
+0x009a8bc8 ?g_aiTypes_007a8f50@@3QBHB
+0x007a87b0 ?SetPiece@Terrain_007a8d70@@AAEXH@Z
+0x007a5aa0 ?GetMouseHex@Terrain_007a8bf0@@AAE?AUHexVector_004c0190@@XZ
+0x009a9694 ??_C@_0P@IFDAENDH@SetHexSelected?$AA@
+0x009a9688 ??_C@_09BKFDFGDA@SetHexPos?$AA@
+0x009a967c ??_C@_0L@LMPNOMMC@SetHexType?$AA@
+0x009a966c ??_C@_0P@HDAOIBAP@SetHexBlocking?$AA@

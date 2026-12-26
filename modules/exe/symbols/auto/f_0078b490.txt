@@ -1,0 +1,7 @@
+0x0078b490 ?DrawKind@View_0078b490@@QAEXHPBURect_0078b490@@PA_N@Z
+0x006c7f00 ?CreateHandle_00423c50@@YA?AUHandle_00423c50@@XZ
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUOwnedHandle_005d1de0@@XZ
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x00786d90 ?GetKind@View_0078b490@@QAEHPAVSource_00786d90@@HH_N@Z
+0x0078abb0 ?DrawOne@View_0078b490@@QAEXHHHH@Z

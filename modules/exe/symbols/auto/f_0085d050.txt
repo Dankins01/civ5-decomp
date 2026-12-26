@@ -1,0 +1,12 @@
+0x0085d050 ??1Scene_0085de70@@UAE@XZ
+0x0085bfc0 ?clear@?$list@U?$pair@$$CBHUValue_0085d810@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0085d810@@@std@@$0A@$0BI@$0A@@@@std@@QAEXXZ
+0x005a7b20 ?_Tidy@?$list@U?$pair@$$CBHUValue_0085d790@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0085d790@@@std@@$0A@$0BI@$0A@@@@std@@IAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00860790 ??1Class_00860780@@UAE@XZ
+0x0085b020 ??1Class_008698b0@@QAE@XZ
+0x00860750 ??1Object_0085ef60@@QAE@XZ
+0x0085c4e0 ??1FirstPool_0085d050@@QAE@XZ
+0x0085c550 ??1SecondPool_0085d050@@QAE@XZ
+0x0085cf90 ??1ThirdPool_0085d050@@QAE@XZ
+0x0085b020 ??1Value_0085d810@@QAE@XZ
+0x009cb8dc ??_7Scene_0085de70@@6B@

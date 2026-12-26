@@ -1,0 +1,11 @@
+0x004ee030 ?ClearC@PartC_004fc590@@QAEXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0082a120 ??1TextureRef_004d99f0@@QAE@XZ
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x004ea520 ?ClearDrawing@Border_004ea520@@QAEXXZ
+0x004ec170 ?PostNetSession_004ec170@@YAXH@Z
+0x004ec270 ?Unregister_004ec270@@YAXABUDelegate_004ec270@@@Z
+0x004ede30 ?OnEvent_004ede30@Borders_004edef0@@QAEXXZ
+0x004e8e80 ?OnEvent_004e8e80@Borders_004edef0@@QAEXXZ

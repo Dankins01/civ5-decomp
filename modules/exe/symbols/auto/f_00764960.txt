@@ -1,0 +1,13 @@
+0x00764960 ?JoinGame_00764960@@YAHPAUlua_State@@@Z
+0x0077d010 ?Clear@Registry_00764960@@QAEXXZ
+0x02c62ec8 ?g_pkRegistry_004933d0@@3PAVRegistry_004933d0@@A
+0x004218f0 ??0Name_00764960@@QAE@PBD@Z
+0x007d79a0 ?Prepare@Host_004976c0@@QAEHH@Z
+0x007d7990 ?Leave@Host_004976c0@@QAEX_N@Z
+0x02c712e4 ?g_pHost_004976c0@@3PAVHost_004976c0@@A
+0x007d6e10 ?Read@Reader_00764960@@QAEHVName_00764960@@HH@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x0088953a _lua_pushboolean
+0x00889546 _lua_toboolean
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring

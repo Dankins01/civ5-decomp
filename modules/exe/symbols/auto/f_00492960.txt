@@ -1,0 +1,16 @@
+0x00492960 ?Open@Application_0049ce50@@QAEHXZ
+0x0093c2f0 ?g_szFile_0093c2f0@@3QBDB
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x0049fb00 ??0Object_0049fb00@@QAE@XZ
+0x008415d0 ??0Device_008415d0@@QAE@XZ
+0x05de5df0 ?g_pkSource_004f20d0@@3PAVSource_004f20d0@@A
+0x05de5dec ?g_pkTimer_05de5dec@@3PAVDevice_008415d0@@A
+0x05de5df8 ?g_unk_05f54f38@@3PAUUnk_05f54f38@@A
+0x00c16538 ?g_bFullscreen_00494d50@@3_NA
+0x00c1653c ?g_srcC_00c1653c@@3HA
+0x00c27220 ?g_srcD_00c27220@@3HA
+0x00c27224 ?g_srcE_00c27224@@3HA
+0x02cd2d90 ?g_akModes_00492e90@@3PAUMode_00492e90@@A
+0x00469ef0 ?OpenWindow@Application_0049ce50@@QAEHPAXHPBDHHH00_N@Z
+0x0093c304 ??_C@_0CC@MDABDDOH@Sid?5Meier?8s?5Civilization?5V?5?$CIDX11@
+0x0093e088 ??_C@_0GA@PIBCJCPF@G?3?2BuildAgent?2work?2a44d3f775c9d8@

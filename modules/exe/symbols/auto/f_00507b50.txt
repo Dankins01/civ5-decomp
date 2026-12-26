@@ -1,0 +1,12 @@
+0x00507b50 ?LoadUnits@HandlerSet_00507ee0@@QAEXXZ
+0x004d7080 ?Release@User_004d7080@@QAEXXZ
+0x004d6fc0 ??0Timer_004d6fc0@@QAE@PBDH@Z
+0x02895008 ?g_msgQueues_02895008@@3PAVMessageQueue_005d9d50@@A
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00501c50 ?Load@ChunkList_004fcd40@@QAE_NPAXPBDMM_N@Z
+0x02894a00 ?g_kMessageHandlers_02894a00@@3UMessageHandlers_02894a00@@A
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@
+0x00954994 ??_C@_0BP@CKOEECBD@LoadUnitLibraries?5via?5Database?$AA@
+0x009549b4 ??_C@_0CA@FCHCPJMK@Assets?2Units?2UnitFormations?4xml?$AA@

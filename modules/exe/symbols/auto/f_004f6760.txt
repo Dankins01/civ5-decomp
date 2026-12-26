@@ -1,0 +1,8 @@
+0x004f6760 ?Show@Highlights_004f6760@@QAEXPAUHighlight_004f6760@@ABUMatrix_004f6760@@@Z
+0x05df4818 ?g_acFirst_05df4818@@3PADA
+0x05df4898 ?g_acSecond_05df4898@@3PADA
+0x05df4918 ?g_acThird_05df4918@@3PADA
+0x0084b2d0 ??0Part_005047c0@@QAE@HHH@Z
+0x00850a00 ?Update@Scene_00850a00@@QAEXM@Z
+0x00850c90 ?Play@Player_00850c90@@QAEXGHMHMH@Z
+0x004f5b80 ?Update@Animator_004f5b80@@QAEXPAUModel_004f5b80@@@Z

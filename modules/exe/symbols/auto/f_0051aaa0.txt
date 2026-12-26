@@ -1,0 +1,11 @@
+0x0051aaa0 ?Load@Terrain_00519fa0@@QAEX_NPB_W1PBHH@Z
+0x00484f20 ??0Reader_0079aaf0@@QAE@XZ
+0x00484fa0 ??1Reader_0079aaf0@@QAE@XZ
+0x00484cb0 ?Open@Reader_0079aaf0@@QAE_NPBDHHH@Z
+0x004795d0 ?Read32@Reader_0079aaf0@@QAEXPAX@Z
+0x00484dd0 ?Close@Reader_0079aaf0@@QAEXXZ
+0x0051a0d0 ?BuildPieces@Terrain_00519fa0@@QAEXPB_W@Z
+0x005162d0 ?SaveTo@Terrain_00519fa0@@QBEXPB_W@Z
+0x00519fa0 ?Read@Terrain_00519fa0@@QAEXAAVReader_0079aaf0@@@Z
+0x00889ce8 _memcpy
+0x00955dc8 ??_C@_0CK@NBHDDDEB@Resource?2Common?2TerrainPiecesLib@

@@ -1,0 +1,2 @@
+0x00599f30 ?DrawGroups@Drawer_0059b310@@QAEXXZ
+0x004f7230 ?Step@Renderer_0056eb50@@QAE_NPAUGroup_0056eb50@@HHPAH@Z

@@ -1,0 +1,5 @@
+0x0057e7c0 ?DrawStencils@Uploader_0057df80@@QAEXPAX0PAUScenes_0057e7c0@@@Z
+0x008337a0 ?BeginBatch@Queue_0057e7c0@@QAEIPAX0II0PBDUVec4_0057e7c0@@MEEI@Z
+0x00833ba0 ?Commit@Queue_0057e7c0@@QAEHXZ
+0x0057e6f0 ?DrawGroup@Uploader_0057df80@@QAEXPAUScene_0057e6f0@@HH@Z
+0x0095d7b8 ??_C@_09ODKNKDAA@PRStencil?$AA@

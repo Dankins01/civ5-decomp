@@ -1,0 +1,2 @@
+0x00573160 ?Resize@Points_00573160@@QAEXABUElem_005721c0@@I@Z
+0x005721c0 ?GrowSize@?$FFastVector@UElem_005721c0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005721c0@@$00@@@@QAEXI@Z

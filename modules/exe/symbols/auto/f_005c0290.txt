@@ -1,0 +1,6 @@
+0x005c0290 ?Update@Arrows_005c08c0@@QAEXM@Z
+0x00795000 ?GetFlag@FieldHolder_0073c070@@QAE_NXZ
+0x00795040 ?Reset@Flag_004ee0f0@@QAEXXZ
+0x00a2d3f8 ?g_fArrowTime_00a2d3f8@@3MA
+0x005b8d00 ?Rebuild@Arrow_005c0290@@QAEXPBM0@Z
+0x005bfed0 ?LoadTextures@Arrows_005c08c0@@QAEXXZ

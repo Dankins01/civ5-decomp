@@ -1,0 +1,9 @@
+0x004d85d0 ?GetFont@Fonts_004d85d0@@QAEPAVSurface_004d7fa0@@H@Z
+0x005cdb20 ?find@?$_Tree@V?$_Tmap_traits@HPAVSurface_004d7fa0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHPAVSurface_004d7fa0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@ABH@Z
+0x004d80a0 ??A?$map@HPAVSurface_004d7fa0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHPAVSurface_004d7fa0@@@std@@@3@@std@@QAEAAPAVSurface_004d7fa0@@ABH@Z
+0x009505b0 ?g_szSelectFontnameFontwidthscale_009505b0@@3QBDB
+0x0045e0a0 ??2@YAPAXI@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x004d7500 ??0Surface_004d7fa0@@QAE@XZ
+0x004d8210 ?Create@Surface_004d7fa0@@QAEXPB_WHH@Z
+0x00889ce2 _memset

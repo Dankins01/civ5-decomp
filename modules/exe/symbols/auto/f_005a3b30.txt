@@ -1,0 +1,3 @@
+0x005a3b30 ?Remove@Host_005a3b30@@QAEXIH@Z
+0x0059fea0 ?UnLink@List_005a3b30@@QAEXII@Z
+0x005a2fe0 ?Stop@Host_005a3b30@@QAEXPAUItem_005a3b30@@@Z

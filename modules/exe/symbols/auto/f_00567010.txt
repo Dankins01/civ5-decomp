@@ -1,0 +1,2 @@
+0x00567010 ?PlaceRoot@InstanceDrawer_005030b0@@QAEXPAUSceneInstance_005030b0@@H@Z
+0x0084b570 ?Draw_0084b570@InstanceDrawer_005030b0@@QAEXPAUSceneInstance_005030b0@@0H@Z

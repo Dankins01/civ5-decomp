@@ -1,0 +1,16 @@
+0x00829030 ?Reload@Textures_00829030@@QAEXPBDH@Z
+0x00a1a40c ??_7Derived_00829030@@6B@
+0x0046cc70 ?CloseHandles@File_0046cc20@@QAEHXZ
+0x0045a1c0 ?Destroy@Derived_00829030@@QAEXXZ
+0x00461ba0 ?Close@Derived_00829030@@QAEXXZ
+0x0045d6d0 ??0Contents_0058c340@@QAE@PBD@Z
+0x0045d820 ?Finish@Contents_0058c340@@QAEXXZ
+0x0082f580 ??0Source_008e6c20@@QAE@PBXIH@Z
+0x0082f4f0 ??1Source_008e6c20@@QAE@XZ
+0x03fdd208 ?g_akViews_00829030@@3PAUViews_00829030@@A
+0x04001a40 ?g_akTextures_00829030@@3PAUTexture_00829030@@A
+0x00821e20 ?Create@Textures_00829030@@QAEHHABVSource_008e6c20@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004605d0 ?GetInitData@FStringW@@SAPAUFStringInitData@@XZ
+0x00a1a35c ??_7Stream_00936280@@6B@
+0x00a1a3b4 ??_7File_0046cc20@@6B@

@@ -1,0 +1,4 @@
+0x008749f0 ?GetVolume@Sound_008749f0@@QAEMXZ
+0x0087e1c0 ?GetEffectiveVolume@Fader_008749f0@@QBEMXZ
+0x0086cb30 ?GetEntry@Engine_008749f0@@QAEPAVFader_008749f0@@H@Z
+0x05efc9b0 ?g_pkEngine_008749f0@@3PAVEngine_008749f0@@A

@@ -1,0 +1,3 @@
+0x006b6a30 ??0StackControl_006b6a30@@QAE@XZ
+0x00981ff8 ??_7StackControl_006b6a30@@6B@
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ

@@ -1,0 +1,7 @@
+0x00575a30 ?GetInstances@Model_00578f60@@QAEPAPAUInstance_00571930@@I@Z
+0x00850d00 ??0OwnerHolder_00850d00@@QAE@XZ
+0x0045e0a0 ??2Instance_00571930@@SAPAXIHPBDHHH@Z
+0x0095c8ac ?g_szFile_0095c8ac@@3QBDB
+0x005756a0 ?Attach@Model_00578f60@@QAEXPAUInstance_00571930@@@Z
+0x00589fe0 ?GrowSize@?$FFastVector@UElem_00589fe0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00589fe0@@$00@@@@QAEXI@Z
+0x005708f0 ?SetSize@?$FFastVector@UElem_005708f0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005708f0@@$00@@@@QAEXI@Z

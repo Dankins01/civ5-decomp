@@ -1,0 +1,8 @@
+0x0050caf0 ?Draw@Owner_0050caf0@@QAEXHHHHHHH@Z
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x00c1656c ?g_wrapMode_00d90fbc@@3HA
+0x004d7290 ??0Placed_004d7290@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x00526820 ?Init@MoveGrid_00526820@@QAEXABUMap_00526820@@@Z
+0x005636d0 ?Draw@Levels_005636d0@@QAEXH@Z
+0x0050b6e0 ?Walk_0050b6e0@Owner_0050caf0@@QAEXHHHHHPAVMoveGrid_00526820@@@Z
+0x00889db0 __chkstk

@@ -1,0 +1,5 @@
+0x006947d0 ??0Base_00691de0@@QAE@XZ
+0x00977ac0 ??_7Base_00691de0@@6B@
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ
+0x00889ce2 _memset

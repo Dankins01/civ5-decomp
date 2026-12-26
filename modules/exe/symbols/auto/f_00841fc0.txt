@@ -1,0 +1,11 @@
+0x00841fc0 ?StartLibrary@AudioGame_008420c0@@QAE_N_N@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00842d30 ?GetSetting_00841fc0@@YAHPBDH@Z
+0x0045fda0 ?Assign@String_00841fc0@@QAEXHPBDH@Z
+0x00841d50 ??0Record_00841dd0@@QAE@XZ
+0x00841dd0 ??1Record_00841dd0@@QAE@XZ
+0x05de5df0 ?g_pkSource_004f20d0@@3PAVSource_00841fc0@@A
+0x00873550 ??0AudioManager_00872a60@@QAE@XZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVAudioManager_00872a60@@A
+0x009c91a4 ??_C@_0CD@PKIEJMAF@Dynamic?5Resident?5Audio?5Buffer?5Si@
+0x009c9738 ??_C@_0FM@MCJNKAAL@g?3?2buildagent?2work?2a44d3f775c9d8@

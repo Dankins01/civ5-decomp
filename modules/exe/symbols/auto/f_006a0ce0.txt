@@ -1,0 +1,2 @@
+0x006a0ce0 ?GetNumCharacters@Label_006a0ce0@@QAEHXZ
+0x0045d550 ?DecodeUtf8_0045d550@@YAEPBDHPAI@Z

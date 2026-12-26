@@ -1,0 +1,3 @@
+0x0057cc50 ?GetView@Renderer_0057cc50@@QAEHHH@Z
+0x00821be0 ?AddView@Textures_0044d0f0@@QAEHPBUParams_00821c40@@@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A

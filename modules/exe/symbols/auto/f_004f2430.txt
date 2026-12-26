@@ -1,0 +1,17 @@
+0x004f2430 ?Load@Highlights_004f2430@@QAE_NPBD@Z
+0x00952078 ?g_szHighlightSystemError_00952078@@3QBDB
+0x009520b4 ?g_szStyle_009520b4@@3QBDB
+0x009520bc ?g_szHighlightSystemError_009520bc@@3QBDB
+0x009520e8 ?g_szStyle_009520e8@@3QBDB
+0x009520d4 ?g_szNoStyleEntries_009520d4@@3QBDB
+0x0047a4c0 ?SetEmpty@XmlNodeRef_0047a7d0@@QAEPAU1@XZ
+0x0047a500 ?Destroy@XmlNodeRef_0047a7d0@@QAEXXZ
+0x0047a770 ?FirstChild@XmlNodeRef_0047a7d0@@QAE_NPAU1@PBDI@Z
+0x0047a7d0 ?Next@XmlNodeRef_0047a7d0@@QAE_NPAU1@PBDI@Z
+0x00479720 ??0XmlDocument_004f2430@@QAE@XZ
+0x004798e0 ??1XmlDocument_004f2430@@QAE@XZ
+0x00479980 ?Load@XmlDocument_004f2430@@QAE_NPBD@Z
+0x00479c50 ?GetRoot@XmlDocument_004f2430@@QAE_NPAUXmlNodeRef_0047a7d0@@@Z
+0x004f2110 ?AddStyle@Highlights_004f2430@@QAEXPAUXmlNodeRef_0047a7d0@@@Z
+0x00939960 __imp__MessageBoxA@16
+0x00952090 ??_C@_0CC@NEPHCAA@Could?5not?5load?5highlight?5xml?5fil@

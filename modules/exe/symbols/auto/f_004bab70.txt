@@ -1,0 +1,7 @@
+0x004bab70 ??0Screen_004bab70@@QAE@XZ
+0x0094b6d0 ??_7Screen_004bab70@@6BBase_004bad70@@@
+0x0094b6cc ??_7Screen_004bab70@@6BSecond_004be540@@@
+0x006bcc60 ??0Label_00507420@@QAE@XZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x004d6a90 ??0ZeroStruct_0062b0c0@@QAE@XZ
+0x009ca5a8 ??_7Second_004be540@@6B@

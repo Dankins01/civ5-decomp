@@ -1,0 +1,6 @@
+0x00888580 ?MakeChannels_00888580@AudioSystem_008884b0@@UAE_NXZ
+0x009d3e24 ?g_szFile_009d3e24@@3QBDB
+0x0040a770 ?ArrayForEach_0056b480@@YGXPADHHP6EXPAX@Z@Z
+0x00888470 ?ConstructChannel_00888470@@YAXXZ
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00939ddc __imp__AIL_stream_sample_handle@4

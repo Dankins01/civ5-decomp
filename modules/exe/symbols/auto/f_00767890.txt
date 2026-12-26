@@ -1,0 +1,10 @@
+0x00767890 ?GetProgress_00767890@@YAHPAUlua_State@@@Z
+0x0040fd70 ?Get@Progress_00767890@@QAE_NPAH00@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00889534 _lua_createtable
+0x0088952e _lua_gettop
+0x00889540 _lua_pushinteger
+0x00889528 _lua_setfield
+0x0099b694 ??_C@_06PGDKHFME@Status?$AA@
+0x0099b69c ??_C@_0P@KFEGEKCJ@FilesProcessed?$AA@
+0x0099b6ac ??_C@_0L@PHDGDMCN@TotalFiles?$AA@

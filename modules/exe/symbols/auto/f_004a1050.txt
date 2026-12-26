@@ -1,0 +1,12 @@
+0x004a1050 _WinMain@16
+0x00939e34 __imp__SteamAPI_RestartAppIfNecessary
+0x00429920 ?SetThreadName_004a1050@@YAXKPBD@Z
+0x0045e0a0 ?FireMalloc_0084bf80@@YAPAXIHPBDHHH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00469f70 ?Run@Application_00469f70@@QAEHXZ
+0x0049ce50 ??0Application_0049ce50@@QAE@XZ
+0x0049e690 ?Start@Application_0049ce50@@QAEHPBD@Z
+0x0093f254 ??_C@_06FANKODAB@?9Nexus?$AA@
+0x0093f25c ??_C@_0O@KIEAHFPP@Local?2Civ5App?$AA@
+0x0093f26c ??_C@_04JCONEEKG@Civ5?$AA@
+0x0093f274 ??_C@_0BD@POMBPKF@?4?2App?2Civ5Main?4cpp?$AA@

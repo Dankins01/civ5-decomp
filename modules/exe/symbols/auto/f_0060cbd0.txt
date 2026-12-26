@@ -1,0 +1,2 @@
+0x0060cbd0 ?RoundOff_0060cbd0@@YGXAAV?$FFastVector@UElem_0060bb70@@$00$0CP@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0060bb70@@$00@@@@@Z
+0x0060bb70 ?GrowSize@?$FFastVector@UElem_0060bb70@@$00$0CP@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0060bb70@@$00@@@@QAEXI@Z

@@ -1,0 +1,9 @@
+0x006a8390 ?Draw@Meter_006a8390@@UAEXHPBUPoint2_0069b1b0@@PBMHH@Z
+0x006a50e0 ?BuildRecord3a@Builder_006a50e0@@QAEIPAPAUUnkRecord80_0313de88@@@Z
+0x0069b1b0 ?PassEvent28@Control_0069b1b0@@QAEXHPBUPoint2_0069b1b0@@PBMHH@Z
+0x00832e00 ?PushEntry@CmdQueue_008ccd80@@QAEXHHF@Z
+0x0082a0e0 ?ReleaseHandle@HandleUser_0082a0e0@@QAEHI@Z
+0x02c5e040 ?g_pTexture_02c5e040@@3PAVTextureRef_00580e70@@A
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager_004d3970@@A
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x006a6910 ?SetCorners@Meter_006a8390@@QAEXPBUPoint2_0069b1b0@@PBM1HPBUVec4_006a8390@@@Z

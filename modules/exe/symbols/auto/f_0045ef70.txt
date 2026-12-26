@@ -1,0 +1,3 @@
+0x0045ef70 ?GetFolderWithDrive@FStringRef_0045ec50@@QBEXPAV1@D@Z
+0x00422d30 ??4String_00422d30@@QAEAAV0@ABV0@@Z
+0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z

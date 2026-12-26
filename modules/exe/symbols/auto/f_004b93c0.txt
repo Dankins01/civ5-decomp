@@ -1,0 +1,10 @@
+0x004b93c0 ?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@IAEXV?$_Vb_const_iterator@IHV?$vector@_NV?$allocator@_N@std@@@std@@@2@I_N@Z
+0x0040e710 ??$_Unchecked_move_backward@PAIPAI@stdext@@YAPAIPAI00@Z
+0x0040e6f0 ??$fill@PAII@std@@YAXPAI0ABI@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00939594 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@ABV01@@Z
+0x009395a8 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z
+0x00939598 __imp_??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x00939590 __imp_?_Raise_handler@std@@3P6AXABVexception@stdext@@@ZA
+0x0093958c __imp_?_Throw@std@@YAXABVexception@stdext@@@Z
+0x00939800 __imp__memmove_s

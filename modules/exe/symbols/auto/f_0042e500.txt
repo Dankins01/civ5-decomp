@@ -1,0 +1,8 @@
+0x0042e500 ??0StreamSocket_0042e500@@QAE@XZ
+0x00a1742c ??_7StreamSocket_0042e500@@6B@
+0x0042dff0 ??0Socket_0042dff0@@QAE@XZ
+0x0042df90 ??1Socket_0042dff0@@UAE@XZ
+0x0042e160 ?v1@Socket_0042dff0@@UAEHXZ
+0x0042e520 ?v2@StreamSocket_0042e500@@UAEHXZ
+0x0042e7a0 ?Open@StreamSocket_0042e500@@UAEHXZ
+0x0042e7e0 ?v4@StreamSocket_0042e500@@UAEHXZ

@@ -1,0 +1,8 @@
+0x006e2d90 ?l_IsActive_00756300@@YAHPAUlua_State@@@Z
+0x0047db00 ?ParseGuid_0047db00@@YA_NPBDAAUGuid_0047db00@@@Z
+0x006218c0 ?FindEntry_006218c0@@YAHABU_GUID@@_N@Z
+0x00621860 ?GetItem_004f8ce0@@YAPAXI@Z
+0x00621110 ?HasBit@Host_00519220@@QBE_NI@Z
+0x00889606 _luaL_checkinteger
+0x008895fa _luaL_checklstring
+0x0088953a _lua_pushboolean

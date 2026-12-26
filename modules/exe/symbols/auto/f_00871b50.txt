@@ -1,0 +1,16 @@
+0x00871b50 ?Create@Engine_0087e6d0@@QAEPAVSound_0087e6d0@@HHMMHHHHHHHH@Z
+0x009cf0d0 ?g_szAudioMgrNot_009cf0d0@@3QBDB
+0x0086d870 ??0State_0086d870@@QAE@XZ
+0x0086cb80 ??1State_0086d870@@QAE@XZ
+0x008749e0 ?SetFlags@Sound_0087e6d0@@QAEXH@Z
+0x00885700 ?SetBoth@Sound_0087e6d0@@QAEXH@Z
+0x00885680 ?SetVolume@Sound_0087e6d0@@QAE_NM@Z
+0x00875ba0 ?Start@Sound_0087e6d0@@QAE_NH_N0@Z
+0x00875020 ?SetHalfTones@Sound_0087e6d0@@QAEXH@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0086cd20 ?GetA@Engine_0087e6d0@@QAEPAUEntry_0086cd20@@I@Z
+0x0086df60 ?CanPlay@Engine_0087e6d0@@QAE_NPAUEntry_0086cd20@@H@Z
+0x008711e0 ?Allocate2D@Engine_0087e6d0@@QAEPAVSound_0087e6d0@@XZ
+0x0086c1c0 ?IncrementNonZero@Engine_0087e6d0@@QAEHXZ
+0x0086c0e0 ?FillState@Engine_0087e6d0@@QAEXPAVState_0086d870@@PAUEntry_0086cd20@@HMPAVSound_0087e6d0@@HHHH@Z
+0x009cf0e8 ??_C@_0CH@DAMJFDGN@DoSound?$CI?$CJ?5Could?5not?5load?5scriptI@

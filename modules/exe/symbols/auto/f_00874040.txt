@@ -1,0 +1,7 @@
+0x00874040 ?LowerMusic@Sound_008746a0@@QAEXMM@Z
+0x009cfab4 ?g_szGameMusic_009cfab4@@3QBDB
+0x0087e330 ?GetFloat@Fader_0087e220@@QAEMXZ
+0x0087e220 ?FadeTo@Fader_0087e220@@QAEXMM@Z
+0x0086e740 ?Find@Engine_008740c0@@QAEHHPBDHH@Z
+0x0086cb30 ?GetEntry@Engine_008740c0@@QAEPAVFader_0087e220@@H@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_008740c0@@A

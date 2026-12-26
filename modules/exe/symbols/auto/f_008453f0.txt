@@ -1,0 +1,12 @@
+0x008453f0 ?Add@Manager_004e53a0@@QAE?AVResourceResult_008453f0@@HPBDI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_008453f0@@SAPAXXZ
+0x0045fda0 ?Assign@String_008453f0@@QAEXHPBDH@Z
+0x0045f600 ?Replace@String_008453f0@@QAEHDD@Z
+0x0046e110 ?KeepPart@String_008453f0@@QAEXD@Z
+0x0045e110 ?Enter@CriticalSection_008453f0@@QAEXXZ
+0x0045e120 ?Leave@CriticalSection_008453f0@@QAEXXZ
+0x00844cb0 ?push_back@ResourceList_008453f0@@QAEXABUResourceRef_008453f0@@@Z
+0x00669f00 ?Find@ResourceMap_00844810@@QAE?AUIterator_008453f0@@ABQBD@Z
+0x004f1d70 ?Find@NameTable_008453f0@@QAEPBDPBD@Z
+0x00844810 ?GetMap@Manager_004e53a0@@AAEPAVResourceMap_00844810@@H@Z

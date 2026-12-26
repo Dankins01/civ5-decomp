@@ -1,0 +1,10 @@
+0x0075a5e0 ?Open@Request_0075a5e0@@QAE_NHPBDH@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x009399e0 __imp__WinHttpOpenRequest@28
+0x009399e4 __imp__WinHttpSetStatusCallback@16
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00997550 ?g_szFile_00997550@@3QBDB
+0x0075a5a0 ?OnStatus_0075a5a0@@YGXPAXKK0K@Z
+0x00759bd0 ?GetMethod@Request_0075a5e0@@QAEPB_WH@Z
+0x009393a0 __imp__MultiByteToWideChar@24
+0x00889ce2 _memset

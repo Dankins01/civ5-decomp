@@ -1,0 +1,4 @@
+0x00682990 ?VisitControls_00682990@@YAXPAVClass_00672d20@@PAVVisitor_00682990@@@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@

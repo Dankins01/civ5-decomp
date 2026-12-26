@@ -1,0 +1,6 @@
+0x004f8a20 ?Draw@HighlightSystem_004f50a0@@QAEXHH@Z
+0x004f27d0 ?Draw@Drawer_004f27d0@@QAEXPAVCommands_004f27d0@@HABUMarks_004f27d0@@@Z
+0x004f2ad0 ?Draw@Drawer_004f2ad0@@QAEXPAVCommands_004f2ad0@@HABUMarks_004f2ad0@@@Z
+0x004f4b50 ?DrawOutline@HighlightSystem_004f50a0@@AAEXHHABUOutline_004f8a20@@@Z
+0x004f8150 ?DrawLine@HighlightSystem_004f50a0@@AAEXHHABULine_004f8a20@@@Z
+0x004f8390 ?DrawPath@HighlightSystem_004f50a0@@AAEXHHPBUPath_004f8a20@@@Z

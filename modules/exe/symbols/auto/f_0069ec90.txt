@@ -1,0 +1,3 @@
+0x0069ec90 ?InsertChild@Control_0069b1b0@@QAEXPAV1@I@Z
+0x0069e4f0 ?CreateControlList_0069e4f0@@YAPAUControlList_0069b1b0@@XZ
+0x0069d340 ?GrowSize@?$FStaticVector@UElem_0069d340@@$03$00$0BD@$06@@QAEXI@Z

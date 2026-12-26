@@ -1,0 +1,5 @@
+0x006a0250 ?ScrollText@Control_006a08c0@@QAEXXZ
+0x00b22cd4 ?g_fRight_00b22cd4@@3MA
+0x00b22cd0 ?g_fLeft_00b22cd0@@3MA
+0x00699fd0 ?SetOffsetVal@ControlBase@@QAEXMM@Z
+0x00699ac0 ?ReprocessAnchoring@ControlBase@@QAEXXZ

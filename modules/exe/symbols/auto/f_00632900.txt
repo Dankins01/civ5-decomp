@@ -1,0 +1,4 @@
+0x00632900 ??0PartB_00522280@@QAE@XZ
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B
+0x004c18a0 ??0Placed_004c18a0@@QAE@USize_004c18a0@@ABUHexPlacement_006642d0@@@Z
+0x00889ce2 _memset

@@ -1,0 +1,5 @@
+0x00884390 ?AddBuffer@Sound_008842b0@@QAE_NPAXH@Z
+0x0086c5d0 ?ReleaseBuffer@Manager_0090e9c0@@QAEXPAX@Z
+0x05efc9b0 ?g_manager_0606baf0@@3PAUManager_0090e9c0@@A
+0x0086f9c0 ?AddLoaded@Owner_0086ca90@@QAEXPAVSound_0086f9c0@@@Z
+0x008842b0 ?Unload@Sound_008842b0@@QAE_NXZ

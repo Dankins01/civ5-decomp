@@ -1,0 +1,4 @@
+0x004d7c50 ?AddUTF8@Font_004d7a70@@QAEXPBD@Z
+0x004d7a70 ?AddText@Font_004d7a70@@QAEXPB_WI@Z
+0x00480d50 _ConvertUTF8toUTF16
+0x00889db0 __chkstk

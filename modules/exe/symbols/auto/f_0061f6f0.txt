@@ -1,0 +1,8 @@
+0x0061f6f0 ?PassOn@HandlerSet_00620b60@@QAEXPBUEvent_0061f6f0@@@Z
+0x007da720 ?Note@Registry_0061f6f0@@QAEXUHandle_0061f6f0@@@Z
+0x02bf5728 ?g_kRegistry_0061f6f0@@3VRegistry_0061f6f0@@A
+0x0061f1e0 ?Push@Queue_0061f6f0@@QAEPAUBody_0061f1e0@@XZ
+0x02896388 ?g_akQueues_0061f6f0@@3PAVQueue_0061f6f0@@A
+0x02895780 ?g_iContext_0061f6f0@@3HA
+0x00619a80 ?FindEntry@HandlerSet_00620b60@@QAE?AUIter_00619a80@@HH@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ

@@ -1,0 +1,5 @@
+0x0049b8d0 ?HasMatch@Bank_0049b710@@QAE_NPBUMessage_0049b8d0@@@Z
+0x0049b440 ?Begin@Records_0049b590@@QAEPAURecord_0049b590@@XZ
+0x0049b490 ?End@RecordBuffer_0049b4f0@@QAEPAURecord_0049b4f0@@XZ
+0x004930e0 ?Match@Bank_0049b710@@QAE_NPBUMessage_0049b8d0@@0H@Z
+0x0049a900 ?_Insert_n@?$vector@DV?$Al_0049b5f0@D@@@std@@IAEXV?$_Vector_const_iterator@DV?$Al_0049b5f0@D@@@2@IABD@Z

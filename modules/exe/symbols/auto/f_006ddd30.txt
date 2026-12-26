@@ -1,0 +1,16 @@
+0x006ddd30 ?ReadParticleStats_006ddd30@@YAXPAUlua_State@@PAUParticleStats_006de030@@@Z
+0x0086b230 ??1LuaObject@@QAE@XZ
+0x0086b2e0 ?Set@LuaObject@@QAEXPAUlua_State@@H@Z
+0x0086b430 ?GetField@LuaObject@@QBE?AV1@ABV1@@Z
+0x006dc0f0 ?ToUnsigned_006dc0f0@LuaObject@@QAEIXZ
+0x00985cbc ?g_szNumSimulatedEffects_00985cbc@@3QBDB
+0x00985cd0 ?g_szNumSimulatedEmitters_00985cd0@@3QBDB
+0x00985ce8 ?g_szNumSimulatedParticles_00985ce8@@3QBDB
+0x00985d00 ?g_szNumRenderedModels_00985d00@@3QBDB
+0x00985d14 ?g_szNumRenderedParticles_00985d14@@3QBDB
+0x00985d2c ?g_szNumRenderedParticlePolys_00985d2c@@3QBDB
+0x0086ad10 ??0LuaObject@@QAE@PAUlua_State@@H@Z
+0x0086ac60 ??0LuaObject@@QAE@XZ
+0x008895b2 _lua_checkstack
+0x0088951c _lua_pushstring
+0x00889576 _lua_settop

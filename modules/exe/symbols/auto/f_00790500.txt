@@ -1,0 +1,2 @@
+0x00790500 ?CopyFrom@EntryList_00790300@@QAEHABV1@H@Z
+0x004a1e60 ?push_back@?$vector@UEntry_00790300@@V?$allocator@UEntry_00790300@@@std@@@std@@QAEXABUEntry_00790300@@@Z

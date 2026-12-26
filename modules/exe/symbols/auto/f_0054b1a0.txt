@@ -1,0 +1,2 @@
+0x0054b1a0 ?RemoveLoops_0054b1a0@@YAXPAULoops_0054b1a0@@PAVMesh_0054b1a0@@@Z
+0x0054d1a0 ?Remove@Mesh_0054b1a0@@QAEXHHH@Z

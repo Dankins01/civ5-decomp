@@ -1,0 +1,4 @@
+0x006b20d0 ??0PoolObject_00b239b8@@QAE@XZ
+0x00981208 ??_7PoolObject_00b239b8@@6B@
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ
+0x0086ac60 ??0LuaObject@@QAE@XZ

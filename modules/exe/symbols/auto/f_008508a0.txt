@@ -1,0 +1,13 @@
+0x008508a0 ??1Base_008508a0@@QAE@XZ
+0x00a1b844 ??_7Unk_0047ee40@@6B@
+0x00a1b5ac ??_7InterfaceB_0048c7e0@@6B@
+0x009ca87c ??_7Third_0084f6b0@@6B@
+0x009ca938 ??_7Base_008508a0@@6B@
+0x0084fd00 ?clear@?$_Hash@V?$_Hmap_traits@HUValue_0084fda0@@V?$hash_compare@HU?$less@H@std@@@stdext@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0084fda0@@@std@@$0A@$0CC@$0A@@@$0A@@stdext@@@stdext@@QAEXXZ
+0x005a7b20 ?_Tidy@?$list@U?$pair@$$CBHUValue_0084fda0@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUValue_0084fda0@@@std@@$0A@$0CC@$0A@@@@std@@IAEXXZ
+0x0084f990 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@@std@@YAXPAURec_00850120@@0AAV?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0084ec90 ?DeleteItems@Owner_0084ec90@@QAEXXZ
+0x0084edd0 ?Clear@Material_0084edd0@@QAEXXZ
+0x0084eea0 ?Clear@Owner_0084eea0@@QAEXXZ
+0x00850270 ?RemoveBlends@Base_008508a0@@QAEXH@Z

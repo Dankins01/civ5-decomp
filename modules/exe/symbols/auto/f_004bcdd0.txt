@@ -1,0 +1,11 @@
+0x004bcdd0 ?ShowErrors@Screen_004bcdd0@@QAEXXZ
+0x0094c2a0 ?g_szErrorLog_0094c2a0@@3QBDB
+0x0094c284 ?g_szSpace_0094c284@@3QBDB
+0x0094c288 ?g_szErrorLog_0094c288@@3QBDB
+0x0094c294 ?g_szNewLine_0094c294@@3QBDB
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5f0 ?Write@Text_0045e5f0@@QAEXIHPBDH@Z
+0x006be5d0 ?SetText@Label_006be5d0@@QAEXPBD@Z
+0x00679750 ?FindLabel@Menu_004bb630@@QAEPAVLabel_004bb630@@PBD@Z
+0x004218f0 ??0Text_004bd4b0@@QAE@PBD@Z

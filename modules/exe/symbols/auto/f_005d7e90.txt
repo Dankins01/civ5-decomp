@@ -1,0 +1,17 @@
+0x005d7e90 ?LoadUnits@Banners_005dbc10@@QAEXPAVResults@Database@@@Z
+0x009646b8 ?g_szUnit_009646b8@@3QBDB
+0x00459ca0 ?LoadTexture_00459ca0@LoaderObject_005cc0a0@@QAEHPBD@Z
+0x005cc0a0 ?Load@Table_005cc0a0@@QAEXPAVResults@Database@@PAVStringPool_004c61e0@@ABULoader_005cc0a0@@PAV?$FFastVector@UElem_005cb680@@$00$0A@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005cb680@@$00@@@@@Z
+0x00c4fcc0 ?g_kIcons_00c4fcc0@@3VIcons_005dbc10@@A
+0x00a3443c ?g_kUnitNames_00500250@@3VNames_00500250@@A
+0x00459700 ?SetFrames@Pictures_005d7e90@@QAEXPAPBD0H@Z
+0x009646c0 ??_C@_0BD@LPDIPBEN@SV_UnitCitizen?4dds?$AA@
+0x009646d4 ??_C@_0BB@BGKLAIDF@SV_UnitTrade?4dds?$AA@
+0x009646e8 ??_C@_0BE@BEEEOIFH@SV_UnitMilitary?4dds?$AA@
+0x009646fc ??_C@_0BD@ECLAIHAJ@SV_UnitFortify?4dds?$AA@
+0x00964710 ??_C@_0BC@GMMBHKFD@SV_UnitEmbark?4dds?$AA@
+0x00964724 ??_C@_0BC@MGIEDDHP@SV_Citizen_HL?4dds?$AA@
+0x00964738 ??_C@_0BA@HDMIEEJJ@SV_Trade_HL?4dds?$AA@
+0x00964748 ??_C@_0P@CHCCCEA@SV_Base_HL?4dds?$AA@
+0x00964758 ??_C@_0BC@CLBBMDPM@SV_Fortify_HL?4dds?$AA@
+0x0096476c ??_C@_0BB@JJDJFFPE@SV_Embark_HL?4dds?$AA@

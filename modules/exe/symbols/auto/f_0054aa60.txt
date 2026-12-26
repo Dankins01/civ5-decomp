@@ -1,0 +1,4 @@
+0x0054aa60 ?FindLoops_0054aa60@@YAXPAUGraph_0054aa60@@PAVLoopMaker_0054aa60@@@Z
+0x0054a5f0 ?Add@LoopMaker_0054aa60@@QAEXPAUGraph_0054aa60@@II@Z
+0x0054a860 ?End@LoopMaker_0054aa60@@QAEXXZ
+0x0054a080 ?GrowSize@?$FFastVector@UElem_0054a080@@$00$0CM@$07UFDefaultFastVectorAllocator@?$BaseVector@UElem_0054a080@@$00@@@@QAEXI@Z

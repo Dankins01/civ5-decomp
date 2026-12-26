@@ -1,0 +1,4 @@
+0x0087f7f0 ?GetVariation_0087f7f0@@YAHHPBX@Z
+0x0087f570 ?Find@Map_0087f7f0@@QAE?AUIterator_0087f7f0@@ABH@Z
+0x0087f6e0 ?GetVariationMap_0087f7f0@@YAPAVMap_0087f7f0@@XZ
+0x0087f740 ?AddVariation_0087f7f0@@YAHHPBX@Z

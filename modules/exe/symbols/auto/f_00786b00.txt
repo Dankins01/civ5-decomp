@@ -1,0 +1,6 @@
+0x00786b00 ?StopSound@Owner_00786b00@@QAEXXZ
+0x00874660 ?IsActive@Sound_00785df0@@QAE_NXZ
+0x0086c1e0 ?Find@Engine_00785df0@@QAEPAVSound_00785df0@@H@Z
+0x00841780 ?Stop@Device_00785df0@@QAEXAAPAVSound_00785df0@@M@Z
+0x05efc9b0 ?g_pkEngine_00785df0@@3PAVEngine_00785df0@@A
+0x05de5df4 ?g_pkDevice_00785df0@@3PAVDevice_00785df0@@A

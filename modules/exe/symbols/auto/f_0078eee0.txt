@@ -1,0 +1,9 @@
+0x0078eee0 ?Choose@Timer_0078f130@@AAEXM@Z
+0x0078fed0 ?Contains_0078fed0@Unk_0078fed0@@QAE_NH@Z
+0x0078fd90 ?Advance_0078fd90@Unk_0078fd90@@QAE_NXZ
+0x0078fe30 ?Shuffle@Playlist_0078fe30@@QAEXXZ
+0x0078fdf0 ?GetCurrent@Cursor_007a0d30@@QBE_NPAH@Z
+0x0078e290 ?GetHash@Namer_0078e290@@QAEIHH@Z
+0x0078ea80 ?FindSong_0078ea80@Timer_0078f130@@AAE_NPAHPA_N@Z
+0x0078ed50 ?Play_0078ed50@Timer_0078f130@@AAEXHH@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ

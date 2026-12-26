@@ -1,0 +1,6 @@
+0x00772680 ?l_SetGuid_00772680@@YAHPAUlua_State@@@Z
+0x0047db00 ?ParseGuid_0047db00@@YA_NPBDAAUGuid_0047db00@@@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x00a13f97 _aDefault_009dea08
+0x00889606 _luaL_checkinteger
+0x008895fa _luaL_checklstring

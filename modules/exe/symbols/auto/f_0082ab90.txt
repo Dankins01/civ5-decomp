@@ -1,0 +1,5 @@
+0x0082ab90 ?Insert@Pool_00829ef0@@QAE?AUIterator_00829ef0@@U2@ABH@Z
+0x00823d60 ?Insert@FixedArray_00823d60@@QAE_NABHI@Z
+0x00829ef0 ??0Iterator_00829ef0@@QAE@IPAUPool_00829ef0@@@Z
+0x0082a630 ?PushBack@Pool_00829ef0@@QAEIABH@Z
+0x0082a760 ?Split@Pool_00829ef0@@QAEPAVFixedArray_00823d60@@I@Z

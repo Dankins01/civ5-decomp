@@ -1,0 +1,11 @@
+0x005b80b0 ?Build@Ground_005b80b0@@QAEXPAVMap_005b80b0@@@Z
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x005b6160 ?DestroyRange@Patches_005b80b0@@QAEXPAURecord_005b6160@@I@Z
+0x005b74e0 ?SetSize@Patches_005b80b0@@QAEXI@Z
+0x005b4450 ?SetSize@Points_005b80b0@@QAEXI@Z
+0x005b7e30 ?MakePatches@Ground_005b80b0@@QAEXPAVPatches_005b80b0@@PAVPoints_005b80b0@@H@Z
+0x005b6440 ?MakeShapes@Ground_005b80b0@@QAEXPAVPatches_005b80b0@@H@Z
+0x005b6200 ?Smooth@Ground_005b80b0@@QAEXPAVMap_005b80b0@@@Z
+0x004769c0 _GetTempHeap

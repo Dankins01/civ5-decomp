@@ -1,0 +1,4 @@
+0x0086c0e0 ?FillState@Engine_0087e6d0@@QAEXPAVState_0086d870@@PAUEntry_0086cd20@@HMPAVSound_0087e6d0@@HHHH@Z
+0x008749e0 ?SetFlags@Sound_0087e6d0@@QAEXH@Z
+0x00875090 ?SetVolume@Sound_0087e6d0@@QAE_NM_N@Z
+0x00875020 ?SetHalfTones@Sound_0087e6d0@@QAEXH@Z

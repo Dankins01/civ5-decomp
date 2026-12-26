@@ -1,0 +1,3 @@
+0x00576db0 ?StableSort_00576db0@@YAXPAURecord_00573e60@@0PAH0UByKey_00573e60@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00575cf0 ?StableSort_00575cf0@@YAXPAURecord_00573e60@@0HAAV?$_Temp_iterator@URecord_00573e60@@@std@@UByKey_00573e60@@@Z

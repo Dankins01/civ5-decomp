@@ -1,0 +1,5 @@
+0x00874aa0 ?SetFade@Sound_008746a0@@QAEXM_N@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0086db70 ?GetDeviceName@Engine_0086db70@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_0086db70@@A
+0x009cff40 ??_C@_0CJ@LMAOEIBD@INFO?3?5FADE?3?5Setting?5alt?4?5fadein?5@

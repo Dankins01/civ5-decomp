@@ -1,0 +1,4 @@
+0x005c78f0 ?Release@Object_005c79f0@@AAEXXZ
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x00850da0 ?Close@Mesh_00850da0@@QAEXXZ
+0x00851010 ?Destroy@Object_00851010@@QAEXXZ

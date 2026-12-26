@@ -1,0 +1,5 @@
+0x005ff100 ?Reset@View_005ff100@@QAEXXZ
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x005fbc20 ?Reset@TurnedMap_005fbc20@@QAEXXZ
+0x005fe110 ?Update@View_005ff100@@QAEXXZ

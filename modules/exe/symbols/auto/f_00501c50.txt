@@ -1,0 +1,12 @@
+0x00501c50 ?Load@ChunkList_004fcd40@@QAE_NPAXPBDMM_N@Z
+0x00627510 ?Erase@Names_00501c50@@QAEXPAUNode_00501c50@@@Z
+0x00a34448 ?g_kNames_00a34448@@3UNames_00501c50@@A
+0x00a3446c ?g_kNames_00a3446c@@3UNames_00501c50@@A
+0x00a344d8 ?g_kNames_00a344d8@@3UNames_00501c50@@A
+0x00616bb0 ?Load@Formations_00501c50@@QAEXPBD@Z
+0x00a33f80 ?g_kFormations_00a33f80@@3VPairReset_00404990@@A
+0x004fea50 ?CreateShaders@Owner_004fea50@@QAEXXZ
+0x005019b0 ?LoadMembers@Units_005019b0@@QAEXAAVConnection@Database@@M@Z
+0x00500250 ?LoadUnits@Units_00500250@@QAEXAAVConnection@Database@@M@Z
+0x004fed30 ?ReadActionValues@ChunkList_004fcd40@@QAEXPBD@Z
+0x0095331c ??_C@_0BE@IECFLDCG@FSMActionValues?4xml?$AA@

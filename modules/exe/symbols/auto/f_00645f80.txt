@@ -1,0 +1,3 @@
+0x00645f80 ?Take@Places_00645f80@@QAEHH@Z
+0x00643ed0 ??0E_00645bf0@@QAE@ABU0@@Z
+0x00645bf0 ?push_back@?$vector@UE_00645bf0@@V?$allocator@UE_00645bf0@@@std@@@std@@QAEXABUE_00645bf0@@@Z

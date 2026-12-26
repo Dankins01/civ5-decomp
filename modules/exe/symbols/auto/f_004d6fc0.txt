@@ -1,0 +1,7 @@
+0x004d6fc0 ??0Timer_004d6fc0@@QAE@PBDH@Z
+0x004692b0 ?Find@Registry_004d7080@@QAEPAHPAD@Z
+0x00b54ee4 ?g_kRegistry_004d7080@@3VRegistry_004d7080@@A
+0x00b54ed8 ?g_kFrequency_004d6fc0@@3T_LARGE_INTEGER@@A
+0x00b54ee0 ?g_bFrequency_004d6fc0@@3_NA
+0x00889ce2 _memset
+0x00950078 ??_C@_01GPOEFGEJ@?7?$AA@

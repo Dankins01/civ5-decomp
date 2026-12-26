@@ -1,0 +1,9 @@
+0x0068aeb0 ?OnUnitMoved@Layer_0068aeb0@@QAEXPBUMessage_0068aeb0@@@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c166e0 ?g_kHexMatrix_00c166e0@@3UHexMatrix_004c0190@@A
+0x006899a0 ?Insert@Places_0068aeb0@@QAE?AUPlaced_0068aeb0@@ABUCoord_0068aeb0@@@Z
+0x00689f70 ?Erase@Places_0068aeb0@@QAEIABUCoord_0068aeb0@@@Z
+0x00689a70 ?Find@PlotSet_00689b50@@QAE?AUIterator@1@ABUCoord_0068aeb0@@@Z
+0x01893980 ?g_iFirstSlot_0079e860@@3HA
+0x01893c48 ?g_akCallbacks_01893c48@@3PAUCallback_0068aeb0@@A

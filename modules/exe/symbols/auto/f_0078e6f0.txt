@@ -1,0 +1,8 @@
+0x0078e6f0 ?Share@Records_0078e6f0@@QAEXHH@Z
+0x006c7fd0 ?CreatePlayer_0078e6f0@@YA?AV?$Lent_0078e6f0@VPlayer_0078e6f0@@@@H@Z
+0x006c7f90 ?CreateTeam_0078e6f0@@YA?AV?$Lent_0078e6f0@VTeam_0078e6f0@@@@H@Z
+0x006c7ea0 ?CreateDll_0078e6f0@@YA?AV?$Lent_0078e6f0@VDll_0078e6f0@@@@XZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAUEngine_00665d50@@A
+0x00790300 ?FilterByOwner@EntryList_00790300@@QAEXXZ
+0x00790500 ?CopyFrom@EntryList_00790300@@QAEHABV1@H@Z
+0x0078e6c0 ?Find@Records_0078e6f0@@QAEPAURecord_0078e6f0@@H@Z

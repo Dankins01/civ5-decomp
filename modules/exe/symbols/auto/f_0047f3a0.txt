@@ -1,0 +1,11 @@
+0x0047f3a0 ?GetPath@Entry_004d64e0@@QBEXAAVFStringW@@@Z
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x004615b0 ?CopySystemLocale@FStringW@@QAEXPBD@Z
+0x00464ce0 ??0Buffer_00464ce0@@QAE@AAUString_00464ce0@@@Z
+0x00b48c64 ?g_kNames_00b48c64@@3VNameTable_0047f3a0@@A
+0x0602750c ?g_uiFolders_0602750c@@3IA
+0x06013120 ?g_aszFolders_06013120@@3PAPB_WA
+0x0045e2e0 ??4FStringW@@QAEABV0@PB_W@Z
+0x0045e360 ??YFStringW@@QAEABV0@ABV0@@Z
+0x060274cc _s_FStringWInitData

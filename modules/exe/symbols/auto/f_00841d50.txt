@@ -1,0 +1,3 @@
+0x00841d50 ??0Record_00841dd0@@QAE@XZ
+0x0045e5c0 ?GetInitData@String_00841d50@@SAPAXXZ
+0x00841b90 ?Reset@Record_00841dd0@@QAEXXZ

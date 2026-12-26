@@ -1,0 +1,6 @@
+0x0087ef60 ?Update@PathState_0087ed30@@QAEXM@Z
+0x0086bf70 ?GetFieldc8@Engine_00665d50@@QBEMXZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x0087ef10 ?EnableHostsAndReset@PathState_0087ed30@@QAEXXZ
+0x0087e6d0 ?UpdateSounds@PathState_0087ed30@@QAEXM@Z
+0x0087e870 ?UpdateTimes@PathState_0087ed30@@QAEXM@Z

@@ -1,0 +1,17 @@
+0x004ef5d0 ?Init@Fourth_00651dc0@@QAEXXZ
+0x004ee820 ?Clear@Grid_004ee820@@QAEXXZ
+0x004ee270 ?Init_004ee270@FBin2D@@QAEXXZ
+0x00685c30 ?GetFont_00685c30@UIManager@@QAEPAVFont_0067dc80@@PBD@Z
+0x02c5941c ?g_pkUIManager_004ef5d0@@3PAVUIManager@@A
+0x00951cb0 ?g_szFont_00951cb0@@3QBDB
+0x0082c280 ?CreateDynamicVertexBuffer@Textures_004ef5d0@@QAEHHHH@Z
+0x0082c440 ?CreateDynamicIndexBuffer@Textures_004ef5d0@@QAEHHHH@Z
+0x02ea1430 ?g_pkTextures_004ef5d0@@3PAVTextures_004ef5d0@@A
+0x004ef0b0 ?OnEvent_004ef0b0@HandlerSet_004ef3c0@@QAEXH@Z
+0x004ef320 ?OnEvent_004ef320@HandlerSet_004ef3c0@@QAEXH@Z
+0x004ee160 ?OnEvent_004ee160@HandlerSet_004ef3c0@@QAEXH@Z
+0x004eeb50 ?OnEvent_004eeb50@HandlerSet_004ef3c0@@QAEXH@Z
+0x004ef450 ?Register_004ef450@@YAXABUHandlerDelegate_004ef3c0@@@Z
+0x004ef4b0 ?Register_004ef4b0@@YAXABUHandlerDelegate_004ef3c0@@@Z
+0x004ef510 ?Register_004ef510@@YAXABUHandlerDelegate_004ef3c0@@@Z
+0x004ef570 ?Register_004ef570@@YAXABUHandlerDelegate_004ef3c0@@@Z

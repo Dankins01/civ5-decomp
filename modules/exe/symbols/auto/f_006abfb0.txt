@@ -1,0 +1,4 @@
+0x006abfb0 ??0PoolObject_00b233f0@@QAE@XZ
+0x0097ee28 ??_7PoolObject_00b233f0@@6B@
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ
+0x006c37d0 ??0Params_006c37d0@@QAE@XZ

@@ -1,0 +1,4 @@
+0x006a5770 ??0PoolObject_00b22fa0@@QAE@XZ
+0x0097d360 ??_7PoolObject_00b22fa0@@6B@
+0x00699990 ??0PoolObject_00b22b20@@QAE@XZ
+0x00889ce2 _memset

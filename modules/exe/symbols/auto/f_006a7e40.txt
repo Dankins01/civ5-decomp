@@ -1,0 +1,2 @@
+0x006a7e40 ?SetGridSize@Control_006a7e00@@QAEXMM@Z
+0x006a60c0 ?Refresh@Control_006a7e00@@AAEXXZ

@@ -1,0 +1,4 @@
+0x008819e0 ?Update@Pair_008818f0@@QAEXXZ
+0x0086bf70 ?GetFieldc8@Engine_00665d50@@QBEMXZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x008818f0 ?SetVolume@Pair_008818f0@@QAEXM@Z

@@ -1,0 +1,7 @@
+0x006356c0 ?DrawEdge@Rivers_006356c0@@QAEXPBUEdge_006348e0@@HH@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x0094ee9c ?g_aucOppositeDirection_0094ee9c@@3QBEB
+0x00c1656c ?g_wrapMode_00d90fbc@@3HA
+0x006348e0 ?IsPastTop@Rivers_006356c0@@AAE_NPBUEdge_006348e0@@@Z
+0x006349a0 ?IsPastSide@Rivers_006356c0@@AAE_NPBUEdge_006348e0@@@Z
+0x00635410 ?DrawSide@Rivers_006356c0@@AAEXABUEdge_006348e0@@HHH@Z

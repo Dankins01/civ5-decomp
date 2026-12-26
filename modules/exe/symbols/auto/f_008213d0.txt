@@ -1,0 +1,4 @@
+0x008213d0 ?SetGlobalFloat_008213d0@@YAXM@Z
+0x02ea20ec ?g_unkObj_02ea20ec@@3PAXA
+0x00b30f38 ?g_fLast_008213d0@@3MA
+0x0081cc40 ?SetValue_0081cc40@@YAHPAXM@Z

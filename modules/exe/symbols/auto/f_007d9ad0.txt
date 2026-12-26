@@ -1,0 +1,11 @@
+0x007d9ad0 ?Find_007d9ad0@Object_007da1d0@@QAEHVSaveString_007975e0@@@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0040a6b0 ?Release@SaveString_007975e0@@QAEXXZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x00427ac0 ??0Mode_00427ac0@@QAE@H@Z
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x007d96b0 ?Frame@Host_007d96b0@@QAEXM@Z
+0x02c712e4 ?g_pHost_004976c0@@3PAVHost_007d96b0@@A
+0x007d3130 ?IsLobbyReady@Host_005e88c0@@QAE_NXZ
+0x007d7090 ?Disconnect@Session_007d78f0@@QAEXH@Z
+0x007d3eb0 ?Prepare@Reader_007d4090@@QAE_NH@Z

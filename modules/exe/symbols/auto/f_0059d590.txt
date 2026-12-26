@@ -1,0 +1,4 @@
+0x0059d590 ??1PartB_0079e350@@QAE@XZ
+0x005a7b20 ?_Tidy@?$list@U?$pair@$$CBHUValue_0059dd30@@@std@@V?$Pool_0059ddb0@U?$pair@$$CBHUValue_0059dd30@@@std@@@@@std@@IAEXXZ
+0x005a7b20 ?_Tidy@?$list@U?$pair@$$CBHUValue_0059dcb0@@@std@@V?$Pool_0059ddb0@U?$pair@$$CBHUValue_0059dcb0@@@std@@@@@std@@IAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

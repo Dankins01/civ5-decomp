@@ -1,0 +1,11 @@
+0x00790400 ?Load@Playlist_0078fe30@@QAEXXZ
+0x007903a0 ?resize@?$vector@UElem_0066cfb0@@V?$Allocator_0066cfb0@UElem_0066cfb0@@@@@std@@QAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_0078ff00@@SAPAXXZ
+0x00423ec0 ??0StringBuffer_007901b0@@QAE@AAVString_0078ff00@@@Z
+0x0047e030 ?Update@Crc32_00830890@@QBEIPBEII@Z
+0x00b48858 ?g_kCrc32_00b48858@@3VCrc32_00830890@@A
+0x00782980 ?Update@Owner_00782980@@QAEXHH@Z
+0x05efc9b0 ?g_pkEngine_00790400@@3PAVOwner_00782980@@A
+0x0078ff00 ?GetSongName@Music_0078ff00@@QAEXAAVString_0078ff00@@PBDH@Z
+0x007901b0 ?CountSongs@Music_0078ff00@@QAEHPBD@Z

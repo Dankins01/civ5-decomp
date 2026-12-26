@@ -1,0 +1,5 @@
+0x004e8900 ?SetOpacity@Holder_004e8dd0@@QAEXE@Z
+0x00836460 ?Fill@Buffer32_008d03c0@@QAEXD@Z
+0x008398f0 ?Apply@Flags_008398f0@@QAEXPAUSource_008398f0@@H@Z
+0x004e84c0 ?RemoveFromScene@Holder_004e8dd0@@QAEXXZ
+0x004e8410 ?Build@Holder_004e8dd0@@QAEXXZ

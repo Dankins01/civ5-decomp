@@ -1,0 +1,4 @@
+0x0086c220 ?PlayTune@Engine_00841ca0@@QAEPAVPathState_0087ed30@@HMMH@Z
+0x0087e420 ?IsUsed@PathState_0087ed30@@QBE_NXZ
+0x0087f000 ?Start_0087f000@PathState_0087ed30@@QAEXHMH@Z
+0x0087e3a0 ?SetTarget@PathState_0087ed30@@QAEXM@Z

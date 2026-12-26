@@ -1,0 +1,13 @@
+0x005a93d0 ?Submit@Renderer_005a99f0@@QAEXPAUItem_005a99f0@@PAUTarget_005a99f0@@_N@Z
+0x005a71c0 ?SetUpMaterial@Renderer_005a99f0@@QAEXPAVMesh_004fc630@@PAURecord_005a7650@@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x005a7650 ?Allocate@RecordPool_005a7650@@QAEXPAPAURecord_005a7650@@PAIH@Z
+0x00851140 ?GetFormat_00851140@Buffer_005a7e80@@QAEHPAXPAUObj_009bbd90@@@Z
+0x00823010 ?Check@TableQuery_00823010@@QAE_NHHH@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@
+0x004d9540 ?_Insert_n@?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0BN@$0IA@@@@std@@IAEXV?$_Vector_const_iterator@IV?$FSTL_Tagged_Allocator@I$0A@$0BN@$0IA@@@@2@IABI@Z

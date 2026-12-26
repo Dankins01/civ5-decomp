@@ -1,0 +1,2 @@
+0x0061d5b0 ?FindNear@HandlerSet_00620b60@@QAE?AUHandle_0061ab10@@ABUVec2_005105a0@@@Z
+0x0061b930 ??$_Find_if@V?$_Vector_iterator@UEntry_0061b930@@V?$allocator@UEntry_0061b930@@@std@@@std@@UNearPoint_0061b930@@@std@@YA?AV?$_Vector_iterator@UEntry_0061b930@@V?$allocator@UEntry_0061b930@@@std@@@0@V10@0UNearPoint_0061b930@@@Z

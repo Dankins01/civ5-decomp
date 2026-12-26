@@ -1,0 +1,6 @@
+0x00663320 ?Release@Meshes_00663320@@QAEXPAH@Z
+0x0045a3b0 ?Release@HandlePool_00580e70@@QAEHH@Z
+0x02ea5140 ?g_kVertexBuffers_02ea5140@@3VHandlePool_00580e70@@A
+0x02ef9700 ?g_kIndexBuffers_02ef9700@@3VHandlePool_00580e70@@A
+0x0082a0e0 ?ReleaseHandle@Textures_0044d0f0@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A

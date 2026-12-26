@@ -1,0 +1,7 @@
+0x0049ccf0 ??0Base_0049cd90@@QAE@H@Z
+0x0093e49c ??_7Base_0049cd90@@6B@
+0x0045e5c0 ?GetInitData_0049ccf0@@YAPAXXZ
+0x00465d30 ?SaveAndDisable@AccessibilityShortcuts_00465d30@@QAEXXZ
+0x00465c60 ??0Mutex_00465c60@@QAE@_N@Z
+0x0049cc30 ??0Names_0049cc30@@QAE@XZ
+0x004669b0 ?Init_004669b0@Base_0049cd90@@QAEXH@Z

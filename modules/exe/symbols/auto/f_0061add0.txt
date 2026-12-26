@@ -1,0 +1,6 @@
+0x0061add0 ?SetFormation@HandlerSet_00619b00@@QAEXUId_0061add0@@ABUChange_0061add0@@@Z
+0x009685a4 ?g_szDefault_009685a4@@3QBDB
+0x00615d30 ?GetKey@Registry_007ad790@@QAEIPBD@Z
+0x00a33f80 ?g_kFormations_007ad790@@3VRegistry_007ad790@@A
+0x00619b00 ?SendItems@HandlerSet_00619b00@@QAEXPAUUnitState_00619b00@@@Z
+0x0061a050 ?Place@HandlerSet_00619b00@@QAEXUId_0061add0@@ABUPlace_0061add0@@@Z

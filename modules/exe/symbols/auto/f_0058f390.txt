@@ -1,0 +1,4 @@
+0x0058f390 ?CloseInner@Source_0058f3d0@@QAEXXZ
+0x0045a540 ?Release@Cache_004b8280@@QAEXH@Z
+0x03fcf180 ?g_kCache_03fcf180@@3VCache_004b8280@@A
+0x0058f2b0 ?Release_0058f2b0@Source_0058f3d0@@QAEXXZ

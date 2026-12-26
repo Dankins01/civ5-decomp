@@ -1,0 +1,4 @@
+0x0060c1b0 ??0Map_0060c1b0@@QAE@XZ
+0x0060c050 ??0Table_0060c050@@QAE@ABURecord_0060b900@@ABUHexPlacement_006642d0@@@Z
+0x004c2890 ??0Object_004c2890@@QAE@XZ
+0x02c573a8 ?g_kStartPlacement_02c573a8@@3UHexPlacement_006642d0@@B

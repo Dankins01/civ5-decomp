@@ -1,0 +1,8 @@
+0x00874b70 ?Stop@Sound_008749f0@@QAEXMM_N@Z
+0x00422eb0 ?LogMessage_00874b70@@YA_NHPBDZZ
+0x0086db70 ?GetDeviceName@Engine_00665d50@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A
+0x00884340 ?TryDecrement@Host_0091e7c0@@QAE_NXZ
+0x00884470 ?SetVal@Class_0091e8f0@@QAEXD@Z
+0x008749f0 ?GetVolume@Sound_008749f0@@QAEMXZ
+0x009cff6c ??_C@_0CK@MFCKGNGI@INFO?3?5FADE?3?5Setting?5alt?4?5fadeout@

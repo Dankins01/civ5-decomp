@@ -1,0 +1,11 @@
+0x00586b70 ??1Layout_004ba590@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@StringData_00586b70@@SAPAU1@XZ
+0x0082a0e0 ?Release@Textures_004fb860@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_004fb860@@3PAVTextures_004fb860@@A
+0x005754e0 ??1Model_005754e0@@QAE@XZ
+0x00850da0 ??1Effect_00586b70@@QAE@XZ
+0x00851010 ??1ModelBase_00586b70@@QAE@XZ
+0x00566ee0 ??1Owner_00586b70@@QAE@XZ
+0x00585b50 ?Close@Layout_004ba590@@QAEXXZ

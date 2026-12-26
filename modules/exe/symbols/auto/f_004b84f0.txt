@@ -1,0 +1,9 @@
+0x004b84f0 ?Store@Settings_00494fd0@@QAEXPAVGame_00494fd0@@@Z
+0x006c7ea0 ?CreateRules_004b84f0@@YA?AU?$Lent_004b84f0@VRules_004b84f0@@@@XZ
+0x00889ce2 _memset
+0x0094ae80 ??_C@_0MM@OKGMDELO@DELETE?5FROM?5AdvancedSettings?$DLDEL@
+0x0094af50 ??_C@_0HD@GJMNFBFO@INSERT?5INTO?5AdvancedSettings?$CINum@
+0x0094afc8 ??_C@_0MN@OFIJMGGM@INSERT?5INTO?5AdvancedSettings_Civ@
+0x0094b098 ??_C@_0EJ@MLNFOBDE@INSERT?5INTO?5AdvancedSettings_Dis@
+0x0094b0e8 ??_C@_0ED@DNCDOMII@INSERT?5INTO?5AdvancedSettings_Gam@
+0x0094b130 ??_C@_0EC@KMPDGOAI@INSERT?5INTO?5AdvancedSettings_Map@

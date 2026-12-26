@@ -1,0 +1,4 @@
+0x008689e0 ?CheckFiles@Textures_008689e0@@QAEXXZ
+0x00462920 ?GetWriteTime_00462920@@YA?AUFileTime_00462920@@PBD@Z
+0x008694d0 ?Use@Texture_008694d0@@QAEXH@Z
+0x0093938c __imp__CompareFileTime@8

@@ -1,0 +1,5 @@
+0x006e2e10 ?l_IsInstalled_0075f360@@YAHPAUlua_State@@@Z
+0x0047db00 ?ParseGuid_0047db00@@YA_NPBDAAUGuid_0047db00@@@Z
+0x006218c0 ?FindEntry_006218c0@@YAHABU_GUID@@_N@Z
+0x008895fa _luaL_checklstring
+0x0088953a _lua_pushboolean

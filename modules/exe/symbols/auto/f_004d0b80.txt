@@ -1,0 +1,7 @@
+0x004d0b80 ?Draw@Mode_004d0b80@@QAEXH@Z
+0x0094ee8c ?g_szClear_0094ee8c@@3QBDB
+0x00833720 ?BeginBatch@DrawBatchQueue_008337a0@@QAEIPAXII00UBatchVec4_008337a0@@M_N2I@Z
+0x00833ba0 ?Commit@UnkEntryWriter_00833ba0@@QAEHXZ
+0x008334c0 ?Enqueue@Item_008334c0@@QAEXH@Z
+0x0051af10 ?Update@Scene_0051af10@@QAEXXZ
+0x00b9bb90 ?g_kObject_00b9bb90@@3VPool_005208d0@@A

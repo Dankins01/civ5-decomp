@@ -1,0 +1,7 @@
+0x00795300 ?AddEntry_00795300@@YAXPBDHHM@Z
+0x005cd6b0 ?_Incsize@?$list@UElem_00795220@@V?$allocator@UElem_00795220@@@std@@@std@@IAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@SaveString_007975e0@@QAEXHPBDH@Z
+0x02c635bc ?g_kEntries_02c635bc@@3V?$list@UElem_00795220@@V?$allocator@UElem_00795220@@@std@@@std@@A
+0x00795220 ?_Buynode@?$list@UElem_00795220@@V?$allocator@UElem_00795220@@@std@@@std@@IAEPAU_Node@?$_List_nod@UElem_00795220@@V?$allocator@UElem_00795220@@@std@@@2@PAU342@0ABUElem_00795220@@@Z

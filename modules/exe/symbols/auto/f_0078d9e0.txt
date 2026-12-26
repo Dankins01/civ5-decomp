@@ -1,0 +1,10 @@
+0x0078d9e0 ?Stop@PosterB_0078fac0@@QAEXXZ
+0x00627510 ?_Erase@?$_Tree@V?$_Tset_traits@_JU?$less@_J@std@@V?$FSTL_Tagged_Allocator@_J$0A@$0A@$07@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tset_traits@_JU?$less@_J@std@@V?$FSTL_Tagged_Allocator@_J$0A@$0A@$07@@$0A@@std@@@2@@Z
+0x0078f4b0 ?Stop@Player_0078f4b0@@QAEXXZ
+0x0078ce60 ?UnregisterHandlers@HandlerSet_0078cbb0@@QAEXXZ
+0x007898b0 ?Clear@Screen_007898b0@@QAEXXZ
+0x00874b70 ?Stop@Sound_00785770@@QAEXMMH@Z
+0x00841b50 ?MuteSpeech@Device_00785770@@QAEXXZ
+0x05de5df4 ?g_pkDevice_00785770@@3PAVDevice_00785770@@A
+0x00786b00 ?StopAmbience@PosterB_0078fac0@@QAEXXZ
+0x007872f0 ?_Erase@?$_Tree@V?$_Tmap_traits@HUV7888b0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUV7888b0@@@std@@@3@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@HUV7888b0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUV7888b0@@@std@@@3@$0A@@std@@@2@@Z

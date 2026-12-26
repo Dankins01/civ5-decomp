@@ -1,0 +1,4 @@
+0x007bcd10 ?Load@Player_007bd190@@QAEHPBD@Z
+0x007bdaf0 ??0Item_007bae90@@QAE@XZ
+0x007bae90 ?Add@Player_007bd190@@QAE_NPAVItem_007bae90@@@Z
+0x0045e0a0 ??2@YAPAXI@Z

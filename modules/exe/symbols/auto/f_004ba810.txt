@@ -1,0 +1,10 @@
+0x004ba810 ?Update@Screen_004ba590@@QAEXM@Z
+0x00586b70 ??1Layout_004ba590@@QAE@XZ
+0x00589760 ?SetLayout@Leaders_004ba590@@QAEXPAVLayout_004ba590@@@Z
+0x00589350 ?Clear@Leaders_004ba590@@QAEXXZ
+0x00c27d00 ?g_kLeaders_004ba590@@3VLeaders_004ba590@@A
+0x0094b294 ?g_fFrameTime_0094b294@@3MB
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x004ba6b0 ?Load@Screen_004ba590@@QAEXH@Z
+0x004ba610 ?Draw@Screen_004ba590@@QAEXM@Z
+0x004ba060 ?Save@Screen_004ba590@@AAEXH@Z

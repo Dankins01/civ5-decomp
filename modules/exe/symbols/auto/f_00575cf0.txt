@@ -1,0 +1,5 @@
+0x00575cf0 ?StableSort_00575cf0@@YAXPAURecord_00573e60@@0HAAV?$_Temp_iterator@URecord_00573e60@@@std@@UByKey_00573e60@@@Z
+0x00572960 ?InsertionSort_00575760@@YAXPAURecord_00573e60@@0UByKey_00573e60@@0@Z
+0x00575760 ?BufferedMergeSort_00575760@@YAXPAURecord_00573e60@@0HAAV?$_Temp_iterator@URecord_00573e60@@@std@@UByKey_00573e60@@@Z
+0x00574ca0 ?BufferedMerge_00574ca0@@YAXPAURecord_00573e60@@00HHAAV?$_Temp_iterator@URecord_00573e60@@@std@@UByKey_00573e60@@@Z
+0x00572700 ?_Maxlen@?$_Temp_iterator@UBlock28_00571520@@@std@@QAEHXZ

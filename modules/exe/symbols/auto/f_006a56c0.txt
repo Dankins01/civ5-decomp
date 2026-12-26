@@ -1,0 +1,7 @@
+0x006a56c0 ?SetNumbers_006a56c0@@YAXABUVec3_006a56c0@@0@Z
+0x007e1430 ?Lock@Buffer_006a56c0@@QAEPAUNumbers_006a56c0@@H@Z
+0x0084d8c0 ?OnEvent_0084d8c0@Unk_008cfd50@@QAEXH@Z
+0x02c5e040 ?g_pTexture_02c5e040@@3PAVTextureRef_00580e70@@A
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager_004d3970@@A
+0x00c26880 ?g_kView_00c26880@@3UMatrix_006a56c0@@A
+0x00c268c0 ?g_kWorld_00c268c0@@3UMatrix_006a56c0@@A

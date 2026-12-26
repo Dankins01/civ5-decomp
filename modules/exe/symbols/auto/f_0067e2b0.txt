@@ -1,0 +1,8 @@
+0x0067e2b0 ?FindControl_0067e2b0@@YAPAUControl_0067e2b0@@AAVFStringW@@PAU1@ABH@Z
+0x0045e060 ?FStringFree_0067e2b0@@YAXPAX@Z
+0x004605d0 ?GetInitData_0067e2b0@@YAPAUInitData_0067e2b0@@XZ
+0x004442d0 ?Release@String_0067e2b0@@QAEXXZ
+0x00460f80 ?ReverseFind@String_0067e2b0@@QAEH_WH@Z
+0x004606f0 ?CopyPart@String_0067e2b0@@QBEXAAV1@HH@Z
+0x0067d120 ?GetNumChildren@Control_0067e2b0@@QAEIXZ
+0x0067d990 ??0?$FStringFixedBufferW@$0BAA@@@QAE@AAVFStringW@@@Z

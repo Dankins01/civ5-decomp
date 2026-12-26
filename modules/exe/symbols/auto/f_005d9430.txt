@@ -1,0 +1,12 @@
+0x005d9430 ?ProcessMouseClick@StrategicView_005d9f50@@QAE_NPBH@Z
+0x006c7f60 ?CreateHandle_005d1de0@@YA?AUOwnedHandle_005d1de0@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x005d6570 ?GetInterface_005d6570@@YGPAVTraits_005d9430@@PAVPlayer_005d9430@@@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x00666c80 ?SetUp@Banner_00666c80@@QAE_NPAVPlot_005d9430@@@Z
+0x006653d0 ?SetMode@Banner_00666c80@@QAEXH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x004cb770 ?PushPopup_004cb770@@YAPAUPopup_005d9430@@XZ
+0x00493b30 ?LeaveQueue_00493b30@@YAXXZ
+0x005d9330 ?PushTalk_005d9330@@YAPAUTalk_005d9430@@XZ
+0x0044d960 ?HitTest@Host_0044d960@@QBE_NABUPoint_0044d960@@PAH@Z

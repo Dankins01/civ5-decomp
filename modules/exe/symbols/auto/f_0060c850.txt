@@ -1,0 +1,3 @@
+0x0060c850 ?PaintAcross@Map_004c0b50@@QAE_NUHexVector_0060a330@@HIH@Z
+0x00b20ac8 ?g_akHexDirections_0060a330@@3PAUHexVector_0060a330@@A
+0x0060c300 ?PaintBetween@Map_004c0b50@@QAE_NUHexVector_0060a330@@HH@Z

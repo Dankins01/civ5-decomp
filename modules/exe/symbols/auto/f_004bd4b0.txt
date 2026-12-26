@@ -1,0 +1,12 @@
+0x004bd4b0 ?HideErrors@Viewer_004bf750@@QAEX_N@Z
+0x0094c16c ?g_szText_0094c16c@@3QBDB
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004218f0 ??0Text_004bd4b0@@QAE@PBD@Z
+0x006be5d0 ?SetText@Label_006be5d0@@QAEXPBD@Z
+0x00679750 ?FindLabel@Menu_004bd4b0@@QAEPAVLabel_006be5d0@@PBD@Z
+0x00681a60 ?RemoveListener@UIManager_004d3970@@QAEXPAVMenu_004bd4b0@@@Z
+0x00682a90 ?AddScreen@UIManager_004d3970@@QAEXPAVMenu_004bd4b0@@@Z
+0x02c5941c ?g_pkUI_004bd4b0@@3PAVUIManager_004d3970@@A
+0x004bd040 ?Clear@Lines_004bd4b0@@QAEXXZ
+0x0094c170 ??_C@_08NKDEGCCO@ErrorLog?$AA@

@@ -1,0 +1,4 @@
+0x004a0ea0 ?LogDatabase_004a0ea0@@YGXPBDH@Z
+0x0093eff8 ?g_szDatabaseLog_0093eff8@@3QBDB
+0x00468160 ?WriteText@LogFile_004a0ea0@@QAEXPBD@Z
+0x00468360 ?GetLogFileMgr_00468360@@YAPAVFLogFileMgr@@XZ

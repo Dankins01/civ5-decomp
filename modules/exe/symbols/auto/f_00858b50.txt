@@ -1,0 +1,10 @@
+0x00858b50 ??1Object_00858dd0@@UAE@XZ
+0x00a1b844 ??_7Unk_0047ee40@@6B@
+0x00857f90 ?erase@?$_Tree@V?$_Tmap_traits@VKey_00858b50@@UValue_00858b50@@U?$less@VKey_00858b50@@@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBVKey_00858b50@@UValue_00858b50@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x00855790 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@UEntry_00855790@@$0A@$0A@$03@@@std@@YAXPAUEntry_00855790@@0AAV?$FSTL_Tagged_Allocator@UEntry_00855790@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00855550 ?Tidy@ReferenceVector_00855550@@QAEXXZ
+0x008581b0 ?Stop@Object_00858dd0@@QAEXH@Z
+0x00858420 ?ClearRunning@Object_00858dd0@@QAEXXZ
+0x00680c30 ?erase@?$_Tree@V?$_Tmap_traits@HUV680c30@@U?$less@H@std@@V?$FSTL_Tagged_Allocator@U?$pair@$$CBHUV680c30@@@std@@$0A@$0A@$0A@@@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@0@Z
+0x009cb558 ??_7Object_00858dd0@@6B@

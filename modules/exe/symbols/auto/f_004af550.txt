@@ -1,0 +1,12 @@
+0x004af550 ?Log@GameResult_004af550@@QBEXXZ
+0x060274f4 _s_pLogFileMgr
+0x00945f0c ??_C@_0N@IEHPAING@handicap?3?5?$CFi?$AA@
+0x00945f1c ??_C@_0M@JMLKPCEN@mapName?3?5?$CFs?$AA@
+0x00945f28 ??_C@_0O@CHLLFJMA@worldSize?3?5?$CFs?$AA@
+0x00945f38 ??_C@_0O@ICBICIPO@gameSpeed?3?5?$CFs?$AA@
+0x00945f48 ??_C@_0N@GGIBHLA@startEra?3?5?$CFi?$AA@
+0x00945f58 ??_C@_0BC@GLAALNAH@playerTeamWon?3?5?$CFd?$AA@
+0x00945f6c ??_C@_0BA@HBLLCOPJ@winningTurn?3?5?$CFi?$AA@
+0x00945f7c ??_C@_0BA@DODALJNN@victoryType?3?5?$CFi?$AA@
+0x00945f8c ??_C@_0BJ@PLFOPPEP@winningTeamLeaderCiv?3?5?$CFi?$AA@
+0x00945fa8 ??_C@_0BA@FFNJKJLJ@gameEndTime?3?5?$CFs?$AA@

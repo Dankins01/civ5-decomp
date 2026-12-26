@@ -1,0 +1,5 @@
+0x0051c700 ?GrowSize@?$FStaticVector@UElem_0051c700@@$0CA@$00$0CP@$0A@@@QAEXI@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16da8 ?g_szFile_00a16da8@@3QBDB
+0x00889ce8 _memcpy

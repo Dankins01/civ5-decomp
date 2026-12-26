@@ -1,0 +1,2 @@
+0x004c0200 ?RoundHexes_004c0200@@YAPAUHexPoint_004c0200@@PAU1@PBU1@I@Z
+0x00889ec0 _floor

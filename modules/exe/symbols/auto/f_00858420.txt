@@ -1,0 +1,3 @@
+0x00858420 ?ClearRunning@Object_00858dd0@@QAEXXZ
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0091ff70 ?FreeControl_00858420@@YAXPAX@Z

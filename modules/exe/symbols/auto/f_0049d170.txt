@@ -1,0 +1,17 @@
+0x0049d170 ?SetPlainGame_0049d170@@YAXXZ
+0x0049aaa0 ?clear@?$list@UElem_0049aaa0@@V?$allocator@UElem_0049aaa0@@@std@@@std@@QAEXXZ
+0x00493fd0 ??1StringPair_00493fd0@@QAE@XZ
+0x0093b9b8 ?g_szBasegame_0093b9b8@@3QBDB
+0x0093b9c4 ?g_szSet_0093b9c4@@3QBDB
+0x0093b9e0 ?g_szPlatform_0093b9e0@@3QBDB
+0x0093b9dc ?g_szPc_0093b9dc@@3QBDB
+0x00627aa0 ?CountFlagged_00627aa0@@YAHXZ
+0x00629140 ?Broadcast_00629140@@YA_NHH@Z
+0x006274e0 ?SetPlatform_006274e0@@YAXPBD@Z
+0x00629290 ?Finish_00629290@@YAXH@Z
+0x00623c10 ?Set@PairList_00623c10@@QAEXPBD0@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@
+0x0093b9c8 ??_C@_06POMJKEPM@Common?$AA@
+0x0093b9d0 ??_C@_08CBHCFJJK@platform?$AA@

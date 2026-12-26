@@ -1,0 +1,3 @@
+0x0058fc30 ?Bind@Binder_0058fc30@@QAEXPAUMaterial_0058fc30@@PBDPAX@Z
+0x0058ee10 ?Load@Binder_0058fc30@@QAEHPAX@Z
+0x0058be90 ?FindSlot@Binder_0058fc30@@QAEXPBDPAH11@Z

@@ -1,0 +1,4 @@
+0x004e7b70 ?SetTime@Effects_004e7b70@@QAEXEMM@Z
+0x004db3a0 ?Follow@Player_004db3a0@@QAE_NMPBUStep_004db3a0@@I@Z
+0x00855300 ?Find@Table_00855300@@QBEHIHH@Z
+0x0084d8d0 ?GetItem@Host_008e7ad0@@QAEPAUItem52_008e7ad0@@I@Z

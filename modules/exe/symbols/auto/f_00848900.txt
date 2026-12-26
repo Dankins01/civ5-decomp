@@ -1,0 +1,7 @@
+0x00848900 ?Load@XmlFileResource_00848900@@UAE_NPBDIH@Z
+0x0045e0a0 ??2@YAPAXIHPBDHHH@Z
+0x00479720 ??0XmlDocument_00479720@@QAE@XZ
+0x00479bf0 ?Parse@XmlDocument_00479720@@QAE_NPAD@Z
+0x00889fb0 __alloca_probe_16
+0x00939878 __imp__strncpy
+0x009c9f34 ??_C@_0BI@CKAHAKMB@?4?4?2FXMLFileResource?4cpp?$AA@

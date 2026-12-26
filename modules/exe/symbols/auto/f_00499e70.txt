@@ -1,0 +1,5 @@
+0x00499e70 ?Shutdown@Object_0049aae0@@QAEXXZ
+0x005114a0 ?_Erase@?$_Tree@V?$_Tset_traits@HULess_0049aae0@@V?$FSTL_Tagged_Allocator@H$0A@$0A@$03@@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tset_traits@HULess_0049aae0@@V?$FSTL_Tagged_Allocator@H$0A@$0A@$03@@$0A@@std@@@2@@Z
+0x0045e110 ?Enter@FCriticalSection@@QAEXXZ
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x00939800 __imp__memmove_s

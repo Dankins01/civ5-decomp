@@ -1,0 +1,8 @@
+0x004dcdd0 ?Update@Animator_004dcdd0@@QAEXPAVModel_004f5b80@@PAX@Z
+0x007970c0 ?GetBoneCount@Model_004f5b80@@QAEHXZ
+0x00862dc0 ?GetBoneNames@Model_004f5b80@@QAEHXZ
+0x00850d90 ?GetMesh@Model_004f5b80@@QAEPAUMesh_004f5b80@@XZ
+0x00850d70 ?GetSkeleton@Model_004f5b80@@QAEHXZ
+0x00850e50 ?GetItems@Model_004f5b80@@QAEHXZ
+0x0084d8d0 ?GetItem@Items_004dcdd0@@QAEHI@Z
+0x004db270 ?Finish@Animator_004dcdd0@@QAEXPBUMesh_0084b3f0@@IMPAUEntry_004da7a0@@HHPAUMesh_004f5b80@@PAUPose_0084b670@@@Z

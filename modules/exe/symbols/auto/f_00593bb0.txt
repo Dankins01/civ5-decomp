@@ -1,0 +1,4 @@
+0x00593bb0 ?GetBuffer@Part_005793b0@@QAEHII@Z
+0x0082c440 ?CreateIndexBuffer_00593bb0@Textures_0044d0f0@@QAEHHIPBX@Z
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x005721c0 ?GrowSize@?$FFastVector@UElem_005721c0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_005721c0@@$00@@@@QAEXI@Z

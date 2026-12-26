@@ -1,0 +1,5 @@
+0x00850070 ?Add@Models_0084fe20@@QAEXPAVUnk_008ed270@@IHGPAVHandlerMaker_0084fe20@@@Z
+0x00852d00 ?GetAt@Unk_008ed270@@QAEPAXI@Z
+0x0084de90 ?SetData@Holder84@@QAEXPAURefCounted84@@HG@Z
+0x0084fe20 ?MakeHandlers@Models_0084fe20@@QAEXIPAVHandlerMaker_0084fe20@@@Z
+0x0084f710 ?Start@Models_0084fe20@@QAE_NPAUHolder84@@@Z

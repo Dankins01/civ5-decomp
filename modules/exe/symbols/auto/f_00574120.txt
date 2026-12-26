@@ -1,0 +1,4 @@
+0x00574120 ?FindPlanes@Model_00578e90@@QAEXPBUPoints_00574120@@MMPAUFaces_00574120@@PAV?$FFastVector@UElem_00591ba0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00591ba0@@$00@@@@@Z
+0x0080e7a2 _D3DXPlaneFromPoints@16
+0x00591ba0 ?GrowSize@?$FFastVector@UElem_00591ba0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00591ba0@@$00@@@@QAEXI@Z
+0x0080e79c _D3DXPlaneNormalize@8

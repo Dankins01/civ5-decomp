@@ -1,0 +1,3 @@
+0x00874f30 ?SetPlace@Sound_0087e6d0@@QAEXPBM0H@Z
+0x05efc9b0 ?g_pkEngine_00874f30@@3PAUEngine_00874f30@@A
+0x008749f0 ?GetVolume@Sound_008749f0@@QAEMXZ

@@ -1,0 +1,3 @@
+0x0055cd00 ?MoveBy@Camera_0055c6b0@@QAE_NABUVec3_0055c6b0@@M@Z
+0x0094e8c8 ?g_fScale_0055c6b0@@3MB
+0x0055c100 ?IsValid@Camera_0055c6b0@@QAEHABUVec3_0055c6b0@@@Z

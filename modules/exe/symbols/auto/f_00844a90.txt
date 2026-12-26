@@ -1,0 +1,6 @@
+0x00844a90 ?FillAndAdd@Manager_004e53a0@@QAE_NPAVResource_004e53a0@@HHPA_N@Z
+0x0045e110 ?Enter@CriticalSection_00844a90@@QAEXXZ
+0x0045e120 ?Leave@CriticalSection_00844a90@@QAEXXZ
+0x00844490 ??AResourceMap_00844810@@QAEAAVResourcePtr_004e53a0@@ABQBD@Z
+0x00844810 ?GetMap@Manager_004e53a0@@AAEPAVResourceMap_00844810@@H@Z
+0x00843600 ?Find@Manager_004e53a0@@AAEPAVResource_004e53a0@@PAVResourceMap_00844810@@PBD@Z

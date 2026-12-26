@@ -1,0 +1,14 @@
+0x00829ff0 ?CloseRenderer_00829ff0@@YAXXZ
+0x00468f20 ?Add@List_00827200@@QAEXPAH@Z
+0x02ea2104 ?g_iItem_00827200@@3HA
+0x02ea5110 ?g_kList_00827200@@3VList_00827200@@A
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x008255d0 ?Present@Textures_0044d0f0@@QAE_NXZ
+0x00828550 ??1Textures_0044d0f0@@QAE@XZ
+0x00821110 ?Clear@BufferMemory_00823df0@@QAEXXZ
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x02ea1444 ?g_pImmediateContext_02ea1444@@3PAUID3D11DeviceContext@@A
+0x02ea143c ?g_pDevice_02ea143c@@3PAUID3D11Device@@A
+0x02ea1440 ?g_pSwapChain_02ea1440@@3PAUIDXGISwapChain@@A
+0x02ea1438 ?g_pUnknown_02ea1438@@3PAUIUnknown@@A
+0x02ea2108 ?g_kBufferMemory_02ea2108@@3VBufferMemory_00823df0@@A

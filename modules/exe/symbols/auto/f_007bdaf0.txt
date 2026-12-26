@@ -1,0 +1,7 @@
+0x007bdaf0 ??0Object_007bdaf0@@QAE@XZ
+0x009bceb8 ??_7Object_007bdaf0@@6B@
+0x007ba740 ??0Unk_00a7f9c0@@QAE@XZ
+0x007ba8c0 ?SetAlignment@Unk_00a7f9c0@@QAEXH@Z
+0x007bdb90 ?Func00@Object_007bdaf0@@UAEXXZ
+0x009395a4 __imp_??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@XZ
+0x009391b8 __imp__GetStockObject@4

@@ -1,0 +1,2 @@
+0x00493cb0 ?Finish@ChunkWriter_00493cb0@@QAE_NXZ
+0x0046d380 ?Write@FileBase_00832210@@QAEHPBXH@Z

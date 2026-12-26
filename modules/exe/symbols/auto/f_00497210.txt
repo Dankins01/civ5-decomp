@@ -1,0 +1,4 @@
+0x00497210 ?Start@Request_004959d0@@QAE_NPBD@Z
+0x0093e430 ?g_szGBuildagentWork_0093e430@@3QBDB
+0x004959d0 ?Poll@Request_004959d0@@QAE_NXZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z

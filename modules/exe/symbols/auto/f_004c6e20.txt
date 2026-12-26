@@ -1,0 +1,17 @@
+0x004c6e20 ?LoadRoads@Bridges_004c5ab0@@QAEXXZ
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00461890 ??0FixedBuffer_00461890@@QAE@AAVText_00461890@@@Z
+0x0045f8c0 ?Format_004c5ab0@@YAXAAVText_00461890@@PBDZZ
+0x00849940 ?OpenFile_0083ded0@@YAPAXPBDHH@Z
+0x0091fe30 ?FreeTable_008498f0@@YAXPAX@Z
+0x00a2b5dc ?g_szRoadModel_00a2b5dc@@3PBDB
+0x00a2b5e0 ?g_aszRoadParts_00a2b5e0@@3PAY03PBDA
+0x00959ab4 ?g_auiRoadParts_00959ab4@@3QBIB
+0x0096d7c8 ?g_kNames_0096d7c8@@3UNames_0065fee0@@B
+0x006605b0 ?Play@Player_006605b0@@QAE_NPAXPBDH_N@Z
+0x0065fee0 ?LoadTextures@Setter_00660120@@QAE_NPAXIPBUNames_0065fee0@@PAPAX@Z
+0x0065f610 ?CenterSpan@TextLayout_0065f610@@QAEXAAUSpan_0065f610@@@Z
+0x004c5ab0 ?LoadModel@Bridges_004c5ab0@@QAEXXZ
+0x0065f6f0 ?FitSpan@Bridges_004c5ab0@@QAEXAAUSpan_0065f610@@ABUVector3_004c5ab0@@1@Z
+0x0094e908 ??_C@_0CH@GIPFPJOG@Road?5gr2?5file?5?$CFs?5missing?5or?5malf@

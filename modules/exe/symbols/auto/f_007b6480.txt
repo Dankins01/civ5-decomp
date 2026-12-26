@@ -1,0 +1,15 @@
+0x007b6480 ?ActivateEnabledMods@Screen_007b5530@@QAE_NXZ
+0x0040a9b0 ??0ModId_007b6480@@QAE@PBDH@Z
+0x0040a9e0 ??0ModId_007b6480@@QAE@ABU0@@Z
+0x0045e0a0 ?FireMalloc_007b5530@@YAPAXI@Z
+0x004d6fc0 ??0Timer_004a5ad0@@QAE@PBDH@Z
+0x004d7080 ??1Timer_004a5ad0@@QAE@XZ
+0x0040e2c0 ?_Incsize@List_0040e2c0@@QAEXI@Z
+0x006237d0 ??0KeyList_007b5530@@QAE@XZ
+0x00495980 ??1KeyList_007b5530@@QAE@XZ
+0x00409860 ??1Results_007b5530@@QAE@XZ
+0x007b1220 ?GetPackages@Screen_007b5530@@QAEXPAVResults_007b5530@@PAVKeyList_007b5530@@@Z
+0x007b47c0 ?Search@Screen_007b5530@@QAE_NPAVKeyList_007b5530@@PAVResults_007b5530@@HH@Z
+0x009abc58 ??_C@_0CB@EDMCIGAI@ActivateModsAndDLCForEnabledMods@
+0x009abc7c ??_C@_0DE@EDABDIKL@ActivateModsAndDLCForEnabledMods@
+0x009abcb0 ??_C@_0DC@NJOJCAOM@SELECT?5ModID?0?5Version?5from?5Mods?5@

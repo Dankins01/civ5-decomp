@@ -1,0 +1,6 @@
+0x0084ecf0 ?Update@Scene_0084ecf0@@UAEXIHPBM@Z
+0x0084df00 ?GetType_FGrannyTimedTriggerSystemInstance@@YAAAUTypeHandle_0084df00@@XZ
+0x008591e0 ?Advance@EventTrack_008591e0@@QAEXPAX00PBM@Z
+0x0085aeb0 ?Start@Detector_008f43f0@@QAEXHM@Z
+0x00859ec0 ?Update@Detector_008f43f0@@QAEXPAUPeak_008f43f0@@PBUSample_008f43f0@@@Z
+0x0084e3d0 ?lower_bound@?$_Hash@V?$_Hmap_traits@_KHV?$hash_compare@_KU?$less@_K@std@@@stdext@@V?$allocator@U?$pair@$$CB_KH@std@@@std@@$0A@@stdext@@@stdext@@QAE?AV?$_Iterator@$0A@@?$list@U?$pair@$$CB_KH@std@@V?$allocator@U?$pair@$$CB_KH@std@@@2@@std@@AB_K@Z

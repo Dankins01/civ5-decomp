@@ -1,0 +1,10 @@
+0x0056ed20 ?Finish@Renderer_0056ef40@@QAE_NXZ
+0x0091f1e0 ?Deref10_009bbe00@@YAHPAUObj_009bbe00@@@Z
+0x0091f1a0 ?GetVal_009bbdc0@@YAHPAUObj_009bbdc0@@@Z
+0x0091f150 ?GetSubPtr_009bbd70@@YAPAXPBUHost_009bbd70@@@Z
+0x0056eba0 ?CountKnownBones@SkinnedModel_0056eba0@@QBEHPBUgranny_model@@@Z
+0x00851810 ?GetRegisters@Renderer_00851810@@QAEHPBUgranny_mesh@@@Z
+0x004f3eb0 ?FindInner@Table_005625b0@@AAEHPBUItem_005625b0@@@Z
+0x004f3f30 ?FindInner@Table_005625e0@@AAEHPBUItem_005625e0@@@Z
+0x008513d0 ?GetBoundValue@Registry_008513d0@@QAEHPAUItem_008513d0@@H@Z
+0x00851140 ?GetFormat_00851140@Buffer_005a7e80@@QAEHPAXPAUObj_009bbd90@@@Z

@@ -1,0 +1,2 @@
+0x004d7d20 ?DrawMissing@Font_004d7d20@@QAEXXZ
+0x004d7610 ?DrawLetter@Font_004d7d20@@QAEXHG@Z

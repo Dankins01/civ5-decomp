@@ -1,0 +1,7 @@
+0x007758a0 ?lReport_007758a0@@YAHPAUlua_State@@@Z
+0x00793730 ?Report@Profiler_00793730@@QAEXPBDHHH@Z
+0x02c635b0 ?g_pAutomation_02c635b0@@3PAUAutomation_00794f60@@A
+0x0093982c __imp___stricmp
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring
+0x0099f308 ??_C@_07HIFEPIJN@columns?$AA@

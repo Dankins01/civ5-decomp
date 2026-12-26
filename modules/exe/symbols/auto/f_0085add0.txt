@@ -1,0 +1,8 @@
+0x0085add0 ?Restore@Player_0085add0@@QAEXPBUMachine_0085add0@@H@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00863800 ?CollectByB@Owner_00863790@@QAEXHPAV?$FStaticVector@UElem_00863650@@$0CA@$00$0CE@$0A@@@@Z
+0x0085aca0 ??AMap_0085aca0@@QAEAAMABH@Z
+0x0091fab0 ?GetSource_0091fab0@@YAPAHPAPAH@Z
+0x0091fae0 ?Get_0091fae0@@YAHPBUArray_0091fae0@@H@Z
+0x0091fa60 ?Forward_0091fa60@@YAXHHHM@Z
+0x009cb738 ??_C@_06GEMKPBPA@Offset?$AA@

@@ -1,0 +1,2 @@
+0x00628820 ?Reload@Table_00628820@@QAEXXZ
+0x00627fa0 ?FindRecord_00627fa0@@YA_NHPAURecord_00627fa0@@H@Z

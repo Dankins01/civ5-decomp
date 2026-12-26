@@ -1,0 +1,9 @@
+0x004ce670 ?Enable@Mode_004ce670@@QAEX_N@Z
+0x006c7ec0 ?CreateSetup_004ce670@@YA?AVSetupHandle_004ce670@@XZ
+0x004cb1f0 ?Push@Queue_004ce670@@QAEPAUBody_004ce670@@XZ
+0x02894a00 ?g_iContext_02894a00@@3HA
+0x02895008 ?g_akQueues_02895008@@3PAUQueue_004ce670@@A
+0x018915a8 ?g_kFlags_018915a8@@3UFlags_004ce670@@A
+0x00b54e58 ?g_uiGuard_00b54e58@@3IA
+0x00b54e54 ?g_bGridOn_00b54e54@@3_NA
+0x004cb7d0 ?NetUnlock_004cb7d0@@YAXXZ

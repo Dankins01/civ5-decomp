@@ -1,0 +1,3 @@
+0x0061aa00 ?SetLook@HandlerSet_00620b60@@QAEXUId_0061aa00@@ABULook_0061aa00@@@Z
+0x006199d0 ?Post@Handle_006199d0@@QBEXABUArguments_006199d0@@H@Z
+0x00617d20 ?Read@UnitFlagReader_00617d20@@QAEXPAUUnitState_00617d20@@PAUUnitFlags_00617d20@@@Z

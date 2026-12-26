@@ -1,0 +1,5 @@
+0x00628900 ?Finish_00629140@@YAXXZ
+0x00628820 ?Finish@Block_00628900@@QAEXXZ
+0x02bf5380 ?g_ppOwnersEnd_02bf5380@@3PAPAVOwner_00627c80@@A
+0x02bf537c ?g_ppOwnersBegin_02bf537c@@3PAPAVOwner_00627c80@@A
+0x02bf5148 ?g_kBlocks_02bf5148@@3VOwner_00627b00@@A

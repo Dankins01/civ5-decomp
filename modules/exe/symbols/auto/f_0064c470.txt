@@ -1,0 +1,9 @@
+0x0064c470 ??0Pending_0064c470@@QAE@XZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00c2e918 ?g_kOwner_00c2e918@@3HA
+0x00481510 ??0Object_00481510@@QAE@H@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@

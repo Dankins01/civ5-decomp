@@ -1,0 +1,2 @@
+0x0049b440 ?Begin@Records_0049b590@@QAEPAURecord_0049b590@@XZ
+0x0049a900 ?_Insert_n@?$vector@DV?$allocator@D@std@@@std@@IAEXV?$_Vector_const_iterator@DV?$allocator@D@std@@@2@IABD@Z

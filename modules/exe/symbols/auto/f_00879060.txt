@@ -1,0 +1,8 @@
+0x00879060 ?LoadScripts_00879060@@YA_NPAVAudioManager_00879060@@PBDH@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x00a16e20 ?g_szFile_00a16e20@@3QBDB
+0x00878510 ?ReadScripts_00878510@@YA_NPAVAudioManager_00879060@@PBDAAV?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0M@$03@@@std@@H@Z
+0x00877160 ?LoadSounds_00877160@@YA_NPAVAudioManager_00879060@@AAV?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0M@$03@@@std@@H@Z
+0x004da4f0 ?_Xlen@?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0M@$03@@@std@@KAXXZ
+0x00876c10 ?reserve@?$vector@IV?$FSTL_Tagged_Allocator@I$0A@$0M@$03@@@std@@QAEXI@Z

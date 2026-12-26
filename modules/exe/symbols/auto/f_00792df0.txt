@@ -1,0 +1,8 @@
+0x00792df0 ?StartSound@Options_00665480@@QAEXXZ
+0x004d6fc0 ??0Timer_00792df0@@QAE@PBDH@Z
+0x004d7080 ??1Timer_00792df0@@QAE@XZ
+0x0086bf80 ?IsReady@Engine_00792df0@@QBE_NXZ
+0x007834d0 ?LoadScripts@Engine_00792df0@@QAEXXZ
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00792df0@@A
+0x00792d50 ?PostDeferred@Options_00665480@@QAEXXZ
+0x009a5464 ??_C@_0BH@EKJFBCJD@cvAudioSystem?3?3Startup?$AA@

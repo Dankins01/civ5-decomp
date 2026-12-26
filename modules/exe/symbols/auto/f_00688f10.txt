@@ -1,0 +1,5 @@
+0x00688f10 ?DrawFrame_00688f10@DrawBatch_006888e0@@QAEXHE@Z
+0x00b21f30 ?g_kScreen_00b21f30@@3UScreenRect_00688ab0@@B
+0x00688ab0 ?ProjectRect@Projection_00688ab0@@QBEXPAUScreenRect_00688ab0@@PBURect_00688ab0@@@Z
+0x00688b80 ?GetBounds@RectStream_00688b80@@QAEXPAUSizedRect_00688b80@@@Z
+0x00688990 ?AddAdditive@DrawBatch_006888e0@@QAEXABUKey_00688990@@HE@Z

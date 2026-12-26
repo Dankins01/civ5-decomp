@@ -1,0 +1,11 @@
+0x004b0f30 ?PostScore@Leaderboard_004b0f30@@QAEXH@Z
+0x004af240 ?Set@?$CCallResult@VLeaderboard_004b0f30@@UFound_004b0f30@@@@QAEX_KPAVLeaderboard_004b0f30@@P82@AEXPAUFound_004b0f30@@_N@Z@Z
+0x004af3b0 ?GetLog_00845a50@@YAPAVFILogFile@@XZ
+0x02c712e4 ?g_pHost_004976c0@@3PAUHost_004976c0@@A
+0x006c7f00 ?CreateGame_004b0f30@@YA?AV?$Lent_004b0f30@VGame_004b0f30@@@@XZ
+0x004b05a0 ?GetName@Leaderboard_004b0f30@@QAE_NAAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@0@Z
+0x004afc90 ?OnFound@Leaderboard_004b0f30@@QAEXPAUFound_004b0f30@@_N@Z
+0x060274f4 _s_pLogFileMgr
+0x00945fb8 ??_C@_0EG@DHJODPJI@Leaderboard?5score?5not?5posted?5bec@
+0x00946000 ??_C@_0FM@FNDLIHND@Leaderboard?5score?5not?5posted?5bec@
+0x0094605c ??_C@_0CP@GEPBNGGP@FindOrCreateLeaderboard?3?5leaderb@

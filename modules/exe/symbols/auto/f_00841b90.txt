@@ -1,0 +1,9 @@
+0x00841b90 ?Reset@Settings_00841b90@@QAEXXZ
+0x0045fda0 ?Assign@String_00841b90@@QAEXHPBDH@Z
+0x009c9810 ??_C@_0BA@FKDNFKID@AudioParams?4xml?$AA@
+0x009c97fc ??_C@_0BB@HMDOKPCP@AudioDefines?4xml?$AA@
+0x009c97e8 ??_C@_0BC@FMDIEKAI@AudioContexts?4xml?$AA@
+0x009c97d4 ??_C@_0BD@LHDBMEBL@Audio2DScripts?4xml?$AA@
+0x009c97c0 ??_C@_0BD@CKDOCFGN@Audio3DScripts?4xml?$AA@
+0x009c97a4 ??_C@_0BL@EIGIBLBO@AudioSoundscapeScripts?4xml?$AA@
+0x009c9794 ??_C@_0O@LHPKKJCB@?4?2Miles?2win32?$AA@

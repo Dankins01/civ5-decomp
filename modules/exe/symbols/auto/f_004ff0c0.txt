@@ -1,0 +1,6 @@
+0x004ff0c0 ?Clear@Object_004ff110@@AAEXXZ
+0x0082a120 ?Register@Entry_0082a120@@QAEXXZ
+0x004feb00 ?DeleteLists@Object_004feb00@@QAEXXZ
+0x00616210 ?Reset@PairReset_00404990@@QAEXXZ
+0x00a33f80 ?g_kFormations_00a33f80@@3VPairReset_00404990@@A
+0x004fef40 ?DeleteLists@Object_004ff110@@QAEXXZ

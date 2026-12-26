@@ -1,0 +1,9 @@
+0x0086faa0 ?PrepareReload@Engine_00841ca0@@QAEXPBD@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x0087e420 ?IsUsed@PathState_0087ed30@@QBE_NXZ
+0x0087ef10 ?EnableHostsAndReset@PathState_0087ed30@@QAEXXZ
+0x00881e60 ?RemoveAll@Group_0091c390@@QAEXXZ
+0x00881ac0 ?Fade@Pair_00881ac0@@QAE_NM@Z
+0x0086eef0 ?StopAll@Engine_00841ca0@@QAEXXZ
+0x0086f7e0 ?Update@Engine_00841ca0@@QAEXXZ
+0x009cf64c ??_C@_0BL@IOBILFP@HOTLOADING?5Audio?5file?5?8?$CFs?8?$AA@

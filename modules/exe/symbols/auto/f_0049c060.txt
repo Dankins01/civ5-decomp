@@ -1,0 +1,15 @@
+0x0049c060 ?Draw@App_0049c060@@QAEXM@Z
+0x00682d80 ?Draw@VUIManager_004d3970@@QAEXH@Z
+0x02c5941c ?g_pUI_004d3970@@3PAVVUIManager_004d3970@@A
+0x00c16532 ?g_bLinearize_00c16532@@3_NA
+0x00c16534 ?g_uiSamples_00c16534@@3IA
+0x004b8110 ?Draw@Converter_004b8110@@QAEXHPAX@Z
+0x00b49340 ?g_kConverter_00b49340@@3VConverter_004b8110@@A
+0x0082cdb0 ?FinishCapture@Textures_004d5880@@QAEXH@Z
+0x0082cbe0 ?Finish@Textures_004d5880@@QAEXH@Z
+0x0082bb10 ?Flush@Textures_004d5880@@QAEXXZ
+0x008255d0 ?Update@Textures_004d5880@@QAEXXZ
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_004d5880@@A
+0x0079c9e0 ?ForwardFloat@IFloatHandler_00723990@@QAEXM@Z
+0x00b4a438 ?g_pManager_00b4a438@@3PAVIFloatHandler_00723990@@A
+0x0049bb80 ?DrawMovie@App_0049c060@@QAEXXZ

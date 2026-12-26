@@ -1,0 +1,2 @@
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@QAE?AUHandle_00619bb0@@HH@Z
+0x00619a80 ?FindEntry@HandlerSet_00620b60@@QAE?AUIter_00619a80@@HH@Z

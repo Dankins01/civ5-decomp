@@ -1,0 +1,16 @@
+0x0079e730 ?Close@View_0079e730@@QAEXXZ
+0x01893980 ?g_iFirstSlot_0079e860@@3HA
+0x02894a00 ?g_iSecondSlot_0079e860@@3HA
+0x02895780 ?g_kSystem_0079e860@@3VSystem_0079e860@@A
+0x0079e630 ?Unregister_0079e630@@YAXABUDelegate_0079e630@@@Z
+0x0079d8a0 ?OnMessage_0079e860@@YAXXZ
+0x0064b400 ?ClearCommands@CmdListOwner_0064b400@@QAEXXZ
+0x0064c3a0 ?Clear@CmdListOwner_0064b400@@QAEXXZ
+0x0059e070 ?Reset@System_0059e070@@QAEXXZ
+0x0059dfe0 ?Close@System_0059e070@@QAEXXZ
+0x004205b0 ?Close@Windows_007a9ec0@@QAEXUWindowId_007a9ec0@@@Z
+0x02c63830 ?g_pkWindows_007a9ec0@@3PAVWindows_007a9ec0@@A
+0x008255b0 ?DeleteTask@Queue_007a9ec0@@QAEHPAX@Z
+0x02ea1430 ?g_pkQueue_007a9ec0@@3PAVQueue_007a9ec0@@A
+0x005ece30 ?ClearSlot@Slots_007a9ec0@@QAEXI@Z
+0x01893958 ?g_kSlots_007a9ec0@@3VSlots_007a9ec0@@A

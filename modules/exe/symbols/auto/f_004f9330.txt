@@ -1,0 +1,6 @@
+0x004f9330 ?Add@HighlightSystem_004f50a0@@QAEXABURequest_004f9330@@@Z
+0x004f65e0 ??0Owner_004f6650@@QAE@XZ
+0x004f6df0 ??0Owner_004f6650@@QAE@ABU0@@Z
+0x0045fda0 ?Assign@Text_0045fda0@@QAEXHPBDH@Z
+0x004f6650 ??1Owner_004f6650@@QAE@XZ
+0x004f8700 ?GrowSize@?$FFastVector@UOwner_004f6650@@$0A@$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UOwner_004f6650@@$0A@@@@@QAEXI@Z

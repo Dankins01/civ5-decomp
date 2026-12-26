@@ -1,0 +1,5 @@
+0x0075a480 ?Write@Stream_0075a5a0@@QAEHHHH@Z
+0x009399e8 __imp__WinHttpReadData@16
+0x009399ec __imp__WinHttpQueryHeaders@24
+0x009399f0 __imp__WinHttpReceiveResponse@8
+0x0075a250 ?Queue@Stream_0075a5a0@@QAEXPBDI@Z

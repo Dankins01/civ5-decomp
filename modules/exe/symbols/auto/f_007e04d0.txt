@@ -1,0 +1,7 @@
+0x007e04d0 ??1Mail_007e0280@@UAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x007de030 ?Start@Task_007de030@@QAEXXZ
+0x007dca70 ?ShutdownSsl@SslConnection_007dca70@@QAEXXZ
+0x0040d5b0 ??1StringList_004b36e0@@QAE@XZ
+0x006cd920 ?DestroyAll@PairList_007e04d0@@QAEXPAUStringPair_004cbc50@@0@Z
+0x009c3000 ??_7Mail_007e0280@@6B@

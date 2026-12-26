@@ -1,0 +1,2 @@
+0x004dbe10 ?OnEvent_004dbe10@HandlerSet_004e1a90@@QAEXH@Z
+0x004dba20 ?GetMatrix@HandlerSet_004e1a90@@QAE?AUMatrix_004dbe10@@ABUElem_004d9010@@@Z

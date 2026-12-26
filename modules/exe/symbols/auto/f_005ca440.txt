@@ -1,0 +1,13 @@
+0x005ca440 ?Close@World_005ca2f0@@QAEXXZ
+0x00950abc ??_7Timelines_005ca440@@6B@
+0x004c3dd0 ?RunAll@CallQueues_005ca440@@QAEXXZ
+0x004c3e20 ?RunAll@KindQueues_005ca440@@QAEXXZ
+0x004c73f0 ?Clear@CmdList_0062c580@@QAEXXZ
+0x005c84b0 ?Release@Object_005c84b0@@QAEXXZ
+0x005c5510 ?Clear@Object_005c5510@@QAEXXZ
+0x0084c200 ??0Object_0084c200@@QAE@XZ
+0x0084bfd0 ??1Object_0084c200@@UAE@XZ
+0x0084bf80 ?Start@Object_0084c200@@QAE_NXZ
+0x0084bb60 ?Close@Object_0084c200@@QAE_NXZ
+0x005ca2f0 ?PassHandlers@World_005ca2f0@@QAEXXZ
+0x005ca110 ?ReleaseModels@World_005ca2f0@@QAEXXZ

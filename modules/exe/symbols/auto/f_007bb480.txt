@@ -1,0 +1,4 @@
+0x007bb480 ?PopOrder@Player_007bb480@@QAEHPAUOrder_007bb480@@@Z
+0x0059f750 ?Swap_007bb480@@YAXPAUOrder_007bb480@@0@Z
+0x0093930c __imp__EnterCriticalSection@4
+0x00939310 __imp__LeaveCriticalSection@4

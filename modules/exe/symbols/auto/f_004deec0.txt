@@ -1,0 +1,5 @@
+0x004deec0 ?Rebuild@Owner_004dee60@@QAEXABIH@Z
+0x004dd220 ?Assign@HandleVector_004dc860@@QAEXABV1@@Z
+0x004d9b50 ?Destroy@City_004deec0@@QAEXXZ
+0x004d9c60 ?Create@City_004deec0@@QAE_NXZ
+0x004dedc0 ?DrawOverlay@Owner_004dee60@@QAEXPBUModel_004dedc0@@HPAHPBUD3DXMATRIX@@@Z

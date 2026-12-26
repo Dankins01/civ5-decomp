@@ -1,0 +1,3 @@
+0x00850120 ?erase@?$vector@URec_00850120@@V?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@@std@@QAE?AV?$_Vector_iterator@URec_00850120@@V?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@@2@V?$_Vector_const_iterator@URec_00850120@@V?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@@2@@Z
+0x0084f330 ??$_Copy_opt@PAURec_00850120@@PAU1@Urandom_access_iterator_tag@std@@@std@@YAPAURec_00850120@@PAU1@00Urandom_access_iterator_tag@0@U_Nonscalar_ptr_iterator_tag@0@U_Range_checked_iterator_tag@0@@Z
+0x0084f990 ??$_Destroy_range@V?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@@std@@YAXPAURec_00850120@@0AAV?$FSTL_Tagged_Allocator@URec_00850120@@$0A@$0A@$03@@U_Nonscalar_ptr_iterator_tag@0@@Z

@@ -1,0 +1,8 @@
+0x0078f310 ??0Record_0078e6f0@@QAE@XZ
+0x0078e570 ?GrowSize@?$FFastVector@UElem_0078e570@@$00$0M@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_0078e570@@$00@@@@QAEXI@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@
+0x00a13e8c ??_7logic_error@std@@6B@
+0x00a13e9c ??_7length_error@std@@6B@

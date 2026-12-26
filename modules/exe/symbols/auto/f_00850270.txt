@@ -1,0 +1,7 @@
+0x00850270 ?RemoveBlends@Base_008508a0@@QAEXH@Z
+0x00850120 ?erase@?$vector@URec_00850120@@V?$allocator@URec_00850120@@@std@@@std@@QAE?AV?$_Vector_iterator@URec_00850120@@V?$allocator@URec_00850120@@@std@@@2@V?$_Vector_const_iterator@URec_00850120@@V?$allocator@URec_00850120@@@std@@@2@@Z
+0x0091f6b0 ?GetBlend_0091f6b0@@YAHPBUNode_0091f6b0@@@Z
+0x0091f5e0 ?GetField24_009bc200@@YAPAXPAUUnk_009bc200@@@Z
+0x0091f5d0 ?Add10_009bc1f0@@YAPADPAD@Z
+0x0091f410 ?ReadFirstDword_009bc030@@YAHPBH@Z
+0x0091fb60 ?FreeBlend_0091fb60@@YAXH@Z

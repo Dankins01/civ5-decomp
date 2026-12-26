@@ -1,0 +1,12 @@
+0x004ba980 ??1Screen_004bab70@@QAE@XZ
+0x0094b6a8 ??_7Base_004bad70@@6B@
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0058a590 ?Close@Owner_0058a210@@QAEXXZ
+0x00589ca0 ?Erase@Owner_00589ca0@@QAEXH@Z
+0x00c27d00 ?g_kView_00c27d00@@3VView_004baf90@@A
+0x006bd1a0 ?Destroy@Base_006bd1a0@@QAEXXZ
+0x00496290 ??1Path_004b2050@@QAE@XZ
+0x0094b6cc ??_7Screen_004bab70@@6BSecond_004be540@@@
+0x0094b6d0 ??_7Screen_004bab70@@6BBase_004bad70@@@

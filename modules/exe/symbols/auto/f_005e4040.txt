@@ -1,0 +1,6 @@
+0x005e4040 ?Handle8_005e4100@@YAXXZ
+0x005e4040 ?RemoveEntries@Object_005e2a70@@QAEXPBH@Z
+0x018918c0 ?g_iQuality_005e2a70@@3HA
+0x005e2ad0 ?Get@Lists_005e4040@@QAEPAUEntries_005e4040@@H@Z
+0x005e13b0 ??$swap@UEntry_005e13b0@@@std@@YAXAAUEntry_005e13b0@@0@Z
+0x0064b6d0 ?Add@Queue_005e2a70@@QAEXHABUHandler_005e2a70@@H@Z

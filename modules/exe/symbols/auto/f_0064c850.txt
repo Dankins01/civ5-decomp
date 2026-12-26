@@ -1,0 +1,6 @@
+0x0064c850 ?SetWorld@HandlerSet_0064c000@@QAEXABQAVWorld_0064c850@@@Z
+0x0059cb00 ?Reserve@InstructionCache@@QAEXI@Z
+0x02bf5880 ?g_akCommands_02bf5880@@3VInstructionCache@@A
+0x005ca620 ?Reserve@Buffer_00621020@@QAEXI@Z
+0x0064c000 ?RegisterHandlers@HandlerSet_0064c000@@QAEXXZ
+0x0064c4d0 ?ReadList@HandlerSet_0064c000@@QAEXXZ

@@ -1,0 +1,2 @@
+0x0047aaa0 ?FindChild_0047aaa0@@YAPAUXmlNode_00479720@@PAU1@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x0047aba0 ?first_node_0047aba0@@YGPAUxml_node_0047aba0@@PBU1@PBDI@Z

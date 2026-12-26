@@ -1,0 +1,17 @@
+0x0079a5f0 ?ReadGame_0079a5f0@@YG_NPAVFDataStream@@@Z
+0x009a713a ?g_szEmpty_009a713a@@3QBDB
+0x009a75b8 ??_7PackedStream_0079a5f0@@6B@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_0079a5f0@@YAPAXXZ
+0x0045fda0 ?Assign@String_0079a5f0@@QAEXHPBDH@Z
+0x004795d0 ?ReadInt@FDataStream@@QAEXPAH@Z
+0x006c7f30 ?GetGame_0079a5f0@@YA?AULentGame_0079a5f0@@XZ
+0x006c7f60 ?GetMap_0079a5f0@@YA?AULentMap_0079a5f0@@XZ
+0x006c7f90 ?GetTeam_0079a5f0@@YA?AULentTeam_0079a5f0@@H@Z
+0x006c7fd0 ?GetPlayer_0079a5f0@@YA?AULentPlayer_0079a5f0@@H@Z
+0x004858f0 ?Finish@Checksum_0079a5f0@@QAEXXZ
+0x0080e932 ?EndUnpacking_0079a5f0@@YAHPAX@Z
+0x0080e92c ?EndPacking_0079a5f0@@YAHPAX@Z
+0x00485790 ?WriteDigest_0079a5f0@@YA?AUString_0079a5f0@@PBE@Z
+0x00478b10 ??1BaseStream_0079a5f0@@UAE@XZ
+0x00799570 ??0PackedStream_0079a5f0@@QAE@PAVFDataStream@@_N1@Z

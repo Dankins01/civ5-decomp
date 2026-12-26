@@ -1,0 +1,13 @@
+0x006884b0 ?Open@UIManager_00683da0@@QAEXXZ
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x006a5300 ?Prepare_006a5300@@YAXXZ
+0x0049ad80 ?PostNetSession_0049ad80@@YAXH@Z
+0x0077f3d0 ?Add@Owner_0077f3d0@@QAEXPAUTarget_00780140@@@Z
+0x02c62ec8 ?g_pkRegistry_004933d0@@3PAURegistry_004933d0@@A
+0x0067b820 ?Reset@Control_0067b820@@QAEXXZ
+0x00684540 ?Acquire@PoolObject_00b229b0@@SAPAV1@XZ
+0x006811b0 ?Clear@UIManager_00683da0@@QAEXXZ
+0x00685340 ?LoadColors@UIManager_00683da0@@QAEXXZ
+0x00683da0 ?OnEvent@UIManager_00683da0@@QAEXPBUEvent_00683da0@@@Z
+0x00971b08 ??_C@_0ED@PFOCAKKL@select?5Red?0?5Green?0?5Blue?0?5Alpha?5f@
+0x00971b50 ??_C@_0MK@KBPFDGCE@SELECT?5IconFontTextureFile?0?5Icon@

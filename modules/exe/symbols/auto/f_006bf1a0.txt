@@ -1,0 +1,10 @@
+0x006bf1a0 ?Setup@TextControl_006bf1a0@@QAEXXZ
+0x00560640 ?GetMember@MemberGetter_006d0c40@@QBEHXZ
+0x005608f0 ?FindIndex@NameTable_005608f0@@QAEIABUNameRef_005608f0@@@Z
+0x004d85d0 ?Find@Table_006be550@@QAEHH@Z
+0x00685c30 ?GetFont_00685c30@UIManager@@QAEPAVFont_0067dc80@@PBD@Z
+0x02c5941c ?g_pkUIManager_006bf1a0@@3PAVUIManager@@A
+0x0098293c ?g_szFont_0098293c@@3QBDB
+0x006be550 ?SetSource@Control_006be550@@QAEXPAVMemberGetter_006d0c40@@@Z
+0x006be3a0 ?Layout@Panel_006be3a0@@QAEXXZ
+0x0069a930 ?UpdateLayout@Control_0069b1b0@@QAEXXZ

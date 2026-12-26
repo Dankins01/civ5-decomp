@@ -1,0 +1,4 @@
+0x007bc090 ?Open@Track_007bc090@@QAEHPAUDevice_007bc090@@@Z
+0x00889881 ?ServiceThunk_009263db@@YGKK@Z
+0x00889868 ?ServiceThunk_009263c2@@YGKK@Z
+0x008898b3 ?ServiceThunk_0092640d@@YGKKK@Z

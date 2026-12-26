@@ -1,0 +1,16 @@
+0x00871650 ?LoadContext@AudioManager_00871650@@QAE_NABV?$vector@HV?$allocator@H@std@@@std@@H@Z
+0x009cf470 ?g_szNotReady_009cf470@@3QBDB
+0x009cf488 ??_C@_0DG@GPIFJKEN@ERROR?3?5Could?5not?5alloc?5sound?5obj@
+0x009cee0c ??_C@_0DJ@LLPOOIIM@FAudioManager?3?3LoadContext?$CI?$CJ?3?5Co@
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x009ce472 ?g_szEmpty_0086db70@@3QBDB
+0x00870de0 ?AllocateHandle_00870de0@@YAPAHXZ
+0x008842b0 ?Unload@Sound_008842b0@@QAE_NXZ
+0x00884510 ?Clear@Player_00884510@@QAEXXZ
+0x00885090 ?PlayScript@Player_00884f70@@QAE_NIHHPBVString_00885090@@_NH0@Z
+0x008708d0 ?Free@Pool_008708d0@@QAEXPAUObject_008708d0@@@Z
+0x05efca24 ?g_kHandles_05efca24@@3VHandleTable_00870de0@@A
+0x008807e0 ?GetContext@Owner_00881730@@QAEHH@Z
+0x05efca20 ?g_pBGLoader_05efca20@@3PAVOwner_00881730@@A
+0x0086ce40 ?FindItem@Groups_0086ce40@@QAEPAUItem_0086ce40@@I@Z
+0x05efc9b0 ?g_pkEngine_00665d50@@3PAVEngine_00665d50@@A

@@ -1,0 +1,5 @@
+0x004db270 ?Finish@Animator_004dcdd0@@QAEXPBUMesh_0084b3f0@@IMPAUEntry_004da7a0@@HHPAUMesh_004f5b80@@PAUPose_0084b670@@@Z
+0x0091f730 ?BuildWorld_004da7a0@@YAXPBUSkeleton_004da7a0@@HHPBUWork_004da7a0@@PBUMatrix_004da7a0@@PAUWorld_004da7a0@@@Z
+0x0084b3f0 ?BuildMatrices@Blend_0084b670@@QAEHHPBUMesh_0084b3f0@@HHPAPAUUnk_009bbce0@@PAURow_0084b3f0@@@Z
+0x0084caa0 ??0Class_008e6c80@@QAE@XZ
+0x004da690 ?Sample@Sampler_004da7a0@@QAEXPAUEntry_004da7a0@@@Z

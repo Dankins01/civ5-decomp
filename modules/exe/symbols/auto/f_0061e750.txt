@@ -1,0 +1,4 @@
+0x0061e750 ?OnEvent_0061e750@HandlerSet_00620b60@@QAEXH@Z
+0x0061dcf0 ?Add@CallQueue_0061dcf0@@QAEXPAVMessage_00601f70@@ABUCall_00601f70@@H@Z
+0x00619a80 ?FindEntry@HandlerSet_00620b60@@AAE?AUIter_00619a80@@HH@Z
+0x0061b9b0 ?SetPercent@HandlerSet_00620b60@@AAEXUHandle_0061b9b0@@ABH@Z

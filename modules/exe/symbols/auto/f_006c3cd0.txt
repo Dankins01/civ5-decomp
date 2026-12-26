@@ -1,0 +1,11 @@
+0x006c3cd0 ?Draw@Drawable_006c3cd0@@QAEXPAVBatch_006c3cd0@@ABUVector2_006c3cd0@@ABM22ABURect_006c3cd0@@@Z
+0x00822900 ?GetRecord@Textures_006c3cd0@@QAEPBURecord_006c3cd0@@H@Z
+0x0082a0e0 ?ReleaseHandle@Textures_006c3cd0@@QAEHI@Z
+0x02ea1430 ?g_pkTextures_006c3cd0@@3PAVTextures_006c3cd0@@A
+0x0082ee30 ?GetBits_006c3cd0@@YAHH@Z
+0x0085b020 ?Report@Log_006c3cd0@@QAEXXZ
+0x007e14d0 ?Allocate@Log_006c3cd0@@QAEPAUData_006c3cd0@@PAX@Z
+0x00832e00 ?PushEntry@Queue_006c3cd0@@QAEXHHF@Z
+0x02c5941c ?g_pkState_006c3cd0@@3PAUState_006c3cd0@@A
+0x00983f0c ?g_akModes_006c3cd0@@3QBUMode_006c3cd0@@B
+0x006c3690 ?BuildRecord41@Drawable_006c3cd0@@QAEIPAX@Z

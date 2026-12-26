@@ -1,0 +1,15 @@
+0x006dd400 ?ReadRecord_00704b50@@YAXPAUlua_State@@PAUBody_00704b50@@@Z
+0x0086b790 ??4LuaIterator_0077e690@@QAEAAV0@ABV0@@Z
+0x0086ad10 ??0LuaObject_0077e690@@QAE@PAUlua_State@@H@Z
+0x0086b230 ??1LuaObject_0077e690@@QAE@XZ
+0x0086aea0 ?Push@LuaObject_0077e690@@QBE_NXZ
+0x0086ba10 ?begin@LuaObject_0077e690@@QBE?AVLuaIterator_0077e690@@XZ
+0x0086baa0 ?end@LuaObject_0077e690@@QBE?AVLuaIterator_0077e690@@XZ
+0x0086b530 ??8LuaIterator_0077e690@@QBE_NABV0@@Z
+0x0086b580 ??ELuaIterator_0077e690@@QAEAAV0@XZ
+0x0088952e _lua_gettop
+0x00889576 _lua_settop
+0x00889546 _lua_toboolean
+0x0088954c _lua_tointeger
+0x00889564 _lua_tolstring
+0x00889552 _lua_tonumber

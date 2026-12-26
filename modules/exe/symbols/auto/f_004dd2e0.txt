@@ -1,0 +1,7 @@
+0x004dd2e0 ?SetSkeleton@Scene_005ca8f0@@QAEXPAUSkeleton_005ca8f0@@@Z
+0x0084d8d0 ?GetItem@Items_004dcdd0@@QAEHI@Z
+0x00850d90 ?GetMesh@Model_004f5b80@@QAEPAUMesh_004f5b80@@XZ
+0x004dcdd0 ?Update@Animator_004dcdd0@@QAEXPAVModel_004f5b80@@PAX@Z
+0x004da7a0 ?UpdateAttached_004dd2e0@@YAXXZ
+0x004dc9f0 ?Pose@Poser_004dd2e0@@QAEXHPAUMesh_004f5b80@@PAX@Z
+0x00889ce2 _memset

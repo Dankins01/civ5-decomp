@@ -1,0 +1,15 @@
+0x0049c160 ?Dispatch@Window_0049d0d0@@QAE_NHHHH@Z
+0x004972f0 ?AllocTrace_004972f0@@YAPAXXZ
+0x00821880 ?CheckDevice_0049c160@Textures_0044d0f0@@QAEXXZ
+0x02ea1430 ?g_pkTextures_0044d0f0@@3PAVTextures_0044d0f0@@A
+0x007909b0 ?Refresh_0049c160@Options_00665480@@QAEX_N@Z
+0x02c63570 ?g_kOptions_00665480@@3VOptions_00665480@@A
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x0049b390 ?PushMessage1b_0049b390@MessageQueue_005d9d50@@QAEPAJXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_akQueues_004aed70@@3PAVMessageQueue_005d9d50@@A
+0x00687920 ?OnMessage@Input_00687920@@QAE_NPAXIII@Z
+0x00687c40 ?OnMouseMessage@Input_00687920@@QAE_NPAXIII@Z
+0x02c5941c ?g_pUI_004d3970@@3PAVUIManager_004d3970@@A
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x00492d20 ?ClipToWindow_00492d20@Unk_00492d20@@QAEXXZ

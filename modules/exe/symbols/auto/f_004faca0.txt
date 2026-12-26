@@ -1,0 +1,9 @@
+0x004faca0 ?Bind@System_004fad20@@AAEXXZ
+0x004f2430 ?Load@Styles_005ccc70@@QAE_NPBD@Z
+0x00b75ff8 ?g_kStyles_005ccc70@@3VStyles_005ccc70@@A
+0x004f8b10 ?Add_004f8b10@HighlightSystem_004f50a0@@QAEXABURequest_004faca0@@@Z
+0x004faa20 ?Add_004faa20@HighlightSystem_004f50a0@@QAEXABURequest_004faca0@@@Z
+0x004f5010 ?Add@HighlightSystem_004f50a0@@QAEXABURequest_004f5010@@@Z
+0x004f50a0 ?Add@HighlightSystem_004f50a0@@QAEXABURequest_004f50a0@@@Z
+0x004f9330 ?Add@HighlightSystem_004f50a0@@QAEXABURequest_004f9330@@@Z
+0x009523fc ??_C@_0P@NCJHGPME@Highlights?4xml?$AA@

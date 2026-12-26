@@ -1,0 +1,13 @@
+0x005903c0 ?Handle@Handler_005903c0@@QAEXHPAUEntry_00851380@@HH@Z
+0x0045e5c0 ?GetInitData_005903c0@Text_0045e5d0@@SAPAXXZ
+0x0045e5d0 ?Format_0045e5d0@@YA?AUText_0045e5d0@@HPBDZZ
+0x00589b30 ?Notify@Notifier_00589b30@@QAEXH@Z
+0x00c27d00 ?g_kLeaders_004ba590@@3VLeaders_004ba590@@A
+0x00852260 ?HasCount@Counted_008ec7d0@@QBE_NXZ
+0x00852540 ?CollectSamplers@ParamSource_00852380@@QAEHPAUSamplerInfo_00852540@@@Z
+0x008521a0 ?GetField_008ec710@@YIHPAX@Z
+0x0058fcc0 ?BindTextures@Handler_005903c0@@QAEXHHPBUSamplerInfo_00852540@@PBUEntry_00851380@@H@Z
+0x0058ff10 ?BindShader@Handler_005903c0@@QAEXHHHH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0095e67c ??_C@_0DM@LEAACJEO@Found?5NULL?5material?5info?4?5?5This?5@
+0x0095e6b8 ??_C@_0EK@BFIBLNAF@Found?5material?5info?5without?5para@

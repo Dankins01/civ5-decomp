@@ -1,0 +1,5 @@
+0x007d44c0 ?FindSlot@SlotCheck_007d4370@@QAEHABVNamedEntry_007d34a0@@_N@Z
+0x006c7ec0 ?GetPreGame_007d44c0@@YA?AV?$Lent_007d44c0@VPreGame_007d44c0@@@@XZ
+0x007d3450 ?NameEquals@NamedEntry_007d34a0@@QBE_NABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x007d4370 ?CanJoin@SlotCheck_007d4370@@QAE_NIPBVNamedEntry_007d34a0@@@Z
+0x007d30f0 ?IsSlotReady@SlotCheck_007d4370@@QAEHH@Z
