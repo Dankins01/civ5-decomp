@@ -1,0 +1,5 @@
+0x008593c0 ?SimplexNoise_008593c0@@YAMPBM@Z
+0x00b32448 ?g_aiPermutation_00b32448@@3PAHA
+0x00b323b8 ?g_aaiGradients_00b323b8@@3PAY02HA
+0x009cb5f0 __real@428c0000
+0x00a1bd74 __real@4b000000

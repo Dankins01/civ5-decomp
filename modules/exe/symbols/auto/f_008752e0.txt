@@ -1,0 +1,12 @@
+0x00422eb0 ?AudioLog_00422eb0@@YA_NHPBDZZ
+0x0086db70 ?GetDeviceName@Engine_0086db70@@QAEPBDH_N@Z
+0x05efc9b0 ?g_pkEngine_0086db70@@3PAVEngine_0086db70@@A
+0x00884340 ?Reset@Child_00874620@@QAEXXZ
+0x00884470 ?Start@Child_00874620@@QAEXH@Z
+0x008752e0 ?UpdateFade@Sound_008752e0@@QAEXXZ
+0x00874e70 ?Pause@Sound_008752e0@@QAE_NXZ
+0x00a1bd28 __real@bf800000
+0x00a1bd10 __mask@@AbsFloat@
+0x009cff98 ??_C@_0CF@BDJLNHGH@INFO?3?5FADE?3?5Done?5fading?5out?5for?5@
+0x009cffc0 ??_C@_0CE@NLBHKPLD@INFO?3?5FADE?3?5Done?5fading?5in?5for?5?8@
+0x00a1be68 __real@3f50624dd2f1a9fc

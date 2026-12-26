@@ -1,0 +1,14 @@
+0x004e45f0 ?UpdateModelStats@SkinnedModel_004e45f0@@QAE_NXZ
+0x004e3b30 ?CountKnownBones@SkinnedModel_004e45f0@@QBEHPBUgranny_model@@@Z
+0x004e2db0 ?FindBone@SkinnedModel_004e45f0@@QBEIPBUgranny_bone@@@Z
+0x004e2900 ?ResetSlots@SkinnedModel_004e45f0@@QAEXXZ
+0x004e2bd0 ?Allocate@SkinnedModel_004e45f0@@QAE_NXZ
+0x005622a0 ?IsActive@SkinnedModel_004e45f0@@QAEHPBUgranny_mesh@@@Z
+0x00562260 ?GetBoneCount@SkinnedModel_004e45f0@@QAEHPBUgranny_mesh@@@Z
+0x00851810 ?GetPassCount@SkinnedModel_004e45f0@@QAEHPBUgranny_mesh@@@Z
+0x005625b0 ?GetTriangleCount@SkinnedModel_004e45f0@@QAEHPBUgranny_mesh@@@Z
+0x005625e0 ?GetSkinCount@SkinnedModel_004e45f0@@QAEIPBUgranny_mesh@@@Z
+0x00561d40 ?SetLink@SkinnedModel_004e45f0@@QAEXIPBUModelStats_004e45f0@@@Z
+0x0091f170 ?IsRigid_004e45f0@@YA_NPBUgranny_mesh@@@Z
+0x0091f1a0 ?GetVertexCount_004e45f0@@YAHPBUgranny_mesh@@@Z
+0x0091f150 ?GetIndexCount_004e45f0@@YAHPBUgranny_mesh@@@Z

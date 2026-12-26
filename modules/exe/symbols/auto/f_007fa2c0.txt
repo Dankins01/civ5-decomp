@@ -1,0 +1,8 @@
+0x007fa2c0 ?CreateEmitter_007fa2c0@@YAHPAPAUEmitter_007fa2c0@@HPBMPAUDescription_007fa2c0@@PAUSystem_007fa2c0@@@Z
+0x00809df0 ?PoolAlloc_007fa2c0@@YAPAXPAUPool_007fa2c0@@@Z
+0x00b2fcc8 $SG3504
+0x0080aad0 ?CreateList_007fa2c0@@YAHPAPAUList_007fa2c0@@PBDHPAUPool_007fa2c0@@2@Z
+0x00809e50 ?PoolFree_007fa2c0@@YAHPAX@Z
+0x02c72cb4 ?g_bOwnPools_007fa2c0@@3HA
+0x00809ce0 ?CreatePool_007fa2c0@@YAHPAPAUPool_007fa2c0@@PAXHHH@Z
+0x00800be0 ?InitEmitter_007fa2c0@@YAXPAUEmitter_007fa2c0@@PBMPAUDescription_007fa2c0@@H@Z

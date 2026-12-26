@@ -1,0 +1,14 @@
+0x004f4b50 ?Draw@Drawer_004f4b50@@QAEXPAVCommands_004f4b50@@HAAUOverlay_004f4b50@@@Z
+0x00664080 ?SetTranslation_004f4b50@@YAPAXPAXPBUVec4_004f4b50@@@Z
+0x007e1530 ?Lock@Buffer_004f4b50@@QAEPAUConstants_004f4b50@@PAVCommands_004f4b50@@@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0080e76c _D3DXMatrixTranslation@16
+0x0080e772 _D3DXMatrixScaling@16
+0x00832e00 ?Push@Commands_004f4b50@@QAEXHHF@Z
+0x0085b020 ?Unlock@Buffer_004f4b50@@QAEXXZ
+0x00a1bcd0 __mask@@NegFloat@
+0x00c16574 ?g_pkSource_004f4b50@@3PAUSource_004f4b50@@A
+0x00c165e0 ?g_kViewProjection_004f4b50@@3UD3DXMATRIX_004f4b50@@B
+0x00c166e0 ?g_kGrid_004f4b50@@3UGrid_004f4b50@@A
+0x00c27170 ?g_akFirst_00c27170@@3PAUCorner_00666ff0@@A
+0x00c27190 ?g_akLast_00c27190@@3PAUCorner_00666ff0@@A

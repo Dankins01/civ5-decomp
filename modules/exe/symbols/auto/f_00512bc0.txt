@@ -1,0 +1,2 @@
+0x00512bc0 ??0GridIterator_00512bc0@@QAE@PAUGrid_00512bc0@@URect_00512bc0@@@Z
+0x005124d0 ?SkipEmpty@GridIterator_00512bc0@@QAEXXZ

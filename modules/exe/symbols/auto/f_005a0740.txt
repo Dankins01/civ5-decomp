@@ -1,0 +1,8 @@
+0x005a0740 ?SetConstants@Ground_005a0740@@QAEXH@Z
+0x007e1320 ?MapItem@ConstantBuffer_005a0740@@QAEPAUItemConstants_005a0740@@H@Z
+0x007e1340 ?MapWater@ConstantBuffer_005a0740@@QAEPAUWaterConstants_005a0740@@H@Z
+0x007e1550 ?Map@ConstantBuffer_005a0740@@QAEPAUGroundConstants_005a0740@@H@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0084d8c0 ?Unmap@ConstantBuffer_005a0740@@QAEXH@Z
+0x00a1bcd0 __mask@@NegFloat@
+0x04daec48 ?g_akBuffers_005a0740@@3PAVConstantBuffer_005a0740@@A

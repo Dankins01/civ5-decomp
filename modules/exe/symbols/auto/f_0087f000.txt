@@ -1,0 +1,17 @@
+0x0087f000 ?Init@Ambience_0087f000@@QAEXHMH@Z
+0x004603a0 ?GetBelow@Random_0087f000@@QAEII@Z
+0x00885550 ?GetRandom_0087f000@@YAPAVRandom_0087f000@@XZ
+0x0086cd20 ?Get2DSound@Engine_0087f000@@QAEPAXH@Z
+0x0086cd80 ?Get3DSound@Engine_0087f000@@QAEPAXH@Z
+0x0086cde0 ?GetAmbience@Engine_0087f000@@QAEPAUData_0087f000@@H@Z
+0x05efc9b0 ?g_pkEngine_0087f000@@3PAVEngine_0087f000@@A
+0x0087edd0 ?reserve@?$vector@UVoice2D_0087f000@@V?$allocator@UVoice2D_0087f000@@@std@@@std@@QAEXI@Z
+0x0087edd0 ?reserve@?$vector@UVoice3D_0087f000@@V?$allocator@UVoice3D_0087f000@@@std@@@std@@QAEXI@Z
+0x00880f90 ?push_back@?$vector@UVoice2D_0087f000@@V?$allocator@UVoice2D_0087f000@@@std@@@std@@QAEXABUVoice2D_0087f000@@@Z
+0x00880f90 ?push_back@?$vector@UVoice3D_0087f000@@V?$allocator@UVoice3D_0087f000@@@std@@@std@@QAEXABUVoice3D_0087f000@@@Z
+0x00a1bc68 __real@00000000
+0x00a1bd28 __real@bf800000
+0x00a1bc70 __real@4f800000
+0x00a1bc94 __real@3a83126f
+0x00a1bd30 __real@41f0000000000000
+0x00a1bd88 __real@3c23d70a

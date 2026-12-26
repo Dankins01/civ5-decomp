@@ -1,0 +1,12 @@
+0x004ea2d0 ?FollowBorder@BorderMap_004ea2d0@@QAEXDABUEdge_004ea2d0@@AAV?$FFastVector@UEdge_004ea2d0@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UEdge_004ea2d0@@$00@@@@1@Z
+0x004d0cf0 ?WrapHex_004ea2d0@@YAXPAUHex_004ea2d0@@@Z
+0x004ea0c0 ?GetNextEdge_004ea2d0@@YA_NUEdge_004ea2d0@@PAU1@PAUEdgeWalker_004ea2d0@@@Z
+0x004e9e70 ?GrowSize@?$FFastVector@UEdge_004ea2d0@@$00$0CK@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UEdge_004ea2d0@@$00@@@@QAEXI@Z
+0x00b20ac8 ?g_akDirections_004ea2d0@@3PAUDirection_004ea2d0@@A
+0x0094ee9c ?g_aucOpposite_004ea2d0@@3QBEB
+0x004e9f00 ?Compare@EdgeWalker_004ea2d0@@QAEHABUEdge_004ea2d0@@00@Z
+0x00951ab4 ?g_aucSides_004ea2d0@@3QBEB
+0x004c0190 ?Transform@HexMatrix_004ea2d0@@QBE?AUHex_004ea2d0@@ABU2@@Z
+0x004e9290 ?At@CellGrid_004ea2d0@@QAEAAUCell_004ea2d0@@UCoord_004ea2d0@@@Z
+0x004e9ab0 ?AtHex@CellGrid_004ea2d0@@QAEAAUCell_004ea2d0@@ABUHex_004ea2d0@@@Z
+0x00c166e0 ?g_kMap_004ea2d0@@3UMapGrid_004ea2d0@@A

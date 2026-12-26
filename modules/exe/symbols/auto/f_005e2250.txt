@@ -1,0 +1,8 @@
+0x005e15d0 ?GrowSize@Marks_005e2250@@AAEXI@Z
+0x01891adc ?g_kMarks_005e2250@@3VMarks_005e2250@@A
+0x0050cf50 ?Project@Projector_005e2250@@QAE?AUVec2_005e2250@@ABUVec4_005e2250@@@Z
+0x01891ae8 ?g_pkProjector_005e2250@@3PAVProjector_005e2250@@A
+0x018918d0 ?g_akColors_005e2250@@3PAUColorEntry_005e2250@@A
+0x0061dcf0 ?Add@CallQueue_005e2250@@QAEXPAUMessage_005e2250@@ABUCall_005e2250@@H@Z
+0x005e2250 ?OnMark@MarkSet_005e2250@@QAEXPAUMessage_005e2250@@@Z
+0x00a1bc50 __real@3f800000

@@ -1,0 +1,16 @@
+0x0057d810 ?CreateTargets@Scene_0057d810@@QAEX_N000H@Z
+0x00c16532 ?g_bCanDirect_0057d810@@3_NA
+0x00c16534 ?g_uiQuality_0057d810@@3IA
+0x00c26868 ?g_iSharedLight_0057d810@@3HA
+0x03fcf180 ?g_kTextures_0057d810@@3VReferences_0057d810@@A
+0x004e3000 ?Add@References_0057d810@@QAEHH@Z
+0x02ea1430 ?g_pRenderer_0057d810@@3PAVRenderer_0057d810@@A
+0x0095d304 ??_C@_0BA@CNOAHIPN@Leader?5Light?5RT?$AA@
+0x0082c6f0 ?CreateTarget@Renderer_0057d810@@QAEHIIHHPBDHH@Z
+0x00823b90 ?GetBackBuffer@Renderer_0057d810@@QAEXPAI0@Z
+0x0082ca10 ?CreateDepth@Renderer_0057d810@@QAEHIIHHH@Z
+0x04ac9a40 ?g_kDepths_0057d810@@3VReferences_0057d810@@A
+0x0095d314 ??_C@_0BB@CHBCNEEB@Leader?5Post?5Temp?$AA@
+0x0057aa70 ?MakeCorners@Scene_0057d810@@QAEXXZ
+0x0095d328 ??_C@_0BC@BILMLBBG@Leader?5Bloom?5Ping?$AA@
+0x0095d33c ??_C@_0BC@DNNHOOMK@Leader?5Bloom?5Pong?$AA@

@@ -1,0 +1,4 @@
+0x008eb700 ?DeformPWNG433I_008eb700@@YAXHPBXPAXPBHPBUGrannyMatrix4x4_008eb700@@HHH@Z
+0x05f01c68 _g_DeformSum_008eb700
+0x05f01ca8 _g_DeformWeight_008eb700
+0x05f01cac _g_DeformTransform_008eb700

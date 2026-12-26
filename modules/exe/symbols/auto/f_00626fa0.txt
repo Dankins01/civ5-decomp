@@ -1,0 +1,5 @@
+0x0045e080 ?FireFreeAligned_00626fa0@@YAXPAX@Z
+0x00619050 ??0Points_00626fa0@@QAE@ABV0@@Z
+0x00626fa0 ?GetPoint@Points_00626fa0@@QBE?AUVec3_00626fa0@@MH@Z
+0x00a1bc50 __real@3f800000
+0x00a1bcd0 __mask@@NegFloat@

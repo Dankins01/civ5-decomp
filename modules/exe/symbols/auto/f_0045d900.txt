@@ -1,0 +1,12 @@
+0x0045d900 ?InsertBeforeExtension@String_0045d900@@QAEXPBDD@Z
+0x060274bc _s_FStringAInitData
+0x060274c8 ?g_empty_00435a30@@3DA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0040a6b0 ?Release@String_0045d900@@QAEXXZ
+0x00460580 ?Reserve@String_0045d900@@QAEXH@Z
+0x0045ef70 ?GetBefore@String_0045d900@@QBEXAAV1@D@Z
+0x0045ecf0 ?GetExtension@String_0045d900@@QBEXPAV1@D@Z
+0x00422d30 ??4String_0045d900@@QAEAAV0@ABV0@@Z
+0x00429410 ??YString_0045d900@@QAEABV0@PBD@Z
+0x00939694 __imp__memmove
+0x00939678 __imp__free

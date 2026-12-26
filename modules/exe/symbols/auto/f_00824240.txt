@@ -1,0 +1,9 @@
+0x00824240 ?ListDisplayModes_00824240@@YAXXZ
+0x00a173e8 ?g_kFactoryId_00824240@@3UId_00824240@@B
+0x008e6c14 _CreateDXGIFactory1@8
+0x02cd2d8c ?g_uiModes_00824240@@3IA
+0x009c7e5c ?g_szdx11D3D11Renderercpp_009c7e5c@@3QBDB
+0x02cd2d90 ?g_akModes_00824240@@3PAUDisplayMode_00824240@@A
+0x008215c0 ?UseAdapter_00824240@@YAXPAUAdapter_00824240@@@Z
+0x02cd2d88 ?g_uiSamples_00824240@@3IA
+0x02ea143c ?g_pDevice_00824240@@3PAUDevice_00824240@@A

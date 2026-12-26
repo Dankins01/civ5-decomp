@@ -1,0 +1,12 @@
+0x0082da50 ?ReadTexture@Renderer_0082da50@@QAEXPAPAVImage_0082da50@@H@Z
+0x04001a40 ?g_akTextures_0082da50@@3PAUTexture_0082da50@@A
+0x03fcf180 ?g_kPool_0082da50@@3VPool_0082da50@@A
+0x0082bd50 ?New@Pool_0082da50@@QAEHXZ
+0x009c8134 ??_C@_0BK@KEGEBAAL@Staging?5for?5gettting?5data?$AA@
+0x00822940 ?CreateTarget@Renderer_0082da50@@QAEXHIIIHPBDHH@Z
+0x02ea1444 ?g_pContext_0082da50@@3PAUContext_0082da50@@A
+0x008e6c0e _D3DX11SaveTextureToMemory@20
+0x009c8150 ?g_szdx11D3D11Renderercpp_009c8150@@3QBDB
+0x0082f580 ??0Image_0082da50@@QAE@PBXIH@Z
+0x0045a540 ?Release@Pool_0082da50@@QAEXH@Z
+0x009c816c ?g_szdx11D3D11Renderercpp_009c816c@@3QBDB

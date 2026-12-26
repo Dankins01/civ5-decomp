@@ -1,0 +1,2 @@
+0x00648d60 ?FindNearest_00648d60@@YA?AUHandle_00648d60@@ABUVec2_00648d60@@ABUUnits_00648d60@@MI@Z
+0x00a1bcd0 __mask@@NegFloat@

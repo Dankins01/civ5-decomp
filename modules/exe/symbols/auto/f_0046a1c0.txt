@@ -1,0 +1,13 @@
+0x0046a1c0 ?Create@Window_0046a1c0@@QAE_NPAUHINSTANCE__@@PBDIIHPAUHICON__@@2_N@Z
+0x0046a480 ?WindowProc_0046a1c0@@YGJPAUHWND__@@IIJ@Z
+0x0046a4d0 ?KeyboardProc_0046a1c0@@YGJHIJ@Z
+0x00889ce2 _memset
+0x009398d4 __imp__RegisterClassExW@4
+0x009398fc __imp__CreateWindowExA@48
+0x00939944 __imp__SetWindowsHookExA@16
+0x00939950 __imp__GetClientRect@8
+0x00939958 __imp__LoadCursorA@8
+0x00939968 __imp__GetSystemMetrics@4
+0x009391b8 __imp__GetStockObject@4
+0x009f9110 ??_C@_1BK@EJABCPBB@?$AAW?$AAi?$AAn?$AAC?$AAl?$AAa?$AAs?$AAs?$AA_?$AAF?$AAX?$AAS?$AA?$AA@
+0x009f912c ??_C@_0N@EHIDJGHI@WinClass_FXS?$AA@
