@@ -1,0 +1,3 @@
+0x0091b8d0 ?Encode_0091b8d0@@YAXABUVariant_0091b8d0@@HHPBM1@Z
+0x00a1bd98 __real@477fff00
+0x00a1bd9c __real@37800080

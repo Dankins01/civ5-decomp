@@ -1,0 +1,13 @@
+0x00900c90 ?FindPackedKnot_00900c90@@YAHPBEHE@Z
+0x0091c8f0 ?FindCloseKnot_0091c8f0@@YAHABUScaledVariant_00900c90@@MH@Z
+0x0091c960 ?FindKnot_0091c960@@YAHABUScaledVariant_00900c90@@M@Z
+0x0091cb70 ?FindCloseKnot_0091cb70@@YAHABUScaledVariant_00900c90@@MH@Z
+0x0091cbe0 ?FindKnot_0091cbe0@@YAHABUScaledVariant_00900c90@@M@Z
+0x0091cca0 ?FindCloseKnot_0091cca0@@YAHABUShortVariant_00900c90@@MH@Z
+0x0091cd10 ?FindKnot_0091cd10@@YAHABUShortVariant_00900c90@@M@Z
+0x0091d010 ?FindCloseKnot_0091d010@@YAHABUScaledVariant_00900c90@@MH@Z
+0x0091d080 ?FindKnot_0091d080@@YAHABUScaledVariant_00900c90@@M@Z
+0x0091d250 ?FindCloseKnot_0091d250@@YAHABUWholeVariant_00900c90@@MH@Z
+0x0091d2b0 ?FindKnot_0091d2b0@@YAHABUWholeVariant_00900c90@@M@Z
+0x0091d470 ?FindCloseKnot_0091d470@@YAHABUWideVariant_00900c90@@MH@Z
+0x0091d4f0 ?FindKnot_0091d4f0@@YAHABUWideVariant_00900c90@@M@Z

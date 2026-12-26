@@ -1,0 +1,15 @@
+0x00465eb0 ?ClearTexts_00465eb0@@YAXXZ
+0x060274bc _s_FStringAInitData
+0x060274c8 ?g_empty_00435a30@@3DA
+0x060274cc _s_FStringWInitData
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x00939678 __imp__free
+0x060274e8 ?g_pUser_00465eb0@@3PAXA
+0x00b48824 ?g_strFirst_00465eb0@@3VString_00465eb0@@A
+0x00b48828 ?g_wstrSecond_00465eb0@@3VWideString_00465eb0@@A
+0x00b4882c ?g_wstrThird_00465eb0@@3VWideString_00465eb0@@A
+0x00b48830 ?g_wstrFourth_00465eb0@@3VWideString_00465eb0@@A
+0x00b48834 ?g_strFifth_00465eb0@@3VString_00465eb0@@A
+0x00b48838 ?g_wstrSixth_00465eb0@@3VWideString_00465eb0@@A
+0x00b4883c ?g_wstrSeventh_00465eb0@@3VWideString_00465eb0@@A

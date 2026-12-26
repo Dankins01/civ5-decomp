@@ -1,0 +1,4 @@
+0x00410030 ?DeleteMod@ModPathFilter_00410030@@SG_NPAV1@PBVConnection@Database@@PBDH@Z
+0x00a16538 ??_C@_0ED@IOIKKCNE@SELECT?5EvaluatedPath?5from?5ModFil@
+0x00a1657c ??_C@_0DB@NJHCECL@DELETE?5FROM?5Mods?5where?5ModID?5?$DN?5?$DP@
+0x00417470 ?DeleteFolder_00410030@@YAXPB_WH@Z
