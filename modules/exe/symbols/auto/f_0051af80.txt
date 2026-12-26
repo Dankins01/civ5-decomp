@@ -1,0 +1,8 @@
+0x0051af80 ?Draw@Scene_0051af80@@QAEXH@Z
+0x005345f0 ?DrawRegion@Terrain_006520b0@@QAEXHHH_NHH@Z
+0x00525160 ?Draw_00525160@Layer_0051af80@@QAEXH@Z
+0x005e43e0 ?Draw@RiverMap_005e43e0@@QAEXPAX@Z
+0x0053d970 ?Load@Table_0053d970@@QAEXHH@Z
+0x00b49338 ?g_pEngineOwner_0076c1c0@@3PAUEngineOwner_0076c1c0@@A
+0x01891c1c ?g_kObject_01891c1c@@3VTarget_005e55a0@@A
+0x00c16508 ?g_bEnabled_0051b050@@3_NA

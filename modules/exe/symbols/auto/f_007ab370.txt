@@ -1,0 +1,4 @@
+0x007ab370 ?AddTeamColor@Screen_007ab7a0@@QAEXHH@Z
+0x006c7ea0 ?MakeHandle_0066a390@@YA?AUOwnedUnkHandle_0066a390@@XZ
+0x007aaf20 ?Send@Sender_007aaf20@@QAEXPBDABQBDABUColor_007aaf20@@2@Z
+0x009a9f08 ??_C@_0N@LGDOGLML@AddTeamColor?$AA@

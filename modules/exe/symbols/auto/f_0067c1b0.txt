@@ -1,0 +1,17 @@
+0x0067c1b0 ?Replace@PoolObject_00b21980@@QAEXPBVXmlNode_004e53a0@@PAVControl_00679e80@@@Z
+0x00680680 ?erase@?$_Tree@V?$_Tmap_traits@IUTreeVal_00426bb0@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUTreeVal_00426bb0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@Vconst_iterator@12@@Z
+0x0097115c ?g_szName_0097115c@@3QBDB
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@String_004e53a0@@SAPAXXZ
+0x00423ec0 ??0StringBuffer_004e53a0@@QAE@AAVString_004e53a0@@@Z
+0x0047a4c0 ??0Attribute_00585790@@QAE@XZ
+0x0047a500 ??1Attribute_00585790@@QAE@XZ
+0x004e2b70 ?GetAttribute@XmlNode_004e53a0@@QBE_NAAVString_004e53a0@@PBDI@Z
+0x0047a750 ?FirstChild@XmlNode_004fed30@@QBE_NPAV1@@Z
+0x0047e030 ?Update@Crc32_00830890@@QBEIPBEII@Z
+0x00b48858 ?g_kCrc32_00b48858@@3VCrc32_00830890@@A
+0x006855a0 ?CreateFromTemplate@Interface_00679e80@@QAEPAVControl_00679e80@@AAUTemplate_00679e80@@PAV2@@Z
+0x02c5941c ?g_pUI_0067c1b0@@3PAVInterface_00679e80@@A
+0x0069b830 ?RemoveItem@Owner_0069b830@@QAEPAUItemArray_0069b830@@PAVItem_0069b830@@@Z
+0x00678d90 ?Get@ElemMap_00678d90@@QAEAAHABI@Z
+0x00669f00 ?find@?$_Tree@V?$_Tmap_traits@IUTreeVal_00426bb0@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUTreeVal_00426bb0@@@std@@@3@$0A@@std@@@std@@QBE?AVconst_iterator@12@ABI@Z

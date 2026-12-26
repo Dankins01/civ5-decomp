@@ -1,0 +1,16 @@
+0x00587340 ?Load@Models_00587600@@QAE_NPADPBUXmlReader_0047a6d0@@AAV?$FFastVector@UElem_00589fe0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00589fe0@@$00@@@@H@Z
+0x0095dfa4 ?g_szModel_0095dfa4@@3QBDB
+0x0095dfac ?g_szMissing_0095dfac@@3QBDB
+0x0095dfe0 ?g_szProblems_0095dfe0@@3QBDB
+0x0045e5c0 ?GetInitData_00587340@Text_0045e5d0@@SAPAXXZ
+0x0045e5d0 ?Format_0045e5d0@@YA?AUText_0045e5d0@@HPBDZZ
+0x00589b30 ?Notify@Notifier_00589b30@@QAEXH@Z
+0x00c27d00 ?g_kLeaders_004ba590@@3VLeaders_004ba590@@A
+0x0047a4c0 ??0XmlAttributeRef_0047a6d0@@QAE@XZ
+0x0047a500 ??1XmlAttributeRef_0047a6d0@@QAE@XZ
+0x0047a370 ?ReadString@XmlAttributeRef_0047a6d0@@QAE_NAAVString_004e53a0@@@Z
+0x0047a6d0 ?FirstAttribute@XmlReader_0047a6d0@@QBE_NPAUXmlAttributeRef_0047a6d0@@PBDI@Z
+0x00578e90 ?CreateModel_00578e90@@YAPAVModel_00578e90@@HHHH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x00586330 ?GrowSize@?$FFastVector@UElem_00586330@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00586330@@$00@@@@QAEXI@Z
+0x00589fe0 ?GrowSize@?$FFastVector@UElem_00589fe0@@$00$0CO@$0A@UFDefaultFastVectorAllocator@?$BaseVector@UElem_00589fe0@@$00@@@@QAEXI@Z

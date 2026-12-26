@@ -1,0 +1,2 @@
+0x00822ea0 ?AddBlendState@Renderer_00822f30@@QAEI_NGGGGGGEABUFactors_00822ea0@@@Z
+0x00822df0 ?CreateSimpleBlendState_00822df0@@YGPAUID3D11BlendState@@_NHHHHHHE@Z

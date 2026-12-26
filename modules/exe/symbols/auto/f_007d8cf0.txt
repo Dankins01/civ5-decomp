@@ -1,0 +1,3 @@
+0x007d8cf0 ?AddPlayer@Settings_007d8cf0@@QAEXH@Z
+0x004295f0 ?SetMarked@Player_007d8cf0@@QAEX_N@Z
+0x0040e0f0 ?_Insert_n@?$vector@HV?$allocator@H@std@@@std@@IAEXV?$_Vector_const_iterator@HV?$allocator@H@std@@@2@IABH@Z

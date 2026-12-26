@@ -1,0 +1,3 @@
+0x0047a370 ?GetText@ByteSource_0047a400@@QAE_NAAVString_0047a370@@@Z
+0x00460580 ?Reserve@String_0047a370@@QAEXH@Z
+0x0047a400 ?GetAscii@ByteSource_0047a400@@QAE_NPAPBDPAI@Z

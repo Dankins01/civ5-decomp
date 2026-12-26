@@ -1,0 +1,10 @@
+0x005c9bc0 ?DrawOverlay_005c9bc0@@YAXPAVClass_0066d1d0@@PBUModel_005c9690@@PBUD3DXMATRIX@@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z
+0x005c9690 ?DrawMeshOverlay_005c9690@@YAXPBUModel_005c9690@@HPBUD3DXMATRIX@@EAAV?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@@Z
+0x00514390 ?Free@Pool_0059b890@@QAEXH@Z
+0x00b9bb90 ?g_kPool_0059b890@@3VPool_0059b890@@A
+0x005c7450 ?GetOffset@Class_0066d1d0@@QAEPADXZ
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x004769c0 _GetTempHeap

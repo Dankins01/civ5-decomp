@@ -1,0 +1,10 @@
+0x0058d230 ?ReloadChanged@Environment_0058d230@@QAEXXZ
+0x00462920 ?GetWriteTime_00462920@@YA?AUFileTime_00462920@@PBD@Z
+0x00829030 ?Reload@Textures_0058d230@@QAEXPBDH@Z
+0x02ea1430 ?g_pkTextures_0058d230@@3PAVTextures_0058d230@@A
+0x0045a540 ?Release@Cache_0058d230@@QAEXH@Z
+0x03fcf180 ?g_kCache_0058d230@@3VCache_0058d230@@A
+0x0058b680 ?Next@Iterator_0058d230@@QAEXXZ
+0x0058bc40 ?HasNewerFile@Environment_0058d230@@QAE_NPBDPBUFileTime_0058d230@@@Z
+0x0058c430 ?CreateTexture@Environment_0058d230@@QAEHPBDPAUFileTime_0058d230@@@Z
+0x0093938c __imp__CompareFileTime@8

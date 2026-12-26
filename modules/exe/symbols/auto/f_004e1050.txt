@@ -1,0 +1,5 @@
+0x004e1050 ?OnEvent_004e1050@HandlerSet_004e1a90@@QAEXH@Z
+0x00559a20 ?Clear@Groups_004e1050@@QAEXXZ
+0x0055aa00 ?Load@Groups_004e1050@@QAEXXZ
+0x0055b150 ?AttachPlayer@Groups_004e1050@@QAEXH@Z
+0x004e0b40 ?ChangeStyle@HandlerSet_004e1a90@@QAEXABH0@Z

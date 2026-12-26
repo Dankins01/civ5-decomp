@@ -1,0 +1,4 @@
+0x007ac2c0 ?SendName@FormationLink_007ac2c0@@QAEXPBDH@Z
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@QAE?AUHandle_007ac2c0@@HH@Z
+0x0061ad40 ?Run_0061ad40@@YAXXZ
+0x0064abf0 ?Add@Queue_007ac2c0@@QAEXUHandle_007ac2c0@@ABUArguments_007ac2c0@@ABUTarget_007ac2c0@@HH@Z

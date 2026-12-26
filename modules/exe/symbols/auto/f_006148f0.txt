@@ -1,0 +1,5 @@
+0x006148f0 ?TurnAround@Finder_00615790@@QAEXI@Z
+0x006130e0 ??$_Reverse@UCellIterator_00612ed0@@@std@@YAXUCellIterator_00612ed0@@0Ubidirectional_iterator_tag@0@@Z
+0x0051dcf0 ??0Handle_0051dcf0@@QAE@IPAPAUSlotPool_0051dcf0@@@Z
+0x0051aca0 ?Find@HandleSet_0051aca0@@QBE?AUHandle_0051aca0@@I@Z
+0x0051ac10 ?Remove@IdList_0051ac10@@QAE_NI@Z

@@ -1,0 +1,12 @@
+0x005ce360 ?OnImprovement@Object_005cdf50@@QAEXPBUMessage_005ce360@@@Z
+0x004c0190 ?Transform@HexMatrix_004c0190@@QBE?AUHexVector_004c0190@@ABU2@@Z
+0x00c166e0 ?g_kHexGrid_00c166e0@@3UMapGrid_004b68e0@@A
+0x00c16774 ?g_iMapWidth_005ccc70@@3HA
+0x00c16778 ?g_iMapHeight_005ccc70@@3HA
+0x004c61e0 ?Find@StringPool_004c61e0@@QAEHPBD@Z
+0x005cdca0 ?TryGetValue@Owner_005cdca0@@QAE_NHPAH@Z
+0x00a2dad0 ?g_kImprovementNames_00a2dad0@@3VStringPool_004c61e0@@A
+0x00c4fcb4 ?g_kImprovementIcons_00c4fcb4@@3VOwner_005cdca0@@A
+0x006c7ea0 ?CreateGame_005ce360@@YA?AUGameHandle_005ce360@@XZ
+0x006c7f60 ?CreateMap_005ce360@@YA?AUMapHandle_005ce360@@XZ
+0x005ce0c0 ?OnCell_005ce0c0@Object_005cdf50@@QAEXABUCoord_004b68e0@@H@Z

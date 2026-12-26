@@ -1,0 +1,7 @@
+0x0085e050 ?Change@Loader_00860c90@@QAE_NPBDH@Z
+0x005a2210 ?Find@Table_0085dfc0@@QAE?AUIterator_0085dfc0@@ABH@Z
+0x0085dd90 ?Get@Table_0085dfc0@@QAEPAUEntry_00860c90@@ABH@Z
+0x0085de20 ?Erase@Table_0085dfc0@@QAEIABH@Z
+0x0085c8e0 ?RemoveAll@Loader_00860c90@@QAEXH@Z
+0x00860c90 ?Reload@Loader_00860c90@@QAE_NPBDPAUEntry_00860c90@@PAH@Z
+0x00860bd0 ?Clear@Loader_00860c90@@QAEXPAUEntry_00860c90@@@Z

@@ -1,0 +1,10 @@
+0x0061a4a0 ?PlaceAt@HandlerSet_00620b60@@QAEXUId_0061a4a0@@ABUPlace_0061a4a0@@@Z
+0x00619980 ?Post@Handle_0061a4a0@@QBEXABUArguments_0061a4a0@@H@Z
+0x00504310 ?Run_00504310@@YAXXZ
+0x00503680 ?Add@Queue_0061a4a0@@QAEXUHandle_0061a4a0@@ABUArguments_0061a4a0@@ABUTarget_0061a4a0@@HH@Z
+0x004fd400 ?Get@Host_004fd400@@QAEPAUEntry_004fd400@@II@Z
+0x00b883d0 ?g_kTexts_00b883d0@@3VTexts_00625f20@@A
+0x00616090 ?FindOrFirst@Table_006afdb0@@QAEPAUElem68_006afdb0@@H@Z
+0x00616220 ?GetPlaces@Registry_007ad790@@QAEXIPBUElem68_006afdb0@@IPAUVec2_0061a4a0@@@Z
+0x00a33f80 ?g_kFormations_007ad790@@3VRegistry_007ad790@@A
+0x00617f40 ?RotatePlaces@HandlerSet_00620b60@@AAEXMPBUVec2_0061a4a0@@IPAU2@@Z

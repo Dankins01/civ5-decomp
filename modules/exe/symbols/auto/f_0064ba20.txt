@@ -1,0 +1,10 @@
+0x0064ba20 ?OnEvent_0064ba20@HandlerSet_0064c000@@QAEXH@Z
+0x0064b6d0 ?Add@Commands_0064b6d0@@QAEXPBUBlock_0064b6d0@@0H@Z
+0x00481440 ?StringCrc_00481440@@YAIPBD@Z
+0x0096abd8 ?g_szGameplayFX_0096abd8@@3QBDB
+0x0059fad0 ??0Arguments_0064ba20@@QAE@XZ
+0x0059c9f0 ?Run_0059c9f0@@YAXXZ
+0x0064abf0 ?Add@Queue_0064ba20@@QAEXUHandle_0064ba20@@ABUArguments_0064ba20@@ABUTarget_0064ba20@@HH@Z
+0x0064aaa0 ?GetMatrix@Placer_0064aaa0@@QBEXPBHPAUMatrix_0064aaa0@@@Z
+0x02bf57ac ?$S1@?6??OnEvent_0064ba20@HandlerSet_0064c000@@QAEXH@Z@4IA
+0x02bf57a8 ?s_uiKind@?6??OnEvent_0064ba20@HandlerSet_0064c000@@QAEXH@Z@4IB

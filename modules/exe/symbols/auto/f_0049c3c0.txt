@@ -1,0 +1,5 @@
+0x0049c3c0 ?StopHost@SystemB_007ad9b0@@QAEXXZ
+0x0049b440 ?Begin@Records_0049b590@@QAEPAURecord_0049b590@@XZ
+0x0049b590 ?Dispatch@Queue_0049c3c0@@QAEXPAVRecords_0049b590@@PBUHandler_0049b590@@@Z
+0x00499b90 ?Flip@DoubleBuffer_00499b90@@QAEXXZ
+0x0046d380 ?Write@FileBase_00832210@@QAEHPBXH@Z

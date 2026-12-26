@@ -1,0 +1,3 @@
+0x0058fb90 ?Bind@Binder_0058fb90@@QAE_NPAUMaterial_0058fb90@@PBXPBD1@Z
+0x0058e4b0 ?Load@Binder_0058fb90@@QAEHPBX0@Z
+0x0058be90 ?FindSlot@Binder_0058fb90@@QAEXPBDPAH11@Z

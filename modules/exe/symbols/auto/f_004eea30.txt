@@ -1,0 +1,4 @@
+0x004eea30 ?RemoveAt@Overlay_004eea30@@QAEXHABUPoint_004eea30@@@Z
+0x004ee1f0 ?Next_004ee1f0@GridIterator_005124d0@@QAEXXZ
+0x004ee890 ?MakeQuery@Owner_004ee890@@QAE?AUQuery_004ee890@@ABUBounds_004ee890@@@Z
+0x004ee790 ?Remove@Grid_004ee820@@AAEXI@Z

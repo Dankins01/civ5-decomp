@@ -1,0 +1,6 @@
+0x00468df0 ?OnEntry@ThreadCounter_00468df0@@UAEX_N@Z
+0x00422eb0 ?Log_00422eb0@@YA_NHPBDZZ
+0x004692b0 ?Find@Registry_00469160@@QAEPAHPAD@Z
+0x0602772c ?g_kRegistry_00469160@@3VRegistry_00469160@@A
+0x05f0311c ?g_iThreads_05f0311c@@3HC
+0x00a1a6c8 ??_C@_0BH@LCNBCOAO@TBB?5Thread?5Count?5?$DN?5?$CFd?6?$AA@

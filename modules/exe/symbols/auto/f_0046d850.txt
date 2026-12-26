@@ -1,0 +1,6 @@
+0x0046d850 ?GetFileSize_0046d850@@YAKPB_W@Z
+0x060274d8 ?g_wszEmpty_00489900@@3PA_WA
+0x0045dc20 ?TryFreeSmallObject_0045dc20@@YA_NPAX@Z
+0x0045e2e0 ??4FStringW@@QAEABV0@PB_W@Z
+0x00464ce0 ??0Buffer_00464ce0@@QAE@AAUString_00464ce0@@@Z
+0x060274cc _s_FStringWInitData

@@ -1,0 +1,7 @@
+0x0084b4a0 ?Attach@Bones_0084b4a0@@QAEXPAUSceneInstance_00502ec0@@0PAUPose_0084b4a0@@@Z
+0x0091f660 ?GetNode_0091f660@@YAPAUNode_0091f6b0@@PAUSource_0084b4a0@@H@Z
+0x0091f6b0 ?GetBlend_0091f6b0@@YAHPBUNode_0091f6b0@@@Z
+0x0091f400 ?GetField4_009bc020@@YAPAXPAUUnk_009bc020@@@Z
+0x0091ffa0 ?Sample_0091ffa0@@YAPAUWork_004da7a0@@PAUNode_0091f6b0@@HPAUMemory_0084b4a0@@@Z
+0x0091f730 ?BuildWorld_004da7a0@@YAXPBUSkeleton_004da7a0@@HHPBUWork_004da7a0@@PBUMatrix_004da7a0@@PAUWorld_004da7a0@@@Z
+0x0091efe0 ?Lookup_009bbc00@@YAPAUItem64_009bbc00@@PBUTable_009bbc00@@H@Z

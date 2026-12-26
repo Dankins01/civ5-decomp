@@ -1,0 +1,16 @@
+0x00611cc0 ?OnEvent_00611cc0@HandlerSet_004c91d0@@QAEXH@Z
+0x00967eac ?g_szFarm_00967eac@@3QBDB
+0x00611c00 ?AllocPair@FrameAllocator_00611cc0@@QAEPAUFrameCommandPair16_004c4620@@XZ
+0x00611c60 ?AllocPair@PairAllocator_00611cc0@@QAEPAUFrameCommandPair16_004c4620@@XZ
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x005553e0 ?IsHexInside@Grid_005553e0@@QBE_NABUHexVector_004c0190@@@Z
+0x00c166e0 ?g_kHexMatrix_00c166e0@@3UHexMatrix_004c0190@@A
+0x004c61e0 ?Find@StringPool_004c61e0@@QAEHPBD@Z
+0x00a34418 ?g_kBuildNames_00a34418@@3VStringPool_004c61e0@@A
+0x0060edb0 ?Get@Grid_0060edb0@@QBEAAUEntry_0060edb0@@ABUHex_0060edb0@@@Z
+0x005fba00 ?GetBounds_005fba00@@YA?AURect_00611b00@@UHex_0060edb0@@@Z
+0x00611a50 ?BuildForHex@Outlines_00611a50@@QAEXUHex_0060edb0@@@Z
+0x00611b00 ?BuildForRect@Outlines_00611a50@@QAEXABURect_00611b00@@UHex_0060edb0@@@Z
+0x00615870 ?Plan_00615870@Panel_00614630@@QAEXABURect_00611b00@@@Z
+0x00614630 ?Update@Panel_00614630@@QAEXXZ

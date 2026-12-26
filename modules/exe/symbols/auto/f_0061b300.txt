@@ -1,0 +1,5 @@
+0x0061b300 ?TraceSelected@HandlerSet_00620b60@@QAEXPAUUnitState_00617d20@@_N@Z
+0x00619580 ?NewRecord0b@TraceRing_00619580@@QAEPAUPayload_00619580@@XZ
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x00618020 ?GetHex_00618020@HandlerSet_00620b60@@AAEXPBMPAUHex_004f3560@@@Z

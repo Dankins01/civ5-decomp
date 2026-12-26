@@ -1,0 +1,4 @@
+0x004d7440 ?Init@Layer_004d7440@@QAEXABUSize_004d7440@@D@Z
+0x00664480 ?GetInverseMatrix@Placement_004d7440@@QBE?AUMatrix_004d7440@@XZ
+0x006644b0 ?GetMatrix@Placement_004d7440@@QBE?AUMatrix_004d7440@@XZ
+0x004d7320 ?GrowSize@Cells_004d7440@@QAEXI@Z

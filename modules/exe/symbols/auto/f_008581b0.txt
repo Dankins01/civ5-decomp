@@ -1,0 +1,5 @@
+0x008581b0 ?Clear@Kinds_00855af0@@QAEXE@Z
+0x0091f030 ?GrannyLogTrackMask_009bbc50@@YAXPBD@Z
+0x05de5ddc ?g_kReaders_05de5ddc@@3V?$vector@PAVTyped_008532d0@@V?$allocator@PAVTyped_008532d0@@@std@@@std@@A
+0x00855c90 ?erase@?$vector@UElem_00853400@@V?$allocator@UElem_00853400@@@std@@@std@@QAE?AV?$_Vector_iterator@UElem_00853400@@V?$allocator@UElem_00853400@@@std@@@2@V?$_Vector_const_iterator@UElem_00853400@@V?$allocator@UElem_00853400@@@std@@@2@0@Z
+0x00857630 ?erase@?$vector@VElem_00853eb0@@V?$allocator@VElem_00853eb0@@@std@@@std@@QAE?AV?$_Vector_iterator@VElem_00853eb0@@V?$allocator@VElem_00853eb0@@@std@@@2@V?$_Vector_const_iterator@VElem_00853eb0@@V?$allocator@VElem_00853eb0@@@std@@@2@0@Z

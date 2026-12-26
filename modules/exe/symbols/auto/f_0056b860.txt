@@ -1,0 +1,6 @@
+0x0056b860 ?Alloc@BlockPool_0056b860@@QAEPAXI@Z
+0x0095b908 ?g_szFile_0095b908@@3QBDB
+0x0056b6a0 ?Alloc@BlockPool_0056b6a0@@QAEPAXI@Z
+0x0056ab10 ?Alloc@?$FFastAllocator@UElem_0056a060@@$00$0CO@$00@@QAEIXZ
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x00939424 __imp__InterlockedCompareExchange@12

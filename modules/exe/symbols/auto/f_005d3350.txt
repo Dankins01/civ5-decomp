@@ -1,0 +1,4 @@
+0x005d3350 ?HasUnitMoved_005d3350@@YA_NHH@Z
+0x005d3270 ??AMap_005d3270@@QAEAAUValue_005d3270@@ABH@Z
+0x0188ff1c ?g_kUnits_0188ff1c@@3VMap_005d3270@@A
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z

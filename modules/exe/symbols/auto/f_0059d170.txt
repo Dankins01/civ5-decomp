@@ -1,0 +1,6 @@
+0x0059d170 ?OnEnd_0059d170@@YAXPAVSystems_0059d170@@I@Z
+0x005a2210 ?Find@Map_005a4fe0@@QAE?AUPosition_005a4fe0@@ABI@Z
+0x00880b50 ?Erase@States_005d3a60@@QAE?AUIterator@1@U21@@Z
+0x0059ce50 ?LowerBound@HashMap_0059de10@@QAE?AUIterator_0059de10@@ABUKey_0059de10@@@Z
+0x0059d100 ?Erase@HashIndex_0059cc00@@QAE?AUIterator_0059d100@@U2@@Z
+0x0059f620 ?AddExternalJob@Owner_0059f620@@QAEXPAX@Z

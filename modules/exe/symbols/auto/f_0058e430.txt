@@ -1,0 +1,3 @@
+0x0058e430 ?RemoveUser@Library_0058e430@@QAEXPAX@Z
+0x0058b680 ?Next@Iterator_0058e430@@QAEXXZ
+0x0058de90 ?ReleaseUnused@Library_0058e430@@QAEXXZ

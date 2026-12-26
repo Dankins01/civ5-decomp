@@ -1,0 +1,6 @@
+0x007ad8e0 ?SendPoints@FormationLink_007ad790@@QAEXHH@Z
+0x00619bb0 ?GetHandle@HandlerSet_00620b60@@QAE?AUHandle_007ad8e0@@HH@Z
+0x00619c00 ?GetValues@HandlerSet_00620b60@@QAEXUHandle_007ad8e0@@PAUValues_007ad8e0@@@Z
+0x0061a840 ?Run_0061a840@@YAXXZ
+0x0064ac70 ?Add@Queue_007ad8e0@@QAEXUHandle_007ad8e0@@ABUArguments_007ad8e0@@ABUTarget_007ad8e0@@HH@Z
+0x007ad790 ?SetUp@FormationLink_007ad790@@AAEXPBD@Z

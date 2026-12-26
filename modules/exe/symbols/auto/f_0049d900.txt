@@ -1,0 +1,6 @@
+0x0049d900 ?Stop@System_0079e860@@QAEXXZ
+0x0049b6c0 ?HandleRecords@Queue_0049d900@@QAEXPAVRecords_0049b590@@UIterator_0049b6c0@@PBUHandler_0049b6c0@@@Z
+0x0049b710 ?RemoveUnused@Bank_0049b710@@QAEXXZ
+0x0049ca70 ?MoveNew@Bank_0049b710@@QAEXXZ
+0x0049b5f0 ?GetFirstNew@Bank_0049b710@@QAE?AUIterator_0049b6c0@@XZ
+0x005f3510 ?UpdatePart_005f3510@@YAXXZ

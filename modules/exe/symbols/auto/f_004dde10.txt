@@ -1,0 +1,7 @@
+0x004dde10 ?Report@Effects_004dde10@@QAEXABUPosition_004dde10@@@Z
+0x004dd140 ?GetNamedTransform_004dd140@@YA?AUMatrix_004dd140@@PAUHost_0043e7d0@@HPBD@Z
+0x0086d2f0 ?HashName_0086d2f0@@YAHPBD@Z
+0x0084d2d0 ?GetBone@Record_004dde10@@QBEPBDXZ
+0x004dcd50 ?NewRecord15@TraceRing_004dcd50@@QAEPAUPayload_004dcd50@@XZ
+0x01894600 ?g_akRings_004dde10@@3PAUTraceRing_004dcd50@@A
+0x01893980 ?g_iCurrentRing_004dde10@@3HA

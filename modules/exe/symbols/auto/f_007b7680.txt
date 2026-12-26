@@ -1,0 +1,6 @@
+0x007b7680 ?Load@Picture_007b7680@@QAEJHPBD@Z
+0x009ac718 ??_7Bitmap_007b7680@@6B@
+0x00889702 _GdipAlloc@4
+0x00889714 _GdipCreateBitmapFromFile@8
+0x0088971a _GdipCreateHBITMAPFromBitmap@12
+0x007b7620 ??0String_007b7620@@QAE@PBD@Z

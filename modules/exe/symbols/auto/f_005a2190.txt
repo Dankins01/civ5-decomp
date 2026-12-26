@@ -1,0 +1,4 @@
+0x005a2190 ?Prepare@Layers_005a30c0@@QAEXH@Z
+0x00833570 ?Reset@Block_004dab50@@QAEXXZ
+0x004da450 ?Grow@Pool_004da450@@QAEXXZ
+0x005a1130 ?ReleaseAll@NodePool_005a1130@@QAEXXZ

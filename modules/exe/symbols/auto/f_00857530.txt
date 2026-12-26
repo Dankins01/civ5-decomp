@@ -1,0 +1,5 @@
+0x00857530 ?Copy@Hash_00857530@@QAEXABV1@@Z
+0x005d8610 ?_Insert_n@?$vector@UElem_005d8610@@V?$Pool_00857530@UElem_005d8610@@@@@std@@IAEXV?$_Vector_const_iterator@UElem_005d8610@@V?$Pool_00857530@UElem_005d8610@@@@@2@IABUElem_005d8610@@@Z
+0x008613c0 ?erase@?$vector@UElem_005d8610@@V?$Pool_00857530@UElem_005d8610@@@@@std@@QAE?AV?$_Vector_iterator@UElem_005d8610@@V?$Pool_00857530@UElem_005d8610@@@@@2@V?$_Vector_const_iterator@UElem_005d8610@@V?$Pool_00857530@UElem_005d8610@@@@@2@0@Z
+0x0084bf40 ??$_Insert@V?$_Const_iterator@$0A@@?$list@UElem_0084bea0@@V?$Pool_00857530@UElem_0084bea0@@@@@std@@@?$list@UElem_0084bea0@@V?$Pool_00857530@UElem_0084bea0@@@@@std@@QAEXV?$_Const_iterator@$0A@@01@00Uforward_iterator_tag@1@@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

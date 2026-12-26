@@ -1,0 +1,7 @@
+0x005e5830 ?Build@TerrainPiece_005e5600@@QAEXPAXUParts_005e5830@@@Z
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x00476b80 ?Contains@MemoryRange_00829ca0@@QBEHI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x005e4980 ?MakeLists@TerrainPiece_005e5600@@QAEXPAUList_005e5600@@0@Z
+0x005e5600 ?Rebuild@TerrainPiece_005e5600@@QAEXABUList_005e5600@@0@Z
+0x004769c0 _GetTempHeap

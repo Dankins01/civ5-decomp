@@ -1,0 +1,7 @@
+0x006238a0 ?AddGuids_006238a0@@YAXABUCountedString_00621550@@AAVOwner_00621b10@@@Z
+0x00621550 ?ParseGuid_00621550@@YA_NABUCountedString_00621550@@AAUGuid_00621550@@PAI@Z
+0x00621b10 ?HasGuid@Owner_00621b10@@QBE_NABU_GUID@@@Z
+0x0045e0a0 ??2@YAPAXI@Z
+0x005cd6b0 ?_Incsize@?$list@UListItem_005cd6b0@@V?$allocator@UListItem_005cd6b0@@@std@@@std@@IAEXI@Z
+0x00a13e7c ??_7exception@stdext@@6B@
+0x00a14224 ??_7bad_alloc@stdext@@6B@

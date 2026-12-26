@@ -1,0 +1,4 @@
+0x00594f50 ?Run@Work_00594f50@@QAEXH@Z
+0x005946c0 ?Collect@Work_00594f50@@QAEXHIPAG@Z
+0x005949c0 ?Finish@Work_00594f50@@QAEXHI@Z
+0x00939414 __imp__InterlockedExchangeAdd@8
