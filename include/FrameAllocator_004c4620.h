@@ -265,7 +265,7 @@ public:
     }
 
     template <class T>
-    T* Alloc(int iSize, int iType)
+    __forceinline T* Alloc(int iSize, int iType)
     {
         FrameBuffer_004c4620& b = m_aBuffers[m_iFrame & 1];
         LONG off = InterlockedExchangeAdd(&b.m_lUsed, iSize);
