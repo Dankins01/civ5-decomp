@@ -1,0 +1,17 @@
+0x0075de40 ?Lua_GetCredits_0075de40@@YAHPAUlua_State@@@Z
+0x0088961e _lua_pushlstring
+0x0088960c _luaL_error
+0x0045e060 ?FStringFree_0075de40@@YAXPAX@Z
+0x0045e5c0 ?GetInitData_0075de40@@YAPAXXZ
+0x00461890 ??0TextBuffer_0075de40@@QAE@AAVText_0075de40@@@Z
+0x0045f8c0 ?Format_0075de40@@YAXAAVText_0075de40@@PBDZZ
+0x0047df40 ?GetFileSystem_0075de40@@YAPAVFileSystem_0075de40@@XZ
+0x00a1a5a4 ??_7FileMemory_0075de40@@6B@
+0x0046cb40 ?Allocate@FileMemory_0075de40@@UAEPAEI@Z
+0x0046cbb0 ?Delete@FileMemory_0075de40@@UAEXPAE@Z
+0x00939174 __imp_?GetStringDictionary@Localization@@YAABVStringDictionary@1@XZ
+0x00939170 __imp_?GetCurrentLanguageIndex@StringDictionary@Localization@@QBEIXZ
+0x0093916c __imp_?GetLanguageType@StringDictionary@Localization@@QBEPBDI@Z
+0x00998930 _s_szOwnFile_0075de40
+0x00998944 _s_szFirstFile_0075de40
+0x00998958 _s_szError_0075de40

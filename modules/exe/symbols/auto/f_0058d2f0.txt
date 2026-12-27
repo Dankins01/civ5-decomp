@@ -1,0 +1,16 @@
+0x0058d2f0 ?Load@Textures_005904a0@@QAEXPAVManager_005870b0@@PBDPAH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045e5d0 ?FormatString_0045e5d0@@YA?AVSaveString_007975e0@@HPBDZZ
+0x00589b30 ?Notify@View_00567520@@QAEXABVSaveString_007975e0@@@Z
+0x00c27d00 ?g_kView_00c27d00@@3VView_00567520@@A
+0x0045a1c0 ??1File_0055b3c0@@QAE@XZ
+0x00462320 ?ReadFile_0058d2f0@@YAPADPBDHPAVContents_0058d2f0@@@Z
+0x0045d6d0 ??0Contents_0058d2f0@@QAE@PBD@Z
+0x0045d820 ?Finish@Contents_0058d2f0@@QAEXXZ
+0x0082f580 ??0Source_008e6c20@@QAE@PBXIH@Z
+0x0082f4f0 ??1Source_008e6c20@@QAE@XZ
+0x0058cc30 ?GetFreeTexture@LeaderTextures_0058cc30@@QAEHPBVIdSet_0058cc30@@HHH_N@Z
+0x00889db0 __chkstk
+0x0095e7d8 ?g_szNotFound_0095e7d8@@3QBDB
+0x0095e7f4 ?g_szFallback_0095e7f4@@3QBDB

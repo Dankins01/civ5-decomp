@@ -1,0 +1,8 @@
+0x0045d6d0 ??0Contents_00847ce0@@QAE@PBD@Z
+0x0045d820 ?Finish@Contents_00847ce0@@QAEXXZ
+0x008694d0 ?Use@Texture_00847ce0@@QAEXH@Z
+0x00868f90 ?Get@Textures_00847ce0@@QAEPAVTexture_00847ce0@@PBD@Z
+0x05de5e40 ?g_kTextures_00847ce0@@3VTextures_00847ce0@@A
+0x00859cc0 ?SetPtr@Resource_00847ce0@@QAE_NPAX00@Z
+0x00847ce0 ?Load@TextureResource_00847ce0@@QAE_NPBDIPAX@Z
+0x0045a1c0 ??1Derived_0045a1c0@@UAE@XZ

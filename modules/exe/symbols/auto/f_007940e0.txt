@@ -1,0 +1,17 @@
+0x007940e0 ?Load@Automation_007940e0@@QAE_NH@Z
+0x0086b190 ?IsFunction@LuaRef_007940e0@@QBE_NXZ
+0x0086b2e0 ?Set@LuaRef_007940e0@@QAEXPAUlua_State@@H@Z
+0x004605d0 ?GetInitData_007940e0@@YAPAXXZ
+0x004442d0 ??1Path_007940e0@@QAE@XZ
+0x004615b0 ?CopySystemLocale@Path_007940e0@@QAEXPBD@Z
+0x00464ce0 ??0PathBuffer_007940e0@@QAE@AAVPath_007940e0@@@Z
+0x0047f3a0 ?GetPath@Entry_007940e0@@QBEXAAVPath_007940e0@@@Z
+0x00462a00 ?FindEntry_007940e0@@YAPAVEntry_007940e0@@PBDHHH@Z
+0x0046d930 ?IsBareFileName_007940e0@@YA_NPBD@Z
+0x004620b0 ?FileExists_007940e0@@YA_NPBD@Z
+0x00794060 ??0Script_007940e0@@QAE@PB_W@Z
+0x0045d750 ??1Script_007940e0@@QAE@XZ
+0x0045d780 ?GetSize@Script_007940e0@@QAEIXZ
+0x008896cc _luaL_loadbuffer
+0x00889576 _lua_settop
+0x00793ff0 ?find@?$_Tree@V?$_Tmap_traits@HUMapValue_007940e0@@U?$less@H@std@@V?$allocator@U?$pair@$$CBHUMapValue_007940e0@@@std@@@3@$0A@@std@@@std@@QAE?AViterator@12@ABH@Z

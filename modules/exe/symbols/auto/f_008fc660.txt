@@ -1,0 +1,10 @@
+0x008fc660 ?GetSwitchOutput_008fc660@@YAMPAUNode_008fc660@@HAAUInstance_008fc660@@HM@Z
+0x00925830 ?GetScalar_00925830@@YAMAAUInstance_008fc660@@HHM@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x009fd158 ?g_szInstanceData_009fd158@@3QBDB
+0x009fd170 ?g_szNullFormat_009fd170@@3QBDB
+0x009fd190 ?g_szFile_009fd190@@3QBDB
+0x009fd1b0 ?g_szOnOutput_009fd1b0@@3QBDB
+0x009fd1bc ?g_szRangeFormat_009fd1bc@@3QBDB
+0x009fd1dc ?g_szFile_009fd1dc@@3QBDB
+0x00a1bc94 __real@3a83126f
