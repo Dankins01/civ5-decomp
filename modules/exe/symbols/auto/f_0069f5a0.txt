@@ -1,0 +1,9 @@
+0x0069f5a0 ??1Control_0069f5a0@@QAE@XZ
+0x0097b218 ??_7Control_0069f5a0@@6B@
+0x0077dde0 ??1Listed_0069f5a0@@QAE@XZ
+0x0086b230 ??1LuaReference_0069f5a0@@QAE@XZ
+0x0067b2f0 ?Clear@Pointers_0069f5a0@@QAEXPAX@Z
+0x00683ab0 ?PopModal@Manager_0069f5a0@@QAEXPAVControl_0069f5a0@@@Z
+0x02c5941c ?g_pManager_0069f5a0@@3PAVManager_0069f5a0@@A
+0x00699a40 ?OnSized_0069f5a0@@YAXXZ
+0x0049a510 ?Unregister_0069f5a0@@YAXABUDelegate_0069f5a0@@@Z

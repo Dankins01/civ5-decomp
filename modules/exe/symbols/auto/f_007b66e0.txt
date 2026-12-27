@@ -1,0 +1,11 @@
+0x0047e2c0 ??0MemoryStream_007b66e0@@QAE@IPBX_N@Z
+0x0047e450 ??1MemoryStream_007b66e0@@QAE@XZ
+0x00797b00 ??0SaveHeader_007b66e0@@QAE@XZ
+0x00797c70 ??1SaveHeader_007b66e0@@QAE@XZ
+0x007992e0 ?Read@SaveHeader_007b66e0@@QAE_NAAVMemoryStream_007b66e0@@@Z
+0x004d6b90 ?GetUtf8Path@Path_004a5850@@QAEPBDXZ
+0x00476ab0 ?Allocate@TempHeap@@QAEPAEI@Z
+0x00476b30 ?Release@LockState_00829c50@@QAEXH@Z
+0x007b66e0 ?LoadFromCloud@Settings_007b67e0@@QAE_NAAVPath_004a5850@@@Z
+0x007b58f0 ?Apply_007b58f0@Settings_007b67e0@@QAE_NAAVSaveHeader_007b66e0@@@Z
+0x06027810 _s_TempHeap

@@ -1,0 +1,8 @@
+0x0065f0a0 ?OnColour@Layer_0065f0a0@@QAEXPBUChange_0065f0a0@@@Z
+0x004c0190 ?Transform@HexMatrix_0065f0a0@@QBE?AUHexVector_0065f0a0@@ABU2@@Z
+0x00c16774 ?g_iMapWidth_0065f0a0@@3HA
+0x00c16778 ?g_iMapHeight_0065f0a0@@3HA
+0x0064b6d0 ?Add@Queue_0065f0a0@@QAEXPBUChange_0065f0a0@@ABUHandler_0065f0a0@@H@Z
+0x00c37478 ?g_kInstances_0065f0a0@@3UInstances_0065f0a0@@A
+0x00c36958 ?g_kWorld_0065f0a0@@3VWorld_0065f0a0@@A
+0x005ca1d0 ?Update@World_0065f0a0@@QAEXUHandle_0065f0a0@@ABULook_0065f0a0@@@Z

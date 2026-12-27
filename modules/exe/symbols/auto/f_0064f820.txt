@@ -1,0 +1,7 @@
+0x0064f820 ?Update@Effect_0064f820@@QAEXXZ
+0x0064f790 ?Finish@Effect_0064f820@@QAEXXZ
+0x0064f500 ?Evaluate@Effect_0064f820@@QAEXHMPAUD3DXVECTOR3@@0@Z
+0x005fdea0 ?AllocTrace_005fdea0@@YAPAXXZ
+0x05de5df8 ?g_unk_05f54f38@@3PAUUnk_05f54f38@@A
+0x0080e748 _D3DXVec3Normalize@8
+0x0080e73c _D3DXMatrixMultiply@12

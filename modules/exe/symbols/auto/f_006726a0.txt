@@ -1,0 +1,16 @@
+0x006726a0 ?OnClosed@Screen_006726a0@@QAEXXZ
+0x0066f920 ?PushMessage76_0066f920@MessageQueue_005d9d50@@QAEPAUMessageRecord_0066f920@@ABU2@PBUCopyStruct_00490310@@@Z
+0x0045e120 ?Leave@FCriticalSection@@QAEXXZ
+0x02895780 ?g_kMessageHandlers_02895780@@3UMessageHandlers_02895780@@A
+0x02896388 ?g_netQueues_02896388@@3PAUNetQueueSlot_007d28b0@@A
+0x01893980 ?g_kMessageHandlers_01893980@@3UMessageHandlers_01893980@@A
+0x01894600 ?g_traceRings_00668db0@@3PAUTraceRing_00668db0@@A
+0x00666270 ?AllocRecord314@FrameAllocator_004c4620@@QAEPAUFrameRecord314_004c4620@@XZ
+0x00668b50 ?AllocTrace_00668b50@@YAPAXXZ
+0x00b49338 ?g_pEngine_00667150@@3PAVEngine_00667150@@A
+0x00492c90 ?GetValue@Engine_00667150@@QBEHH@Z
+0x004926f0 ?SetValue@Engine_00667150@@QAEXH@Z
+0x006c7f30 ?CreateHandle_0042c640@@YA?AUHandle_0042c640@@XZ
+0x006c7ec0 ?CreateHandle_004455d0@@YA?AUHandle_004455d0@@XZ
+0x006c7fd0 ?CreateHandle_0040c140@@YA?AUHandle_0040c140@@H@Z
+0x0045e080 ?FireFreeAligned@@YAXPAX@Z

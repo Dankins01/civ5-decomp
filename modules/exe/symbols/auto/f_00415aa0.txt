@@ -1,0 +1,3 @@
+0x00401bf0 ??0Error_00415aa0@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
+0x00401c10 ??1Error_00415aa0@@UAE@XZ
+0x00415aa0 ?ThrowTooLong_00415aa0@@YAXXZ

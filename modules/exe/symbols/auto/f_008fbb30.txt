@@ -1,0 +1,2 @@
+0x008fbb30 ?AllocateBlock_008fbb30@@YAPAXAAUBlock_008fbc80@@PBDH@Z
+0x00b447c4 ?g_pfnAlloc_00903b70@@3P6APAXPBDHHI@ZA

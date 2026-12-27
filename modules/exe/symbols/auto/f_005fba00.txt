@@ -1,0 +1,4 @@
+0x005fba00 ?GetBounds_005fba00@@YA?AURect_00611b00@@UHex_0060edb0@@@Z
+0x005fa8a0 ?GetScreenBounds_005fa8a0@@YA?AURect_00611b00@@UHex_0060edb0@@@Z
+0x00c1657c ?g_kOffset_00c1657c@@3UVec2_005fba00@@A
+0x00a2b694 ?g_kScale_00a2b694@@3UVec2_005fba00@@B

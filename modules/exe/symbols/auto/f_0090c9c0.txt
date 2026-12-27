@@ -1,0 +1,6 @@
+0x0090c9c0 ?Allocate_0090c9c0@@YAPAXPBDHHH@Z
+0x00915270 ?Report_00915270@@YAXHHPBDH0ZZ
+0x00b44834 ?g_kFirst_0090c9c0@@3UHeader_0090c9c0@@A
+0x060273a0 ?g_lLock_0090c9c0@@3JA
+0x00a0a744 ?g_szFile_0090c9c0@@3QBDB
+0x00a0a70c ??_C@_0DF@PJGOBJMD@Unable?5to?5allocate?5?$CFd?5bytes?5?$CI?$CFd?5@

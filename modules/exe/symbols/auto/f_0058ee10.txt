@@ -1,0 +1,8 @@
+0x0058ee10 ?Load@Binder_0058fc30@@QAEHPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x0045fda0 ?Assign@Text_0045da80@@QAEXHPBDH@Z
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x004218f0 ??0Name_0058ee10@@QAE@PBD@Z
+0x0058cd70 ?Find@Map_0058ee10@@QAE?AUIterator_0058ee10@@ABVText_0045da80@@@Z
+0x0058df70 ?Insert@Map_0058ee10@@QAE?AUInserted_0058ee10@@ABUEntry_0058ee10@@@Z
+0x0058c430 ?CreateTexture@Environment_0058c430@@QAEHPBDPAUFileTime_0058c430@@@Z

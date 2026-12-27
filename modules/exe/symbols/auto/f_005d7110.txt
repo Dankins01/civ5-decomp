@@ -1,0 +1,10 @@
+0x005d7110 ?IsMouseOverResource@Overlay_005d8020@@QAE_NXZ
+0x0044d9e0 ?f_0044d9e0@F0044d9e0@@QAEXPBUF0044d9e0In@@PAUF0044d9e0Out@@@Z
+0x005cc450 ?GetCell@Grid_005fbd30@@QAEPAUCell_005fbd30@@PBUCoord_005fbd30@@@Z
+0x005d65b0 ?ScreenToWorld@View2D_005d65b0@@QBEXABUVec2_005d65b0@@AAU2@@Z
+0x00a1bcd0 __mask@@NegFloat@
+0x02c5941c ?g_pUI_004d3970@@3PAVVUIManager_004d3970@@A
+0x00c4fed0 ?g_kGrid_005d7110@@3VGrid_005fbd30@@A
+0x00c4ff0c ?g_kMouseCell_005d7110@@3UCoord_005fbd30@@A
+0x00964b08 __real@41b00000
+0x00964b0c __real@42180000

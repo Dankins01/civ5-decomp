@@ -1,0 +1,8 @@
+0x0078bb20 ?Update@MessageSounds_0078bb20@@QAEXXZ
+0x006c7f00 ?GetGame_0078bb20@@YA?AVHandle_0078bb20@@XZ
+0x05efc9b0 ?g_pkSounds_0078bb20@@3PAVSoundManager_0078bb20@@A
+0x0086c1e0 ?Find@SoundManager_0078bb20@@QAEPAVSound_0078bb20@@H@Z
+0x00874660 ?IsActive@Sound_0078bb20@@QAE_NXZ
+0x0078b680 ?PopMessage@MessageSounds_0078bb20@@QAE_NAAH@Z
+0x00669f00 ?find@SoundMap_0078bb20@@QBE?AUIterator_0078bb20@@ABH@Z
+0x00786f90 ?Play@MessageSounds_0078bb20@@QAEHH@Z

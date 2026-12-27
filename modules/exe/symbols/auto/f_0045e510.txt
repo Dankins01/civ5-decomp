@@ -1,0 +1,2 @@
+0x0045e510 ?Append@String_0040a570@@QAEXPBD@Z
+0x00460580 ?Reserve@String_0040a570@@QAEXH@Z

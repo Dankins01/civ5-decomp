@@ -1,0 +1,6 @@
+0x006ac0e0 ?UpdateLayout@Frame_006ac0e0@@QAEXXZ
+0x0069a930 ?UpdateLayout@Control_006ac0e0@@QAEXXZ
+0x0094b9a0 __real@3f000000
+0x00a1bc68 __real@00000000
+0x00889ec0 _floor
+0x00939630 __imp__ceil

@@ -1,0 +1,17 @@
+0x004bd370 ??1Session_004be540@@UAE@XZ
+0x0094c5b0 ??_7Session_004be540@@6BFirst_004be540@@@
+0x0094c5ac ??_7Session_004be540@@6BSecond_004be540@@@
+0x0094b6a8 ??_7First_004be540@@6B@
+0x00586b70 ??1Layout_004ba590@@QAE@XZ
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0045e080 ?FreeAligned_004959d0@@YAXPAX@Z
+0x0045e5c0 ?GetInitData@SaveString_007975e0@@SAPAXXZ
+0x00c27d00 ?g_kObject_00c27d00@@3VView_0058b130@@A
+0x0058a590 ?Close@Owner_0058a210@@QAEXXZ
+0x00b1fb10 ?g_kObject_00b1fb10@@3VCmdListOwner_0064b400@@A
+0x0064b400 ?ClearCommands@CmdListOwner_0064b400@@QAEXXZ
+0x00c2e918 ?g_kObject_00c2e918@@3VSystem_0059e070@@A
+0x0059e070 ?Reset@System_0059e070@@QAEXXZ
+0x00589ca0 ?Erase@Owner_00589ca0@@QAEXH@Z
+0x004bd040 ?Clear@Lines_004bd4b0@@QAEXXZ
+0x0067a250 ??1Pool_0049ce50@@QAE@XZ

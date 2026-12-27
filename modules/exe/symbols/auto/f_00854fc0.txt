@@ -1,0 +1,3 @@
+0x00854fc0 ?CopyTracks@Stack_00854fc0@@QAEPAUTrackBlock_00854fc0@@ABUTracks_00854fc0@@@Z
+0x008491b0 ?Allocate@Loader_00854fc0@@QAEPAXH@Z
+0x009cb40c ?g_szTextTracks_00854fc0@@3QBDB

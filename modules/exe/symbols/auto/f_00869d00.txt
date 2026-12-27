@@ -1,0 +1,15 @@
+0x00869d00 ?GetPath_00869d00@@YAXPAUlua_State@@HPBD@Z
+0x009cd190 ?g_szStateMessage_00869d00@@3QB_WB
+0x009cd15c ?g_szStateFile_00869d00@@3QB_WB
+0x009cd1d8 ?g_szPathMessage_00869d00@@3QB_WB
+0x009cd1a4 ?g_szPathFile_00869d00@@3QB_WB
+0x0093971c __imp___wassert
+0x009396b0 __imp__strchr
+0x00939828 __imp__atoi
+0x008895b8 _lua_pushnil
+0x008895b2 _lua_checkstack
+0x00889582 _lua_getfield
+0x0088957c _lua_type
+0x008895ac _lua_rawgeti
+0x00889594 _lua_remove
+0x00889ce8 _memcpy

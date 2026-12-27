@@ -1,0 +1,10 @@
+0x004b39d0 ?CleanModes_004b39d0@@YAXXZ
+0x00823b30 ?GetQualityLevels@Device_004b39d0@@QAEIII@Z
+0x02cd2d88 ?g_uiSampleMask_004b39d0@@3IA
+0x02cd2d8c ?g_uiModes_004b39d0@@3IA
+0x02cd2d90 ?g_akModes_004b39d0@@3PAUMode_004b39d0@@A
+0x02ea1430 ?g_pkDevice_004b39d0@@3PAVDevice_004b39d0@@A
+0x004b38f0 ?CompareModes_004b39d0@@YAHPBX0@Z
+0x004b3930 ?IsListed_004b39d0@@YA_NPBUMode_004b39d0@@@Z
+0x00889ce8 _memcpy
+0x00889ce2 _memset

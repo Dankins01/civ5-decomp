@@ -1,0 +1,3 @@
+0x007fddd0 ?Relocate_007fddd0@@YAXH@Z
+0x0080e3f0 ?RelocateParts_007fddd0@@YAXH@Z
+0x008057d0 ?RelocateLast_007fddd0@@YAXPAURecord_007fddd0@@@Z

@@ -1,0 +1,9 @@
+0x009032c0 ?AllocateFromArena_009032c0@@YAPAXPAUArena_009032c0@@H@Z
+0x00915270 ?Report_00903b70@@YAXHHPBDH0ZZ
+0x00a02854 ?g_szSize_009032c0@@3QBDB
+0x00a02860 ?g_szFormat_009032c0@@3QBDB
+0x00a02870 ?g_szFile_009032c0@@3QBDB
+0x00a028a8 ?g_szAllocFile_009032c0@@3QBDB
+0x009fcd30 ?g_szAlignment_009032c0@@3QBDB
+0x009fcd40 ?g_szAggregateFormat_009032c0@@3QBDB
+0x009fcd50 ?g_szAggregateFile_009032c0@@3QBDB

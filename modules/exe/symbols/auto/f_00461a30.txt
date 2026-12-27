@@ -1,0 +1,2 @@
+0x00461a30 ?MakeBackslashes@String_0040a570@@QAEXH_N@Z
+0x00460580 ?Reserve@String_0040a570@@QAEXH@Z

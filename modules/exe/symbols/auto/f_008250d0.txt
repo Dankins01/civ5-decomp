@@ -1,0 +1,5 @@
+0x008250d0 ?UpdateTexture@Renderer_008250d0@@QAEXHABUTextureDesc_00821e20@@H@Z
+0x00821e20 ?CreateTexture@Renderer_008250d0@@QAE_NHABUTextureDesc_00821e20@@@Z
+0x0045ddf0 ?FireMallocAligned@@YAPAXIIPBDHHH@Z
+0x03fdd208 ?g_kTables_008250d0@@3UTables_008250d0@@A
+0x009c8118 ?g_szFile_008250d0@@3QBDB
