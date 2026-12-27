@@ -1,0 +1,7 @@
+0x0091dd00 ?Encode_0091dd00@@YAXABUVariant_0091dd00@@HHPBM1@Z
+0x009fccb0 ?g_akScaleOffsets_0091dd00@@3QBUScaleOffset_0091dd00@@B
+0x00a1bcc0 __real@c0000000
+0x00a1bd98 __real@477fff00
+0x00a1be10 __real@38000100
+0x00a1be28 __real@46fffe00
+0x00a1bd10 __mask@@AbsFloat@

@@ -1,0 +1,13 @@
+0x00878d90 ?LoadSoundTypes_00878d90@@YA_NPAUManager_00878d90@@ABVXmlNode_00878d90@@@Z
+0x0047e030 ?Update@Crc32_00878d90@@QBEIPBDII@Z
+0x00b48858 ?g_kCrc32_00878d90@@3VCrc32_00878d90@@A
+0x007ba8b0 ?SetParent@Type_00878d90@@QAEXPAV1@@Z
+0x00876fc0 ?reserve@?$vector@VType_00878d90@@V?$allocator@VType_00878d90@@@std@@@std@@QAEXI@Z
+0x00878340 ?resize@?$vector@VType_00878d90@@V?$allocator@VType_00878d90@@@std@@@std@@QAEXI@Z
+0x0086f350 ?erase@?$vector@VType_00878d90@@V?$allocator@VType_00878d90@@@std@@@std@@QAE?AV?$_Vector_iterator@VType_00878d90@@V?$allocator@VType_00878d90@@@std@@@2@V?$_Vector_const_iterator@VType_00878d90@@V?$allocator@VType_00878d90@@@std@@@2@0@Z
+0x00788c50 ?insert@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@QAE?AU?$pair@Viterator@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@_N@2@ABU?$pair@$$CBIH@2@@Z
+0x00627510 ?_Erase@?$_Tree@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@std@@IAEXPAU_Node@?$_Tree_nod@V?$_Tmap_traits@IHU?$less@I@std@@V?$allocator@U?$pair@$$CBIH@std@@@2@$0A@@std@@@2@@Z
+0x009d1388 ??_C@_06EGELLAOC@MASTER?$AA@
+0x0045e060 ?FStringFree@@YAXPAX@Z
+0x0040e0f0 ?_Insert_n@?$vector@HV?$Allocator_00878d90@H@@@std@@IAEXV?$_Vector_const_iterator@HV?$Allocator_00878d90@H@@@2@IABH@Z
+0x00878140 ?ReadSoundTypes_00878d90@@YA_NPAUManager_00878d90@@ABVXmlNode_00878d90@@AAV?$vector@HV?$Allocator_00878d90@H@@@std@@H@Z

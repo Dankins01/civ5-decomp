@@ -1,0 +1,8 @@
+0x00413910 ?RemoveMod@Workshop_00413910@@QAEXPBDH@Z
+0x00410030 ?DeleteMod_00413910@@YG_NPAUModFolders_00413910@@PBVConnection@Database@@PBDH@Z
+0x00a16e98 ??_C@_0FG@DFLEBKNN@SELECT?5PublishedFileId?5FROM?5Stea@
+0x009390a4 __imp_?BeginDeferredTransaction@Connection@Database@@QAEXXZ
+0x00a16ef0 ??_C@_0EH@HJJOELHL@SELECT?5ModId?0?5Version?5from?5Steam@
+0x00a16f38 ??_C@_0DI@EMDLLDJL@DELETE?5from?5SteamWorkshopMods?5wh@
+0x00a16f70 ??_C@_0ED@HEGBFNKO@DELETE?5FROM?5SteamWorkshopSubscri@
+0x009390a0 __imp_?CommitTransaction@Connection@Database@@QAEXXZ
