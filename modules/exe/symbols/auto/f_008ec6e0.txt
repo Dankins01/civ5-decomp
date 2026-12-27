@@ -1,0 +1,4 @@
+0x008ec6e0 ?DeformPWN43I_008ec6e0@@YAXHPBXPAXPBHPBUGrannyMatrix4x4_008ec6e0@@HHH@Z
+0x05f01c68 _g_DeformSum_008ec6e0
+0x05f01ca8 _g_DeformWeight_008ec6e0
+0x05f01cac _g_DeformTransform_008ec6e0

@@ -1,0 +1,17 @@
+0x00827340 ?UploadAll_00827340@@YAXXZ
+0x04bacc00 ?g_uiConstants_00827340@@3IA
+0x04daec48 ?g_akConstants_00827340@@3PAVConstants_00827340@@A
+0x00835de0 ?Upload@Constants_00827340@@QAEXXZ
+0x02ea5180 ?g_uiVertexBuffers_00827340@@3IA
+0x02eb1700 ?g_akVertexBuffers_00827340@@3PAUBuffer_00827340@@A
+0x02ea1444 ?g_pContext_00827340@@3PAUContext_00827340@@A
+0x02eab5c8 ?g_apVertexResources_00827340@@3PAPAUResource_00827340@@A
+0x02ea2100 ?g_pfnCopy_00827340@@3P6AXPAXPBXI@ZA
+0x02ea2108 ?g_kCopies_00827340@@3VCopies_00827340@@A
+0x00823ed0 ?Free@Copies_00827340@@QAEXPAX@Z
+0x02ef9740 ?g_uiIndexBuffers_00827340@@3IA
+0x02f05cc0 ?g_akIndexBuffers_00827340@@3PAUBuffer_00827340@@A
+0x02effb88 ?g_apIndexResources_00827340@@3PAPAUResource_00827340@@A
+0x03fcf1c0 ?g_uiTextures_00827340@@3IA
+0x04001a40 ?g_akTextures_00827340@@3PAUTexture_00827340@@A
+0x0045e080 ?FreeAligned_00827340@@YAXPAX@Z

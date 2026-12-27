@@ -1,0 +1,4 @@
+0x006333d0 ?DrawTriangles@Raster_006333d0@@QAEXPBUVertex_006333d0@@IAAUPainter_006333d0@@@Z
+0x006324b0 ?Paint@Painter_006333d0@@QAEXHHABUVec3_006333d0@@ABUVertex_006333d0@@11I@Z
+0x00889ec0 _floor
+0x00955bf0 __real@3ee4f8b588e368f1

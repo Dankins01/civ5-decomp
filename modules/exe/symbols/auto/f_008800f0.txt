@@ -1,0 +1,9 @@
+0x008800f0 ?GetPlaceAround@Sound_008800f0@@QAE?AUVector3_008800f0@@HM@Z
+0x0087dd80 ?GetPlace@Listener_008800f0@@QBEXPAUVector3_008800f0@@@Z
+0x0086c4a0 ?GetListener@Engine_008800f0@@QAEPAVListener_008800f0@@XZ
+0x05efc9b0 ?g_pkEngine_008800f0@@3PAVEngine_008800f0@@A
+0x004603a0 ?GetBelow@Random_008800f0@@QAEII@Z
+0x00885550 ?GetRandom_008800f0@@YAPAVRandom_008800f0@@XZ
+0x00a1bc50 __real@3f800000
+0x00a1bd28 __real@bf800000
+0x00a1bc68 __real@00000000

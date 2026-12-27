@@ -1,0 +1,6 @@
+0x0087dd80 ?GetPlace@Listener_0087ff70@@QBEXPAUVec3_0087ff70@@@Z
+0x0086c4a0 ?GetListener@Engine_0087ff70@@QAEPAVListener_0087ff70@@XZ
+0x05efc9b0 ?g_pkEngine_0087ff70@@3PAVEngine_0087ff70@@A
+0x0087ff70 ?Move@Emitter_0087ff70@@QAEXM@Z
+0x008749d0 ?HasFlag@Emitter_0087ff70@@QAEDH@Z
+0x0087fbc0 ?SetPosition@Emitter_0087ff70@@QAE_NABUVec3_0087ff70@@@Z

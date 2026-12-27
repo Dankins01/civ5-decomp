@@ -1,0 +1,6 @@
+0x004dbef0 ?SetConstants@Water_004dbef0@@QAEXHH@Z
+0x007e1340 ?Map@ConstantBuffer_004dbef0@@QAEPAUWaterConstants_004dbef0@@H@Z
+0x0080e73c _D3DXMatrixMultiply@12
+0x0084d8c0 ?Unmap@ConstantBuffer_004dbef0@@QAEXH@Z
+0x00a1bcd0 __mask@@NegFloat@
+0x04daec48 ?g_akBuffers_004dbef0@@3PAVConstantBuffer_004dbef0@@A

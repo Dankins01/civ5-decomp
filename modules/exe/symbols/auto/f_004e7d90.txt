@@ -1,0 +1,13 @@
+0x004e7d90 ?PlaceMeshDecals_004e7d90@@YAXPBUModel_004e7d90@@HPAHH1PBUD3DXMATRIX@@EAAV?$FFastVector@UElem_004e7d90@@$00$0CL@$0BAE@UVectorAllocator_004e7d90@@@@AAV?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@@Z
+0x004db5a0 ?GrowSize@?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x004db6e0 ?SetSize@?$FFastVector@UElem_004db5a0@@$0A@$0CL@$0BAE@UTempHeapAllocator_0050cdf0@@@@QAEXI@Z
+0x004db500 ?GrowSize@?$FFastVector@UElem_004e7d90@@$00$0CL@$0BAE@UVectorAllocator_004e7d90@@@@QAEXI@Z
+0x004db650 ?SetSize@?$FFastVector@UElem_004e7d90@@$00$0CL@$0BAE@UVectorAllocator_004e7d90@@@@QAEXI@Z
+0x0062afd0 ?AddTriangles@Overlay_004e7d90@@QAEXUTriangleList_004e7d90@@H_N@Z
+0x00a348ec ?g_kOverlay_004e7d90@@3VOverlay_004e7d90@@A
+0x00514ce0 ?AddDecal@Terrain_004e7d90@@QAEHPBUDecalInfo_004e7d90@@PBUElem_004e7d90@@IPBGI_N@Z
+0x00b9bb90 ?g_kTerrain_004e7d90@@3VTerrain_004e7d90@@A
+0x0080e778 _D3DXVec3Transform@12
+0x00a1bc50 __real@3f800000
+0x009512f0 ?g_szTreeCut_004e7d90@@3QBDB
+0x00951338 ?g_szDecal_004e7d90@@3QBDB

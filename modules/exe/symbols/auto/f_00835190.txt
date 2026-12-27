@@ -1,0 +1,2 @@
+0x00835190 ?HitSphere_00835190@@YA_NABUVec3_00835190@@M00PAU1@PAM@Z
+0x00a1bcd0 __mask@@NegFloat@

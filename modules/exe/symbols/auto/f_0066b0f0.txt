@@ -1,0 +1,9 @@
+0x006661f0 ?Convert_0066b0f0@@YGPAVStep_0066b0f0@@PAVRawStep_0066b0f0@@@Z
+0x00668e00 ?Allocate@Ring_0066b0f0@@QAEPAUTriples_0066b0f0@@XZ
+0x01894600 ?g_akRings_0066b0f0@@3PAURing_0066b0f0@@A
+0x01893980 ?g_iRing_0066b0f0@@3HA
+0x006c7f30 ?CreateGame_0066b0f0@@YA?AU?$Created_0066b0f0@VGame_0066b0f0@@@@XZ
+0x006c7f60 ?CreateMap_0066b0f0@@YA?AU?$Created_0066b0f0@VMap_0066b0f0@@@@XZ
+0x006c7ea0 ?CreateFinder_0066b0f0@@YA?AU?$Created_0066b0f0@VFinder_0066b0f0@@@@XZ
+0x00668710 ?Next@StepList_0066b0f0@@QAEPAVStep_0066b0f0@@XZ
+0x0066b0f0 ?Apply@Panel_0066b0f0@@QAEXXZ
